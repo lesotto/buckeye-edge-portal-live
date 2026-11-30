@@ -43,7 +43,7 @@ const sha = (s) => crypto.createHash('sha256').update(s).digest('hex');
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const decode = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').trim();
 
-const STOP = new Set('down breaking under radar potential five-star four-star three-star makes decision decisions enters enter entering entered reportedly recruit recruits transfer transfers portal top announces announce next season watch flip plans plan commits commit committed football gophers ol de qb rb wr te lb cb dl edge he\'s his news report reports update updates tracker visit visits official former starting star big ten landing spots best why how what who after before with from into the and for its expected could will says said sources source breaking live intel buzz prediction predictions program coach coaches staff hot seat ncaa college state university commitment commitments lands flips opens signs targets target offer offers starter backup sack leader legacy part bowl playoff team teams week weekly day today'.split(' '));
+const STOP = new Set('losing land lands disappointing fast payout casinos casino instant withdrawal sites down breaking under radar potential five-star four-star three-star makes decision decisions enters enter entering entered reportedly recruit recruits transfer transfers portal top announces announce next season watch flip plans plan commits commit committed football gophers ol de qb rb wr te lb cb dl edge he\'s his news report reports update updates tracker visit visits official former starting star big ten landing spots best why how what who after before with from into the and for its expected could will says said sources source breaking live intel buzz prediction predictions program coach coaches staff hot seat ncaa college state university commitment commitments lands flips opens signs targets target offer offers starter backup sack leader legacy part bowl playoff team teams week weekly day today'.split(' '));
 const COACHES = new Set(['Ryan Day','P.J. Fleck','J. Fleck','Glenn Schumann','Lincoln Riley','Kirby Smart','Dan Lanning','Sherrone Moore','James Franklin','Brian Kelly','Bill Belichick','Lane Kiffin','Brent Venables','Kalen DeBoer','Marcus Freeman','Matt Rhule','Bret Bielema','Kenny Dillingham']);
 function cleanName(raw) {
   let toks = raw.replace(/['’]s?$/, '').split(/\s+/).map((t) => t.replace(/['’]s?$/, ''));
@@ -154,6 +154,7 @@ async function main() {
     if (!it.title || !it.url) continue;
     const c = it.forced || classify(it);
     if (it.source !== 'CFBD' && !/portal|transfer|commit|visit|withdr/i.test(it.title + ' ' + (it.snippet || ''))) continue;
+    if (/casino|sportsbook|betting|odds|payout|promo code|bonus code|slots/i.test(it.title)) continue;
     if (it.source !== 'CFBD' && new Date(it.published_at).getTime() < cutoff) continue;
     const key = sha(it.forced ? `cfbd|${c.player}|${c.type}|${c.to || ''}` : (c.player ? `${slug(c.player)}|${c.type}` : it.title.toLowerCase().replace(/[^a-z0-9]/g, ''))).slice(0, 16);
     const dupe = store.events.find((e) => e.key === key) || fresh.find((e) => e.key === key);
