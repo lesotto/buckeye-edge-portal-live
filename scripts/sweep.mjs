@@ -1,0 +1,194 @@
+// Buckeye Edge Portal Live - sweep. Runs every 10 minutes from GitHub Actions.
+// No dependencies. Free sources work with no keys; Perplexity and CFBD join when their secrets are set.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+
+const DATA = new URL('../docs/data/', import.meta.url);
+const EVENTS = new URL('events.json', DATA);
+const HEALTH = new URL('health.json', DATA);
+const TOPIC_PREFIX = process.env.NTFY_PREFIX || 'buckeye-edge-live';
+const NTFY = process.env.NTFY_SERVER || 'https://ntfy.sh';
+const MAX_EVENTS = 600;
+const NOW = new Date();
+
+const NEWS_QUERIES = [
+  'Ohio State transfer portal',
+  'Buckeyes transfer portal commit',
+  'Ohio State portal visit',
+  'enters transfer portal football',
+  'transfer portal commitment football',
+  'Big Ten transfer portal',
+  'withdraws from transfer portal',
+];
+
+const POS = [
+  ['QB', /\b(QB|quarterbacks?)\b/i], ['RB', /\b(RB|running backs?|tailbacks?)\b/i],
+  ['WR', /\b(WR|wide receivers?|wideouts?|receivers?)\b/i], ['TE', /\b(TE|tight ends?)\b/i],
+  ['OL', /\b(OL|OT|IOL|offensive (line|lineman|tackle)|tackle|guard|center)\b/i],
+  ['EDGE', /\b(EDGE|edge rusher|defensive ends?|DE)\b/i], ['DL', /\b(DL|DT|defensive (line|lineman|tackle)|nose tackle)\b/i],
+  ['LB', /\b(LB|linebackers?)\b/i], ['CB', /\b(CB|cornerbacks?|corners?)\b/i],
+  ['S', /\b(safety|safeties)\b/i], ['K/P', /\b(kicker|punter|long snapper)\b/i],
+];
+const TYPES = [
+  ['withdrew', /\b(withdraw|withdraws|withdrew|returns? to|pulls? (his )?name|removes? (his )?name)\b/i],
+  ['committed', /\b(commits?|committed|commitment|signs? with|lands?|lands commitment|flips? to|picks?|chooses|announces .*decision)\b/i],
+  ['visiting', /\b(visits?|visiting|visited|official visit|on campus|schedules? visit|trip)\b/i],
+  ['entered', /\b(enters?|entered|entering|in(to)? the (transfer )?portal|plans? to (enter|transfer)|will transfer|hits? the portal)\b/i],
+];
+const RUMOR = /\b(could|might|expected to|reportedly|rumou?r|buzz|predict|prediction|crystal ball|intel|sources say|targets?|eyes?|monitor)\b/i;
+const OSU = /\b(Ohio State|Buckeyes?|OSU|Ryan Day|Columbus)\b/i;
+const NOT_NAMES = new Set(['Ohio State','Big Ten','Transfer Portal','Wide Receiver','Running Back','Tight End','Head Coach','Notre Dame','Penn State','Michigan State','Texas A','Ole Miss','Florida State','Oklahoma State','Iowa State','Boise State','Kansas State','Arizona State','Oregon State','College Football','Portal Tracker','Big Ten Network','Sports Illustrated','The Athletic','Football Recruiting','Defensive End','Offensive Lineman','Defensive Back','Mississippi State','North Carolina','South Carolina','Fresno State','San Diego','Wake Forest','Virginia Tech','Georgia Tech','Texas Tech','West Virginia','Miami Hurricanes','Former Ohio','Former Buckeyes','Ryan Day']);
+
+const sha = (s) => crypto.createHash('sha256').update(s).digest('hex');
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const decode = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').trim();
+
+const STOP = new Set('down breaking under radar potential five-star four-star three-star makes decision decisions enters enter entering entered reportedly recruit recruits transfer transfers portal top announces announce next season watch flip plans plan commits commit committed football gophers ol de qb rb wr te lb cb dl edge he\'s his news report reports update updates tracker visit visits official former starting star big ten landing spots best why how what who after before with from into the and for its expected could will says said sources source breaking live intel buzz prediction predictions program coach coaches staff hot seat ncaa college state university commitment commitments lands flips opens signs targets target offer offers starter backup sack leader legacy part bowl playoff team teams week weekly day today'.split(' '));
+const COACHES = new Set(['Ryan Day','P.J. Fleck','J. Fleck','Glenn Schumann','Lincoln Riley','Kirby Smart','Dan Lanning','Sherrone Moore','James Franklin','Brian Kelly','Bill Belichick','Lane Kiffin','Brent Venables','Kalen DeBoer','Marcus Freeman','Matt Rhule','Bret Bielema','Kenny Dillingham']);
+function cleanName(raw) {
+  let toks = raw.replace(/['’]s?$/, '').split(/\s+/).map((t) => t.replace(/['’]s?$/, ''));
+  while (toks.length && STOP.has(toks[toks.length - 1].toLowerCase().replace(/['’]s$/, ''))) toks.pop();
+  while (toks.length && STOP.has(toks[0].toLowerCase())) toks.shift();
+  if (toks.length < 2 || toks.length > 3) return null;
+  if (toks.some((t) => STOP.has(t.toLowerCase().replace(/['’]s$/, '')))) return null;
+  const n = toks.join(' ').replace(/['’]s$/, '');
+  if (NOT_NAMES.has(n) || COACHES.has(n)) return null;
+  if (/(State|University|College|Tech|A&M)$/.test(n)) return null;
+  return n;
+}
+function pickName(text) {
+  const m = text.match(/(?:\b(?:QB|RB|WR|TE|OL|OT|IOL|DL|DT|DE|EDGE|LB|CB|S|DB|K|P|quarterback|receiver|linebacker|cornerback|safety|tackle|running back|tight end|edge rusher|commit)\s+)([A-Z][a-zA-Z'’.-]+(?: [A-Z][a-zA-Z'’.-]+){1,2})/);
+  if (m) { const n = cleanName(m[1]); if (n) return n; }
+  const re = /\b([A-Z][a-zA-Z'’.-]+(?:\s[A-Z][a-zA-Z'’.-]+){1,3})\b/g; let x;
+  while ((x = re.exec(text))) { const n = cleanName(x[1]); if (n) return n; }
+  return null;
+}
+
+function classify(item) {
+  const text = `${item.title} ${item.snippet || ''}`;
+  const type = (TYPES.find(([, r]) => r.test(item.title)) || TYPES.find(([, r]) => r.test(text)) || ['news'])[0];
+  const position = (POS.find(([, r]) => r.test(item.title)) || POS.find(([, r]) => r.test(text)) || [null])[0];
+  const player = pickName(item.title);
+  const osu = OSU.test(text);
+  return { type, position, player, osu, rumor: RUMOR.test(item.title) };
+}
+
+async function get(url, opts = {}, ms = 15000) {
+  const c = new AbortController(); const t = setTimeout(() => c.abort(), ms);
+  try { const r = await fetch(url, { ...opts, signal: c.signal, headers: { 'user-agent': 'BuckeyeEdgePortalLive/1.0 (+github.com/lesotto)', ...(opts.headers || {}) } }); return r; }
+  finally { clearTimeout(t); }
+}
+
+async function googleNews() {
+  const out = [];
+  for (const q of NEWS_QUERIES) {
+    const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:2d')}&hl=en-US&gl=US&ceid=US:en`;
+    const r = await get(url); if (!r.ok) throw new Error(`google news ${r.status}`);
+    const xml = await r.text();
+    for (const it of xml.split('<item>').slice(1)) {
+      const g = (tag) => { const m = it.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)); return m ? decode(m[1]) : ''; };
+      let title = g('title'); const outlet = g('source');
+      if (outlet && title.endsWith(' - ' + outlet)) title = title.slice(0, -(outlet.length + 3));
+      out.push({ title, url: g('link'), outlet: outlet || 'News', published_at: new Date(g('pubDate') || NOW).toISOString(), source: 'Google News', query: q });
+    }
+  }
+  return out;
+}
+
+async function perplexity() {
+  const key = process.env.PERPLEXITY_API_KEY; if (!key) return null;
+  const r = await get('https://api.perplexity.ai/search', {
+    method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ query: ['Ohio State Buckeyes transfer portal news', 'college football player enters transfer portal', 'transfer portal commitment college football', 'Ohio State portal visit target', 'withdraws from transfer portal football'], max_results: 10, search_recency_filter: 'day' }),
+  }, 25000);
+  if (!r.ok) throw new Error(`perplexity ${r.status}`);
+  const j = await r.json();
+  const rows = (j.results || []).flat();
+  return rows.map((x) => ({ title: x.title, url: x.url, snippet: x.snippet, outlet: new URL(x.url).hostname.replace(/^www\./, ''), published_at: new Date(x.date || x.last_updated || NOW).toISOString(), source: 'Perplexity Search' }));
+}
+
+async function bluesky() {
+  const r = await get('https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22transfer%20portal%22&sort=latest&limit=50');
+  if (!r.ok) throw new Error(`bluesky ${r.status}`);
+  const j = await r.json();
+  return (j.posts || []).filter((p) => /football|portal/i.test(p.record?.text || '')).map((p) => ({
+    title: (p.record.text || '').split('\n')[0].slice(0, 200), snippet: p.record.text, outlet: '@' + p.author.handle,
+    url: `https://bsky.app/profile/${p.author.handle}/post/${p.uri.split('/').pop()}`, published_at: p.record.createdAt || p.indexedAt, source: 'Bluesky', social: true,
+  }));
+}
+
+async function cfbd() {
+  const key = process.env.CFBD_API_KEY; if (!key) return null;
+  const yr = NOW.getUTCMonth() >= 7 ? NOW.getUTCFullYear() + 1 : NOW.getUTCFullYear();
+  const r = await get(`https://api.collegefootballdata.com/player/portal?year=${yr}`, { headers: { authorization: `Bearer ${key}` } });
+  if (!r.ok) throw new Error(`cfbd ${r.status}`);
+  const rows = await r.json();
+  return rows.slice(0, 300).map((p) => ({
+    title: `${p.position || ''} ${p.firstName} ${p.lastName} (${p.origin}) ${p.destination ? 'committed to ' + p.destination : 'entered the transfer portal'}`.trim(),
+    url: 'https://collegefootballdata.com/transfer-portal', outlet: 'CollegeFootballData (official list)', published_at: new Date(p.transferDate || NOW).toISOString(), source: 'CFBD', official: true,
+    forced: { player: `${p.firstName} ${p.lastName}`, position: p.position, type: p.destination ? 'committed' : 'entered', osu: /Ohio State/.test(`${p.origin} ${p.destination}`), from: p.origin, to: p.destination },
+  }));
+}
+
+async function ntfy(topic, title, body, url, priority = 3, tags = 'football') {
+  try {
+    await get(`${NTFY}/${topic}`, { method: 'POST', body, headers: { Title: title.replace(/[^\x20-\x7E]/g, ''), Click: url, Priority: String(priority), Tags: tags } }, 10000);
+    return true;
+  } catch { return false; }
+}
+
+async function main() {
+  const started = Date.now();
+  const store = fs.existsSync(EVENTS) ? JSON.parse(fs.readFileSync(EVENTS, 'utf8')) : { events: [] };
+  const seen = new Set(store.events.map((e) => e.key));
+  const sources = {};
+  const results = [];
+  for (const [name, fn] of [['Google News', googleNews], ['Perplexity Search', perplexity], ['Bluesky', bluesky], ['CollegeFootballData', cfbd]]) {
+    const t = Date.now();
+    try { const rows = await fn(); if (rows === null) { sources[name] = { status: 'off', note: 'add the secret to turn on' }; continue; } results.push(...rows); sources[name] = { status: 'ok', items: rows.length, ms: Date.now() - t }; }
+    catch (e) { sources[name] = { status: 'error', note: String(e.message || e).slice(0, 120) }; }
+  }
+  const fresh = [];
+  const cutoff = NOW.getTime() - 3 * 86400e3;
+  for (const it of results) {
+    if (!it.title || !it.url) continue;
+    const c = it.forced || classify(it);
+    if (it.source !== 'CFBD' && !/portal|transfer|commit|visit|withdr/i.test(it.title + ' ' + (it.snippet || ''))) continue;
+    if (it.source !== 'CFBD' && new Date(it.published_at).getTime() < cutoff) continue;
+    const key = sha(it.forced ? `cfbd|${c.player}|${c.type}|${c.to || ''}` : (c.player ? `${slug(c.player)}|${c.type}` : it.title.toLowerCase().replace(/[^a-z0-9]/g, ''))).slice(0, 16);
+    const dupe = store.events.find((e) => e.key === key) || fresh.find((e) => e.key === key);
+    if (dupe) { if (!dupe.sources.some((s) => s.url === it.url)) { dupe.sources.push({ outlet: it.outlet, url: it.url, source: it.source }); } continue; }
+    if (seen.has(key)) continue;
+    const type = c.rumor && !it.official ? (c.type === 'news' ? 'rumor' : c.type) : c.type;
+    fresh.push({
+      key, type, player: c.player || null, position: c.position || null, osu: !!c.osu,
+      confidence: it.official ? 'confirmed' : c.rumor || it.social ? 'rumor' : 'reported',
+      title: it.title, url: it.url, outlet: it.outlet, source: it.source, from: c.from || null, to: c.to || null,
+      published_at: it.published_at, first_seen_at: store.events.length === 0 ? it.published_at : NOW.toISOString(), sources: [{ outlet: it.outlet, url: it.url, source: it.source }],
+    });
+  }
+  // second source upgrades "reported" to "confirmed"
+  for (const e of [...fresh, ...store.events]) if (e.confidence === 'reported' && new Set(e.sources.map((s) => s.outlet)).size >= 2) e.confidence = 'confirmed';
+
+  const firstRun = store.events.length === 0;
+  let sent = 0;
+  if (!firstRun) {
+    for (const e of fresh.slice(0, 40)) {
+      if (e.type === 'news' && !e.osu) continue;
+      const head = `${e.type === 'news' ? 'News' : e.type[0].toUpperCase() + e.type.slice(1)}${e.position ? ' ' + e.position : ''}${e.player ? ' ' + e.player : ''}`;
+      const body = `${e.title}\n${e.outlet} - ${e.confidence}${e.osu ? ' - Ohio State' : ''}`;
+      const topics = new Set([`${TOPIC_PREFIX}-all`]);
+      if (e.osu) topics.add(`${TOPIC_PREFIX}-ohio-state`);
+      if (e.position) topics.add(`${TOPIC_PREFIX}-pos-${slug(e.position)}`);
+      if (e.player) topics.add(`${TOPIC_PREFIX}-p-${slug(e.player)}`);
+      for (const t of topics) if (await ntfy(t, head, body, e.url, e.osu ? 4 : 3)) sent++;
+    }
+  }
+  store.events = [...fresh, ...store.events].sort((a, b) => b.first_seen_at.localeCompare(a.first_seen_at) || b.published_at.localeCompare(a.published_at)).slice(0, MAX_EVENTS);
+  fs.writeFileSync(EVENTS, JSON.stringify(store, null, 1));
+  const prev = fs.existsSync(HEALTH) ? JSON.parse(fs.readFileSync(HEALTH, 'utf8')) : { history: [] };
+  const run = { at: NOW.toISOString(), new_items: fresh.length, alerts_sent: sent, ms: Date.now() - started };
+  fs.writeFileSync(HEALTH, JSON.stringify({ last_sweep: NOW.toISOString(), every_minutes: 10, topic_prefix: TOPIC_PREFIX, ntfy: NTFY, sources, run, history: [run, ...(prev.history || [])].slice(0, 144) }, null, 1));
+  console.log(JSON.stringify({ sources, ...run }, null, 1));
+}
+main().catch((e) => { console.error(e); process.exit(1); });

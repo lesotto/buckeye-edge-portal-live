@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buckeye Edge · Portal Live</title>
+<meta name="description" content="Live transfer-portal board for Ohio State staff. Checks the news every 10 minutes. Follow a player or position to get phone alerts.">
+<style>
+:root{--bg:#0d0f12;--panel:#15181d;--card:#1b1f26;--line:#2a2f38;--text:#e8eaed;--muted:#9aa1ab;--scarlet:#bb0000;--scarlet2:#e0342f;--gray:#666;--green:#2fae66;--amber:#d9a43a;--blue:#4a8fe0;--purple:#9b7be0}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+header{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid var(--line);background:#0a0c0f;position:sticky;top:0;z-index:5;flex-wrap:wrap}
+.brand{font-weight:800;font-size:18px;letter-spacing:.2px}.brand b{color:var(--scarlet2)}
+.status{margin-left:auto;display:flex;gap:14px;align-items:center;color:var(--muted);font-size:12.5px;flex-wrap:wrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block;margin-right:6px;box-shadow:0 0 0 3px rgba(47,174,102,.18)}
+.dot.warn{background:var(--amber);box-shadow:0 0 0 3px rgba(217,164,58,.18)}
+.ticker{overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line);background:#111317;font-size:13px}
+.ticker .track{display:inline-block;padding:7px 0;animation:tick 90s linear infinite}
+.ticker span{margin:0 26px}.ticker b{color:var(--scarlet2)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.bar{display:flex;gap:8px;padding:12px 20px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
+.chip.on{background:var(--scarlet);border-color:var(--scarlet)}
+.search{margin-left:auto;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;min-width:220px}
+main{display:grid;grid-template-columns:1fr 340px;gap:16px;padding:0 20px 24px}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
+.col h3{margin:0 0 8px;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between}
+.col h3 i{font-style:normal;color:var(--text)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 11px;margin-bottom:9px;cursor:pointer;transition:border-color .15s}
+.card:hover{border-color:#47505e}
+.card.new{border-color:var(--scarlet2);box-shadow:0 0 0 1px var(--scarlet2) inset}
+.card.followed{outline:2px solid var(--amber);outline-offset:-2px}
+.card .nm{font-weight:700;font-size:14px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pos{font-size:11px;font-weight:700;background:#2b313b;border-radius:4px;padding:1px 6px}
+.osu{font-size:10.5px;font-weight:800;background:var(--scarlet);border-radius:4px;padding:1px 6px}
+.t{color:#cfd3d9;font-size:12.5px;margin:5px 0 7px}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--muted)}
+.lab{border-radius:4px;padding:1px 6px;font-weight:700;font-size:10.5px}
+.lab.confirmed{background:rgba(47,174,102,.18);color:#6fd69a}.lab.reported{background:rgba(74,143,224,.18);color:#8dbaf0}.lab.rumor{background:rgba(217,164,58,.18);color:#e7c070}
+.side>section{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px}
+.side h2{font-size:14px;margin:0 0 10px}
+label{display:block;font-size:12px;color:var(--muted);margin:8px 0 4px}
+input,select{width:100%;background:#0f1216;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 10px;font:inherit}
+.btn{display:block;width:100%;margin-top:12px;background:var(--scarlet);color:#fff;border:0;border-radius:8px;padding:10px;font-weight:700;cursor:pointer;font-size:14px}
+.btn.ghost{background:#252a33}
+.small{font-size:12px;color:var(--muted)}
+.follow{border:1px solid var(--line);border-radius:8px;padding:9px;margin-top:8px;background:#11141a}
+.follow .row{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.follow a.sub{display:inline-block;margin-top:6px;font-size:12px;color:#8dbaf0}
+.x{background:none;border:0;color:var(--muted);cursor:pointer;font-size:16px}
+.empty{color:var(--muted);font-size:12.5px;border:1px dashed var(--line);border-radius:10px;padding:14px;text-align:center}
+.src{display:flex;justify-content:space-between;font-size:12px;padding:3px 0;color:var(--muted)}.src b{color:var(--text);font-weight:600}
+.ok{color:#6fd69a}.off{color:var(--muted)}.err{color:#e7c070}
+.toast{position:fixed;right:18px;bottom:18px;background:#1f242c;border:1px solid var(--scarlet2);border-radius:10px;padding:12px 14px;max-width:360px;z-index:9;display:none;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:14px;max-width:560px;width:92%}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog li{margin:6px 0;font-size:13px}
+footer{color:var(--muted);font-size:11.5px;padding:0 20px 24px}
+@media (max-width:1100px){main{grid-template-columns:1fr}.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.board{grid-template-columns:1fr}.search{min-width:0;width:100%;margin-left:0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Buckeye Edge <b>Portal Live</b></div>
+  <div class="status">
+    <span id="st"><span class="dot warn"></span>Loading</span>
+    <span id="last">Last check: -</span>
+    <span id="next">Next check: -</span>
+    <span id="cnt"></span>
+  </div>
+</header>
+<div class="ticker"><div class="track" id="ticker"></div></div>
+<div class="bar" id="filters"></div>
+<main>
+  <div class="board" id="board"></div>
+  <aside class="side">
+    <section>
+      <h2>Follow and get alerts</h2>
+      <label for="who">Your name</label>
+      <input id="who" placeholder="e.g. Coach Smith">
+      <label for="kind">Follow</label>
+      <select id="kind">
+        <option value="player">A player</option>
+        <option value="pos">A position</option>
+        <option value="ohio-state">Everything Ohio State</option>
+        <option value="all">Every portal move</option>
+      </select>
+      <div id="pickPlayer"><label for="player">Player name</label><input id="player" list="players" placeholder="Start typing a name"><datalist id="players"></datalist></div>
+      <div id="pickPos" hidden><label for="pos">Position</label><select id="pos"></select></div>
+      <button class="btn" id="go">Start alerts</button>
+      <p class="small">Alerts show on this board right away. For your phone, tap the link on your follow below. It opens the free ntfy app or page, no account or password.</p>
+    </section>
+    <section>
+      <h2>My alerts</h2>
+      <div id="mine"></div>
+      <button class="btn ghost" id="notif">Also notify me in this browser</button>
+    </section>
+    <section>
+      <h2>Sources this check</h2>
+      <div id="sources"></div>
+      <p class="small" id="hist"></p>
+    </section>
+  </aside>
+</main>
+<footer>Every card is a lead for staff to check, labeled with its confidence and links to the original stories. Confirmed means two or more outlets, or the official CollegeFootballData list. Rumors are labeled and never treated as fact. Seeing a name here is not permission to contact a player; contact stays with staff and compliance rules. Headlines link to the publishers.</footer>
+<div class="toast" id="toast"></div>
+<dialog id="dlg"><div id="dlgBody"></div><button class="btn ghost" onclick="dlg.close()">Close</button></dialog>
+<script>
+const COLS=[['new','New · last 15 min'],['entered','Entered'],['visiting','Visiting'],['committed','Committed'],['other','Withdrew / Rumor / News']];
+const POSS=['QB','RB','WR','TE','OL','EDGE','DL','LB','CB','S','K/P'];
+const $=id=>document.getElementById(id);
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+let data={events:[]},health={},filt={pos:'All',osu:false,conf:'All',q:''};
+let follows=JSON.parse(localStorage.getItem('bel_follows')||'[]');
+let seenKeys=new Set(JSON.parse(localStorage.getItem('bel_seen')||'[]'));
+$('who').value=localStorage.getItem('bel_who')||'';
+$('pos').innerHTML=POSS.map(p=>`<option>${p}</option>`).join('');
+$('kind').onchange=()=>{$('pickPlayer').hidden=$('kind').value!=='player';$('pickPos').hidden=$('kind').value!=='pos'};
+function ago(iso){const m=Math.round((Date.now()-new Date(iso))/60000);if(m<1)return'just now';if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<48)return h+' h ago';return Math.round(h/24)+' d ago'}
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function topicFor(f){const p=health.topic_prefix||'buckeye-edge-live';if(f.kind==='player')return`${p}-p-${slug(f.value)}`;if(f.kind==='pos')return`${p}-pos-${slug(f.value)}`;return`${p}-${f.kind}`}
+function matches(f,e){if(f.kind==='all')return true;if(f.kind==='ohio-state')return e.osu;if(f.kind==='pos')return e.position===f.value;return e.player&&slug(e.player)===slug(f.value)}
+function renderFilters(){
+  const chips=[['All'],...POSS.map(p=>[p])];
+  $('filters').innerHTML=chips.map(([p])=>`<button class="chip ${filt.pos===p?'on':''}" data-pos="${p}">${p}</button>`).join('')+
+   `<button class="chip ${filt.osu?'on':''}" id="fo">Ohio State only</button>`+
+   ['All','confirmed','reported','rumor'].map(c=>`<button class="chip ${filt.conf===c?'on':''}" data-conf="${c}">${c==='All'?'Any confidence':c[0].toUpperCase()+c.slice(1)}</button>`).join('')+
+   `<input class="search" id="q" placeholder="Search name, school, outlet" value="${esc(filt.q)}">`;
+  document.querySelectorAll('[data-pos]').forEach(b=>b.onclick=()=>{filt.pos=b.dataset.pos;render()});
+  document.querySelectorAll('[data-conf]').forEach(b=>b.onclick=()=>{filt.conf=b.dataset.conf;render()});
+  $('fo').onclick=()=>{filt.osu=!filt.osu;render()};
+  $('q').oninput=e=>{filt.q=e.target.value;renderBoard()};
+}
+function card(e,isNew){
+  const fol=follows.some(f=>f.kind!=='all'&&matches(f,e));
+  const outlets=[...new Set(e.sources.map(s=>s.outlet))];
+  return `<div class="card ${isNew?'new':''} ${fol?'followed':''}" data-k="${e.key}">
+   <div class="nm">${e.position?`<span class="pos">${esc(e.position)}</span>`:''}${esc(e.player||'Name not in headline')}${e.osu?'<span class="osu">OSU</span>':''}</div>
+   <div class="t">${esc(e.title)}</div>
+   <div class="meta"><span class="lab ${e.confidence}">${e.confidence}</span><span>${esc(outlets[0])}${outlets.length>1?' +'+(outlets.length-1):''}</span><span>· ${ago(e.published_at)}</span></div></div>`;
+}
+function renderBoard(){
+  const q=filt.q.toLowerCase();data.events.sort((a,b)=>b.published_at.localeCompare(a.published_at));
+  const ev=data.events.filter(e=>(filt.pos==='All'||e.position===filt.pos)&&(!filt.osu||e.osu)&&(filt.conf==='All'||e.confidence===filt.conf)&&(!q||(e.title+' '+(e.player||'')+' '+e.outlet).toLowerCase().includes(q)));
+  const newCut=Date.now()-15*60000;
+  const buckets={new:[],entered:[],visiting:[],committed:[],other:[]};
+  for(const e of ev){const isNew=new Date(e.first_seen_at)>newCut&&data.events.length>ev.length*0+0;
+    if(isNew)buckets.new.push(e);
+    if(['entered','visiting','committed'].includes(e.type))buckets[e.type].push(e);else buckets.other.push(e);}
+  $('board').innerHTML=COLS.map(([k,l])=>`<div class="col"><h3>${l}<i>${buckets[k].length}</i></h3>${buckets[k].slice(0,40).map(e=>card(e,k==='new')).join('')||`<div class="empty">${k==='new'?'Nothing new in the last 15 minutes. The next check adds new names here.':'None right now'}</div>`}</div>`).join('');
+  document.querySelectorAll('.card').forEach(c=>c.onclick=()=>openCard(c.dataset.k));
+}
+function openCard(k){const e=data.events.find(x=>x.key===k);if(!e)return;
+  $('dlgBody').innerHTML=`<h2 style="margin-top:0">${e.position?esc(e.position)+' ':''}${esc(e.player||'Name not in headline')}</h2>
+  <p>${esc(e.title)}</p><p class="small">Type: ${e.type} · Confidence: ${e.confidence} · First seen ${ago(e.first_seen_at)} · Published ${ago(e.published_at)}</p>
+  <h3 style="font-size:13px">Sources (${e.sources.length})</h3><ul>${e.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.outlet)}</a> <span class="small">via ${esc(s.source)}</span></li>`).join('')}</ul>
+  ${e.player?`<button class="btn" onclick="quickFollow('player','${esc(e.player).replace(/'/g,"\\'")}')">Follow ${esc(e.player)}</button>`:''}
+  ${e.position?`<button class="btn ghost" onclick="quickFollow('pos','${esc(e.position)}')">Follow all ${esc(e.position)} moves</button>`:''}`;
+  dlg.showModal();}
+function quickFollow(kind,value){dlg.close();addFollow(kind,value)}
+function addFollow(kind,value){
+  const who=$('who').value.trim()||'Staff';localStorage.setItem('bel_who',who);
+  if(kind==='player'&&!value){$('player').focus();return}
+  const f={kind,value:value||kind,who,at:new Date().toISOString()};
+  if(!follows.some(x=>x.kind===f.kind&&slug(x.value)===slug(f.value)))follows.unshift(f);
+  localStorage.setItem('bel_follows',JSON.stringify(follows));renderMine();renderBoard();
+  toast(`Alerts on for ${label(f)}. Tap the phone link under My alerts to get them on your phone.`);
+}
+function label(f){return f.kind==='player'?f.value:f.kind==='pos'?`all ${f.value} moves`:f.kind==='ohio-state'?'everything Ohio State':'every portal move'}
+$('go').onclick=()=>{const k=$('kind').value;addFollow(k,k==='player'?$('player').value.trim():k==='pos'?$('pos').value:k)};
+function renderMine(){
+  $('mine').innerHTML=follows.length?follows.map((f,i)=>{const t=topicFor(f);const hits=data.events.filter(e=>matches(f,e)).length;
+   return `<div class="follow"><div class="row"><div><b>${esc(label(f))}</b><div class="small">${esc(f.who)} · ${hits} on board</div></div><button class="x" title="Stop" onclick="rm(${i})">×</button></div>
+   <a class="sub" href="${(health.ntfy||'https://ntfy.sh')}/${t}" target="_blank" rel="noopener">Get these on my phone →</a><div class="small">Phone app: install ntfy (free), tap +, enter <code>${t}</code></div></div>`}).join(''):'<div class="empty">No follows yet. Pick a player or position above.</div>';
+}
+function rm(i){follows.splice(i,1);localStorage.setItem('bel_follows',JSON.stringify(follows));renderMine();renderBoard()}
+$('notif').onclick=async()=>{if(!('Notification'in window))return toast('This browser does not support notifications. Use the phone link instead.');const p=await Notification.requestPermission();toast(p==='granted'?'Browser notifications on while this tab is open.':'Notifications blocked in this browser.')};
+function toast(m){const t=$('toast');t.innerHTML=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',6000)}
+function renderStatus(){
+  const last=health.last_sweep?new Date(health.last_sweep):null;
+  const stale=!last||Date.now()-last>25*60000;
+  $('st').innerHTML=`<span class="dot ${stale?'warn':''}"></span>${stale?'Waiting for next check':'Live · every 10 min'}`;
+  $('last').textContent='Last check: '+(last?ago(last)+' ('+last.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+')':'-');
+  if(last){const nx=new Date(+last+10*60000);const m=Math.max(0,Math.round((nx-Date.now())/60000));$('next').textContent='Next check: '+(m<=0?'any moment':'in '+m+' min')}
+  $('cnt').textContent=`${data.events.length} moves tracked`;
+  const s=health.sources||{};
+  $('sources').innerHTML=Object.entries(s).map(([k,v])=>`<div class="src"><b>${k}</b><span class="${v.status==='ok'?'ok':v.status==='off'?'off':'err'}">${v.status==='ok'?v.items+' items':v.status==='off'?'off · needs key':'retrying'}</span></div>`).join('');
+  const h=health.history||[];$('hist').textContent=h.length?`${h.length} checks logged. Last check found ${h[0].new_items} new items and sent ${h[0].alerts_sent} phone alerts.`:'';
+  const tk=data.events.slice(0,14).map(e=>`<span><b>${e.type.toUpperCase()}</b> ${esc(e.position||'')} ${esc(e.player||'')} · ${esc(e.title.slice(0,80))}</span>`).join('');
+  $('ticker').innerHTML=tk+tk;
+  $('players').innerHTML=[...new Set(data.events.map(e=>e.player).filter(Boolean))].sort().map(p=>`<option value="${esc(p)}">`).join('');
+}
+function render(){renderFilters();renderBoard();renderMine();renderStatus()}
+async function load(){
+  try{
+    const [e,h]=await Promise.all([fetch('data/events.json?t='+Date.now()).then(r=>r.json()),fetch('data/health.json?t='+Date.now()).then(r=>r.json())]);
+    const firstLoad=!data.events.length;data=e;health=h;
+    const fresh=data.events.filter(x=>!seenKeys.has(x.key));
+    if(!firstLoad||seenKeys.size){for(const x of fresh){const f=follows.find(f=>matches(f,x));if(f){toast(`<b>Alert for ${esc(f.who)}:</b> ${esc(x.title)}`);if(window.Notification&&Notification.permission==='granted')new Notification('Portal Live: '+(x.player||x.type),{body:x.title});break}}}
+    data.events.forEach(x=>seenKeys.add(x.key));localStorage.setItem('bel_seen',JSON.stringify([...seenKeys].slice(-3000)));
+    render();
+  }catch(err){$('st').innerHTML='<span class="dot warn"></span>Reconnecting'}
+}
+load();setInterval(load,60000);setInterval(renderStatus,30000);
+</script>
+</body>
+</html>
