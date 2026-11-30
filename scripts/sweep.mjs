@@ -140,6 +140,39 @@ async function cfbd() {
   }));
 }
 
+
+// Match names to ESPN college-football players for headshot, team, color and logo. Cached in players.json.
+const PLAYERS = new URL('players.json', DATA);
+async function enrich(events) {
+  const cache = fs.existsSync(PLAYERS) ? JSON.parse(fs.readFileSync(PLAYERS, 'utf8')) : {};
+  let looked = 0;
+  for (const e of events) {
+    if (!e.player) continue;
+    const k = slug(e.player);
+    if (!(k in cache) && looked < 50) {
+      looked++;
+      try {
+        const r = await get(`https://site.web.api.espn.com/apis/common/v3/search?query=${encodeURIComponent(e.player)}&limit=10&type=player`, {}, 8000);
+        const j = r.ok ? await r.json() : { items: [] };
+        const cands = (j.items || []).filter((i) => i.league === 'college-football' && slug(i.displayName).replace(/-(jr|sr|ii|iii|iv)$/, '') === k.replace(/-(jr|sr|ii|iii|iv)$/, ''));
+        const text = e.title.toLowerCase();
+        const pick = cands.find((i) => { const t = i.teamRelationships?.[0]?.core; return t && [t.location, t.nickname, t.name, t.abbreviation].some((x) => x && text.includes(String(x).toLowerCase())); }) || (cands.length === 1 ? cands[0] : null);
+        if (pick) {
+          const t = pick.teamRelationships?.[0]?.core || {};
+          let headshot = pick.headshot?.href || `https://a.espncdn.com/i/headshots/college-football/players/full/${pick.id}.png`;
+          try { const h = await get(headshot, { method: 'HEAD' }, 6000); if (!h.ok) headshot = null; } catch { headshot = null; }
+          cache[k] = { espn_id: pick.id, name: pick.displayName, team: t.displayName || null, team_short: t.shortDisplayName || t.location || null, abbr: t.abbreviation || null,
+            color: t.color ? '#' + t.color : null, alt: t.alternateColor ? '#' + t.alternateColor : null, logo: t.logos?.[0]?.href || null,
+            pos: pick.position?.abbreviation || null, jersey: pick.jersey || null, headshot, url: pick.links?.find?.((l) => /playercard|overview/.test((l.rel || []).join(' ')))?.href || `https://www.espn.com/college-football/player/_/id/${pick.id}` };
+        } else cache[k] = null;
+      } catch { /* try again next check */ }
+    }
+    const p = cache[k];
+    if (p) { e.pinfo = p; if (!e.position && p.pos) e.position = ({ DE: 'EDGE', DT: 'DL', NT: 'DL', OT: 'OL', G: 'OL', C: 'OL', OG: 'OL', IOL: 'OL', FS: 'S', SS: 'S', DB: 'CB', PK: 'K/P', P: 'K/P', LS: 'K/P', ATH: null })[p.pos] ?? p.pos; }
+  }
+  fs.writeFileSync(PLAYERS, JSON.stringify(cache, null, 1));
+}
+
 async function ntfy(topic, title, body, url, priority = 3, tags = 'football') {
   try {
     await get(`${NTFY}/${topic}`, { method: 'POST', body, headers: { Title: title.replace(/[^\x20-\x7E]/g, ''), Click: url, Priority: String(priority), Tags: tags } }, 10000);
@@ -182,9 +215,10 @@ async function main() {
   // second source upgrades "reported" to "confirmed"
   for (const e of [...fresh, ...store.events]) if (e.confidence === 'reported' && new Set(e.sources.map((s) => s.outlet)).size >= 2) e.confidence = 'confirmed';
 
+  await enrich([...fresh, ...store.events]);
   const firstRun = store.events.length === 0;
   let sent = 0;
-  if (!firstRun) {
+  if (!firstRun && !process.env.NO_ALERTS) {
     for (const e of fresh.slice(0, 40)) {
       if (e.type === 'news' && !e.osu) continue;
       const head = `${e.type === 'news' ? 'News' : e.type[0].toUpperCase() + e.type.slice(1)}${e.position ? ' ' + e.position : ''}${e.player ? ' ' + e.player : ''}`;
