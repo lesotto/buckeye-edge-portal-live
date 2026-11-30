@@ -95,18 +95,20 @@ async function googleNews() {
   return out;
 }
 
+// Perplexity and CollegeFootballData go through the live Buckeye Edge server on Vercel, which already holds both keys.
+const EDGE_API = process.env.EDGE_API || 'https://buckeye-edge-portal-lab-v143.vercel.app';
+const PPLX_QUERIES = ['Ohio State Buckeyes transfer portal news', 'college football player enters transfer portal', 'transfer portal commitment college football', 'Ohio State portal visit target'];
 async function perplexity() {
-  const key = process.env.PERPLEXITY_API_KEY; if (!key) return null;
-  const r = await get('https://api.perplexity.ai/search', {
-    method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-    body: JSON.stringify({ query: ['Ohio State Buckeyes transfer portal news', 'college football player enters transfer portal', 'transfer portal commitment college football', 'Ohio State portal visit target', 'withdraws from transfer portal football'], max_results: 10, search_recency_filter: 'day' }),
-  }, 25000);
-  if (!r.ok) throw new Error(`perplexity ${r.status}`);
-  const j = await r.json();
-  const rows = (j.results || []).flat();
-  return rows.map((x) => ({ title: x.title, url: x.url, snippet: x.snippet, outlet: new URL(x.url).hostname.replace(/^www\./, ''), published_at: new Date(x.date || x.last_updated || NOW).toISOString(), source: 'Perplexity Search' }));
+  const out = [];
+  for (const query of PPLX_QUERIES) {
+    const r = await get(`${EDGE_API}/api/search`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query, recency: 'day', scope: 'portal' }) }, 25000);
+    if (!r.ok) throw new Error(`perplexity via edge ${r.status}`);
+    const j = await r.json();
+    for (const x of j.results || []) { let host = 'web'; try { host = new URL(x.url).hostname.replace(/^www\./, ''); } catch {}
+      out.push({ title: x.title, url: x.url, snippet: x.snippet, outlet: host, published_at: new Date(x.date || x.last_updated || NOW).toISOString(), source: 'Perplexity Search' }); }
+  }
+  return out;
 }
-
 async function bluesky() {
   const r = await get('https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22transfer%20portal%22&sort=latest&limit=50');
   if (!r.ok) throw new Error(`bluesky ${r.status}`);
@@ -118,15 +120,15 @@ async function bluesky() {
 }
 
 async function cfbd() {
-  const key = process.env.CFBD_API_KEY; if (!key) return null;
+  if (NOW.getUTCMinutes() >= 10 && !process.env.FORCE_CFBD) return 'skip'; // official list: once an hour, stays under the server's daily cap
   const yr = NOW.getUTCMonth() >= 7 ? NOW.getUTCFullYear() + 1 : NOW.getUTCFullYear();
-  const r = await get(`https://api.collegefootballdata.com/player/portal?year=${yr}`, { headers: { authorization: `Bearer ${key}` } });
-  if (!r.ok) throw new Error(`cfbd ${r.status}`);
-  const rows = await r.json();
-  return rows.slice(0, 300).map((p) => ({
-    title: `${p.position || ''} ${p.firstName} ${p.lastName} (${p.origin}) ${p.destination ? 'committed to ' + p.destination : 'entered the transfer portal'}`.trim(),
-    url: 'https://collegefootballdata.com/transfer-portal', outlet: 'CollegeFootballData (official list)', published_at: new Date(p.transferDate || NOW).toISOString(), source: 'CFBD', official: true,
-    forced: { player: `${p.firstName} ${p.lastName}`, position: p.position, type: p.destination ? 'committed' : 'entered', osu: /Ohio State/.test(`${p.origin} ${p.destination}`), from: p.origin, to: p.destination },
+  const r = await get(`${EDGE_API}/api/cfbd/portal?year=${yr}`);
+  if (!r.ok) throw new Error(`cfbd via edge ${r.status}`);
+  const rows = (await r.json()).rows || [];
+  return rows.slice(0, 400).map((p) => ({
+    title: `${p.pos || ''} ${p.name} (${p.origin}) ${p.dest ? 'committed to ' + p.dest : 'entered the transfer portal'}`.trim(),
+    url: 'https://collegefootballdata.com/transfer-portal', outlet: 'CollegeFootballData (official list)', published_at: new Date(p.date || NOW).toISOString(), source: 'CFBD', official: true,
+    forced: { player: p.name, position: p.grp || p.pos, type: p.dest ? 'committed' : 'entered', osu: /Ohio State/.test(`${p.origin} ${p.dest}`), from: p.origin, to: p.dest },
   }));
 }
 
@@ -142,10 +144,11 @@ async function main() {
   const store = fs.existsSync(EVENTS) ? JSON.parse(fs.readFileSync(EVENTS, 'utf8')) : { events: [] };
   const seen = new Set(store.events.map((e) => e.key));
   const sources = {};
+  const prevHealth = fs.existsSync(HEALTH) ? JSON.parse(fs.readFileSync(HEALTH, 'utf8')) : {};
   const results = [];
   for (const [name, fn] of [['Google News', googleNews], ['Perplexity Search', perplexity], ['Bluesky', bluesky], ['CollegeFootballData', cfbd]]) {
     const t = Date.now();
-    try { const rows = await fn(); if (rows === null) { sources[name] = { status: 'off', note: 'add the secret to turn on' }; continue; } results.push(...rows); sources[name] = { status: 'ok', items: rows.length, ms: Date.now() - t }; }
+    try { const rows = await fn(); if (rows === 'skip') { sources[name] = { ...(prevHealth.sources?.[name] || { status: 'ok', items: 0 }), note: 'checked hourly' }; continue; } results.push(...rows); sources[name] = { status: 'ok', items: rows.length, ms: Date.now() - t }; }
     catch (e) { sources[name] = { status: 'error', note: String(e.message || e).slice(0, 120) }; }
   }
   const fresh = [];

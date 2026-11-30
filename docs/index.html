@@ -185,7 +185,7 @@ function renderStatus(){
   if(last){const nx=new Date(+last+10*60000);const m=Math.max(0,Math.round((nx-Date.now())/60000));$('next').textContent='Next check: '+(m<=0?'any moment':'in '+m+' min')}
   $('cnt').textContent=`${data.events.length} moves tracked`;
   const s=health.sources||{};
-  $('sources').innerHTML=Object.entries(s).map(([k,v])=>`<div class="src"><b>${k}</b><span class="${v.status==='ok'?'ok':v.status==='off'?'off':'err'}">${v.status==='ok'?v.items+' items':v.status==='off'?'off · needs key':'retrying'}</span></div>`).join('');
+  $('sources').innerHTML=Object.entries(s).map(([k,v])=>`<div class="src"><b>${k}</b><span class="${v.status==='ok'?'ok':v.status==='off'?'off':'err'}">${v.status==='ok'?(v.items+' items'+(k==='CollegeFootballData'&&!v.items?' · list opens Jan 4':'')):v.status==='off'?'off':(k==='Bluesky'?'blocked by Bluesky':'retrying')}</span></div>`).join('');
   const h=health.history||[];$('hist').textContent=h.length?`${h.length} checks logged. Last check found ${h[0].new_items} new items and sent ${h[0].alerts_sent} phone alerts.`:'';
   const tk=data.events.slice(0,14).map(e=>`<span><b>${e.type.toUpperCase()}</b> ${esc(e.position||'')} ${esc(e.player||'')} · ${esc(e.title.slice(0,80))}</span>`).join('');
   $('ticker').innerHTML=tk+tk;
