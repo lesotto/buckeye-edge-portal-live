@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e7c9b20c7bbc8f23",
+   "type": "news",
+   "player": "Pete Golding",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ole Miss football transfer portal tracker: Who's in, out for Pete Golding in 2027",
+   "url": "https://www.hattiesburgamerican.com/story/sports/college/ole-miss/2026/11/30/ole-miss-football-transfer-portal-tracker-2027-roster--live/93018467007/",
+   "outlet": "hattiesburgamerican.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-11-30T21:51:04.005Z",
+   "sources": [
+    {
+     "outlet": "hattiesburgamerican.com",
+     "url": "https://www.hattiesburgamerican.com/story/sports/college/ole-miss/2026/11/30/ole-miss-football-transfer-portal-tracker-2027-roster--live/93018467007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f448065652b889df",
    "type": "news",
    "player": "Drake Lindsey",
@@ -2451,7 +2474,7 @@
    "player": "Peyton Lewis",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Virginia running back Peyton Lewis intends to enter the NCAA transfer portal",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDYzaDlsXzZncy1uWF9YNWVCVXc5aTBGWXIxaVY0LVJIVlgwSVFkOGEzakhvcWpPVUJKeXdCS1VrcjNGUjdDZGs4dTMwWUZfYjhnTDZuY2RCLURUeXlRejFFeHdHSVZOMUl6Rms2WjhfOTZPUWNDZmpfM0JtT0IxejBLaTZmdHAzVVpwS2hIV2JPTkdadGdUVkVWRmg2a1RGUHREdEtoSk52MkVNY19mcF9Lck44amZFd3FFUTM5dHhzLVg5WVFybjg5ODF2VmM?oc=5",
    "outlet": "247Sports",
@@ -2465,6 +2488,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDYzaDlsXzZncy1uWF9YNWVCVXc5aTBGWXIxaVY0LVJIVlgwSVFkOGEzakhvcWpPVUJKeXdCS1VrcjNGUjdDZGs4dTMwWUZfYjhnTDZuY2RCLURUeXlRejFFeHdHSVZOMUl6Rms2WjhfOTZPUWNDZmpfM0JtT0IxejBLaTZmdHAzVVpwS2hIV2JPTkdadGdUVkVWRmg2a1RGUHREdEtoSk52MkVNY19mcF9Lck44amZFd3FFUTM5dHhzLVg5WVFybjg5ODF2VmM?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/virginia-running-back-peyton-lewis-intends-to-enter-the-ncaa-transfer-portal-293606967/",
+     "source": "Perplexity Search"
     }
    ]
   },
