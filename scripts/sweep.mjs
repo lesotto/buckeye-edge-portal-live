@@ -43,7 +43,7 @@ const sha = (s) => crypto.createHash('sha256').update(s).digest('hex');
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const decode = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').trim();
 
-const STOP = new Set('yard yards set sets quarterback receiver linebacker cornerback safety losing land lands disappointing fast payout casinos casino instant withdrawal sites down breaking under radar potential five-star four-star three-star makes decision decisions enters enter entering entered reportedly recruit recruits transfer transfers portal top announces announce next season watch flip plans plan commits commit committed football gophers ol de qb rb wr te lb cb dl edge he\'s his news report reports update updates tracker visit visits official former starting star big ten landing spots best why how what who after before with from into the and for its expected could will says said sources source breaking live intel buzz prediction predictions program coach coaches staff hot seat ncaa college state university commitment commitments lands flips opens signs targets target offer offers starter backup sack leader legacy part bowl playoff team teams week weekly day today'.split(' '));
+const STOP = new Set('high nil costs cost frenzy jesus christ god lord exit enter yard yards set sets quarterback receiver linebacker cornerback safety losing land lands disappointing fast payout casinos casino instant withdrawal sites down breaking under radar potential five-star four-star three-star makes decision decisions enters enter entering entered reportedly recruit recruits transfer transfers portal top announces announce next season watch flip plans plan commits commit committed football gophers ol de qb rb wr te lb cb dl edge he\'s his news report reports update updates tracker visit visits official former starting star big ten landing spots best why how what who after before with from into the and for its expected could will says said sources source breaking live intel buzz prediction predictions program coach coaches staff hot seat ncaa college state university commitment commitments lands flips opens signs targets target offer offers starter backup sack leader legacy part bowl playoff team teams week weekly day today'.split(' '));
 const COACHES = new Set(['Ryan Day','P.J. Fleck','J. Fleck','Glenn Schumann','Lincoln Riley','Kirby Smart','Dan Lanning','Sherrone Moore','James Franklin','Brian Kelly','Bill Belichick','Lane Kiffin','Brent Venables','Kalen DeBoer','Marcus Freeman','Matt Rhule','Bret Bielema','Kenny Dillingham']);
 function cleanName(raw) {
   let toks = raw.replace(/['’]s?$/, '').split(/\s+/).map((t) => t.replace(/['’]s?$/, ''));
@@ -118,12 +118,25 @@ async function perplexity() {
   return out;
 }
 async function bluesky() {
-  const r = await get('https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22transfer%20portal%22&sort=latest&limit=50');
-  if (!r.ok) throw new Error(`bluesky ${r.status}`);
+  // public.api.bsky.app blocks cloud servers; api.bsky.app (the AppView) answers. Two searches, newest first.
+  const out = [];
+  for (const q of ['"transfer portal" football', 'Ohio State portal']) {
+    const r = await get(`https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=${encodeURIComponent(q)}&sort=latest&limit=50`);
+    if (!r.ok) throw new Error(`bluesky ${r.status}`);
+    const j = await r.json();
+    for (const p of j.posts || []) { const t = p.record?.text || ''; if (!/(enter(s|ed|ing)? the (transfer )?portal|intends to enter|plans? to enter|planning to enter|in the portal|portal entr|has committed|commits to|committed to|visit(s|ing)? |official visit|withdr[ae]w|decommit|flipp?ed)/i.test(t) || !/\b[A-Z][a-z]+ [A-Z][a-z'-]+\b/.test(t)) continue;
+      out.push({ title: t.split('\n')[0].slice(0, 200), snippet: t, outlet: '@' + p.author.handle,
+        url: `https://bsky.app/profile/${p.author.handle}/post/${p.uri.split('/').pop()}`, published_at: p.record.createdAt || p.indexedAt, source: 'Bluesky', social: true }); }
+    await new Promise((r) => setTimeout(r, 500));
+  }
+  return out;
+}
+async function espnNews() {
+  const r = await get('https://site.api.espn.com/apis/site/v2/sports/football/college-football/news?limit=100');
+  if (!r.ok) throw new Error(`espn ${r.status}`);
   const j = await r.json();
-  return (j.posts || []).filter((p) => /football|portal/i.test(p.record?.text || '')).map((p) => ({
-    title: (p.record.text || '').split('\n')[0].slice(0, 200), snippet: p.record.text, outlet: '@' + p.author.handle,
-    url: `https://bsky.app/profile/${p.author.handle}/post/${p.uri.split('/').pop()}`, published_at: p.record.createdAt || p.indexedAt, source: 'Bluesky', social: true,
+  return (j.articles || []).filter((a) => /portal|transfer|commit|decommit|visit|flip/i.test(`${a.headline} ${a.description || ''}`)).map((a) => ({
+    title: a.headline, snippet: a.description, url: a.links?.web?.href, outlet: 'ESPN', published_at: new Date(a.published || NOW).toISOString(), source: 'ESPN News',
   }));
 }
 
@@ -187,7 +200,7 @@ async function main() {
   const sources = {};
   const prevHealth = fs.existsSync(HEALTH) ? JSON.parse(fs.readFileSync(HEALTH, 'utf8')) : {};
   const results = [];
-  for (const [name, fn] of [['Google News', googleNews], ['Perplexity Search', perplexity], ['Bluesky', bluesky], ['CollegeFootballData', cfbd]]) {
+  for (const [name, fn] of [['Google News', googleNews], ['Perplexity Search', perplexity], ['ESPN News', espnNews], ['Bluesky', bluesky], ['CollegeFootballData', cfbd]]) {
     const t = Date.now();
     try { const rows = await fn(); if (rows === 'skip') { sources[name] = { ...(prevHealth.sources?.[name] || { status: 'ok', items: 0 }), note: 'checked hourly' }; continue; } results.push(...rows); sources[name] = { status: 'ok', items: rows.length, ms: Date.now() - t }; }
     catch (e) { sources[name] = { status: 'error', note: String(e.message || e).slice(0, 120) }; }

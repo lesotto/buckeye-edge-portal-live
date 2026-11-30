@@ -73,11 +73,11 @@ header{display:flex;align-items:center;gap:18px;padding:18px 0 14px;flex-wrap:wr
 main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}
 /* feed */
 .feed{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;backdrop-filter:blur(6px)}
-.fhead{display:grid;grid-template-columns:70px 56px minmax(170px,1.1fr) 112px minmax(0,2fr) 92px 28px;gap:12px;padding:10px 16px;font:600 10.5px var(--mono);letter-spacing:1.6px;color:var(--dim);text-transform:uppercase;border-bottom:1px solid var(--line)}
+.fhead{display:grid;grid-template-columns:70px 56px minmax(170px,1.1fr) 112px minmax(0,2fr) 92px 96px 28px;gap:12px;padding:10px 16px;font:600 10.5px var(--mono);letter-spacing:1.6px;color:var(--dim);text-transform:uppercase;border-bottom:1px solid var(--line)}
 .day{padding:9px 16px;font:700 12px var(--cond);letter-spacing:2.4px;color:var(--muted);text-transform:uppercase;background:rgba(255,255,255,.02);border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
 .row{position:relative;border-bottom:1px solid var(--line);--c:var(--news)}
 .row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c);opacity:.9}
-.line{display:grid;grid-template-columns:70px 56px minmax(170px,1.1fr) 112px minmax(0,2fr) 92px 28px;gap:12px;align-items:center;padding:10px 16px;cursor:pointer;transition:background .15s}
+.line{display:grid;grid-template-columns:70px 56px minmax(170px,1.1fr) 112px minmax(0,2fr) 92px 96px 28px;gap:12px;align-items:center;padding:10px 16px;cursor:pointer;transition:background .15s}
 .line:hover{background:rgba(255,255,255,.035)}
 .row.open .line{background:rgba(255,255,255,.045)}
 .time{font:500 12px var(--mono);color:var(--muted)}
@@ -99,6 +99,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items
 .conf{font:600 11px var(--mono);letter-spacing:.6px}
 .conf.confirmed{color:#5fe39a}.conf.reported{color:#8cc4ff}.conf.rumor{color:#f5c76a}
 .conf small{display:block;color:var(--dim);font-weight:400;letter-spacing:0}
+.fb{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:30px;padding:0 10px;border-radius:8px;font:700 12px var(--sans);letter-spacing:.3px;color:#fff;text-decoration:none;background:linear-gradient(180deg,#e01b1b,#b30000);box-shadow:0 6px 16px -8px var(--glow);white-space:nowrap;transition:filter .15s,transform .15s}.fb:hover{filter:brightness(1.12);transform:translateY(-1px)}.fb.s{background:rgba(255,255,255,.06);border:1px solid var(--line2);box-shadow:none;color:var(--text)}.fb svg{flex:none}
 .chev{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;color:var(--muted);transition:transform .25s}
 .row.open .chev{transform:rotate(180deg);color:var(--text)}
 .row.fol .line{box-shadow:inset 0 0 0 1px rgba(245,184,61,.35)}
@@ -163,14 +164,15 @@ footer{color:var(--dim);font-size:11.5px;margin-top:18px;max-width:1000px}
 @media (max-width:1200px){main{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:860px){
   .fhead{display:none}
-  .line{grid-template-columns:50px minmax(0,1fr) auto;grid-template-areas:"av who pill" "av hl hl" "time conf chev";gap:4px 12px}
+  .line{grid-template-columns:50px minmax(0,1fr) auto auto;grid-template-areas:"av who who pill" "av hl hl hl" "time conf fbw chev";gap:4px 12px}.line .fbw{grid-area:fbw;justify-self:end}.fb{height:28px;padding:0 9px;font-size:11.5px}
   .line .av{grid-area:av}.line .who{grid-area:who}.line .pill{grid-area:pill;justify-self:end}.line .hl{grid-area:hl}.line .time{grid-area:time;display:flex;gap:6px}.line .time b{display:inline}.line .conf{grid-area:conf}.line .conf small{display:inline;margin-left:6px}.line .chev{grid-area:chev;justify-self:end}
   .mx{grid-template-columns:1fr;padding:6px 16px 16px}.big{width:100%;height:200px}
   .facts{grid-template-columns:repeat(2,auto)}
   .hstat{margin-left:0;width:100%;justify-content:space-between}
   .search{min-width:0;width:100%;margin-left:0}
   .tiles{grid-template-columns:repeat(3,1fr);gap:8px}.tile{padding:9px 10px 8px}.tile .n{font-size:24px}.tile .l{font-size:9.5px;letter-spacing:.8px}
-  .banner{top:8px}
+  .banner{top:8px;width:calc(100vw - 20px)}.banner .m{font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .line .time{white-space:nowrap;font-size:11px}.line .conf{white-space:nowrap}.line .conf small{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -197,7 +199,7 @@ footer{color:var(--dim);font-size:11.5px;margin-top:18px;max-width:1000px}
   <div class="controls" id="controls"></div>
   <main>
     <section class="feed" aria-label="Portal moves, newest first">
-      <div class="fhead"><span>Time</span><span></span><span>Player</span><span>Move</span><span>Headline</span><span>Confidence</span><span></span></div>
+      <div class="fhead"><span>Time</span><span></span><span>Player</span><span>Move</span><span>Headline</span><span>Confidence</span><span>ESPN</span><span></span></div>
       <div id="feed"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
     </section>
     <aside class="side">
@@ -291,11 +293,15 @@ function rowHTML(e){
     <span class="pill"><i></i>${tl}</span>
     <div class="hl">${esc(e.title)} <span class="src">· ${esc(outlets[0])}</span></div>
     <div class="conf ${esc(e.confidence)}">${esc(e.confidence.toUpperCase())}<small>${outlets.length} source${outlets.length>1?'s':''}</small></div>
+    <div class="fbw">${espnBtn(e)}</div>
     <div class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></div>
    </div>
    <div class="more"><div>${isOpen?expandHTML(e):''}</div></div>
   </div>`;
 }
+function espnUrl(e){const u=safeUrl((e.pinfo||{}).url);if(u)return u;return e.player?'https://www.espn.com/search/_/q/'+encodeURIComponent(e.player):''}
+function espnBtn(e){const u=espnUrl(e);if(!u)return '';const exact=!!safeUrl((e.pinfo||{}).url);
+  return `<a class="fb ${exact?'':'s'}" href="${esc(u)}" target="_blank" rel="noopener" data-espn title="${exact?'Open '+esc(e.player)+' on ESPN':'Search ESPN for '+esc(e.player)}"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 5v14M5 12h14"/></svg>Follow</a>`}
 function expandHTML(e){const p=e.pinfo||{};const hs=safeUrl(p.headshot),lg=safeUrl(p.logo),pu=safeUrl(p.url);const tc=p.color&&/^#[0-9a-f]{6}$/i.test(p.color)?p.color:(e.osu?'#bb0000':'#2a2f38');
   return `<div class="mx">
    <div class="big" style="--tc:${tc}">${hs?`<img class="hs" src="${esc(hs)}" alt="${esc(e.player)}">`:iniHTML(e.player)}${lg?`<img class="lg" src="${esc(lg)}" alt="">`:''}</div>
@@ -306,9 +312,9 @@ function expandHTML(e){const p=e.pinfo||{};const hs=safeUrl(p.headshot),lg=safeU
     <p class="note" style="margin-top:10px">${e.confidence==='confirmed'?'Confirmed: two or more outlets, or the official list.':e.confidence==='rumor'?'Rumor: speculative wording or a single social post. Treat as a lead only.':'Reported by one outlet so far. It turns confirmed when a second outlet reports it.'}${p.name?' Photo and team from ESPN.':''}</p>
    </div>
    <div class="act">
-    ${e.player?`<button class="btn" data-qf="player">Follow ${esc(e.player)}</button>`:''}
-    ${e.position?`<button class="btn ghost" data-qf="pos">Follow all ${esc(e.position)} moves</button>`:''}
-    ${pu?`<a class="btn ghost" href="${esc(pu)}" target="_blank" rel="noopener">ESPN player page ↗</a>`:''}
+    ${e.player?`<button class="btn" data-qf="player">Phone alerts: ${esc(e.player)}</button>`:''}
+    ${e.position?`<button class="btn ghost" data-qf="pos">Phone alerts: all ${esc(e.position)} moves</button>`:''}
+    ${espnUrl(e)?`<a class="btn ghost" href="${esc(espnUrl(e))}" target="_blank" rel="noopener">${pu?'ESPN player page ↗':'Search ESPN ↗'}</a>`:''}
    </div></div>`}
 function renderFeed(){
   const seenT=new Set();const ev=visible().sort((a,b)=>b.published_at.localeCompare(a.published_at)).filter(e=>{const t=e.title.toLowerCase().replace(/[^a-z0-9]/g,'');if(seenT.has(t))return false;seenT.add(t);return true});
@@ -318,7 +324,7 @@ function renderFeed(){
   $('feed').innerHTML=html;
   document.querySelectorAll('.row').forEach(r=>{const k=r.dataset.k;const line=r.querySelector('.line');
     const tog=()=>{const e=data.events.find(x=>x.key===k);if(open.has(k)){open.delete(k);r.classList.remove('open')}else{open.add(k);r.querySelector('.more>div').innerHTML=expandHTML(e);bindExpand(r,e);requestAnimationFrame(()=>r.classList.add('open'))}line.setAttribute('aria-expanded',open.has(k))};
-    line.onclick=tog;line.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();tog()}};
+    line.onclick=ev=>{if(ev.target.closest('[data-espn]'))return;tog()};line.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();tog()}};
     if(open.has(k))bindExpand(r,data.events.find(x=>x.key===k));
     if(burstKeys.has(k))boom(r);
   });
@@ -377,7 +383,7 @@ async function load(){
     if(first)render();else{renderTiles();renderFeed();renderMine();renderStatus();renderTicker()}
   }catch(err){const L=$('live');L.className='live stale';L.innerHTML='<span class="p"></span>RECONNECTING'}
 }
-load();setInterval(load,60000);setInterval(renderStatus,1000);
+load();setInterval(load,30000);setInterval(renderStatus,1000);
 </script>
 </body>
 </html>
