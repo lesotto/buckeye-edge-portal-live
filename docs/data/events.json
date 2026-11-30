@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "c003e08acacf3b8a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan’s Bryce Underwood Has Logical Transfer Fit",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFUtdXRwWjNXREhqa0FZNW1nTy1NdktYaVEwbTZXR0R5TExiWDBiTl9McnR4Q2xiMEU0RGRtLUJ5SUhHeFk4V25fZFFGNTNXU3R5aUhDdVNURlRUZkJKY3lveXNOMVp0d3pjaXNQcjF2Q1RseGxaa0U4SE9oalo4bVp5d1J4bjVsVzdQbUx1OGtvckJxLTRIUENadzhVaUpMbXpsaWE0NlhPNFVW?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T19:52:03.000Z",
+   "first_seen_at": "2026-11-30T21:34:58.575Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFUtdXRwWjNXREhqa0FZNW1nTy1NdktYaVEwbTZXR0R5TExiWDBiTl9McnR4Q2xiMEU0RGRtLUJ5SUhHeFk4V25fZFFGNTNXU3R5aUhDdVNURlRUZkJKY3lveXNOMVp0d3pjaXNQcjF2Q1RseGxaa0U4SE9oalo4bVp5d1J4bjVsVzdQbUx1OGtvckJxLTRIUENadzhVaUpMbXpsaWE0NlhPNFVW?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7a237489ef5209b2",
+   "type": "entered",
+   "player": "Jeff Brohm",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Louisville and Jeff Brohm hit with first Transfer Portal exit ahead of a crucial offseason",
+   "url": "https://bigredlouie.com/louisville-and-jeff-brohm-hit-with-first-transfer-portal-exit-ahead-of-a-crucial-offseason-",
+   "outlet": "bigredlouie.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-11-30T21:34:58.575Z",
+   "sources": [
+    {
+     "outlet": "bigredlouie.com",
+     "url": "https://bigredlouie.com/louisville-and-jeff-brohm-hit-with-first-transfer-portal-exit-ahead-of-a-crucial-offseason-",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "9d09c903564975f3",
+   "type": "committed",
+   "player": "Breaks Silence",
+   "position": "DL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Nation's No. 2 DL Breaks Silence on Ohio State Commitment Amid Notre Dame Flip Speculation",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMlJuai0wLXJQdFVMUWtJM01hMXNPSUJmNHFNc1ZRMUhyZVR0QzJBRUI2VUlDUEJfVUVZUDRRb3lmREE3RG5SZ0k3ZG1COWs0WjdzU0RRUk9kODRrbXhoTkR1TFNhb1F6cVQ2aUI1bU5DOWRrRFRIZVd1cnJTTmJVYnJ4dENMTjN1TVlVS212aVREaXItWGxJMU40WDJCTlNHb21uTDVRTmZCSzNVaHh2RjZ0dHY0QWhKdmkteDN0bVlMZzZjamFmdkJHc2RjdkgwRm9uLWtDdTNtU1c0cnItRmVBeWZ3LThpUUFBMUdIdw?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-29T21:13:16.000Z",
+   "first_seen_at": "2026-11-30T21:34:58.575Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMlJuai0wLXJQdFVMUWtJM01hMXNPSUJmNHFNc1ZRMUhyZVR0QzJBRUI2VUlDUEJfVUVZUDRRb3lmREE3RG5SZ0k3ZG1COWs0WjdzU0RRUk9kODRrbXhoTkR1TFNhb1F6cVQ2aUI1bU5DOWRrRFRIZVd1cnJTTmJVYnJ4dENMTjN1TVlVS212aVREaXItWGxJMU40WDJCTlNHb21uTDVRTmZCSzNVaHh2RjZ0dHY0QWhKdmkteDN0bVlMZzZjamFmdkJHc2RjdkgwRm9uLWtDdTNtU1c0cnItRmVBeWZ3LThpUUFBMUdIdw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "fc772f4c1174d1cf",
    "type": "news",
    "player": "Demond Williams Jr.",
@@ -1171,6 +1240,11 @@
      "outlet": "espn.com.au",
      "url": "https://www.espn.com.au/college-football/story/_/id/50646195/minnesota-qb-drake-lindsey-planning-enter-transfer-portal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Field Level Media",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOE5VWHdUX0hKN3B5bTlJS0pPVkk2eXVBSHozU0FvSUxCTUxVcnlyQWdzVmh4Zi1EaVluYVBEVG1VTEJKWUlQaEpMMW94ZGI5NmlET1lubnV4SDVUMlV2QllXMFozVUNvalpEZEFZNWdVMjBNREZPYlpPUHJaLTlZSjRpcDh1dUIzUFRJRmRIS3AwVTJNUkpn?oc=5",
+     "source": "Google News"
     }
    ]
   },
