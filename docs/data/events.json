@@ -1,12 +1,49 @@
 {
  "events": [
   {
+   "key": "d7a976a392cdc401",
+   "type": "news",
+   "player": "Dante Moore",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oregon QB Dante Moore’s best career move: 2027 NFL Draft vs. 3 transfer portal destinations",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZnIxWGhPeS0yQTRMY21ROVdmeHNVTUltblMwYjRzQmcwMzNac09yTWlfZnVVSXdDdGdQREF2S0RpYzBVb251a0lRRUJ0X2V4Nzh0cGhYNlJ1QlBvcHhoNXQzM053ZXdpMHpDTUxRS2JjaGlYa2tiOW9EMDFRZmNleDhtZFgwYms5TGgyakxSWnRCM3lmcEYxV3dKcXl4LU5JZUZuYkwyTE9qSWR2Y3N2NGt6R2hOS0ZkNTJTSzRURzV1dlFn?oc=5",
+   "outlet": "ClutchPoints",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T18:42:42.000Z",
+   "first_seen_at": "2026-11-30T23:41:03.553Z",
+   "sources": [
+    {
+     "outlet": "ClutchPoints",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZnIxWGhPeS0yQTRMY21ROVdmeHNVTUltblMwYjRzQmcwMzNac09yTWlfZnVVSXdDdGdQREF2S0RpYzBVb251a0lRRUJ0X2V4Nzh0cGhYNlJ1QlBvcHhoNXQzM053ZXdpMHpDTUxRS2JjaGlYa2tiOW9EMDFRZmNleDhtZFgwYms5TGgyakxSWnRCM3lmcEYxV3dKcXl4LU5JZUZuYkwyTE9qSWR2Y3N2NGt6R2hOS0ZkNTJTSzRURzV1dlFn?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870921",
+    "name": "Dante Moore",
+    "team": "Oregon Ducks",
+    "team_short": "Oregon",
+    "abbr": "ORE",
+    "color": "#00934b",
+    "alt": "#fff41b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "pos": "QB",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870921.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870921/dante-moore"
+   }
+  },
+  {
    "key": "7d24ff59757a3ba6",
    "type": "news",
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Big Ten Program Loses Starting QB to Transfer Portal Despite Bowl Eligibility",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVkxGbnJ3RHNxOEllcF9BVDdOTmpCMG43MzhCM0RPMXRwVWl0V0I4YzhGZUp3WThuWjYwWlJrbkpHZWNtZk1CTEtoQ0Z1Zi0zcTNBVDB6UGRpTGFicmNSZzV5c3JwOGxRSVpwSFJURUlHM2dOUFFUakFYU0ZYVDBfdTZrY1RmcEd2OTFxeU9QLTFnUnZqVjFVXzdfWDRkN28zYmV2bzI4Z1ZsQ1lqaDR3X3V1NFZ6VndZLVRCV1ZsdVBQZDFvTS1GQS1fY1dNdGdZblp3TUhSN3dfcXEyZ1NFRDVhX2pNb0M0a1hCdndtU0s0T2MzRkE?oc=5",
    "outlet": "EssentiallySports",
@@ -19,6 +56,11 @@
     {
      "outlet": "EssentiallySports",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVkxGbnJ3RHNxOEllcF9BVDdOTmpCMG43MzhCM0RPMXRwVWl0V0I4YzhGZUp3WThuWjYwWlJrbkpHZWNtZk1CTEtoQ0Z1Zi0zcTNBVDB6UGRpTGFicmNSZzV5c3JwOGxRSVpwSFJURUlHM2dOUFFUakFYU0ZYVDBfdTZrY1RmcEd2OTFxeU9QLTFnUnZqVjFVXzdfWDRkN28zYmV2bzI4Z1ZsQ1lqaDR3X3V1NFZ6VndZLVRCV1ZsdVBQZDFvTS1GQS1fY1dNdGdZblp3TUhSN3dfcXEyZ1NFRDVhX2pNb0M0a1hCdndtU0s0T2MzRkE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mQjhTZXRKQjhsUi1yVEI2Y2RBVUZPYzlOSWxIN0JpbE16bmt4bE5xT0RvN0tZUXRtM0Rtbl9hMFV3RUt5ai12VkdlcS1HZG1zRHpF?oc=5",
      "source": "Google News"
     }
    ]
@@ -1263,7 +1305,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan’s Bryce Underwood Has Logical Transfer Fit",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFUtdXRwWjNXREhqa0FZNW1nTy1NdktYaVEwbTZXR0R5TExiWDBiTl9McnR4Q2xiMEU0RGRtLUJ5SUhHeFk4V25fZFFGNTNXU3R5aUhDdVNURlRUZkJKY3lveXNOMVp0d3pjaXNQcjF2Q1RseGxaa0U4SE9oalo4bVp5d1J4bjVsVzdQbUx1OGtvckJxLTRIUENadzhVaUpMbXpsaWE0NlhPNFVW?oc=5",
    "outlet": "Heavy.com",
@@ -1276,6 +1318,11 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFUtdXRwWjNXREhqa0FZNW1nTy1NdktYaVEwbTZXR0R5TExiWDBiTl9McnR4Q2xiMEU0RGRtLUJ5SUhHeFk4V25fZFFGNTNXU3R5aUhDdVNURlRUZkJKY3lveXNOMVp0d3pjaXNQcjF2Q1RseGxaa0U4SE9oalo4bVp5d1J4bjVsVzdQbUx1OGtvckJxLTRIUENadzhVaUpMbXpsaWE0NlhPNFVW?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUJmcE16SC1GTUFXYlFpVFp3STVNOXIwVzZiOExRdzF2UFF1MWRXM3dlWUQya2JobWpxTU5WUWlOSXN2N3pJaWprbFpuRVZqRWU2TVVVMVJnbW9vbV9NYWhpU1Q0d1lDam5OZlVtYVFKUEx4dGlPbG1iMFlONFFxLVlzZ2dTWWJfMGxTM2c0TnFoeWF5bkxBZm81aHlONnJIQmhwdEp4MGl3WDA?oc=5",
      "source": "Google News"
     }
    ]
@@ -2171,7 +2218,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Big Ten Starting QB Makes Decision to Enter College Football Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFpheklIYmNiQTVPZUhybjE3MC1ZNlZUb2Q4MjhhcnZyUjRJWmV0NnpPbU1OOEtGb1FFWHk4TXlOOG93V3VIX1k2d3ZjUU5HSTRuRkItOERQUkF2M2VscXBqSHFfQUF6SUtlSFR0T2IzOF9HaFBHLVR2d3Y4LVM5aVZWdVJLemk4VzZGelRDRlNkZzBaOERpZHFjNTVZcllfYklod1hPdUhHbnZHamplRQ?oc=5",
    "outlet": "Athlon Sports",
@@ -2184,6 +2231,11 @@
     {
      "outlet": "Athlon Sports",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFpheklIYmNiQTVPZUhybjE3MC1ZNlZUb2Q4MjhhcnZyUjRJWmV0NnpPbU1OOEtGb1FFWHk4TXlOOG93V3VIX1k2d3ZjUU5HSTRuRkItOERQUkF2M2VscXBqSHFfQUF6SUtlSFR0T2IzOF9HaFBHLVR2d3Y4LVM5aVZWdVJLemk4VzZGelRDRlNkZzBaOERpZHFjNTVZcllfYklod1hPdUhHbnZHamplRQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMWdrT1p3QWZrS0ZOblRLbE14TTlVZ3RnbXUxWUdRNWFlRkQ4TE1Za2ZIaUhZNk9qempLM0tGdmNKZEJYX2hLeDFxM2tqUWVQdEF4RFJBa3JCVk45emMwR3d6X29YMnEwQU1PZi1CcndBVnNZMHFtUTE4My1DXzhVUERHVUNHb0tkRlJCY3V6VjB2SExQT0E?oc=5",
      "source": "Google News"
     }
    ]
