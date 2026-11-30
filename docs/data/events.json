@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "dce8ab67ec506026",
+   "type": "entered",
+   "player": "In-State Native",
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "In-State Native, WVU Football CB to Hit Transfer Portal",
+   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
+   "outlet": "@mountaineersfandom.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T23:17:40+00:00",
+   "first_seen_at": "2026-11-30T23:21:03.965Z",
+   "sources": [
+    {
+     "outlet": "@mountaineersfandom.bsky.social",
+     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "2d4ae254ccbf3f79",
+   "type": "entered",
+   "player": "Roster Departures",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "GigEm247 Texas A&M Transfer Portal Tracker: 2026 Roster Departures and Additions",
+   "url": "https://247sports.com/college/texas-am/article/texas-am-transfer-portal-tracker-2026-roster-departures-additions-293654239/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-11-30T23:21:03.965Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/texas-am/article/texas-am-transfer-portal-tracker-2026-roster-departures-additions-293654239/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "047fa4ba450bdd44",
    "type": "news",
    "player": "In-State Native",
@@ -98,7 +144,7 @@
    "player": "Woods Is",
    "position": "CB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State Cornerback Jordyn Woods Is the First Buckeye to Enter the Transfer Portal After 2026 Season",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMWpIRnNOb2ZzbS1xMXFwTU5QbnZhMVJRZ0U0SmdGVnhlLTZyQU9TSWx4TzhYNWRoS3ExVmdDd2xWRmlCSTVVU0ZxTFByTlpPaFQ3akdxMEhTbTRCcFViRXhQUHdLTEFoaU1RdzVYT1NTRXlUcnpFUFkzeTBLSldVZmI1YzRSOXBtNzZSdHZDYkg5a0thN0FxOHBpWTJRMVp4WFNEZjRJLTdWWkpNMWEzVmw3Y2ZqWVVDNDVyZUNYRjM3QnZ5Y0M0dFI5T2htT3R2MmZTbUVLUFFvZw?oc=5",
    "outlet": "Eleven Warriors",
@@ -112,6 +158,11 @@
      "outlet": "Eleven Warriors",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMWpIRnNOb2ZzbS1xMXFwTU5QbnZhMVJRZ0U0SmdGVnhlLTZyQU9TSWx4TzhYNWRoS3ExVmdDd2xWRmlCSTVVU0ZxTFByTlpPaFQ3akdxMEhTbTRCcFViRXhQUHdLTEFoaU1RdzVYT1NTRXlUcnpFUFkzeTBLSldVZmI1YzRSOXBtNzZSdHZDYkg5a0thN0FxOHBpWTJRMVp4WFNEZjRJLTdWWkpNMWEzVmw3Y2ZqWVVDNDVyZUNYRjM3QnZ5Y0M0dFI5T2htT3R2MmZTbUVLUFFvZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "elevenwarriors.com",
+     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/11/165981/ohio-state-cb-jordyn-woods-is-the-first-buckeye-to-enter-the-transfer-portal",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -624,6 +675,16 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-cornerback-jordyn-woods-221314320.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzBVZnRyZklIc1RBTlpQWnlFMlk0Tm5tRlpMWUYzUG9zbTFZNGhOa2tGRjd6THVWRmhkeUlnbk13YkN6aThVRTQ2eUNvbkFjdUMycDZxdHdnMUF0SkhURXJWcnFWaF9YZUg0djN0SlVEMmRsM0RkVUZ2SE90MHpRNnN6VXJzeDQzM0VJM2VIV3pVWTdxWFlUcjY0bnBmNU50TVhiOGc2Tm4tbjhkZ2Z6R19qemdLcmdvVzRSRA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://on3.com/news/ohio-state-cornerback-jordyn-woods-plans-to-enter-ncaa-transfer-portal/",
      "source": "Perplexity Search"
     }
    ],
@@ -2423,7 +2484,7 @@
    "player": "Jett Niu",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Oklahoma QB Jett Niu plans to enter NCAA Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeGh2LVFKSG9XYzRUVWdjN0N6Z1I0Mm9XaHJrajhQc3ZLek5MdXZRSUtrVGN2LUtZZDdSNGFwal9HcmxsX2NzT2k3eXlrVWRDS3g5ejQ3VFhLRnRKSUtQV3VLc29iUTJ2ZW9PQldRUWVrOHZldzgzMENpd1g5dzdOWmQ3Smtuazl1RXc?oc=5",
    "outlet": "On3",
@@ -2442,6 +2503,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2hVeUxHczVpSWlnM0huQUxLQjRJSVJrdXJDaUpVRW1PODFwTS1QTHhZWXREQmNkenRSSzgzWTZSTlUwMldXckVjR01FMkJFOENwdXBzUWJZdmgxT3VnYk42WnJISlpSZE5KUW1fc0Y3LVZzbkJUWG81Vmx3Y1J4RlJFaXRUYmlNRWIyRUdTQ3BFOTJtbzY5UU82ZEFsWWc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/oklahoma-qb-jett-niu-plans-181927298.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -2623,6 +2689,11 @@
     {
      "outlet": "Post Register",
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcUtfemI3ay1seVdaMWJINk1fbGI3NkxxQ2dpb1dORDlySlBMRWdtXzQ5REhwSEVBUzBCV2FINVVnZ2UtTlRzUGZHYmxWQ2wyYzFELV95c0dHMFItSDBmSzA3b25Nd0dJbXBEaW1vbm55TzVGWHgzOFN5RUFfbC1TR25yQ0ZzZlRTcG9vc0oyUDVkT2U1M3NDaVIwRFNJMWhUak9MRDZHMnVBaGRrZjhUOWNKM1JLQk40UTZ6OHd4XzJrYWk2SlBOYUpzWkp3WFZ4VGNHQ3Z5M0t4UmNMRlBFdlRVWkcyU2VId0UxeTlRRkJGU1Z6cl9kRS0zZmt3SEFydnktMnVuaGdRUlNJLWdB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW1ONk5vVkJXeTJNZlp4ZnFrZG5KdGQ1VmNsM2dEZkFYRXFWOXpDLW9ybVpCRnBnQmZaRHRMVVB6aXE4NmRURW9kbGItQ2RjRXNjUmlwY1VrazN1d2EtRzNWMlQzTURkNzF0TElxc2F1Njd0NDVwSE81aUtoVy1aZ0hObGlDRVhJYkJ6UVlSUm1fTW8tOFZzNnh2cHdwSzVrczRtMEdLVV9CY01Tak80RFBfcnlsU3l2TFlvRFdxQWJ3T0l5bFRr?oc=5",
      "source": "Google News"
     }
    ],
