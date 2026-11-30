@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "8627de4b0547d792",
+   "type": "committed",
+   "player": "Seneca Driver",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Elite Oklahoma TE commit Seneca Driver reacts to Jason Witten's promotion",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUEVjaDByOWpFMzBLcTBnd2M2SWpoWk5yNURQUkZUTm0zSWEteGZrMk50UDY4djZsMDhGN2gzdGVPVjJ2NFctTk1kZ1JhZUdrdS1NazdIZEwyczAtQk04T1drTUJkU1kwbnRXdm5LeW83bXhFQTREVlc3QmlMeC00bGNndDhOdDFiVFMwOWlPOXRCMGFVNndVUUJKdndyUQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T22:53:35.000Z",
+   "first_seen_at": "2026-11-30T23:01:04.025Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUEVjaDByOWpFMzBLcTBnd2M2SWpoWk5yNURQUkZUTm0zSWEteGZrMk50UDY4djZsMDhGN2gzdGVPVjJ2NFctTk1kZ1JhZUdrdS1NazdIZEwyczAtQk04T1drTUJkU1kwbnRXdm5LeW83bXhFQTREVlc3QmlMeC00bGNndDhOdDFiVFMwOWlPOXRCMGFVNndVUUJKdndyUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7e5d91cd4950699e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football Loses Former Elite Recruit to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlZvNlVYLXdIcEJYeXZkQk1hZzFyakxIVllTWks4MFRwWXBKSHM3TU1ObHAzMG9rb0c5eVBZSWZpSTFnbmE1TDRBOTI2R1RoLW9vdXNMamdvdW41M2ZpY1pILUo3NFdJalZDM3ZGb21wWVFfQVRybDZEQmVKX2ZUQmlVaXU1c1g1WjZLOHlvbmdJSzVmbUY3aWdKSm1HX1JKRHczVQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-29T22:00:00.000Z",
+   "first_seen_at": "2026-11-30T23:01:04.025Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlZvNlVYLXdIcEJYeXZkQk1hZzFyakxIVllTWks4MFRwWXBKSHM3TU1ObHAzMG9rb0c5eVBZSWZpSTFnbmE1TDRBOTI2R1RoLW9vdXNMamdvdW41M2ZpY1pILUo3NFdJalZDM3ZGb21wWVFfQVRybDZEQmVKX2ZUQmlVaXU1c1g1WjZLOHlvbmdJSzVmbUY3aWdKSm1HX1JKRHczVQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9f8f23896b907319",
    "type": "entered",
    "player": "Woods Intends To",
@@ -352,7 +398,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State is losing a defensive back to the transfer portal",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUJ5eDFxZmRyS0JVeEt6SDk1LXFyMmhPdzgtb1Y3eFJ5UXItaFJUdENTSW9FZ2I0dTV1QXNLQjZNOEprbWR3MXh2UHlLaFU0MERLaG93d213cnl5RUtQclczQ2d5VHg4dkhVZS05QW83TmdWMldEZDVoRmprS0F4R1Z2S0d0Umt1cWNvOEtpSHhOYzU1eFZpV3FGVXIzcWdTX0xUOHZR?oc=5",
    "outlet": "Cleveland.com",
@@ -366,6 +412,11 @@
      "outlet": "Cleveland.com",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUJ5eDFxZmRyS0JVeEt6SDk1LXFyMmhPdzgtb1Y3eFJ5UXItaFJUdENTSW9FZ2I0dTV1QXNLQjZNOEprbWR3MXh2UHlLaFU0MERLaG93d213cnl5RUtQclczQ2d5VHg4dkhVZS05QW83TmdWMldEZDVoRmprS0F4R1Z2S0d0Umt1cWNvOEtpSHhOYzU1eFZpV3FGVXIzcWdTX0xUOHZR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "cleveland.com",
+     "url": "https://www.cleveland.com/osu/2026/11/ohio-state-is-losing-a-defensive-back-to-the-transfer-portal.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1504,6 +1555,11 @@
     {
      "outlet": "transferportl.com",
      "url": "https://transferportl.com/portal?status=committed&page=75",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "transferportl.com",
+     "url": "https://transferportl.com/portal?status=committed&page=17",
      "source": "Perplexity Search"
     }
    ]
