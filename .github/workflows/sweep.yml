@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: sweep
   cancel-in-progress: false
@@ -13,16 +14,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Skip if the 10-minute loop is already running
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R ${{ github.repository }} -w loop.yml -s in_progress --json databaseId -q length)
+          echo "running=$n" >> $GITHUB_OUTPUT
+      - if: steps.gate.outputs.running == '0'
+        uses: actions/checkout@v4
+      - if: steps.gate.outputs.running == '0'
+        uses: actions/setup-node@v4
         with:
           node-version: 20
       - name: Sweep sources and send alerts
-        env:
-          PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
-          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+        if: steps.gate.outputs.running == '0'
         run: node scripts/sweep.mjs
       - name: Save board data
+        if: steps.gate.outputs.running == '0'
         run: |
           git config user.name "portal-live-bot"
           git config user.email "portal-live-bot@users.noreply.github.com"
