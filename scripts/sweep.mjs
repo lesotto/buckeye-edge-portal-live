@@ -80,18 +80,26 @@ async function get(url, opts = {}, ms = 15000) {
 }
 
 async function googleNews() {
-  const out = [];
-  for (const q of NEWS_QUERIES) {
-    const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:2d')}&hl=en-US&gl=US&ceid=US:en`;
-    const r = await get(url); if (!r.ok) throw new Error(`google news ${r.status}`);
-    const xml = await r.text();
-    for (const it of xml.split('<item>').slice(1)) {
-      const g = (tag) => { const m = it.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)); return m ? decode(m[1]) : ''; };
-      let title = g('title'); const outlet = g('source');
-      if (outlet && title.endsWith(' - ' + outlet)) title = title.slice(0, -(outlet.length + 3));
-      out.push({ title, url: g('link'), outlet: outlet || 'News', published_at: new Date(g('pubDate') || NOW).toISOString(), source: 'Google News', query: q });
-    }
+  // Rotate 3 of the searches per check (each one runs every ~20-30 min) and pause between calls so Google News doesn't rate-limit us.
+  const cycle = Math.floor(NOW.getTime() / 600000);
+  const picks = [0, 1, 2].map((i) => NEWS_QUERIES[(cycle * 3 + i) % NEWS_QUERIES.length]);
+  if (!picks.includes(NEWS_QUERIES[0])) picks[0] = NEWS_QUERIES[0]; // Ohio State search every check
+  const out = []; let fails = 0, last = '';
+  for (const q of [...new Set(picks)]) {
+    try {
+      const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:2d')}&hl=en-US&gl=US&ceid=US:en`;
+      const r = await get(url); if (!r.ok) throw new Error(`google news ${r.status}`);
+      const xml = await r.text();
+      for (const it of xml.split('<item>').slice(1)) {
+        const g = (tag) => { const m = it.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)); return m ? decode(m[1]) : ''; };
+        let title = g('title'); const outlet = g('source');
+        if (outlet && title.endsWith(' - ' + outlet)) title = title.slice(0, -(outlet.length + 3));
+        out.push({ title, url: g('link'), outlet: outlet || 'News', published_at: new Date(g('pubDate') || NOW).toISOString(), source: 'Google News', query: q });
+      }
+    } catch (e) { fails++; last = String(e.message || e); }
+    await new Promise((r) => setTimeout(r, 2000));
   }
+  if (!out.length && fails) throw new Error(last);
   return out;
 }
 
