@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "adff53c377dceb65",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boise State Faces Tough QB Transfer Decision",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkhRUldZSHFZT3VhQXRNMG12ZnBTbVBvR3lHMFh6eHZ6bUt0UGVZZG5nUnhhZmk5SUhURXNhWGo2ZFRUamtrV3htTGhlUkNnVU1nRktyM2dZalRjZUY0Q1hrZVJBSGc3X1pqVDU2OU5FN2t5X2hMXy1iZExKSmRyd3VjcFpBQkRJ?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T13:37:16.000Z",
+   "first_seen_at": "2026-12-01T02:11:03.683Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkhRUldZSHFZT3VhQXRNMG12ZnBTbVBvR3lHMFh6eHZ6bUt0UGVZZG5nUnhhZmk5SUhURXNhWGo2ZFRUamtrV3htTGhlUkNnVU1nRktyM2dZalRjZUY0Q1hrZVJBSGc3X1pqVDU2OU5FN2t5X2hMXy1iZExKSmRyd3VjcFpBQkRJ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c99c175e9d521bb3",
+   "type": "news",
+   "player": "Peyton Lewis Reenters",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Peyton Lewis Reenters Transfer Portal After Virginia Season",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuQ1V0TjRQN3ZHWkpfZVY5X3JUMVhPM2JnQy1zQ1NZalQ4TEZnQ3FjSGw1SVVuTDYxTm1vbVVlM3hZWVVsd0llbk5xbVJ4YVJKb3Z4dFE1VUZmQ3MzaEFQR1Fn?oc=5",
+   "outlet": "Peradaban.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T03:52:10.000Z",
+   "first_seen_at": "2026-12-01T02:11:03.683Z",
+   "sources": [
+    {
+     "outlet": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuQ1V0TjRQN3ZHWkpfZVY5X3JUMVhPM2JnQy1zQ1NZalQ4TEZnQ3FjSGw1SVVuTDYxTm1vbVVlM3hZWVVsd0llbk5xbVJ4YVJKb3Z4dFE1VUZmQ3MzaEFQR1Fn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5c181b203dc99863",
    "type": "news",
    "player": "CFP Committee",
@@ -532,7 +578,7 @@
    "player": null,
    "position": "QB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State QB to Enter Transfer Portal After Failing to Impress Ryan Day and Staff",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwS2tnUUJZT1Fhb295b3h5QkVpcUFhRGNzLTZrd1U1Umlqcmx5eXNnLWMxemRaaVBXRGVXZjFDZjlpZkV0aC14aGRMRmNPR3RxTDY4?oc=5",
    "outlet": "شبكة تواصل الإخبارية",
@@ -545,6 +591,11 @@
     {
      "outlet": "شبكة تواصل الإخبارية",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwS2tnUUJZT1Fhb295b3h5QkVpcUFhRGNzLTZrd1U1Umlqcmx5eXNnLWMxemRaaVBXRGVXZjFDZjlpZkV0aC14aGRMRmNPR3RxTDY4?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVZrRnZXRm0ycDRkdTN6VkFFNktpOXFxRzlnc0FCcXZoelBJUTZDRkNYU1QzVVBzaVBUSWxhZ3hma3ppX1JJZ0MxRkh4V2Y4XzNTMDFSNHRoUXpZSFRIc1BtVTJnZUhIVGxwRDR3cXN5RXB4bHZJdS16YlRVV2VsWWI4XzBKM1o5VVREU1ZpV05NanBGNnhmWEVmeHktWXljbWg1LUtiUzVkOFAyOXFvNEs2NlZhREV4NFFBTTRQeVppYU85TGg1ZFBKSEg5bk1SYnNxSVk4bXJWT0lu?oc=5",
      "source": "Google News"
     }
    ]
@@ -1027,6 +1078,11 @@
      "outlet": "foxsports.com",
      "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-bowl-opt-outs-tracker-pair-qbs-hit-portal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -5120,6 +5176,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPakxqQTY1X1BMZ1F3dkhiVjNMeU1BQlREY0dFMHotZ0g5UlBZXzVDTTE4eTl0TTV1bXQwbk1RaEZvZG96ajkxNkF5b3ZPbmI3Tl9jNjZSWDV6S3pUSXp5Mi1TTHdSUUEwUDU0akN5RzNDMzF0MVV0WTgxNUppcWFTejR6SG5Lbk5XSi1hXzdqRXN3MDJUUVFiX1Y0QkgyU1JjZjZpRHN1TnhuOHdJVFZnTl9vdkVxRWhTdl9sNjZQWFdnOC1JWS1TeU5PWVQ0NElkWkVCcG9HbW82TkVmVjd4eGdWZzBQZE9GS2NPV1ltYlg1Nk9J?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0N3b1J2QnQ2RTFoWDA3LWpycm00c3RuVjJtZzBScm1HSVlzSzFwTHdYa2MwZ3NxQTJHN1pQOExUNkhkb1EzcUJJRVo3Z1hLVDhQbFBvcTNTVzE4cUdZOTRsQUE5UGp1U0Yyc285QlBua0dCdXIyYjRkT1NDdEk2azlxeEwxZzg5VDFDSEdKdFoyUEk2eklzeFdtWkZVb2owWnZFYWxSMzZxYkJCTGh6cjI5VHVqb0dqMzhIWFlNWmxKcGNQb01UQkQ2eUNmRUVsOGRMRmhQNy1lNHZVeFFEdzJxSWF6ek5L?oc=5",
      "source": "Google News"
     }
    ]
