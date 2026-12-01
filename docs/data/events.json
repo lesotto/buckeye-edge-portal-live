@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "b0b5be4a3ad7312a",
+   "type": "news",
+   "player": "DI Men",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Transfer Portal Tracker 2027",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnlHVF9ka2NuUW9zbFZjLXhHX3Fyd29UMDJjUnJid3dfUDBHTTU5Um80dG10MXduUXhoNGZZUlJzSHNaQi1pcGE0NkFFaDdwVEpHcHZLUjRxR1hyWkFITDNYTlRvdXZaZWNtRk5sUHR3b3Z6TjZtcDJ6MUhoRGhnMjhPYkVBdWFjWlFJY3ZJZDgtMGVxWXNiOHMtYjBEVzZTMGxxa2hyV1hYRk0zSzgzcUdB?oc=5",
+   "outlet": "Inside Lacrosse",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T15:00:00.000Z",
+   "first_seen_at": "2026-12-01T00:11:04.131Z",
+   "sources": [
+    {
+     "outlet": "Inside Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnlHVF9ka2NuUW9zbFZjLXhHX3Fyd29UMDJjUnJid3dfUDBHTTU5Um80dG10MXduUXhoNGZZUlJzSHNaQi1pcGE0NkFFaDdwVEpHcHZLUjRxR1hyWkFITDNYTlRvdXZaZWNtRk5sUHR3b3Z6TjZtcDJ6MUhoRGhnMjhPYkVBdWFjWlFJY3ZJZDgtMGVxWXNiOHMtYjBEVzZTMGxxa2hyV1hYRk0zSzgzcUdB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b05149174b5e5191",
+   "type": "news",
+   "player": "Louisville Gets Major",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Louisville Gets Major Update on Lincoln Kienholz Transfer Decision",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1J0VWtra2MwZ0kwTXdsVUNKUmNqekdnTm1qSF9XRVJtdTNUSmtydHZCb0tGTGN2RUdFTTczZHdjbUIwVmFqOFVtSmMtTnc5alQ2aVpoaGxOeUI5UFhjbGUtX3dYeThjVTc1Qkd0N0o2UERvVFFaMl85Z25idkdyZ2FtbUEwbVZsX3hvTFV0dkNIRVF3dVk3UmJxY1k3UDdPWHVv?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:54:00.000Z",
+   "first_seen_at": "2026-12-01T00:11:04.131Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1J0VWtra2MwZ0kwTXdsVUNKUmNqekdnTm1qSF9XRVJtdTNUSmtydHZCb0tGTGN2RUdFTTczZHdjbUIwVmFqOFVtSmMtTnc5alQ2aVpoaGxOeUI5UFhjbGUtX3dYeThjVTc1Qkd0N0o2UERvVFFaMl85Z25idkdyZ2FtbUEwbVZsX3hvTFV0dkNIRVF3dVk3UmJxY1k3UDdPWHVv?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6b38b3e2c13c7fd9",
    "type": "entered",
    "player": "Daylon Singleton",
@@ -2316,6 +2362,11 @@
     {
      "outlet": "soonerswire.usatoday.com",
      "url": "https://soonerswire.usatoday.com/story/sports/college/sooners/football/2026/11/30/oklahoma-football-jett-niu-transfer-portal-quarterback/93022476007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://www.sports.yahoo.com/college-football/articles/former-3-star-qb-signing-200319582.html",
      "source": "Perplexity Search"
     }
    ]
