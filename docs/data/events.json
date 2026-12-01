@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "716507779d836d1e",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Clemson WR Signee in Transfer Portal After Dismissal Saga",
+   "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-signee-transfer-portal-dismissal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T04:31:16.589Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-signee-transfer-portal-dismissal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "dae8ec9173cedd72",
    "type": "news",
    "player": null,
@@ -204,7 +227,7 @@
    "player": "Evan Via",
    "position": "CB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "BREAKING: Ohio State adds premier CB Evan Via to 2027 recruiting class",
    "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-adds-premier-cb-evan-via-to-2027-recruiting-class-293604847/",
    "outlet": "247sports.com",
@@ -217,6 +240,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-adds-premier-cb-evan-via-to-2027-recruiting-class-293604847/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/sites/cardinal-sports-report/news/4-star-evan-via-chose-ohio-state-over-stanford-what-the-cardinals-db-history-says-about-the-flip/",
      "source": "Perplexity Search"
     }
    ]
