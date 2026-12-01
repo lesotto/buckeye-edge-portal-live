@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "5252e41dee12123b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama RSA shuts down retirement portal after suspected cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
+   "outlet": "Beinsure",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:06:11.000Z",
+   "first_seen_at": "2026-12-01T19:31:45.148Z",
+   "sources": [
+    {
+     "outlet": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9b1e775d7a5510d4",
+   "type": "rumor",
+   "player": "Pat Fitzgerald",
+   "position": "LB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Here's where Michigan State football coach Pat Fitzgerald must target portal additions to get the Spartans back into Big Ten title contention. See link below ⬇️\n\n📸 Vincent Carchietta, IMAGN IMAGES via Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMXAtcTlKZFdUQkNON3ZQNnhPVlgzS1VtVnVMWnEtcWdjYUkyYjdRQWxLbWF6eXYySzRtTjM4dWcyckNqYkpCczZVMk1FNFlMMDdJWGI4WXFQV25lYTdKdkQ4OXFEYUxTLVN0SGxBeDBHTXlFY19jRG9kazgteHZ3ZHdYeERTUGR2LTRkeUpNbUZiSjNnYVhfQzZkN1hCYjZZSV9mZXNlRDlEVXpiUGxpZlpBcHdldUp5X08xeUxkVlhaRlRTNk5KNHZsQVZZcjJtYkNTZm1VamZHRTFGZUxZ?oc=5",
+   "outlet": "Facebook",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T18:42:57.000Z",
+   "first_seen_at": "2026-12-01T19:31:45.148Z",
+   "sources": [
+    {
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMXAtcTlKZFdUQkNON3ZQNnhPVlgzS1VtVnVMWnEtcWdjYUkyYjdRQWxLbWF6eXYySzRtTjM4dWcyckNqYkpCczZVMk1FNFlMMDdJWGI4WXFQV25lYTdKdkQ4OXFEYUxTLVN0SGxBeDBHTXlFY19jRG9kazgteHZ3ZHdYeERTUGR2LTRkeUpNbUZiSjNnYVhfQzZkN1hCYjZZSV9mZXNlRDlEVXpiUGxpZlpBcHdldUp5X08xeUxkVlhaRlRTNk5KNHZsQVZZcjJtYkNTZm1VamZHRTFGZUxZ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "559976",
+    "name": "Pat Fitzgerald",
+    "team": "Northwestern Wildcats",
+    "team_short": "Northwestern",
+    "abbr": "NU",
+    "color": "#492f92",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+    "pos": "LB",
+    "jersey": null,
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/559976.png",
+    "url": "https://www.espn.com/college-football/player/_/id/559976/pat-fitzgerald"
+   }
+  },
+  {
+   "key": "65b5c6b6f25c60ee",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia Tech QB Leaving for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVHNBM1NkVlJBak83dTlNR2tzY3ZZYmhSS19DWXMyVWxTNmVaZlVfUUdqb25ab29uenlkRlVJSXdUWWpfZmlyZmRVQkNNcTVZeXA3eE93UFZWSy05THlRTmpxb0JOOVRxWlEtRy0tTVlmVUxZN0w1a05BYUMyaHVPSXlBTjZIWE5hVnc?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T13:25:59.000Z",
+   "first_seen_at": "2026-12-01T19:31:45.148Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVHNBM1NkVlJBak83dTlNR2tzY3ZZYmhSS19DWXMyVWxTNmVaZlVfUUdqb25ab29uenlkRlVJSXdUWWpfZmlyZmRVQkNNcTVZeXA3eE93UFZWSy05THlRTmpxb0JOOVRxWlEtRy0tTVlmVUxZN0w1a05BYUMyaHVPSXlBTjZIWE5hVnc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "883037e0b73f5eb6",
    "type": "news",
    "player": "Sends Thoughtful Message",
