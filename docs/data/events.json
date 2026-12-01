@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "dae8ec9173cedd72",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "'This is news': Texas A&M QBdebunks transfer portal report",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcEhvTFJKeWxMV09qTUdEVDNXaDBKNDA1d0EzMkNVbjd5eUg5UTNvOGlELWhSMVpaNmc3Q05LdTBQbGYwSXV4X0otNmFjOWR5LVRVQllBbmFZZ283REcwZnpmcXNGcEFlUXVVUVc1aE1xU25xN1Z1eWlPYkFlSUh2WG9wTWZ5dGdOYlRuYjdiQVNZNURYd2dLTEhrN3V5LUZsTGxKZW40UVRBUWd0VDFNc25HR2JvRHBua0s4cVFGMkJsalU3cXZPOUVpV2lLSi1paGFoNzFHV0lwM1gtQVJiVTdrMnEzeGwtd3FVc1VvMkx0QQ?oc=5",
+   "outlet": "Aggies Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T04:11:16.961Z",
+   "sources": [
+    {
+     "outlet": "Aggies Wire",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcEhvTFJKeWxMV09qTUdEVDNXaDBKNDA1d0EzMkNVbjd5eUg5UTNvOGlELWhSMVpaNmc3Q05LdTBQbGYwSXV4X0otNmFjOWR5LVRVQllBbmFZZ283REcwZnpmcXNGcEFlUXVVUVc1aE1xU25xN1Z1eWlPYkFlSUh2WG9wTWZ5dGdOYlRuYjdiQVNZNURYd2dLTEhrN3V5LUZsTGxKZW40UVRBUWd0VDFNc25HR2JvRHBua0s4cVFGMkJsalU3cXZPOUVpV2lLSi1paGFoNzFHV0lwM1gtQVJiVTdrMnEzeGwtd3FVc1VvMkx0QQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9938a9b0b69978a1",
    "type": "committed",
    "player": "Across Every Class",
@@ -1443,7 +1466,7 @@
    "player": "Marcel Reed",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Marcel Reed adds to the Texas A&M drama by shutting down report he's transferring",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEp6ZWpEOGV3WkJhdzRidjZDUUxwV1RaWnN2SkJab21oM3lYTGlYWndycU5aUWhRYWtkUzVxa1U1VTVINkYxWWY5MFNzMy04NnVFTWo0YmhEWU1yN3hTUU1GNWl1aGdsM3pTWndIbDl5R2ZSRWdYWjUzM1JLYnlmaFBYZnNMRUFXTjg1clM4OWR5VVRjclJ3NzAtTHQwcXQ4azdHX1JBNExCZw?oc=5",
    "outlet": "Gig Em Gazette",
@@ -1456,6 +1479,11 @@
     {
      "outlet": "Gig Em Gazette",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEp6ZWpEOGV3WkJhdzRidjZDUUxwV1RaWnN2SkJab21oM3lYTGlYWndycU5aUWhRYWtkUzVxa1U1VTVINkYxWWY5MFNzMy04NnVFTWo0YmhEWU1yN3hTUU1GNWl1aGdsM3pTWndIbDl5R2ZSRWdYWjUzM1JLYnlmaFBYZnNMRUFXTjg1clM4OWR5VVRjclJ3NzAtTHQwcXQ4azdHX1JBNExCZw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcENBTHQxZVJDYUJvYjRGNEpXS213WFZjMmp4RUFqN0dmT3BVMkRYRnZhV1lyNWg3RFdKTG9CelZVZWFKTWtlSHIyQ2stc3ZOdUN6QjZnYnN4M3hDNXRQQ1NMRTAxbGZFRFA4eDA5ZG1SNnNraF9lQXNYLXRacmdyRS1YVWw2ZDFBUG84dUVOTVk2N1Z1UmV0ZUQ1dW40TjNPSlVYeFZSWQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -2238,6 +2266,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXlDbUhuTWxOZGFXSXpOQUg3MTAwTVFqUWJNdF9fbkVSSHJPR2lzS2kyS2Y4Y2pJTEtwMlc2MGZCYzh0ODJ0SjNKZm43aEhUR3hwc2JkVW9HUkxfSFZ3LWliSzE0S3ZqZDhRMk5YTU9sS2VDUm5HRnV0Q3hUSnp2LUtxTHA4TnFHOVlHMFZ0eTV3cTBnX0VPWDlkdmNNalB0eVNteg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVU82MmlzeTUycTJHRXQya0xSeFFaMWVaWkZad011T0tHbE0tYlljODVEN3cxak9WVEhxaVVWdmhmMEJxVVJLU0tqZ0lmM0djZEdhUHZRTXN6VnVqU3c?oc=5",
      "source": "Google News"
     }
    ],
@@ -4632,6 +4665,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRFp6Yll2TGxyaVFWSXk1T3QxeGlCNVpfZmdZejlfVkxjZ2pBN05UOVlNSmxNSWExWURNbVBQRzJoQmEwNlFGT1d0VDBPbjg3Q2E4OVU0bDYwYkhXbzluR2lxTURnQjhjVlY3X0J2aGF5UmtoYV9jV3Y1NW9qT2gwUVRFYWtyaUUyRWZEVlZFYXp3b28?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/3-landing-spots-ohio-state-qb-tavien-st-clair-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
