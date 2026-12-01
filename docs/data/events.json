@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "08f4cce5d9c301a1",
+   "type": "committed",
+   "player": "Gio Jackson Jr.",
+   "position": "WR",
+   "osu": true,
+   "confidence": "reported",
+   "title": "In-state 2027 WR Gio Jackson Jr. commits to Ohio State",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamkzRUR3MGtLVmg4WkJaTDI4S05EMGM2NkZlZkdkaTlScDJ3TUVCbzUtdk1jZEFYWUllS1hmelFyUVBrOW9jTVhQV2ZkdUxsQjNhOWkwTTdnZS1aYnRBRXpST25PMU1nZEswSW01akxHNTF6eU9MOGxLUkZNZmt3ZW01NWhyUHJkVXp6V2w5ajlHcVI1TVl3RTk4bVNkcklpTkxLaml5NkVLcWxzLS1WWHdyOA?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:57:42.000Z",
+   "first_seen_at": "2026-12-01T01:01:04.091Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamkzRUR3MGtLVmg4WkJaTDI4S05EMGM2NkZlZkdkaTlScDJ3TUVCbzUtdk1jZEFYWUllS1hmelFyUVBrOW9jTVhQV2ZkdUxsQjNhOWkwTTdnZS1aYnRBRXpST25PMU1nZEswSW01akxHNTF6eU9MOGxLUkZNZmt3ZW01NWhyUHJkVXp6V2w5ajlHcVI1TVl3RTk4bVNkcklpTkxLaml5NkVLcWxzLS1WWHdyOA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9aa302c69905115f",
+   "type": "entered",
+   "player": "M Marcel Reed",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Texas A&M’s Marcel Reed expected to enter NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjducGRuTHBFQUFfVWtXX25Qc0NKSHp6el9DWW9KazZQOTZlZG80LTlqd1E4OTdYTVFoa0dDaENrcEhQdzFjZ2JLYXpBYnN3dGVTdTdXS2VPWTBPYXM4UlVxc185SUF3Zjc5RlNMV2h5N3NVblhiWHNyZUxodDlzTjh3aEtjVXF5dldqR0EyaXVaaWk5b1k3YnlR?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T01:01:04.091Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjducGRuTHBFQUFfVWtXX25Qc0NKSHp6el9DWW9KazZQOTZlZG80LTlqd1E4OTdYTVFoa0dDaENrcEhQdzFjZ2JLYXpBYnN3dGVTdTdXS2VPWTBPYXM4UlVxc185SUF3Zjc5RlNMV2h5N3NVblhiWHNyZUxodDlzTjh3aEtjVXF5dldqR0EyaXVaaWk5b1k3YnlR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f371a4fdf3b685a7",
    "type": "news",
    "player": null,
@@ -75,7 +121,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "College Football Transfer Portal, Bowl Opt-Outs Tracker: Pair Of QBs Hit Portal",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcWFHdmJXaHVzQjFYMXlNTWhlOWl0cmEtWm8yckpOREtoTEZjUjUtdk94dDR2UTNMMWh5Q3oyOUxOMFNDLWFFUGpyTTBxZnAweUZ4ZnZ2RUNnTkN3OHFKMWxfX0hYZ3MxMHExZ0VwaGZPUWVPNXJySk9lQ1VhZjJsNVpmaXQwTkdfeWlMV05DdGdGNlpfQVFQVGozRmRUZmZnVFpORnBnLTFpUnZtVGZjLWtTOERZQVFZamxoUTljXzVPLU3SAcMBQVVfeXFMTzVBOG9NallOUER3Y3NGMmhPUXdUTjVjdTE3MXg1VjlDTThRTWVhdTlYeTIwMzFqZ3MwTEtraDRHZ1BBSmt0TlNLaElrN1RTRGl1eGhMMTVWSC1Lb25CQ2pNc2tqOWFKbU91QVI2YVBXNzh6ZVNDeGlGNjVZa2N0Ui1hNXI4UzdOSDQ2elBBeUh0SlR0UHBQY19TTHJCaVNzUkV5cnNFdXp0aE5wVktBLXByZHNDMFIxR2FWb2ZIZzJ4T2lN?oc=5",
    "outlet": "FOX Sports",
@@ -89,6 +135,11 @@
      "outlet": "FOX Sports",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcWFHdmJXaHVzQjFYMXlNTWhlOWl0cmEtWm8yckpOREtoTEZjUjUtdk94dDR2UTNMMWh5Q3oyOUxOMFNDLWFFUGpyTTBxZnAweUZ4ZnZ2RUNnTkN3OHFKMWxfX0hYZ3MxMHExZ0VwaGZPUWVPNXJySk9lQ1VhZjJsNVpmaXQwTkdfeWlMV05DdGdGNlpfQVFQVGozRmRUZmZnVFpORnBnLTFpUnZtVGZjLWtTOERZQVFZamxoUTljXzVPLU3SAcMBQVVfeXFMTzVBOG9NallOUER3Y3NGMmhPUXdUTjVjdTE3MXg1VjlDTThRTWVhdTlYeTIwMzFqZ3MwTEtraDRHZ1BBSmt0TlNLaElrN1RTRGl1eGhMMTVWSC1Lb25CQ2pNc2tqOWFKbU91QVI2YVBXNzh6ZVNDeGlGNjVZa2N0Ui1hNXI4UzdOSDQ2elBBeUh0SlR0UHBQY19TTHJCaVNzUkV5cnNFdXp0aE5wVktBLXByZHNDMFIxR2FWb2ZIZzJ4T2lN?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "foxsports.com",
+     "url": "https://foxsports.com/stories/college-football/college-football-transfer-portal-bowl-opt-outs-tracker-pair-qbs-hit-portal",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3406,6 +3457,11 @@
      "outlet": "Audacy",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1M1X3BxMTQ1YUFOMXd2UXFEMGQxc0FLNHRNbGQ4ajFZcS1KU21GRGhhQml2UXJDNlcycUhhQzQ1THJDdzJzUDMzeTBubTlac3pPVXAxUzJNbGM3amYxUXlIYUN0aHF4X1pEWVVrbjBId3p6SW9LdTRBV0owT3U5NC1kSUhmYzktRlQ0OGQ4aFJxekRPbDRkdg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/article/minnesota-qb-drake-lindsey-enter-transfer-portal-293340586/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
