@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8f32a3f6f97ba41b",
+   "type": "news",
+   "player": "Rumors Trend",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State’s Devin Sanchez Transfer Rumors Trend With Texas",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlhsUDBXZEpqS2VqZ2pHcF9BdTV3Zy1yeU9jQjg5enJOcUVrTm9Ddy00VzNVdjR0T0wzb09EblpGWG84NlJSYUs0OVBYV0hIU1RNTWNNQ3ZJbjdpZmFvUUdZc240ZnIwQ245UkV6dHp5dzVJV0hRd1ptekxEWlkyLXZOVlZNM29TSEtCdVQtT3N4YVlBancxOG40bWM3SDF5RTR1NU1Ea0xYOFRObGc?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T12:44:48.000Z",
+   "first_seen_at": "2026-12-01T12:51:29.792Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlhsUDBXZEpqS2VqZ2pHcF9BdTV3Zy1yeU9jQjg5enJOcUVrTm9Ddy00VzNVdjR0T0wzb09EblpGWG84NlJSYUs0OVBYV0hIU1RNTWNNQ3ZJbjdpZmFvUUdZc240ZnIwQ245UkV6dHp5dzVJV0hRd1ptekxEWlkyLXZOVlZNM29TSEtCdVQtT3N4YVlBancxOG40bWM3SDF5RTR1NU1Ea0xYOFRObGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "0bb91148f59290ec",
    "type": "entered",
    "player": null,
@@ -4078,6 +4101,11 @@
      "outlet": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmtfODNaWG1nRkFrSWkyckxCa2ZRODdNUHRjZzJhZTl3bF9VaWlteWVmOHlMWjBXTk9rUk1KR2N3WmN5ZmhvOExYWWhiQk5HNFlWZlJ3bnFrS2hiMTFWdXpmWXNrSVRDa3FUNVhtUDJDTzNJazZtaUNYTDBBTjVuMjVDaGNVV29RX0VXSmUyQWxZakhTMjJkMzBTR1AzWEtSOVVtLVMyUGRuVXdK?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "CollegeNetWorth.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa0dKcDNjb1ZIS3pVOWdmWVBNSFEwX3ZqaFBMTko3YUY3akNzSnMweFgzVnJxSGxjTUk3SlhBMldJZ1J1ZnFBM3d0VVhvcWNkWnBDNVB4dThkMnd4V1FmMUVidjNFQmhQLWh6TC1ZXzZ2a016V0tZcVh6R1B0aktHWDRVblJTaUE5RG44WnV6TmEtZEZvRlMtSlZjcFE3Zw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -7635,6 +7663,11 @@
     {
      "outlet": "247sports.com",
      "url": "http://247sports.com/college/eastern-michigan/article/anthony-turner-2028-top-uncommitted-qb-commit-293606019/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://www.247sports.com/college/jackson-state/article/anthony-turner-qb-recruit-virginia-tech-commitment-293665153/",
      "source": "Perplexity Search"
     }
    ],
