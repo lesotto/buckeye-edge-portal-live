@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "165b49cc931ac904",
+   "type": "entered",
+   "player": "Dealt Unfortunate",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Brent Venables, Oklahoma Dealt Unfortunate News on Monday | Yardbarker",
+   "url": "https://www.yardbarker.com/college_football/articles/brent_venables_oklahoma_dealt_unfortunate_news_on_monday/s1_17615_44642979",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T08:21:16.771Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/brent_venables_oklahoma_dealt_unfortunate_news_on_monday/s1_17615_44642979",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "74bcd3ea262bb204",
    "type": "entered",
    "player": "Lane Take",
@@ -1876,6 +1899,11 @@
     {
      "outlet": "foxsports.com",
      "url": "https://foxsports.com/stories/college-football/college-football-transfer-portal-tracker-bowl-skip-2026",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "foxsports.com",
+     "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-tracker-bowl-skip-2026",
      "source": "Perplexity Search"
     }
    ]
