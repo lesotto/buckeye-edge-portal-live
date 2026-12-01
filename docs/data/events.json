@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "c780dee63ff2c6c9",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Three Players Oregon Can't Afford to Lose in Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm5fVk4wOEZhLXptMjV5VnQxS2ktN2NSemFKMlpRUzg0ZE5yakRxM3h4WEQ3dGpRaTMweDhBSlB1MERfa1hEdWhzdWhrZ011czNGVHVmak9FcmRXdE5MWkNKX09paEZjbGkzTGktUXIxUXN0ckRPaXQtbmVJNWRRMzRsVENyY1FETXp1VGZ0MmpRamlJbkNmNktiX0Jjb0ZwNUtFMw?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T01:05:53.000Z",
+   "first_seen_at": "2026-12-01T01:11:03.948Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm5fVk4wOEZhLXptMjV5VnQxS2ktN2NSemFKMlpRUzg0ZE5yakRxM3h4WEQ3dGpRaTMweDhBSlB1MERfa1hEdWhzdWhrZ011czNGVHVmak9FcmRXdE5MWkNKX09paEZjbGkzTGktUXIxUXN0ckRPaXQtbmVJNWRRMzRsVENyY1FETXp1VGZ0MmpRamlJbkNmNktiX0Jjb0ZwNUtFMw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "08f4cce5d9c301a1",
    "type": "committed",
    "player": "Gio Jackson Jr.",
@@ -139,6 +162,11 @@
     {
      "outlet": "foxsports.com",
      "url": "https://foxsports.com/stories/college-football/college-football-transfer-portal-bowl-opt-outs-tracker-pair-qbs-hit-portal",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "foxsports.com",
+     "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-bowl-opt-outs-tracker-pair-qbs-hit-portal",
      "source": "Perplexity Search"
     }
    ]
