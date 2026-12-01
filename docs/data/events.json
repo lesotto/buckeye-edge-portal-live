@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6be3b41a7ab6d6c6",
+   "type": "entered",
+   "player": "Todd Golden",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida's Todd Golden on Duke’s ceiling, Blackwell’s breakout and the battle inside",
+   "url": "https://247sports.com/article/floridas-todd-golden-on-dukes-ceiling-blackwells-breakout-and-the-battle-inside-293688220/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T20:21:44.571Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/floridas-todd-golden-on-dukes-ceiling-blackwells-breakout-and-the-battle-inside-293688220/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a8a6591584cd8541",
    "type": "entered",
    "player": "Luke Fickell",
@@ -306,7 +329,7 @@
    "player": null,
    "position": "OL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Oklahoma defensive tackle announces plans to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3FzVmczdjlKaEk2YjdTajhVbHhaSFdBSVE2N1ExSm8wMXBLbUxWUEZaYlR6d3JXcno0dTdYNDVNNUt2c3oyYmVYSlhUSWJQVjNiZUx0dlEtcjdKUzNBa0dmclJVaXg0WVZ6dUNWZWdaNnpJZ3g4Q2U0TzRpMDV2RFA1a1Z4cHhLT1hCQ3lzSDdpWDZMeEFINXlsVFo3TjRfVFRyNlpqZkFnTl9KM0M4MVA0MW56SHhHNnVyWGRXS0t0VHQwMkJqOGwzcHZLcjM0SndQN2NBT1B6M2xpSWhsWXlTUkVNd3ZG?oc=5",
    "outlet": "Sooners Wire",
@@ -320,6 +343,11 @@
      "outlet": "Sooners Wire",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3FzVmczdjlKaEk2YjdTajhVbHhaSFdBSVE2N1ExSm8wMXBLbUxWUEZaYlR6d3JXcno0dTdYNDVNNUt2c3oyYmVYSlhUSWJQVjNiZUx0dlEtcjdKUzNBa0dmclJVaXg0WVZ6dUNWZWdaNnpJZ3g4Q2U0TzRpMDV2RFA1a1Z4cHhLT1hCQ3lzSDdpWDZMeEFINXlsVFo3TjRfVFRyNlpqZkFnTl9KM0M4MVA0MW56SHhHNnVyWGRXS0t0VHQwMkJqOGwzcHZLcjM0SndQN2NBT1B6M2xpSWhsWXlTUkVNd3ZG?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOK93036121007?channel=amh452",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1415,6 +1443,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/central-michigan/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
