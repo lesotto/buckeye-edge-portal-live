@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "74bcd3ea262bb204",
+   "type": "entered",
+   "player": "Lane Take",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Lane’s Take: How Kiffin, LSU staff are attacking the offseason — and the roster changes to come",
+   "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-lane-kiffin-staff-talk-offseason-changes-sam-leavitt-transfer-portal-293639071/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T08:11:16.914Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-lane-kiffin-staff-talk-offseason-changes-sam-leavitt-transfer-portal-293639071/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "1fd099024ce9989f",
    "type": "committed",
    "player": "Deion Sanders Colorado",
@@ -1486,6 +1509,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQUttWm9PZTRhWU5wUHg4VTVNZUQ0clNSN3o4a1A5eFM5eGNQX1VZLVB2cXAwUFhoWTVYcWRCQkdXWjh2LTRPdUFqX2ZVZEYtdUIyZWpOU3NfWW9NdUlKek45YlVCd1JPOVVpdHYwSjFsYzFnNHlHS2s5UWZrTjA0YlU3UTRUYk1xb3VfMHlYaVhEcGpiSTJB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-losing-2-player-030957969.html",
+     "source": "Perplexity Search"
     }
    ]
   },
