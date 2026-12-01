@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "021f6c193a8d6f5b",
+   "type": "entered",
+   "player": "CYBER MONDAY",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "CYBER MONDAY: Get HawgSports for 75% off!!",
+   "url": "http://247sports.com/college/arkansas/article/cyber-weekend-sale-get-hawgsports-for-75-off-190976599/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T05:51:16.321Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/arkansas/article/cyber-weekend-sale-get-hawgsports-for-75-off-190976599/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "286275f7d4d66b45",
    "type": "entered",
    "player": null,
@@ -5136,6 +5159,11 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPX09Kb2VvRDUwYmdjNkw5WVZkMlRJTEVnZzJWbUFwV29tZVh3LUpBdTcxQUVXNjAxeW5ZdGZwUWk3NjBYVXZRX3RJalA0UUY3M2tWRkFla1lrdEVvSkl4OF9WbjNKOVZta0o5aEd0eFVTS00yb3VRb0pxdkZrXzhkVU1BTzcyMV9MQkNHZGJ1QS11S2RhVE5tNkZOeEZfbmIyOEg0RVRGRXFfcldMU3VIMEZwR2d6ZW5WRFB1cmlMdEROd0dwZ2FCMUxVRDZNQ0RrZ0NXYXQyRnZBX1BXQnJRSmpuUlVKZklRWXFKYjR0cHNaS3l3dFVF?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NBC Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbzlWNl8yMXFkcUJscmROUXlEZjBKMEZIaGMzSzk5LVVRa0hHX2FYOW43SEg4YUtaVWhsXzIySDBHODdUN1Bpa1RvNDMwY1g3cG9fLXFoWkZEYUhrWl94bVlEczd3TXFabWpsV1pJekZneWU5OTZKWGtTa0I1TFFfc25vTXhyQm00bVBFT1p2S1NIQjBBWVg5eGpKaGRqWVpPbXZKU195UDlLVUtiQjhuZTNjTnpCTTBQZklRd280UnBKM2xsbGZhRjE0Z2JOX0t1X1I4?oc=5",
      "source": "Google News"
     }
    ],
