@@ -1,6 +1,135 @@
 {
  "events": [
   {
+   "key": "085b6ca55de4ef02",
+   "type": "entered",
+   "player": "Hayward Howard",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Texas CB Hayward Howard plans to enter the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTdDVFZ6eEJPRFN3bTlubHhhSi1CS3hsakxKWVVscFo0X1hHUXpFdWZKTm1WY1ZTWURXUGZSODQ2VkZNRDF0a1hXdm5yVDBuczFnUk9WeXdZM0ZTMTQ5cUNfYWoxeVZWZDRNbnZUWEtaMEF5NjN5bTVyMmN2eFdkeVIyUXU5SkU5S2g5bS00S0RkczNacWwxSnpNY1lqZ2h5czl3WURsWEtvQQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:45:00.000Z",
+   "first_seen_at": "2026-12-01T15:51:43.860Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVTdDVFZ6eEJPRFN3bTlubHhhSi1CS3hsakxKWVVscFo0X1hHUXpFdWZKTm1WY1ZTWURXUGZSODQ2VkZNRDF0a1hXdm5yVDBuczFnUk9WeXdZM0ZTMTQ5cUNfYWoxeVZWZDRNbnZUWEtaMEF5NjN5bTVyMmN2eFdkeVIyUXU5SkU5S2g5bS00S0RkczNacWwxSnpNY1lqZ2h5czl3WURsWEtvQQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5274303",
+    "name": "Hayward Howard Jr.",
+    "team": "Texas Longhorns",
+    "team_short": "Texas",
+    "abbr": "TEX",
+    "color": "#af5c37",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "pos": "DB",
+    "jersey": "21",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274303.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5274303/hayward-howard-jr"
+   }
+  },
+  {
+   "key": "3ae726499cc82521",
+   "type": "entered",
+   "player": "Tried Jump",
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "CB Who Tried Jump From JUCO to Depart WVU Football",
+   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3mlkuelaa25",
+   "outlet": "@mountaineersfandom.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:43:01+00:00",
+   "first_seen_at": "2026-12-01T15:51:43.860Z",
+   "sources": [
+    {
+     "outlet": "@mountaineersfandom.bsky.social",
+     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3mlkuelaa25",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "6fd6ccf7b274d050",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Clemson Commit Leaves Georgia Tech for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVBXSVktWHpzU0E0WXYtaWVNZERuS1NrTkExRFB4TVRqc2NvQmFfdW1icU1hRjBPT0ctQXl2Qi10M3F3a1VQMVo5djFrY2ZWVl9LbzNScm5QYkMxLUZ0RVBDb3kzenFJMkJrcTctRHNZRy1RTndScTdDc1ZYRjJCUXNCMmZmdXlGSGtIcTZ1cFBTVjQ?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:40:11.000Z",
+   "first_seen_at": "2026-12-01T15:51:43.860Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVBXSVktWHpzU0E0WXYtaWVNZERuS1NrTkExRFB4TVRqc2NvQmFfdW1icU1hRjBPT0ctQXl2Qi10M3F3a1VQMVo5djFrY2ZWVl9LbzNScm5QYkMxLUZ0RVBDb3kzenFJMkJrcTctRHNZRy1RTndScTdDc1ZYRjJCUXNCMmZmdXlGSGtIcTZ1cFBTVjQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "cd6305b3fd453b66",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Most pressing transfer portal needs for SMU",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb1RtNXV4Wnhpbkk0UUJ0OUhvdF9xaU9IN3FBd29aOFRIUUdfbGU4NE5tS0ZEa3Zqdzl3MDNuQ2ZPdXBuMjhkUUpFdUhWWTRpMk1vbGNxYjh0VkFrdldtR0NLR0RldllGeEpfRkd4NFRtQWNIR3J3WXIxMlRVMjR6Y1hkeWRNak16WUNGOEtsLVN5UQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:02:30.000Z",
+   "first_seen_at": "2026-12-01T15:51:43.860Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb1RtNXV4Wnhpbkk0UUJ0OUhvdF9xaU9IN3FBd29aOFRIUUdfbGU4NE5tS0ZEa3Zqdzl3MDNuQ2ZPdXBuMjhkUUpFdUhWWTRpMk1vbGNxYjh0VkFrdldtR0NLR0RldllGeEpfRkd4NFRtQWNIR3J3WXIxMlRVMjR6Y1hkeWRNak16WUNGOEtsLVN5UQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a60bd2a7cff811fe",
+   "type": "entered",
+   "player": "Tae Harris",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia Tech safety Tae Harris plans to enter NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXFvbnlZX3ZNMTVqRkh6VXdQRUhQc21BbzdkazY0bUhYWXFRUHp0U3M4dzBWVWhZcjdTalBGVzk0MWVfRmFoVmZwcW9qazFTRTJwRnFFNDF2RlNsYktmcGdsMXFCTHBJYmxwbGcyaHhyaWpQSi14aU81di1YanNGeHNwZEV0OVoxMXBKNVRNdVItYmFRZGJMTWZDbnk?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T14:57:52.000Z",
+   "first_seen_at": "2026-12-01T15:51:43.860Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXFvbnlZX3ZNMTVqRkh6VXdQRUhQc21BbzdkazY0bUhYWXFRUHp0U3M4dzBWVWhZcjdTalBGVzk0MWVfRmFoVmZwcW9qazFTRTJwRnFFNDF2RlNsYktmcGdsMXFCTHBJYmxwbGcyaHhyaWpQSi14aU81di1YanNGeHNwZEV0OVoxMXBKNVRNdVItYmFRZGJMTWZDbnk?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c651782d8e2428f0",
    "type": "news",
    "player": "Rate-Limiting Mechanism",
@@ -29,7 +158,7 @@
    "player": "Wardell Mack",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Texas football corner Wardell Mack to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnZhVGF5emdoUmgxS1N0NS10M3ltNFQ0VzJOaUlBd2JaZnJZVWZVaFR1bUJfOHJfUEZOaHNTbGR4anZsNmI3NjFHV2dkby1LbFVzSlgtdUlLRl9OTTdRWjlBZVdnVGR5dExrOVVLYjhiOHBCNnUxOVAzaGRuWEFBbzBsRzdkemJGSmNlUHNwLVhHY1ZGTmtfaUNrRjVIbzNwQUhQQkZkR2QwRmdjWEhDLUMwTG5Idw?oc=5",
    "outlet": "247Sports",
@@ -47,6 +176,16 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRDR2V0x6TVdZWFFaYzNHWENyUWNEX2ZHcTM2cGJhNktTU2pGcDJMc2lQWWZjdFlNSUltRm9XWmIyZjVWQ25jQ2duWTNkSXZMMk0xWW5vSmdMRHIwQ1N0RDR1V3Flb2RIOU80OGZoTkJ0MWZTX01oWjdIUEFNMkpfbUFib1F1emQzeEVYa084WGhuVFJxbTBRMkZBblRuUGE1UVRVU2V2d1lURGFfR29NN1hpMGhjemtzQmNvUFpfd2JqWmM?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUNjOUM4Q3lWVDdCYlkzQkJucW02bV81elhyYTJ4enFFSGR6WGlCVEFOT2wyaEY5dUpKV2NSNUw2TnEtVU9TY1Y4M2JMVlE3Y0szSjZqVFo4VTZibGU1OGlFRVpWS05BSVk1Q3VKRjRFOGU1NjZIQVRra0RwbEJSajdyeUoxaU1rZHY5SWF2cHpoZEJfRjA2SA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWlZVEZRZXJ4emoza0FfSG9GMUoxVVIyT2kwLVVXSl9xQlZ3WVNoZk8yR0ZwbTB0aTZtMFN0SlJWNFpuSVR4X095M2FsSzU0SzhacVNOd3RxVkFmR0kxc0hCYmFndkFLeUZCSXRGdWpEM0stWGRhOGtfYXN3VnBKNFNaSG1IcDdsaTl6OWVSQVZ3OU1MNlNDbDFPTlhaTDFQczVjQzd1UQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -6272,6 +6411,11 @@
     {
      "outlet": "Toronto Star",
      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNOUxnMnB0WWdCX0x0MHQ2dU1VQkhFNG10cWNCWFFEbndVbmtIaEQyRHhzVlpJWjlVM1NlSzdUYWJLdFhpcnZSUU9fQmt6clFtWTR1bm05aUhqMmxwb1N0LUJRTmFQT3VoSHh2b2szdG5JWXUxZUFULTNKbS12WjU5OTJ2MkhjZzh4am03NHZ0U0ExaW50ekVoM1hwc21JZTZKZ3hPNVB2ZmJja3NJQmtsYVZtNUJEWWlHTERuZ3JFemtnZktGQUxGV0g3UktNbE13cmFfVFJDV0VJSkdJWmJMOHJmRXBBZWpRclVvWVI0M3dJdjZIUDhOOWRUbGVLX1pMNDRnYTJyTGtHUGc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "KIMT",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZnpjdVlpRjZEcVo0SW82V2FxYlAxV2hLbFZWU3pQcDNzdFM5cTUwR2U5ZkhBT1FOcW13UUpKNktYdGpqc2x1UngwVGlKb0k1SHp2R0RjaVMtN2RKb1NySVZ4dGZCX21tRldpR2x5Y1BxZVNjN29iS0dtWUVaMy05QTRPcmdSSjFrZmFHdEdoelN2ekdST3ZpUU1TcU5TMkNMcUcxZ1g2Szk2Y2NCODBBdmFfbURKMjE3azMzOUxkUElDdWsyT2YwaGtjcDBnVUNTUmRhd3padWMxVGExdE9sN0hRaW9kZzZ6QzJlem45Vml2eEZDUUZaRg?oc=5",
      "source": "Google News"
     }
    ],
