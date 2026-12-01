@@ -1,6 +1,80 @@
 {
  "events": [
   {
+   "key": "60c59609e2e4c25d",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "Ohio State transfer portal updates: Woods out, QB room in flux",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQenlVSWhNV2lmbHAxbC1SVzZ5eDFrbXBNbUJXSUtWNTZJalZWSHhLak9QREtiYkJ2eHpBNWM5cDJ1NVg2SXA5MlprUVNleDcyZ1A4RUNNalItSTFJaVlRbzdDZTd6ckFSUE5fbVJ0LUNmWTZfUWo1X0hPQmhmM0hTNmt3Skl5NkdHYUhEQnJveklzM0w2OTVlNHI3QUdWaDlLc1VCMkJHUUlfM21wUmVBU19saGlxVmpiVHZtb2JzVTNYOHFTbDY4MFEwQ3ZXdWFxWGVuNGh4Zm9jaTBlelZ3bw?oc=5",
+   "outlet": "Buckeyes Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:22:00.000Z",
+   "first_seen_at": "2026-12-01T20:41:45.143Z",
+   "sources": [
+    {
+     "outlet": "Buckeyes Wire",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQenlVSWhNV2lmbHAxbC1SVzZ5eDFrbXBNbUJXSUtWNTZJalZWSHhLak9QREtiYkJ2eHpBNWM5cDJ1NVg2SXA5MlprUVNleDcyZ1A4RUNNalItSTFJaVlRbzdDZTd6ckFSUE5fbVJ0LUNmWTZfUWo1X0hPQmhmM0hTNmt3Skl5NkdHYUhEQnJveklzM0w2OTVlNHI3QUdWaDlLc1VCMkJHUUlfM21wUmVBU19saGlxVmpiVHZtb2JzVTNYOHFTbDY4MFEwQ3ZXdWFxWGVuNGh4Zm9jaTBlelZ3bw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "buckeyeswire.usatoday.com",
+     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/01/ohio-state-football-transfer-portal-woods-st-clair/93037254007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "a81a8b7228121948",
+   "type": "news",
+   "player": "DeFi Rate Limiting",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DeFi Rate Limiting: How 24-Hour Withdrawal Caps Work",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
+   "outlet": "FinanceFeeds",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:04:12.000Z",
+   "first_seen_at": "2026-12-01T20:41:45.143Z",
+   "sources": [
+    {
+     "outlet": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8869a7f31380e787",
+   "type": "rumor",
+   "player": "Ron Rivera",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "College football coaching carousel: Latest intel on Michigan and Kyle Whittingham, Cal and Ron Rivera and more",
+   "url": "https://247sports.com/college/florida-international/article/college-football-coaching-carousel-kyle-whittingham-michigan-293662375/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T20:41:45.143Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida-international/article/college-football-coaching-carousel-kyle-whittingham-michigan-293662375/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "aa42ad23d10474fb",
    "type": "committed",
    "player": null,
