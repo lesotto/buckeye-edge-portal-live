@@ -1611,7 +1611,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Oklahoma Loses 1st Entry Into Transfer Portal",
    "url": "https://sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
    "outlet": "sports.yahoo.com",
@@ -1629,6 +1629,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://www.sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-loses-1st-entry-into-transfer-portal/",
      "source": "Perplexity Search"
     }
    ]
