@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "07617668513bbd31",
+   "type": "withdrew",
+   "player": "GST Refund Due",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "GST Refund Due to Transitional ITC Portal Failure: Revenue Withdraws SLP Before Supreme Court",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
+   "outlet": "TaxGuru",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T02:52:03.000Z",
+   "first_seen_at": "2026-12-01T15:11:44.206Z",
+   "sources": [
+    {
+     "outlet": "TaxGuru",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "3330242ce2e40e33",
    "type": "committed",
    "player": null,
