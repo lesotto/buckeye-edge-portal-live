@@ -1,6 +1,168 @@
 {
  "events": [
   {
+   "key": "e28c19bd6ebc4d3c",
+   "type": "news",
+   "player": "Dru DeShields",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Kent State quarterback Dru DeShields heading to transfer portal: Report",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWlfWHdxSXF4YnpyQUNWX2Y0bE0xZDc5U0ZGV2RZcTdpT3c3X1gyUWpYRFp2M0FzQmNVLUtNaHBseXczVUJUY09WcXNiZTh4M0JNR3NZc0pzb3RPMXVtc2pHQk5CYXR1MkJUSlN4am4zOWxadmJiZWxxYk1ROFpWb25LOHR1eGpScllWZjNUd0hVTklSbmhfWmpicXc1ZnpuUHlaSw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:16:26.000Z",
+   "first_seen_at": "2026-12-01T21:42:00.929Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWlfWHdxSXF4YnpyQUNWX2Y0bE0xZDc5U0ZGV2RZcTdpT3c3X1gyUWpYRFp2M0FzQmNVLUtNaHBseXczVUJUY09WcXNiZTh4M0JNR3NZc0pzb3RPMXVtc2pHQk5CYXR1MkJUSlN4am4zOWxadmJiZWxxYk1ROFpWb25LOHR1eGpScllWZjNUd0hVTklSbmhfWmpicXc1ZnpuUHlaSw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Akron Beacon Journal",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ3RHMDBFZFVITVBJS09nUTVKRWVkcHZ2R0EzR1p3WG1ZZjRIdmVLYUNkOFBleEVxTDRBLU1ZNDBNTm5fcTVXSlVkbUlFeVlyMEFMeXc4T05rbUMxUXVUOU5mSGtvV3dGbUdXTUE0bmM5NncwdVk0dkY2UWxkYWtmREV4RWpUTkNLaFlYYVhaQkc1X1ZjTUhIbjMwaEREdklEdlkyRkRFSXlOcXpmVGZnWnlfN2h1Y0Izc0VPaUV2QUFnZlR2bk55MUNYLXdKYzN2?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5119841",
+    "name": "Dru DeShields",
+    "team": "Kent State Golden Flashes",
+    "team_short": "Kent State",
+    "abbr": "KENT",
+    "color": "#002664",
+    "alt": "#eaab00",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+    "pos": "QB",
+    "jersey": "12",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5119841.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5119841/dru-deshields"
+   }
+  },
+  {
+   "key": "21957d8f99549318",
+   "type": "entered",
+   "player": null,
+   "position": "DL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Michigan State defensive lineman enters NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOblAxdEVpdFFadEVFWWFwRmdKVmhxVHdOZTlnWVljdGd5Tk9EMkRidFA2UVBQMUNhNXVMMDFPR3BRekJtaWQtLWJ2RmY0VVF3bzZScW93V1V3ZVFkdzduQkxGcDhBVm1TYk5PdnBZWU12UG9QZ3UtekVxTzRZMlhodzBwTHgwVVZ4dl93?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:12:42.000Z",
+   "first_seen_at": "2026-12-01T21:42:00.929Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOblAxdEVpdFFadEVFWWFwRmdKVmhxVHdOZTlnWVljdGd5Tk9EMkRidFA2UVBQMUNhNXVMMDFPR3BRekJtaWQtLWJ2RmY0VVF3bzZScW93V1V3ZVFkdzduQkxGcDhBVm1TYk5PdnBZWU12UG9QZ3UtekVxTzRZMlhodzBwTHgwVVZ4dl93?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNERzS3p4MW5DellsS2pKQzVqZjByajB0Qy1tSGkzWVhuMkt4N0ExSEhBVC10UjVPNU5CNXFGak9ob05haFRNMW12QU1GUG5hWnQyaWdSUjlmYmIzVEJsVlZJTnBEUGF2TGt1QXlPMVBQNjJ5bFQ3UE5XUjhuYk1Ec1QtSU1SRzJIWUxYLTJ1b3ZiM2FPYjdvTXJFYU9VdjVKdW9jS2hULVI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f0cdf5b7ad9e8ce5",
+   "type": "committed",
+   "player": "Namajay Thompson",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "NC State's NFL coaching experience makes impression on new WR commit Namajay Thompson",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcW1CeTVzWDVlN1BxSXo1ajhrMTBzY0k5M0pGNkFjQTZnWjhWQ2M4Tk5LOFdjMGFBbXVEU3FXTWk1MXJ4eFA5bnFmQ0VlRUd1Vk1seU5wN0tMOE5YWG1VaW1GSVY0YXBkQ0ttZG9qX3JHYTRzbkZmU19SbTJGSzZQaWNvN254eWZHblRNTXFlZFFXUWlyVzZ1YUZSZW9lbTNqX1cwXzBLcXJxZHNDR01ES0E2c3hlRjdEZFlxOU9rSFpYZlhiQUFQN3kxZVVRSlk?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:09:30.000Z",
+   "first_seen_at": "2026-12-01T21:42:00.929Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcW1CeTVzWDVlN1BxSXo1ajhrMTBzY0k5M0pGNkFjQTZnWjhWQ2M4Tk5LOFdjMGFBbXVEU3FXTWk1MXJ4eFA5bnFmQ0VlRUd1Vk1seU5wN0tMOE5YWG1VaW1GSVY0YXBkQ0ttZG9qX3JHYTRzbkZmU19SbTJGSzZQaWNvN254eWZHblRNTXFlZFFXUWlyVzZ1YUZSZW9lbTNqX1cwXzBLcXJxZHNDR01ES0E2c3hlRjdEZFlxOU9rSFpYZlhiQUFQN3kxZVVRSlk?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f0e9d659a6aa750c",
+   "type": "committed",
+   "player": "Majay Thompson",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Majay Thompson commits to NC State",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:04:34.000Z",
+   "first_seen_at": "2026-12-01T21:42:00.929Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "41366ac7616a13f9",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia Tech Offensive Coordinator Hot-Board",
+   "url": "https://247sports.com/article/georgia-tech-offensive-coordinator-hot-board-293614678/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T21:42:00.929Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/georgia-tech-offensive-coordinator-hot-board-293614678/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "2f28660d967183de",
+   "type": "committed",
+   "player": "AJ Fry",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Rutgers flips Old Dominion commit AJ Fry, grandson of former Scarlet Knights coach Dick Anderson",
+   "url": "https://247sports.com/article/aj-fry-rutgers-scarlet-knights-flip-old-dominion-dick-anderson-293576678/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T21:42:00.929Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/aj-fry-rutgers-scarlet-knights-flip-old-dominion-dick-anderson-293576678/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "ea2db01500be3e5c",
    "type": "news",
    "player": "DI Men Undergrad",
@@ -190,6 +352,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXFpTGlZd0RaUkYwXzF6czZRTTgtVERpMFUwRkxsUHktX1kyU1dsa2xBYXFLbkh2amNQd0ZpX3ZpV3NJVGVwdzFMMnhhTEtlUDFKbzhuMEFPSTVlV3VqRHNxN0MwbG1lSF9JazY0QnhFZ2lyVHREb1R4R3J3SldCNXhNdXAzUW9zS0YxazFVTl9DcHRlUWQ2aGQycmFRMHdlaWJqWg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Deseret News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclNZbFJHSWtOSXJwVzdrblFYWFNqa2ZXdktpRG5jOHAta3dRQUU2di01ZF8tUE5yMi1FS2tKejV1LS12LTdIcG1VX0FkY3RVS0FRS1MtdThhcnYxUkViN3htMzJpLXZKRFRyNWF6N1p2UGtNd3NqeFluMHpXVnl2bGxhRmYtSE5fcXZHVGpKMnk3UUxwS2M5OS1seHY4dDJx?oc=5",
      "source": "Google News"
     }
    ],
@@ -929,6 +1096,11 @@
      "outlet": "bradenton.com",
      "url": "https://www.bradenton.com/sports/article318342541.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUThsTmp5cmRHMzgzajliY2Z0bHFRX3E0LTNmUmNwNHlxWlAyU1Vwc2VEbXJ4MDhaZkdNcDJkTTVzRUVNenh3MWlvMU5KZE0xTDBiVHd3QXphU1ZQZDdZSHU0OFlGaGVpeHhrVXBVSUVTNkxnR3k5NWFfRXQ5RkgzYU9XZHdsRDQzQzhBYldibDFTUVl2cUp0clFOVm9zZERZSmFCU1F3Rjh0V2s?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1327,6 +1499,16 @@
     {
      "outlet": "lubbockonline.com",
      "url": "https://www.lubbockonline.com/story/sports/college/michigan-state/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027-season-pat-fitzgerald/93034502007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sacramento Bee",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCNWlxSkxrYUxyaHRUZUVlQW1oY2x0M0N0c2wxeXJuZS1qSFBLMWFlSm5YU3hqajhacE5zemtpV0NMalYzSWZ3YmxVcXU1OHNMcFo0VzZrYlEydDNOYU1EeQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "modbee.com",
+     "url": "https://www.modbee.com/sports/article318341259.html",
      "source": "Perplexity Search"
     }
    ]
@@ -2106,6 +2288,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVjgtYlJod0xKU0JvSjJwZ1Y1T3ZpVWFhdlZsV0JoWmY0WlFJY1NoRk04ZDJTbFYzTUF4SzB2TWtjOGRQX0paUHV2SFpGdXY5TWstR2owanJtZHd0UUUwdnMxWWsyQ2dYdWduS3Njd0ZvZzI2V0FrampFaHM5QTczMHNFQW5GOVFoanpmaWRkWDdBdk9FR3RuYTNjNnQ3RGJfLXYyaA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Lexington Herald Leader",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1cndCLVJaYVk4QVVJa0wycTF4RjM1aFNOWnBvT1dsaVVNNHltODJmRDBnVjdVYnhweko3X3JqbGt4SHdyYnBYYmgxSDRZZlAtOVFRT3Y0RVNRRnBLeHh4VzlpMA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2744,6 +2931,16 @@
      "outlet": "Gainesville Sun",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQzI3MVVPelRYNGNneGxHaENxd1otZHFUQmsxY1o2aVhfcEMtcjc1WFZXSlY3RmxiaEg2Q0dQanhoNlhMaEEyTG9GeGtPYWx5Qm1oNkZCRjk1WTFvR2lmcTkwNFJVUGxhcGRXT1BHWFluY1dEUWNZeXlEaGRnWXhfOUpWcjVmc21Oa0w5U2JLZnJNMDlQVUxVenZiR3Z2QkZaa1VxTjRycXd5cHcyRnh3UjBtQ3J6OU5NeDZpQWNOQ2wzaVUyS3pEeFRFYWdWaWRURGtzak1oNTZiZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vNkZKZHFsYjFmdHVDa0VQTVFTeGRQV0tVTkswdGs5UGtiUTlCc0dqX2o0LU1Qc1lVelJtUEViNW5aT21CMVNrVEN1Zlhyemc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Naples Daily News",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMDlBQ3FRbHdHT01RQlR4T2hKbi1GNGZLU2hCNU5wRUtQWnNaOHkzcndGSlE5bWY5U21wNjZoZWlkdVp2NTg1aGYyQXUwenVjZlppbGN3WVZEdUJ6c1ZOZjJscktqTTM4WktnYmNGQ1RsSG9HUGZ6X0JBcjRoYk1FYUJad2JIbUNQdVJQekh0SEUxUUVnTkVFSVdfaGNrTl9QcEo5WFNxeHhGZ3pOZm83Zm1sVGtxSkRYWmxsc1REQkNUdUdFMXJXVkk5dHdiV0laMHl0dkx3aUk?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -2962,6 +3159,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNXVQVGZaLTR0S0h3cXBWQ1BBa1A5cXRjNXZleHhnS05JX1NVbmxOUDZYcjg5WUszejhkbGhkaWlhNE1jUDQ1QzlGVzgwWnpOWjBNMHd0LUYtN1V5eTIxb0VJWmpyWkJQUE9xOVJXYmY3U2wwdVBZTTdCdjM2RzdWYjBEREdiNkpkcm9HQnFaa2o2akNYcXlN?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AJC.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81YnJfdXNGeF9OMnJJNEgwY0FXaVNUN0RZVVpEemwyRHJVN3RjNXJ1b25hV0V4ZWU4aTZWa3BKbklpYlZ6b1d2YndFdld3WFRBMWVhdFo0SGZMLVVmODZ4NUJhUkhzTTZMY21hOE95enF1Zl90S1dTRm1zbjNubGc?oc=5",
      "source": "Google News"
     }
    ]
