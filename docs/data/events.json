@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d89604fbef09bdf8",
+   "type": "committed",
+   "player": "Blake Roskopf",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Washington commit Top247 QB Blake Roskopf commits to UNC on eve of Signing Day",
+   "url": "https://247sports.com/article/quarterback-blake-roskopf-commit-unc-signing-day-292605408/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T23:32:01.010Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/quarterback-blake-roskopf-commit-unc-signing-day-292605408/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e5ca1d808ae4b8f4",
    "type": "entered",
    "player": null,
@@ -589,7 +612,7 @@
    "player": null,
    "position": "WR",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Ohio State WR Enters Transfer Portal After One Year Under Brian Hartline",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSVcxZkVZaE94ZmlYQnh3akZGYmtBSDZya1h1MWcxcnZGUi01RjlEX2xUR1pScThOZE9Rdk5Pd0MtYWJSSXlvZTBfUnU5MUkyYXhR?oc=5",
    "outlet": "شبكة تواصل الإخبارية",
@@ -602,6 +625,11 @@
     {
      "outlet": "شبكة تواصل الإخبارية",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSVcxZkVZaE94ZmlYQnh3akZGYmtBSDZya1h1MWcxcnZGUi01RjlEX2xUR1pScThOZE9Rdk5Pd0MtYWJSSXlvZTBfUnU5MUkyYXhR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWVpPckFaR2xaeVFxSUFzUS1sNGNKTWQycE0tYTJYbm5faTdLUDBESGpVdGJMaEpkVmE4RDI4a2tDeUNXNGx3QzNSUUgyZmp2eDFRbTNsWUZQWXB4aVIwaERkTU80YWxQTXBNWmtQVUctVHc0SGhOeC1aTFhTLVZSUzhoTWFuSkZfelNhQ2RSSWtFR2cwbERtNGZHcG93em9kbnFQMmZHLVZqcUoyNE9jRG9WVmpqa0lCLU9yY2FyeEZzX0dmVE02Y0w0eFFzY1ZTUG5SMDZXRlBsZC1jQXNicG91ZEpBcHFmOWxHMA?oc=5",
      "source": "Google News"
     }
    ]
