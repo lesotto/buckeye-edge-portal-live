@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "5c181b203dc99863",
+   "type": "news",
+   "player": "CFP Committee",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Curt Cignetti Sends Strong Message to CFP Committee on Two Big Ten Teams That Deserve College Football Playoff Spots",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQR0dzUzh1Q1dWMmN2T015VG1GcGpfTEo0VGhya05BbGNnbVJKby1SOFh3VXozNHJSREY2QW5CaTVWdUtuRE1hRkpPdkUybXJaeS1yRGpWaE5DSTVkVzljZG5sdFU0LUtKTnBTNmFGNWs3SlVscElwTmxLaGc5blEtZ1BsYk1md2hwa1RnY0k5ckw0WjVQNEM2cDh1VlM1aXJGcnFvb21tZWU1NzdfZWVNd2N0OEhnaGQ0TThMdHFpQ2RKcXVzLUplODktV00xckpUUXppSDBEemdvWS00NUJVdHFhTFk1TjIzZmRRczFqcVpJWTM2dUtBSGswTGp3SG1peXVsckJWOXRjc1RQNzBMUjhWbw?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T09:35:54.000Z",
+   "first_seen_at": "2026-12-01T02:01:04.104Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQR0dzUzh1Q1dWMmN2T015VG1GcGpfTEo0VGhya05BbGNnbVJKby1SOFh3VXozNHJSREY2QW5CaTVWdUtuRE1hRkpPdkUybXJaeS1yRGpWaE5DSTVkVzljZG5sdFU0LUtKTnBTNmFGNWs3SlVscElwTmxLaGc5blEtZ1BsYk1md2hwa1RnY0k5ckw0WjVQNEM2cDh1VlM1aXJGcnFvb21tZWU1NzdfZWVNd2N0OEhnaGQ0TThMdHFpQ2RKcXVzLUplODktV00xckpUUXppSDBEemdvWS00NUJVdHFhTFk1TjIzZmRRczFqcVpJWTM2dUtBSGswTGp3SG1peXVsckJWOXRjc1RQNzBMUjhWbw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8636b9ed3fc68ea5",
    "type": "committed",
    "player": null,
    "position": "WR",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State Flips Commitment of 6-Foot-4 WR From In-State Program",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGpXX3hlVmtUWVc3SlhWTG5lSFdCV2pXWnI5YUhud1J0a2VTV05QSU1udEpiR01rQmV0SHE0WjhXODNUMkwzNklDVEc4Mmo0VXhqay1wUWx1SWR0dXBsWnNDNjY2LWVmd1pzUjRUV3RtQ0J4X3ZMM093bUlETkZNdThVVDc0TDgwaVdrSDVVa2xCMi00elFvenhTVzZURnQ0WV8yN3R2dE9fdFdycHZLWmNidGhSY2M?oc=5",
    "outlet": "Heavy.com",
@@ -20,6 +43,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGpXX3hlVmtUWVc3SlhWTG5lSFdCV2pXWnI5YUhud1J0a2VTV05QSU1udEpiR01rQmV0SHE0WjhXODNUMkwzNklDVEc4Mmo0VXhqay1wUWx1SWR0dXBsWnNDNjY2LWVmd1pzUjRUV3RtQ0J4X3ZMM093bUlETkZNdThVVDc0TDgwaVdrSDVVa2xCMi00elFvenhTVzZURnQ0WV8yN3R2dE9fdFdycHZLWmNidGhSY2M?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-gio-jackson-receiver-flip-miami-recruiting/",
+     "source": "Perplexity Search"
     }
    ]
   },
