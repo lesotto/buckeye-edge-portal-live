@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "e6de4372f814a584",
+   "type": "news",
+   "player": "Jordyn Woods",
+   "position": "CB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State CB Jordyn Woods Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR0VjR2d5b3dKS3ZuUG5kN1FhaTVoUEpJcXZ6Z0hMMHNucEJDZnpUQW5hTHpDYnhRemFlRHZ1UWxtNHFyVnkwWlp5Y3ZaYjlFUWpQYUx6REtGX09XLWRBWTdudFNldGhDMWNGSTlwY1V6ZE55RFdBOGxtcUtIeTB3RmtRY2hibW1nbVVpTzU0RTlIeEw0ZkxNaQ?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T01:50:34.000Z",
+   "first_seen_at": "2026-12-01T03:31:16.334Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR0VjR2d5b3dKS3ZuUG5kN1FhaTVoUEpJcXZ6Z0hMMHNucEJDZnpUQW5hTHpDYnhRemFlRHZ1UWxtNHFyVnkwWlp5Y3ZaYjlFUWpQYUx6REtGX09XLWRBWTdudFNldGhDMWNGSTlwY1V6ZE55RFdBOGxtcUtIeTB3RmtRY2hibW1nbVVpTzU0RTlIeEw0ZkxNaQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5214523",
+    "name": "Jordyn Woods",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "CB",
+    "jersey": "19",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214523.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5214523/jordyn-woods"
+   }
+  },
+  {
    "key": "dc2e21f944336bca",
    "type": "news",
    "player": null,
