@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e79298f9e4daa646",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal Tracker · Live",
+   "url": "https://recruitsignal.ai/portal?src=ptk",
+   "outlet": "recruitsignal.ai",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T21:12:01.257Z",
+   "sources": [
+    {
+     "outlet": "recruitsignal.ai",
+     "url": "https://recruitsignal.ai/portal?src=ptk",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9e151787b1956aaa",
    "type": "news",
    "player": null,
@@ -301,6 +324,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-transfer-portal-updates-202221321.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "miamiherald.com",
+     "url": "https://www.miamiherald.com/sports/article318344032.html",
      "source": "Perplexity Search"
     }
    ]
@@ -807,6 +835,11 @@
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOK93036121007?channel=amh452",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "centredaily.com",
+     "url": "https://www.centredaily.com/sports/article318342541.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1261,6 +1294,11 @@
     {
      "outlet": "kansascity.com",
      "url": "https://www.kansascity.com/sports/college/article318340909.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "charlotteobserver.com",
+     "url": "https://www.charlotteobserver.com/sports/college/article318340909.html",
      "source": "Perplexity Search"
     }
    ]
