@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "dd147ba9672b9626",
+   "type": "news",
+   "player": "Lady Vols",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Lady Vols soccer players hit portal after coaching change",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGdrWFRtMENBRXpnVGNDVjZ5X3pFZFp1cGZ1OTA4dE1DZ2owWTFaVUgzaVR4NGUzcHBUVlJfRndJaTR1LWtmTXh3TVg2ajFuZ0ZoZHRCOXgyRE5IM2daY0NoaFNmQTZHdW5PalhlMEk3bzU2YTZnR2RfZ0picTVJMXRhcGJkX1I1M3R0SVRPZXp0d09jclhUM3M4WU4xVkMxQ3pDU2JJY2VFZGMxVHI2NmFDTXI?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T02:25:16.000Z",
+   "first_seen_at": "2026-12-01T02:31:03.919Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGdrWFRtMENBRXpnVGNDVjZ5X3pFZFp1cGZ1OTA4dE1DZ2owWTFaVUgzaVR4NGUzcHBUVlJfRndJaTR1LWtmTXh3TVg2ajFuZ0ZoZHRCOXgyRE5IM2daY0NoaFNmQTZHdW5PalhlMEk3bzU2YTZnR2RfZ0picTVJMXRhcGJkX1I1M3R0SVRPZXp0d09jclhUM3M4WU4xVkMxQ3pDU2JJY2VFZGMxVHI2NmFDTXI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6334b391b82fc12c",
+   "type": "news",
+   "player": "Kyle Whittingham Dealt",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kyle Whittingham Dealt Transfer Portal News After 6th Michigan Loss",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUVhUXZHXzdxMnNCM1JNaFVMM3RVVktsSWxMN2V0Y016WEkzMWRTZXVDQU05c2ctWVVUTEwwWEQwU01GczJTMXRiYmV3X1NLSzJtckxZWXIwUG1EbzVrZlBnampXOTJjekV1SW1jN3NyNXhoOE9jNjhSS0VhcG9TTlp6SXhNYm9iMDZkT0xqZGlQNGhxSmxHQ3dWeGpzQ0ZXWVBKeUFQVQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T21:17:32.000Z",
+   "first_seen_at": "2026-12-01T02:31:03.919Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUVhUXZHXzdxMnNCM1JNaFVMM3RVVktsSWxMN2V0Y016WEkzMWRTZXVDQU05c2ctWVVUTEwwWEQwU01GczJTMXRiYmV3X1NLSzJtckxZWXIwUG1EbzVrZlBnampXOTJjekV1SW1jN3NyNXhoOE9jNjhSS0VhcG9TTlp6SXhNYm9iMDZkT0xqZGlQNGhxSmxHQ3dWeGpzQ0ZXWVBKeUFQVQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "adff53c377dceb65",
    "type": "news",
    "player": null,
@@ -596,6 +642,11 @@
     {
      "outlet": "EssentiallySports",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVZrRnZXRm0ycDRkdTN6VkFFNktpOXFxRzlnc0FCcXZoelBJUTZDRkNYU1QzVVBzaVBUSWxhZ3hma3ppX1JJZ0MxRkh4V2Y4XzNTMDFSNHRoUXpZSFRIc1BtVTJnZUhIVGxwRDR3cXN5RXB4bHZJdS16YlRVV2VsWWI4XzBKM1o5VVREU1ZpV05NanBGNnhmWEVmeHktWXljbWg1LUtiUzVkOFAyOXFvNEs2NlZhREV4NFFBTTRQeVppYU85TGg1ZFBKSEg5bk1SYnNxSVk4bXJWT0lu?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUIyeHlndVNOb2tDUENUekdaZ0Nob3ROdnYyTHBiLWlUbUFsY3VWTERaVF9GNDBvZWFCVmRLbUlFRkFzZDNrWVQwNmxvcExLQnJyNEhvWDNjUUlVaDRGb0lYd09kMzZOdER1aGtjM3V5NjRGcmNJUUVRNlE5UWt6OTY0bWVUVzY0Z1hKNkNXZDczT0M5ZGd6eGJYT1g1RWNqTW1nYmdPa0dFeWtSMnNOUTRucjk0WThxOGp1akdYMGtLYnBsVEVhNUhLMjRiMHh6M1FzY3NoV0RRZEVqWmJoYTdhczVRdw?oc=5",
      "source": "Google News"
     }
    ]
