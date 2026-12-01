@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ea2db01500be3e5c",
+   "type": "news",
+   "player": "DI Men Undergrad",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+   "outlet": "Inside Lacrosse",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:00:00.000Z",
+   "first_seen_at": "2026-12-01T21:32:00.978Z",
+   "sources": [
+    {
+     "outlet": "Inside Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a47aa439a6213228",
    "type": "news",
    "player": null,
@@ -386,6 +409,11 @@
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93037254007?channel=med415",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUTRZelpYTk1JeVdIdHpiY3VqTTYzRk1CN0JndVprMmx0ME1Lb1BucXJ3R2E2WW5yTl90dWNWenI4UFdBZHBfcU96NHN1LWRqX09SR2tGV1h2UXdaQlhWd2FaWng1NllySE1NMFlwT05HUWMxNUJGbWZLN0kzaFFabERnc0M0WEdPRXlpeVRmWW5SSUluZUUzU1pGQVdoTTJCUmc?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -4443,7 +4471,7 @@
    "player": "Lady Vols",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Lady Vols soccer players hit portal after coaching change",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGdrWFRtMENBRXpnVGNDVjZ5X3pFZFp1cGZ1OTA4dE1DZ2owWTFaVUgzaVR4NGUzcHBUVlJfRndJaTR1LWtmTXh3TVg2ajFuZ0ZoZHRCOXgyRE5IM2daY0NoaFNmQTZHdW5PalhlMEk3bzU2YTZnR2RfZ0picTVJMXRhcGJkX1I1M3R0SVRPZXp0d09jclhUM3M4WU4xVkMxQ3pDU2JJY2VFZGMxVHI2NmFDTXI?oc=5",
    "outlet": "Sports Illustrated",
@@ -4456,6 +4484,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGdrWFRtMENBRXpnVGNDVjZ5X3pFZFp1cGZ1OTA4dE1DZ2owWTFaVUgzaVR4NGUzcHBUVlJfRndJaTR1LWtmTXh3TVg2ajFuZ0ZoZHRCOXgyRE5IM2daY0NoaFNmQTZHdW5PalhlMEk3bzU2YTZnR2RfZ0picTVJMXRhcGJkX1I1M3R0SVRPZXp0d09jclhUM3M4WU4xVkMxQ3pDU2JJY2VFZGMxVHI2NmFDTXI?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUllMWFRYTNrbW9ZNUUyRzZJUWlmNW1GZFQxWnNRMjJQd3F3MHNsX2pQMExKU01RU0VxSzMxa0d2RHVkYVg4SnViTWVxZU1faGZ2ZFl3a3hMdnFqT1FqSjZPUnZhTEt5ZG53U1dWWDRBOGJYWkpKbGNIblRwN3diMnRhWlBWVzZJXzF5UUJUdGVEWVVUT0VRRnNQOXhiclBmNzZvTzVR?oc=5",
      "source": "Google News"
     }
    ]
@@ -6831,6 +6864,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODFwM0ZjY1NscmhfZi1KVWoyTDJRMXlITHRkRDF4VG5odWs5LW50ZkVtUmg5YUY3aHQ5YWwzSm41NlRHekQ5a1k4SnJIX0RSVUFJZkszQXZaaHA0SnZIeXp3MXduTjdBWkt2cFVDbTUxQ204akRnd3NSSFIzTjM0MlJBSWw3VW01SmVVSUdzOE5oMEtOT0FLRTdMb1pKams?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "yahoo.com",
+     "url": "https://www.yahoo.com/college-football/articles/ohio-state-losing-defensive-back-223007688.html",
+     "source": "Perplexity Search"
     }
    ]
   },
