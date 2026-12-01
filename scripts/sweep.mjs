@@ -43,12 +43,15 @@ const sha = (s) => crypto.createHash('sha256').update(s).digest('hex');
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const decode = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, '').trim();
 
-const STOP = new Set('high nil costs cost frenzy jesus christ god lord exit enter yard yards set sets quarterback receiver linebacker cornerback safety losing land lands disappointing fast payout casinos casino instant withdrawal sites down breaking under radar potential five-star four-star three-star makes decision decisions enters enter entering entered reportedly recruit recruits transfer transfers portal top announces announce next season watch flip plans plan commits commit committed football gophers ol de qb rb wr te lb cb dl edge he\'s his news report reports update updates tracker visit visits official former starting star big ten landing spots best why how what who after before with from into the and for its expected could will says said sources source breaking live intel buzz prediction predictions program coach coaches staff hot seat ncaa college state university commitment commitments lands flips opens signs targets target offer offers starter backup sack leader legacy part bowl playoff team teams week weekly day today'.split(' '));
-const COACHES = new Set(['Ryan Day','P.J. Fleck','J. Fleck','Glenn Schumann','Lincoln Riley','Kirby Smart','Dan Lanning','Sherrone Moore','James Franklin','Brian Kelly','Bill Belichick','Lane Kiffin','Brent Venables','Kalen DeBoer','Marcus Freeman','Matt Rhule','Bret Bielema','Kenny Dillingham']);
+const STOP = new Set('must add adds first buckeye buckeyes leave leaves leaving roster departures departure lose loses losing local biggest needs need lineman kicker punter rusher gets get major despite encouraging athletic department failed among those players player fans react revisiting learns loses lost is to a an the of for with from and or not intends intend plans plan will would could should after why how what who has have native in-state back defensive offensive former top star big plants hit hits expected expects nil costs cost frenzy jesus christ god lord exit enter yard yards set sets quarterback receiver linebacker cornerback safety losing land lands disappointing fast payout casinos casino instant withdrawal sites down breaking under radar potential five-star four-star three-star makes decision decisions enters enter entering entered reportedly recruit recruits transfer transfers portal top announces announce next season watch flip plans plan commits commit committed football gophers ol de qb rb wr te lb cb dl edge he\'s his news report reports update updates tracker visit visits official former starting star big ten landing spots best why how what who after before with from into the and for its expected could will says said sources source breaking live intel buzz prediction predictions program coach coaches staff hot seat ncaa college state university commitment commitments lands flips opens signs targets target offer offers starter backup sack leader legacy part bowl playoff team teams week weekly day today'.split(' '));
+const SCHOOLW = new Set('wolverines michigan texas ohio oregon alabama georgia tennessee florida lsu auburn clemson miami usc ucla penn wisconsin iowa nebraska minnesota illinois indiana purdue maryland rutgers northwestern kentucky missouri arkansas mississippi oklahoma baylor tcu smu utah colorado arizona washington stanford cal duke unc virginia louisville pitt syracuse boston wvu houston cincinnati ucf byu toledo memphis tulane navy army air force notre dame vanderbilt sooners longhorns tigers bulldogs gators crimson tide nittany lions hawkeyes huskers gophers badgers hoosiers spartans ducks trojans bruins seminoles hurricanes volunteers aggies razorbacks gamecocks wildcats commodores rebels cowboys mountaineers buffaloes'.split(' '));
+const COACHES = new Set(['Kyle Whittingham','Curt Cignetti','Mike Gundy','Ryan Day','P.J. Fleck','J. Fleck','Glenn Schumann','Lincoln Riley','Kirby Smart','Dan Lanning','Sherrone Moore','James Franklin','Brian Kelly','Bill Belichick','Lane Kiffin','Brent Venables','Kalen DeBoer','Marcus Freeman','Matt Rhule','Bret Bielema','Kenny Dillingham']);
 function cleanName(raw) {
   let toks = raw.replace(/['’]s?$/, '').split(/\s+/).map((t) => t.replace(/['’]s?$/, ''));
   while (toks.length && STOP.has(toks[toks.length - 1].toLowerCase().replace(/['’]s$/, ''))) toks.pop();
   while (toks.length && STOP.has(toks[0].toLowerCase())) toks.shift();
+  while (toks.length && (/^[A-Z]$/.test(toks[0]) || SCHOOLW.has(toks[0].toLowerCase()))) toks.shift();
+  if (toks.length && toks.every((t) => SCHOOLW.has(t.toLowerCase()))) return null;
   if (toks.length < 2 || toks.length > 3) return null;
   if (toks.some((t) => STOP.has(t.toLowerCase().replace(/['’]s$/, '')))) return null;
   const n = toks.join(' ').replace(/['’]s$/, '');
@@ -57,7 +60,8 @@ function cleanName(raw) {
   return n;
 }
 function pickName(text) {
-  const m = text.match(/(?:\b(?:QB|RB|WR|TE|OL|OT|IOL|DL|DT|DE|EDGE|LB|CB|S|DB|K|P|quarterback|receiver|linebacker|cornerback|safety|tackle|running back|tight end|edge rusher|commit)\s+)([A-Z][a-zA-Z'’.-]+(?: [A-Z][a-zA-Z'’.-]+){1,2})/);
+  text = text.replace(/\bA&M(['’]s)?/g, 'A&M ·').replace(/\b(Wide Receiver|Running Back|Tight End|Edge Rusher|Defensive Back|Defensive End|Defensive Tackle|Defensive Lineman|Offensive Lineman|Offensive Tackle|Quarterback|Receiver|Linebacker|Cornerback|Safety|Lineman|Kicker|Punter)\b/g, (m) => m.toLowerCase());
+  const m = text.match(/(?:\b(?:QB|RB|WR|TE|OL|OT|IOL|DL|DT|DE|EDGE|LB|CB|S|DB|K|P|quarterback|receiver|linebacker|cornerback|safety|tackle|running back|tight end|edge rusher|defensive back|defensive end|defensive tackle|defensive lineman|offensive lineman|offensive tackle|lineman|kicker|punter|commit)\s+)([A-Z][a-zA-Z'’.-]+(?: [A-Z][a-zA-Z'’.-]+){1,2})/);
   if (m) { const n = cleanName(m[1]); if (n) return n; }
   const re = /\b([A-Z][a-zA-Z'’.-]+(?:\s[A-Z][a-zA-Z'’.-]+){1,3})\b/g; let x;
   while ((x = re.exec(text))) { const n = cleanName(x[1]); if (n) return n; }
@@ -228,6 +232,7 @@ async function main() {
   // second source upgrades "reported" to "confirmed"
   for (const e of [...fresh, ...store.events]) if (e.confidence === 'reported' && new Set(e.sources.map((s) => s.outlet)).size >= 2) e.confidence = 'confirmed';
 
+  for (const e of store.events) { const n = pickName(e.title); if (n !== e.player) { e.player = n; delete e.pinfo; } }
   await enrich([...fresh, ...store.events]);
   const firstRun = store.events.length === 0;
   let sent = 0;
