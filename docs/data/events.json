@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "3bcc91dfacf0ae89",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Louisville and Jeff Brohm hit with first Transfer Portal exit ahead of a crucial offseason",
+   "url": "https://bigredlouie.com/louisville-and-jeff-brohm-hit-with-first-transfer-portal-exit-ahead-of-a-crucial-offseason-",
+   "outlet": "bigredlouie.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T01:41:03.813Z",
+   "sources": [
+    {
+     "outlet": "bigredlouie.com",
+     "url": "https://bigredlouie.com/louisville-and-jeff-brohm-hit-with-first-transfer-portal-exit-ahead-of-a-crucial-offseason-",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a5a8d8bb17052749",
    "type": "rumor",
    "player": null,
@@ -1556,6 +1579,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/texas-m-qb-marcel-reed-223208160.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "theeagle.com",
+     "url": "https://theeagle.com/sports/college/aggiesports/football/article_7212d1c7-a891-480a-ad1b-2e41401a9bc6.html",
      "source": "Perplexity Search"
     }
    ],
