@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "54e7c222cfcfc08a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Mississippi State Losing 2 Players to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTlwX0YxbHp4V3ZLWE54SFJuSkhvOXBmQzZvNmhoVXduOFlSeFdKTzVaaGk1bFlGTlVudWk0WEFpY1JVZXVmZUZpenVvSk5zYnRZNEloQjJJclpNRXJaZXllLTRlOVFiTkRnTXpaZ1kxb2hsUGJsUXNsLTl4Z1dldWE2RXh2aW9ISS1ZYzVrU29DcDJMc2lWYg?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T18:37:59.000Z",
+   "first_seen_at": "2026-12-01T18:51:44.887Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTlwX0YxbHp4V3ZLWE54SFJuSkhvOXBmQzZvNmhoVXduOFlSeFdKTzVaaGk1bFlGTlVudWk0WEFpY1JVZXVmZUZpenVvSk5zYnRZNEloQjJJclpNRXJaZXllLTRlOVFiTkRnTXpaZ1kxb2hsUGJsUXNsLTl4Z1dldWE2RXh2aW9ISS1ZYzVrU29DcDJMc2lWYg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1f7d65e078a1716f",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football transfer portal tracker: U-M game hero leaving",
+   "url": "https://www.freep.com/story/sports/college/michigan-state/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027-season-pat-fitzgerald/93034502007/",
+   "outlet": "freep.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T18:51:44.887Z",
+   "sources": [
+    {
+     "outlet": "freep.com",
+     "url": "https://www.freep.com/story/sports/college/michigan-state/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027-season-pat-fitzgerald/93034502007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "869dba540717e2e7",
    "type": "entered",
    "player": null,
@@ -752,7 +798,7 @@
    "player": "JaReylan McCoy",
    "position": "DL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida DL JaReylan McCoy plans to enter NCAA transfer portal",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpLdVJCM0s2ZWNTM21NN2xmZ1BUTlNZaXBZeWw1MERaQWZiX2IwME5raE9sb0dyQm9yQjlodTJRODBRdlowWjZYbkxDTTg0bGlHN25mM3JzN042dnV3TFJxcGM5b0ZMYjhKTEtSVGg2N2tiSjVRNnNweUNJQ0FlWGM1VkFqZXdtNzd6X0htMWo?oc=5",
    "outlet": "On3",
@@ -765,6 +811,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpLdVJCM0s2ZWNTM21NN2xmZ1BUTlNZaXBZeWw1MERaQWZiX2IwME5raE9sb0dyQm9yQjlodTJRODBRdlowWjZYbkxDTTg0bGlHN25mM3JzN042dnV3TFJxcGM5b0ZMYjhKTEtSVGg2N2tiSjVRNnNweUNJQ0FlWGM1VkFqZXdtNzd6X0htMWo?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmVDcUNxUmFtUWp5ODM2bDNpc3V2QVkyQXhfOVpyQnhqUG80VE5fTjd4RTQwUnNwUFh6bEowZ0FINjNWWHdIR24xczQzcXJwMFhHOVBmcF90ZEJsLUlhckZtbVdyZldCN29oOWljWXBxUEwxS1loOHkwYXJKN0paaEdHS0FZaFYxWGE5VzBCZ09DRUxDcFdETjctM01ORFVBV1Rpazk2bDNDOTVXUFVFamZoNnVQbFFs?oc=5",
      "source": "Google News"
     }
    ],
