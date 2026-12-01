@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "5e7bde1daf0cf61d",
+   "type": "news",
+   "player": "Rivers Hire",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "NC State Loses In-State Star to Transfer Portal After Philip Rivers Hire",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHhGNkdDbHJ1bWVxRnhTeHktZkI3LW9wSy1UUmhSTFJpd2VqWHB4dzB6dGRhMU9vNGtJTDBFVzJFUGJBdXJ0Tk11TFdUQ0h3S053RXB3WWRsTXhyWkJrTXNNSWE2VEdINnFkbGZrSGNQY002R3BCQzU2S3g1aGo1Vzl5QnhYRm9CMXBJMFZsaF93dUVnT1hZ?oc=5",
+   "outlet": "heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:50:24.000Z",
+   "first_seen_at": "2026-12-01T19:51:45.190Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHhGNkdDbHJ1bWVxRnhTeHktZkI3LW9wSy1UUmhSTFJpd2VqWHB4dzB6dGRhMU9vNGtJTDBFVzJFUGJBdXJ0Tk11TFdUQ0h3S053RXB3WWRsTXhyWkJrTXNNSWE2VEdINnFkbGZrSGNQY002R3BCQzU2S3g1aGo1Vzl5QnhYRm9CMXBJMFZsaF93dUVnT1hZ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8968a531db386b7f",
+   "type": "entered",
+   "player": "Sends Thoughtful Message",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State's Jordyn Woods Sends Thoughtful Message on Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-jordyn-woods-sends-thoughtful-message-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T19:51:45.190Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-jordyn-woods-sends-thoughtful-message-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "35047112502c2b61",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Photos: Confirmed visitors list for Ohio State vs. Michigan",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSFNtazlYeWc0Nkd0TzNDNXNNaWdfOE5wTDd4N3ZiWW13VlBhZXFqdnR3U1FQMUx3bkc0d2h3VnZ1RnZWXzczeWJKQTZ5a1ZBMlBrcnZMTlFwNHE0QTI4ekZqQVcwUTROeHZtVnA0QnNiMl9XVWdfWG90dFRTbC12MFd2NzNQRHVWVVRUWFhzdGJUNXR3WmJmOVAyMXdYS3JVRG1ON2h2eW04OGVkY3RLMHhMYVJMaWxubjcyaXRoaGZSOGNnWGNwcUZzY290R0VPZWo1R0dmV1NaajNaNnI0VmVOSWE0TV91ekYtcE94dDJmUTl2aXNkMQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T13:42:26.000Z",
+   "first_seen_at": "2026-12-01T19:51:45.190Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSFNtazlYeWc0Nkd0TzNDNXNNaWdfOE5wTDd4N3ZiWW13VlBhZXFqdnR3U1FQMUx3bkc0d2h3VnZ1RnZWXzczeWJKQTZ5a1ZBMlBrcnZMTlFwNHE0QTI4ekZqQVcwUTROeHZtVnA0QnNiMl9XVWdfWG90dFRTbC12MFd2NzNQRHVWVVRUWFhzdGJUNXR3WmJmOVAyMXdYS3JVRG1ON2h2eW04OGVkY3RLMHhMYVJMaWxubjcyaXRoaGZSOGNnWGNwcUZzY290R0VPZWo1R0dmV1NaajNaNnI0VmVOSWE0TV91ekYtcE94dDJmUTl2aXNkMQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c562b47c9505e918",
    "type": "news",
    "player": null,
@@ -486,6 +555,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/michigan-state-football-transfer-portal-183545421.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sanluisobispo.com",
+     "url": "https://www.sanluisobispo.com/sports/article318341259.html",
      "source": "Perplexity Search"
     }
    ]
@@ -1179,6 +1253,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeFBjVmpCZmZaOU92Xy1pS0t5Vms3MW05R0t4UWhwcl8yNTU0Uk9JM0d0ZVMyMHhybGE5UnlKX0x2Uzl6SG0yN3Y2QTJsbHN2enpNWTFpQWF4UlIxeFgwWUp4MWhqWG9KTWhaUi1Dc182bXF2RnBrZmZPMUcyLXhKOFRHR2lNMmJMaDk5N0xpYTRlYTczR3hITGFlUmZIY0JWcTdLMXUza3ZOV1pZbmlvTFNmd1FBOEF2V01FQkppTnNSd1ZwNklqamhn?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/central-michigan/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1370,7 +1449,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "2 Former Alabama 4-Star Recruits in Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2dWU2oxUjU1WUV3cHU2ZHRPSW1yZmZHWTN6XzJqVGswVW9KeTBQYjNNdFZsUDlyMUFoMjlTYVR5dXhtd2dLZVJWbFhaMmFqNFZGRFlIRGdZUloyNTM3R3M2VGRJZkEtRGowNi1OYVk5TDhKSWtZSXZwYXJmTjJLdkg5ZVZJNzI0VnFJN011N1Z4ZWJ1ZTNodVd0OXl6bUJXVnNCaW5rek0?oc=5",
    "outlet": "Heavy.com",
@@ -1384,6 +1463,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2dWU2oxUjU1WUV3cHU2ZHRPSW1yZmZHWTN6XzJqVGswVW9KeTBQYjNNdFZsUDlyMUFoMjlTYVR5dXhtd2dLZVJWbFhaMmFqNFZGRFlIRGdZUloyNTM3R3M2VGRJZkEtRGowNi1OYVk5TDhKSWtZSXZwYXJmTjJLdkg5ZVZJNzI0VnFJN011N1Z4ZWJ1ZTNodVd0OXl6bUJXVnNCaW5rek0?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/2-former-alabama-recruits-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -5928,6 +6012,11 @@
      "outlet": "cleveland.com",
      "url": "https://www.cleveland.com/osu/2026/11/ohio-state-is-losing-a-defensive-back-to-the-transfer-portal.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODFwM0ZjY1NscmhfZi1KVWoyTDJRMXlITHRkRDF4VG5odWs5LW50ZkVtUmg5YUY3aHQ5YWwzSm41NlRHekQ5a1k4SnJIX0RSVUFJZkszQXZaaHA0SnZIeXp3MXduTjdBWkt2cFVDbTUxQ204akRnd3NSSFIzTjM0MlJBSWw3VW01SmVVSUdzOE5oMEtOT0FLRTdMb1pKams?oc=5",
+     "source": "Google News"
     }
    ]
   },
