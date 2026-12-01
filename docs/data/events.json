@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bc2604660a7fca18",
+   "type": "news",
+   "player": "FOX Sports",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "NCAA College Football News | FOX Sports",
+   "url": "http://www.foxsports.com/college-football/news",
+   "outlet": "foxsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T06:41:17.267Z",
+   "sources": [
+    {
+     "outlet": "foxsports.com",
+     "url": "http://www.foxsports.com/college-football/news",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "8dd3f9e85a0c2710",
    "type": "committed",
    "player": "Robenson Duclona",
