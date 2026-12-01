@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9e151787b1956aaa",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Penn State Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:49:27.000Z",
+   "first_seen_at": "2026-12-01T21:02:00.471Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "bb75d0cb8815e1bc",
    "type": "news",
    "player": null,
@@ -662,7 +685,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Transfer portal QB preview: The names college football programs are monitoring ahead of 2027",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaXlOZjdobGdTZ1lhRU5Fd1hEM2ljZE12RW81Q1VPYmF4d016aDhGZ21JNEtRcHNZU1JnUzhoLTgxUk43SmVPSFhPY0RhdllkZU1ZR2FQNlIyeU4zb05nMHpVZktsZ2dNaDRlODgzRWVtUXV3UWRPTEZVRDN5eU1CbW9nZmF3djFVYXBzY3k3RXRKYm8zZHk1REVhbHhEN0FFWmhWaHpoel9OQlRsek1RcFpMZkhnS1o5cDBsMjJVXzRrN1pCR29CUEN1RWlaWnR4cERsQ2dpak9NQmhPUFNqaDZuWjZlQQ?oc=5",
    "outlet": "247Sports",
@@ -681,6 +704,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2QyeE1mbHN2cl9LVHNPTVJjcWhEcGNQRzNTdHhaQ2xfV0MyVzJ2LUZKS0YyRlNSUmZsUWlmQmxqb3FySjRHZENGNHludjQ2UnlBNndrVC1iaUk2N3E4a3ZsWUJ2SGpXSFVMSG9iTTNsSlItVWFJT0FFd2ZVVHNuTXJkeTRveE1MREtlM05Ba3lQU1NtVUNDWENLU085UVVfZ1VxUmVqMXZUcWFyY2RVak5TOV8wOXNWUkJmMEFPUWxzWDhlQ1A1U2xDX2pEMEtfTVE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/rutgers/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
     }
    ]
   },
