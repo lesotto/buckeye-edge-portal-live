@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "aa42ad23d10474fb",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama Commit Faces Backlash for Signing Day Stunt",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlkwUGNaRFRJSVZDVjMwR3hTZm1XMHJPTkk4aGRqUmp6X0Q0X1B5S3AxRzRwQkd6cXBQNWZWekYxVUhVR2h5azFBRENyYVB6WDExSmRVRGJ5cTNpWGpOQzd3a1F5UW5PSGVNY0V2VzhkTURmUlhOazFudjhqc0JYRXEzWXpXbnBpQnpXUFY3OEpzZC14YlZTNDJNN1dCUTZZWmFYZTFFVlU?oc=5",
+   "outlet": "heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:30:10.000Z",
+   "first_seen_at": "2026-12-01T20:31:45.071Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlkwUGNaRFRJSVZDVjMwR3hTZm1XMHJPTkk4aGRqUmp6X0Q0X1B5S3AxRzRwQkd6cXBQNWZWekYxVUhVR2h5azFBRENyYVB6WDExSmRVRGJ5cTNpWGpOQzd3a1F5UW5PSGVNY0V2VzhkTURmUlhOazFudjhqc0JYRXEzWXpXbnBpQnpXUFY3OEpzZC14YlZTNDJNN1dCUTZZWmFYZTFFVlU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b226b07c82246e0b",
+   "type": "entered",
+   "player": null,
+   "position": "K/P",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kentucky Kicker to Enter the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdk9BUzY2NWk5ZUthQUhVc2JDNlFqUkNxVW9lNjM4YlRPUENuRTlmZ0s1ZEM3aThmYjlWRlZ4Nnh5eW1RX3FrejlkYk9ENTBkbG5FMkRvVTU2QV95VGdJZ2s5WlRTQUFZY2NtSk1iNFc4cEZ0d1lTLUtxVTNvOHk4em9kbzVmSllLY3BUOFBxRDB2S1JhbnhFLQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:03:03.000Z",
+   "first_seen_at": "2026-12-01T20:31:45.071Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdk9BUzY2NWk5ZUthQUhVc2JDNlFqUkNxVW9lNjM4YlRPUENuRTlmZ0s1ZEM3aThmYjlWRlZ4Nnh5eW1RX3FrejlkYk9ENTBkbG5FMkRvVTU2QV95VGdJZ2s5WlRTQUFZY2NtSk1iNFc4cEZ0d1lTLUtxVTNvOHk4em9kbzVmSllLY3BUOFBxRDB2S1JhbnhFLQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "67fb8566bcddf240",
+   "type": "rumor",
+   "player": "Darien Whitaker",
+   "position": "LB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Kansas State Transfer Tracker 2027: Darien Whitaker expected to transfer",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFR1S3FTcXZQeGp3SnU2WFJ6R0Y2QVg3ekdzTWsxZ0MycmZJT3kwNVpIeklVa09OMjNxSkxacTYtVVdkYkxGeVdYUE9Zd3A5bGY5WVlGeXhDMU5JRk5PYVpfM1N6ekYxMHU5U3NRUUpkUXNQakZ6T3huUUxOdk45M2huYjhDbjd0d0xBd19tWW15UERlaDh2Q2p4UUd2aTNLUjIxYVQtZGYwTHo1QXFpVkJpbF9pLU1vUDUwWkxzcmJRMDg?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:49:35.000Z",
+   "first_seen_at": "2026-12-01T20:31:45.071Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFR1S3FTcXZQeGp3SnU2WFJ6R0Y2QVg3ekdzTWsxZ0MycmZJT3kwNVpIeklVa09OMjNxSkxacTYtVVdkYkxGeVdYUE9Zd3A5bGY5WVlGeXhDMU5JRk5PYVpfM1N6ekYxMHU5U3NRUUpkUXNQakZ6T3huUUxOdk45M2huYjhDbjd0d0xBd19tWW15UERlaDh2Q2p4UUd2aTNLUjIxYVQtZGYwTHo1QXFpVkJpbF9pLU1vUDUwWkxzcmJRMDg?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5245108",
+    "name": "Darien Whitaker Jr.",
+    "team": "Kansas State Wildcats",
+    "team_short": "Kansas St",
+    "abbr": "KSU",
+    "color": "#330a57",
+    "alt": "#e2e3e4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+    "pos": "LB",
+    "jersey": "6",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5245108.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5245108/darien-whitaker-jr"
+   }
+  },
+  {
    "key": "6be3b41a7ab6d6c6",
    "type": "entered",
    "player": "Todd Golden",
@@ -52,7 +135,7 @@
    "player": "Darien Whitaker Jr.",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kansas State EDGE Darien Whitaker Jr. to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2pyeFJ0WEVYbU5TbS1jQUJDM2o3WHVHV09DdzVuODBnMmktQmtRS1dhRUNyaC1VMlB4NDZVODFWelRBQ2YzYml6TDNoeHNEU1puUzBibWNRbEM0RjgtZDRxMHNXRFhhbi1nYnZ4U1BNUGljWTFZcGpOWHJveXlkWVFKM2l3Mk1MQlgxTnNacWI4VktnQjZXUmJHV2t0R0FqOUtob3hiOGpUc2JmWmFldXBnbUhCOFMwRkRMbHRFNGZwc0xSSEhj?oc=5",
    "outlet": "247Sports",
@@ -66,6 +149,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX2pyeFJ0WEVYbU5TbS1jQUJDM2o3WHVHV09DdzVuODBnMmktQmtRS1dhRUNyaC1VMlB4NDZVODFWelRBQ2YzYml6TDNoeHNEU1puUzBibWNRbEM0RjgtZDRxMHNXRFhhbi1nYnZ4U1BNUGljWTFZcGpOWHJveXlkWVFKM2l3Mk1MQlgxTnNacWI4VktnQjZXUmJHV2t0R0FqOUtob3hiOGpUc2JmWmFldXBnbUhCOFMwRkRMbHRFNGZwc0xSSEhj?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-darien-whitaker-jr-293706634/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -905,7 +993,7 @@
    "player": null,
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State RB who helped key rivalry win to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnlRZVR3MTZabzdzVFNwdmFmQmRidXpzWUVrZ0ZCVGlTb0dfV1BTbmxpeGlKQWJCakEwdmdEYXFNVjdOQlEwSnBHenUxYmRUS2tDNV93UUQ2WDJnN0pJOC04bEpBQmRhRVJheTJ1d0w3VVlaOFNjd0FwLTRnQWxLNk5qcmRVS00zaGQtMDRjZG1fNl9OeWRKdDQ0TTRUcDRmNzFrdkw4QTRtZFBITG93TVB1OGEtOTZXMTc5cDItVQ?oc=5",
    "outlet": "MLive.com",
@@ -918,6 +1006,11 @@
     {
      "outlet": "MLive.com",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnlRZVR3MTZabzdzVFNwdmFmQmRidXpzWUVrZ0ZCVGlTb0dfV1BTbmxpeGlKQWJCakEwdmdEYXFNVjdOQlEwSnBHenUxYmRUS2tDNV93UUQ2WDJnN0pJOC04bEpBQmRhRVJheTJ1d0w3VVlaOFNjd0FwLTRnQWxLNk5qcmRVS00zaGQtMDRjZG1fNl9OeWRKdDQ0TTRUcDRmNzFrdkw4QTRtZFBITG93TVB1OGEtOTZXMTc5cDItVQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWDl0ekpjc01mNHZtSXlTVG96bnNMYVV1aHFyZ3ljQkRHNzh6WThJU25jcklBWXRMXzhZX0NhRmtrV1YxYVlmVnhNaHMzZTdRYVJDVHdvNDJ4NnNOWnN2Z3VJcW1ic3BLLUlTYWkzdTdrZ0ZudVFOQXM4c1EtSkhUaUx5cmpRUU81Z2Vya19hamluZVBzbnFIeG53?oc=5",
      "source": "Google News"
     }
    ]
@@ -1276,6 +1369,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV18wdF91TUtGMTJMb3VVczVRRnltQ2tTM2Jpc3RvZ1BwTG52VFNkaDBnang0QzRRakxMVURjY1pFWlgyeklwZ2laMUlIQVBHUHpZcmJYQjRhQTBSdzkxMTFkYnlEc1ZxX2dfVjUxNEdHUTMwLTBZZU5IOU16Zl9fa0g1VG4xbEVIVUE1M0I3UXpnckRtTEt5Q0Q4TTBLaFZVS3RRTDZhYUpBUzNJeG1acE5PM25tVTc0cF9wWkFuSEI?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/article/michigan-state-football-transfer-portal-brandon-tullis--293698006/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1895,7 +1993,7 @@
    "player": "Philip Rivers",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Philip Rivers lands first NC State Wolfpack commit from his own backyard",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1U4TkZhYVRETE5OZENDZjdYYkd0OHg0dUpicVZ1Z2txWEZqUTNGb25ENHJnZ2lLcmVQcUpwd1hFOVZZNDY5WUZIeFF6QUpmZ3ZXaG1XWWcxa2l6NGFGWDJsMklwZC1HT0pwb183ZDN3ZkNILXVHeEpDY1piT1Nway1McTM3ZC1ydnROS1hoT2hYc1ViM184NVJad2laTEVUYk5faUpwUlJTX0hKM2k2YzdxZF9KNENGSGNzcThoQ2JyNC1QU0ZWUDhoNGE?oc=5",
    "outlet": "Lyndy's Sports Annuals",
@@ -1908,6 +2006,11 @@
     {
      "outlet": "Lyndy's Sports Annuals",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1U4TkZhYVRETE5OZENDZjdYYkd0OHg0dUpicVZ1Z2txWEZqUTNGb25ENHJnZ2lLcmVQcUpwd1hFOVZZNDY5WUZIeFF6QUpmZ3ZXaG1XWWcxa2l6NGFGWDJsMklwZC1HT0pwb183ZDN3ZkNILXVHeEpDY1piT1Nway1McTM3ZC1ydnROS1hoT2hYc1ViM184NVJad2laTEVUYk5faUpwUlJTX0hKM2k2YzdxZF9KNENGSGNzcThoQ2JyNC1QU0ZWUDhoNGE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXhHbHRlTm1mX1NtUy1tRHl6VFhNTGFfc2plR2RJU2xvRXhuZ01EdGxIN1M1azBiaE9Ba295azctZVJUMklMaVdIXzRHakJVenRtVlVUVGlEZjhSWjBnbXdWdzlmRExDaWI0cDNCS3h2bXJGa0h3RXRldEtrSjViVE5FOWhqbVVNYk5JSXZvS1RWdlJwc2k3UGtR?oc=5",
      "source": "Google News"
     }
    ]
@@ -2515,6 +2618,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWd0MDRIX0wwZjhka0NyTUdHYWZ4R01ZeS01eVhqaDZDSzhkWG5uSHpzQjNGS1U1b0xOaUlzeE5NVWpqY3ZoTEw4Z19tYmo0Qi1QUTBOUHkxckowOWNSclNJYy1iY2xJWk9lc0UteElKb0RKVV9Gd2FBNzBmZldxcy03N3MxOHE0cVprclluS043MXJXN2tZQl9jM3Y3Y1VqeWFxTUhRNnVvOUMydmROM0RMTGxVekwyaHF4X05kNEhhUHEtazRsTlAxSHE5X1dzLWt0MVlSVU50NkFHWXF3akVn?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYk13dExYVkFNQ25zLW80Y1l5R3VoV0JTdHBQelpXSDduQ3g4M3VxSjZseGJDdG5Kb1VjNmQwcGRjTnNGNXFXcWJHdE9RRmFpR0lMazRZT1otZFo5eml0X0FjRGtkSmNiMjNmM1ZlUE5qcl9rS3FINW11R2c4R0xCQWJqS2FYdm1XOXUwMzJDTFhTM25mdDFaVGMxdzk0Ry1RV21qSkQtZ24zQ05hQnFySmgyd0Q1bEdVUVYzSnkybmV0c2VjUUc3UFowQlVPOVRveHFxdXNTVVVtX3k5NFBBQ3V3?oc=5",
      "source": "Google News"
     }
    ]
@@ -5229,6 +5337,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1VoQ0VqRDAzMHg2TTEwOEdIMjNIeXRjWjZtdE9JTkNSTUxGR0s4b0pObHFMOWh5M0xpaEU1RDhfRWdvWGdtRldKNFFLWkhiNHR2a3E4bFZSd0ZHTDVETkpfWURtUnlOWFhXWThvaWJZTDRYZjNVTXFhR1JXc25HOW5YNno1XzVwTlhjaXAwSUJOZF9RSEpiM0dRaXJNaFE3ZHNmVjRnbU1FakNkYWI3Z2w4NzhIbXZ4RkFWbVR3cy1Tc1JxcFVmcFo4c2J5VjUwdk15SnU3OXhnQk0?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTE3WlkzYnBLYXk4UGN2ZDUxRGhzYUNGVFVSVlc1bDFTcWJnY3FFZDZRYVhvLXlxZUZVSVEyenFWNVp2akw2YjZQR3lqTW05NWIxaXhkZTRIS3NGZjZ0T3I3UFcwd3NKY1I2cXpOR08yT3h6cG1IWG9WTjB4Zm1SektWWE5pbEZ6Z09ESWRkTS1vazRXN0RZbnhqUGNXc1I2Qm9XNkdVcFFrZVJZeW1IQXZRMnpKWEcydWE0Qg?oc=5",
      "source": "Google News"
     }
    ]
