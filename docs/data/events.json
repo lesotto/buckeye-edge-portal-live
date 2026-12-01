@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "d7d1f8bc6f53f5eb",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Former Ohio State WR Enters Transfer Portal After One Year Under Brian Hartline",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSVcxZkVZaE94ZmlYQnh3akZGYmtBSDZya1h1MWcxcnZGUi01RjlEX2xUR1pScThOZE9Rdk5Pd0MtYWJSSXlvZTBfUnU5MUkyYXhR?oc=5",
+   "outlet": "شبكة تواصل الإخبارية",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T21:42:51.000Z",
+   "first_seen_at": "2026-12-01T21:52:01.098Z",
+   "sources": [
+    {
+     "outlet": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xSVcxZkVZaE94ZmlYQnh3akZGYmtBSDZya1h1MWcxcnZGUi01RjlEX2xUR1pScThOZE9Rdk5Pd0MtYWJSSXlvZTBfUnU5MUkyYXhR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b5874e28073dcb8b",
+   "type": "news",
+   "player": "Depth Charts",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "CFB Roster Builder 2026: College Football Depth Charts, Transfer Portal & Recruiting",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLUc4ay1xaUJVMlZVWnAtUlFmTzJmbW1wa3N6dnluNXlLNkQ3MXRGVFk0T0VSRkthcTQ1M1NWLWJMRlcxTmk3ZTJkcFBIVW5ka1JvMw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:50:49.000Z",
+   "first_seen_at": "2026-12-01T21:52:01.098Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLUc4ay1xaUJVMlZVWnAtUlFmTzJmbW1wa3N6dnluNXlLNkQ3MXRGVFk0T0VSRkthcTQ1M1NWLWJMRlcxTmk3ZTJkcFBIVW5ka1JvMw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "59d06f0cb90f2deb",
+   "type": "news",
+   "player": "Talking CFB",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Talking CFB: BYU Makes Major Recruiting Flip, SMU Loses WR to Transfer Portal, Harvard Makes FCS Playoff History & More",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbS1kakxQZkFEOUZjUVhjZ24zYlJJUjltQnNDMjFNNjVYVjRWY0ZneEJJSXI4UURKemI4THF0Mk9TZk5VM2J4aTluZzVIWEpPNnJLY0V2LWd1cmNUUVpZUkdndVdwRE13WlVESHhfV2QwZFhPcXJiRFBhM0Nod1d3YmF6ZHl5eFMySnhmdzNZWDJ6YUp6NlJ4YnhqVEZydzVlcjVGaTk2ZTJtX2xzWklLbUZFQ3YtYUF1WE5DYzZHN3lyQy1MMHlLUGh2ZmFGaEgxcGItdVZveHdjcDhNUjNyR2NJSUFNWGRETi02MndiVUlSYzlfWlJ1UkNsQnJ5cEFQTW5YNEFqZUJpSlR4WjUxRg?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T19:42:51.000Z",
+   "first_seen_at": "2026-12-01T21:52:01.098Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbS1kakxQZkFEOUZjUVhjZ24zYlJJUjltQnNDMjFNNjVYVjRWY0ZneEJJSXI4UURKemI4THF0Mk9TZk5VM2J4aTluZzVIWEpPNnJLY0V2LWd1cmNUUVpZUkdndVdwRE13WlVESHhfV2QwZFhPcXJiRFBhM0Nod1d3YmF6ZHl5eFMySnhmdzNZWDJ6YUp6NlJ4YnhqVEZydzVlcjVGaTk2ZTJtX2xzWklLbUZFQ3YtYUF1WE5DYzZHN3lyQy1MMHlLUGh2ZmFGaEgxcGItdVZveHdjcDhNUjNyR2NJSUFNWGRETi02MndiVUlSYzlfWlJ1UkNsQnJ5cEFQTW5YNEFqZUJpSlR4WjUxRg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e28c19bd6ebc4d3c",
    "type": "news",
    "player": "Dru DeShields",
@@ -191,7 +260,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "2026 Football Transfer Portal Tracker",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnd0V2VwSUNiLVA2U3B0eHZybTU2a2NXdm9TRHhXb3FNclByeG5kSllrWjFTcmZaXzhiQzlWZEg0VUtFaW0tNmRYNFpZZUdZY1hkS2ZvUXhhTzFlUVladnc1QWRUQXEwcXZSRFZYOXV1RGFIQkNaTXJlS2htXzdxN01vNzJmUWpCb0tCWXhVWkhkUnl6SXc4aWNZSE1IU0d0M2pDZXppRnRUYVJ6MldDa0ZXUE84UF9FQVE?oc=5",
    "outlet": "The Daily Gopher",
@@ -204,6 +273,11 @@
     {
      "outlet": "The Daily Gopher",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnd0V2VwSUNiLVA2U3B0eHZybTU2a2NXdm9TRHhXb3FNclByeG5kSllrWjFTcmZaXzhiQzlWZEg0VUtFaW0tNmRYNFpZZUdZY1hkS2ZvUXhhTzFlUVladnc1QWRUQXEwcXZSRFZYOXV1RGFIQkNaTXJlS2htXzdxN01vNzJmUWpCb0tCWXhVWkhkUnl6SXc4aWNZSE1IU0d0M2pDZXppRnRUYVJ6MldDa0ZXUE84UF9FQVE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0J1R1VTWWlaRW5PUFBKSUNDRDFFc3dId0UwZndVVk5ZM1FIVUJlc2dvUjRnZXM5NVlwTzdUci1RYUMxNmlBc1JHamplY0FIazB1Q25jNXU0Z3BiWFU2M1Q0dUdTa19Pbi1yWHlMQWlQNjZPdmZiMHpqQm1pVjBqZlBwcXhqYVBjTGNuNFBBY2g2NFo0N3pSQzBZdDNjelo5YkRaQ19n?oc=5",
      "source": "Google News"
     }
    ]
@@ -250,6 +324,11 @@
     {
      "outlet": "recruitsignal.ai",
      "url": "https://recruitsignal.ai/portal?src=ptk",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "recruitsignal.ai",
+     "url": "https://recruitsignal.ai/portal?src=product",
      "source": "Perplexity Search"
     }
    ]
@@ -1608,7 +1687,7 @@
    "player": null,
    "position": "WR",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Ohio State WR Makes Transfer Decision",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUpKT0pxUzZxZGxvN2ZsX09QZS10MnRQcC1rYUlKQVRMTVBHTFp5bjFOR3dqdURudUNqNmtOWHhHaTNjem94bkNXUVBhWmJyX3V5a2NLVmR1QVlKR1dmMWp2Y2dZSEhQZFlNYzJIdXItSWVKZm5FYmRDd0NZWlVwWkVvSDNyVmpSXzJNdEJDZVNCQnVhbmU2SkhmYnl0bER0blRBdDN2Q3dNM0Fl?oc=5",
    "outlet": "Heavy.com",
@@ -1621,6 +1700,11 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUpKT0pxUzZxZGxvN2ZsX09QZS10MnRQcC1rYUlKQVRMTVBHTFp5bjFOR3dqdURudUNqNmtOWHhHaTNjem94bkNXUVBhWmJyX3V5a2NLVmR1QVlKR1dmMWp2Y2dZSEhQZFlNYzJIdXItSWVKZm5FYmRDd0NZWlVwWkVvSDNyVmpSXzJNdEJDZVNCQnVhbmU2SkhmYnl0bER0blRBdDN2Q3dNM0Fl?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazZ5M1hjSUZYWEVJOXJWempwaF9LTkhtc1R3OEJ1SkZxRFZXcDhFVlJMTTlKNm1YUDZSTElmVGtUTmJOUTNvcWxCaGVOUE93TFJUZkVLZUc5Uk9LbThDZm03WHc3c1VoU0VXaHFzcS13RU8wc2N4Zk9pdnFxR3ltMnQ2NUg4d1d0Q1RzYWd1dC1KSEJOWWI0?oc=5",
      "source": "Google News"
     }
    ]
@@ -2231,6 +2315,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/missouri/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
