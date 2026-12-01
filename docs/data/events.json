@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "5a9f0b00b5b076dc",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Johnson Withdraws Stock Trading Bill After Republican Revolt",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUFBpTWVXZ19hVFduSFZNZU5idHNpNHIxSVNOTzcxMjJpcjNGb0hnUm1lbGNiMWhrWmJlTmFfWnRrQWY1ekVsRmFiTFliS1VsZWpzNGMxNlJOVk9zVksyVGxna1FRTzhWQTl5bFk3ZXBvdw?oc=5",
+   "outlet": "Demokratis.co.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T22:46:00.000Z",
+   "first_seen_at": "2026-12-01T23:02:00.628Z",
+   "sources": [
+    {
+     "outlet": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUFBpTWVXZ19hVFduSFZNZU5idHNpNHIxSVNOTzcxMjJpcjNGb0hnUm1lbGNiMWhrWmJlTmFfWnRrQWY1ekVsRmFiTFliS1VsZWpzNGMxNlJOVk9zVksyVGxna1FRTzhWQTl5bFk3ZXBvdw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "16f4cdaf62d85820",
+   "type": "news",
+   "player": "Marcus Stokes",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Memphis Quarterback Marcus Stokes Plans Transfer Portal Move",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XSEk5UDF1VGtmbzE5MXFFZF80X3dqOXctdDdOWUUtTjIwcGNVY2xwZGVLVkVpX3YyNWRBUWw3TnBYR1hyUERDV2ZPMWlfdTl2Tktkd2NRTVNaYzJtdnlXby1vcnZ3U2c1UFAw?oc=5",
+   "outlet": "bsinews.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T22:42:00.000Z",
+   "first_seen_at": "2026-12-01T23:02:00.628Z",
+   "sources": [
+    {
+     "outlet": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XSEk5UDF1VGtmbzE5MXFFZF80X3dqOXctdDdOWUUtTjIwcGNVY2xwZGVLVkVpX3YyNWRBUWw3TnBYR1hyUERDV2ZPMWlfdTl2Tktkd2NRTVNaYzJtdnlXby1vcnZ3U2c1UFAw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5165807",
+    "name": "Marcus Stokes",
+    "team": "Memphis Tigers",
+    "team_short": "Memphis",
+    "abbr": "MEM",
+    "color": "#004991",
+    "alt": "#8e908f",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
+   }
+  },
+  {
    "key": "8768f520fd60752e",
    "type": "entered",
    "player": "Brady Kluse",
@@ -431,7 +491,7 @@
    "player": "Dru DeShields",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kent State quarterback Dru DeShields heading to transfer portal: Report",
    "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93037916007?channel=med415",
    "outlet": "rmb.reuters.com",
@@ -444,6 +504,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93037916007?channel=med415",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "star-telegram.com",
+     "url": "https://www.star-telegram.com/sports/article318344975.html",
      "source": "Perplexity Search"
     }
    ],
@@ -1571,6 +1636,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/south-carolina/article/transfer-portal-qb-preview-marcel-reed-bryce-underwood-arch-manning-drake-lindsey--293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/etsu/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
