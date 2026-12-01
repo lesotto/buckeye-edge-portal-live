@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "cf4c0b146b1fbd27",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State pre-transfer-portal defensive roster breakdown for 2027",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYkRaa2ZCdjc0STlsckxMMElLTC1Ya3RJZ29uREFXUGpVNzVhejk1YXlsU0F2SmhzaGktSmp3QlEzdi1CaXR3Zm9xVmxVQWliNGs1N0FpMEN1d0MzWkhCNVRXcWQ1NXlQeXZtbXAtTjBoQzdNSll5TEpYLWFITWZ5SDFqcnhROVZmbmZ4NWpZRm1oZ2N1cF9ZQk9CU25UTmVUZWFZd3FzSEV4MnVINkpRcWJNVzdMTGN0WE5EZHhn?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T22:00:05.000Z",
+   "first_seen_at": "2026-12-01T22:12:00.938Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYkRaa2ZCdjc0STlsckxMMElLTC1Ya3RJZ29uREFXUGpVNzVhejk1YXlsU0F2SmhzaGktSmp3QlEzdi1CaXR3Zm9xVmxVQWliNGs1N0FpMEN1d0MzWkhCNVRXcWQ1NXlQeXZtbXAtTjBoQzdNSll5TEpYLWFITWZ5SDFqcnhROVZmbmZ4NWpZRm1oZ2N1cF9ZQk9CU25UTmVUZWFZd3FzSEV4MnVINkpRcWJNVzdMTGN0WE5EZHhn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "042d1641b19af8c7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Minnesota Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xQ0Zhc0dHQThESVBQSGk4UWZOWGEyLVpHSVk4V1F0bFpiTDlPNkRIeVZsTTF6RlV1X2VHVlJtTHFHNmhoc2tYNUp0bkpYdUl2aXV2dmg2cTd0b1FRWkhSU0dUQ1VYTzg3Ulh5SXdIczI4cU1WOE8yWFdkWUdLeXc?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:55:48.000Z",
+   "first_seen_at": "2026-12-01T22:12:00.938Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xQ0Zhc0dHQThESVBQSGk4UWZOWGEyLVpHSVk4V1F0bFpiTDlPNkRIeVZsTTF6RlV1X2VHVlJtTHFHNmhoc2tYNUp0bkpYdUl2aXV2dmg2cTd0b1FRWkhSU0dUQ1VYTzg3Ulh5SXdIczI4cU1WOE8yWFdkWUdLeXc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c02fea1a1cd81f18",
+   "type": "entered",
+   "player": "Dru DeShields",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kent State quarterback Dru DeShields heading to transfer portal: Report",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93037916007?channel=med415",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-01T22:12:00.938Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93037916007?channel=med415",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5119841",
+    "name": "Dru DeShields",
+    "team": "Kent State Golden Flashes",
+    "team_short": "Kent State",
+    "abbr": "KENT",
+    "color": "#002664",
+    "alt": "#eaab00",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
+    "pos": "QB",
+    "jersey": "12",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5119841.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5119841/dru-deshields"
+   }
+  },
+  {
    "key": "a830768d8e4d2534",
    "type": "news",
    "player": "Western Michigan",
