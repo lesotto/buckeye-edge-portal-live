@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "546a81d13571011b",
+   "type": "committed",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "One local standout leaving Lafayette College football as another commits",
+   "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
+   "outlet": "lehighvalleylive.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T16:42:45.971Z",
+   "sources": [
+    {
+     "outlet": "lehighvalleylive.com",
+     "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "90574ce8d2bf63f0",
+   "type": "committed",
+   "player": "Preston Torrence Colorado",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Inside former JUCO WR Preston Torrence's Colorado commitment",
+   "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T16:42:45.971Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f3a789d98f7f6945",
    "type": "visiting",
    "player": "Deontay Malone",
@@ -5681,7 +5727,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Trio of Florida freshmen announce plans to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzRKQmtuOG8xbW0yRUdTbFJrUkJfUXNIQlRieW5URjVwMjZJT2dZY1pVU2tpbzgtUVF1YXlLM2hrRDVBc2ZaNkFVYmhZX1NDN3REOXAtc3g2VlJxOERCUC1pZTVPb1VPdGJpUXRtcEllUWRzLTBwaFQ4MV9CdVBhZDU4T1pOSTJhWDNmMTAzZmhHRV93RTJDQU92c3QzSi1OZjZKMlpXcUI4cjF5NnBtWGl5cW5KLTdPZXJvZndR?oc=5",
    "outlet": "Saturday Down South",
@@ -5695,6 +5741,11 @@
      "outlet": "Saturday Down South",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzRKQmtuOG8xbW0yRUdTbFJrUkJfUXNIQlRieW5URjVwMjZJT2dZY1pVU2tpbzgtUVF1YXlLM2hrRDVBc2ZaNkFVYmhZX1NDN3REOXAtc3g2VlJxOERCUC1pZTVPb1VPdGJpUXRtcEllUWRzLTBwaFQ4MV9CdVBhZDU4T1pOSTJhWDNmMTAzZmhHRV93RTJDQU92c3QzSi1OZjZKMlpXcUI4cjF5NnBtWGl5cW5KLTdPZXJvZndR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "saturdaydownsouth.com",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/trio-of-florida-freshmen-announce-plans-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -8055,6 +8106,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkc2ejVvN2R6WEd2eWNpRmFUYjBEenI1ZzBYNDBZVUJ2YXRwV21iVkRyS1NSWHhxcnNYRHRYSDBKNFhla2VrOXVMQ3NTd1ozMEsxaXNZQUsycHRMbzFsOWM4dVBNMHE5YlUtUW91SzUzUDAzLU1iam1HNmJxUHhmM2haeEc5V2diWXdIbjViQ0NVRUZsVmFsWGp5OGd1WWNCOGFwUg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/colorado/article/isaac-wilson-transfer-portal-one-season-colorado-quarterback-buffs-293712948/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -8754,6 +8810,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/usc/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/north-carolina-state/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
@@ -18651,52 +18712,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUIyeHlndVNOb2tDUENUekdaZ0Nob3ROdnYyTHBiLWlUbUFsY3VWTERaVF9GNDBvZWFCVmRLbUlFRkFzZDNrWVQwNmxvcExLQnJyNEhvWDNjUUlVaDRGb0lYd09kMzZOdER1aGtjM3V5NjRGcmNJUUVRNlE5UWt6OTY0bWVUVzY0Z1hKNkNXZDczT0M5ZGd6eGJYT1g1RWNqTW1nYmdPa0dFeWtSMnNOUTRucjk0WThxOGp1akdYMGtLYnBsVEVhNUhLMjRiMHh6M1FzY3NoV0RRZEVqWmJoYTdhczVRdw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "496f571e04c19ad9",
-   "type": "committed",
-   "player": "Northern Iowa",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMIT: Iowa Flips 2027 OL and Northern Iowa Commit, Gabe Winter",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZRbE5oWGt1Zy1RSXpodWlMaF9LdWFMLUZybUFQbUwxYnFiMU9CT1MzQ0NWYS1XSldtX041VU1TZEY1Um9lazhleTNiODEwSDRBUjNTQzNTdDFjSjZycVZSM1ZHeURaaTdzTWtacFU0elJiQWZqSlNxV3UzMW8yUFFsVGphdlJ0Z29yQkpKWU9xRkFNM0Y3YmttTXBnb1ZJTlVsUnBkeE1JN0JwbjIzVGR3UnVMU0V2OWlFaFZSODFJbWZsMm9j?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T02:33:27.000Z",
-   "first_seen_at": "2026-11-30T02:33:27.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaHZRbE5oWGt1Zy1RSXpodWlMaF9LdWFMLUZybUFQbUwxYnFiMU9CT1MzQ0NWYS1XSldtX041VU1TZEY1Um9lazhleTNiODEwSDRBUjNTQzNTdDFjSjZycVZSM1ZHeURaaTdzTWtacFU0elJiQWZqSlNxV3UzMW8yUFFsVGphdlJ0Z29yQkpKWU9xRkFNM0Y3YmttTXBnb1ZJTlVsUnBkeE1JN0JwbjIzVGR3UnVMU0V2OWlFaFZSODFJbWZsMm9j?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d4da0fb54bb90000",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "The Stampede: Sorting through Texas' remaining recruiting targets and commitments",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGRhU09YTU1MTUgxVUkwb3NzSnlraUxMcTFrN3BQYXJ6Wjk1Z2oxUmdxQXFWeklRQUFUYWZMckNyUjhJa0JfMnpHRnNLNGJDa2FvVm5zdU9LWlFIZFRDbE1OUjJ3eHNwVlZ3Y0ZwWXNmaGlkVWdsVVdpRlk1a1plQ09MdFU1V3JEMUZQaDVUTUFsWjZzYmdTQldjdzNzeU1fdmZINnZVNnV0NVg0OW4wMVNucjF3V2pYVm5LaTM5QXUzOUdIQ3I1d3ZqSUVFZEk?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T01:29:42.000Z",
-   "first_seen_at": "2026-11-30T01:29:42.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGRhU09YTU1MTUgxVUkwb3NzSnlraUxMcTFrN3BQYXJ6Wjk1Z2oxUmdxQXFWeklRQUFUYWZMckNyUjhJa0JfMnpHRnNLNGJDa2FvVm5zdU9LWlFIZFRDbE1OUjJ3eHNwVlZ3Y0ZwWXNmaGlkVWdsVVdpRlk1a1plQ09MdFU1V3JEMUZQaDVUTUFsWjZzYmdTQldjdzNzeU1fdmZINnZVNnV0NVg0OW4wMVNucjF3V2pYVm5LaTM5QXUzOUdIQ3I1d3ZqSUVFZEk?oc=5",
      "source": "Google News"
     }
    ]
