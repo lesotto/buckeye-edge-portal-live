@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "1e2aed300aed4c85",
+   "type": "entered",
+   "player": "Naomy Govou",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Ohio State outside hitter Naomy Govou has entered the transfer portal. ",
+   "url": "https://bsky.app/profile/lincolnvb.bsky.social/post/3n3pf4zlvm22m",
+   "outlet": "@lincolnvb.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T18:25:54.022Z",
+   "first_seen_at": "2026-12-02T18:32:45.864Z",
+   "sources": [
+    {
+     "outlet": "@lincolnvb.bsky.social",
+     "url": "https://bsky.app/profile/lincolnvb.bsky.social/post/3n3pf4zlvm22m",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "5d3c4d786881edae",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Purdue Football Loses First Player to NCAA Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTE5FaENyeHJqTzFqWU5LQTNYcm9SQlhScWUzTEUxQTlfU0l6M191SUliNXRzdTM3dWVzT0UxejEwbVZjYXludm1HQWVRbHdXNG1CcXFJSjVzcFBXWTVpLUxuZ1JiamM4Rmo4MVl3Z05BbzNxdmd5NUFBcDdHMXVTX2NSb1ZxYlV5X05ONmdvaktja1p5V2FvZ1pXT1Y0OXlIUGc?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T13:45:00.000Z",
+   "first_seen_at": "2026-12-02T18:32:45.864Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTE5FaENyeHJqTzFqWU5LQTNYcm9SQlhScWUzTEUxQTlfU0l6M191SUliNXRzdTM3dWVzT0UxejEwbVZjYXludm1HQWVRbHdXNG1CcXFJSjVzcFBXWTVpLUxuZ1JiamM4Rmo4MVl3Z05BbzNxdmd5NUFBcDdHMXVTX2NSb1ZxYlV5X05ONmdvaktja1p5V2FvZ1pXT1Y0OXlIUGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "704c4a30b42498c4",
+   "type": "news",
+   "player": "JUCK ON BUCKS",
+   "position": "RB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Signing Day Recap! Big man is in | JUCK ON BUCKS: OHIO STATE FOOTBALL POD",
+   "url": "https://podcasts.apple.com/us/podcast/signing-day-recap-big-man-is-in/id1730489104?i=1000805298339",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T18:32:45.864Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/signing-day-recap-big-man-is-in/id1730489104?i=1000805298339",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "6526ac7ac987cfe1",
    "type": "committed",
    "player": "Gabe Jenkins",
@@ -6951,7 +7020,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "What has ASU done in the transfer portal?",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
    "outlet": "Arizona Sports",
@@ -6965,6 +7034,11 @@
      "outlet": "Arizona Sports",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "arizonasports.com",
+     "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/transfer-portal-tracker",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18624,80 +18698,6 @@
      "outlet": "troymessenger.com",
      "url": "https://www.troymessenger.com/sports/trojans-entering-the-transfer-portal-da6f9e16",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b1c92b8c8728833e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Louisville and Jeff Brohm hit with first Transfer Portal exit ahead of a crucial offseason",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFQxdTg3Slk4LUg2UnZHZGpsWWFpb3h6QUZqaFhnTlVFMGh6UmZlYUNzY1F4SEFOM1E3SXNpODBLb0pDN05XMjE3bmNhbC1zblpHT1RHQ1c1VU1Wa0RMRTU0UzA2ODNFUE4wS28zX29CcnY1VE5xSjZseDJsczdFT2w3U2cyYXV1VkZpOFl2dzdsajFvTEUxUGhTS0hXM0I1Ml8wRjVjYzlIMXBmbm9OcnVMWVB6QQ?oc=5",
-   "outlet": "Big Red Louie",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:38:44.000Z",
-   "first_seen_at": "2026-11-30T15:38:44.000Z",
-   "sources": [
-    {
-     "outlet": "Big Red Louie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFQxdTg3Slk4LUg2UnZHZGpsWWFpb3h6QUZqaFhnTlVFMGh6UmZlYUNzY1F4SEFOM1E3SXNpODBLb0pDN05XMjE3bmNhbC1zblpHT1RHQ1c1VU1Wa0RMRTU0UzA2ODNFUE4wS28zX29CcnY1VE5xSjZseDJsczdFT2w3U2cyYXV1VkZpOFl2dzdsajFvTEUxUGhTS0hXM0I1Ml8wRjVjYzlIMXBmbm9OcnVMWVB6QQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "823e221e91515013",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former No. 4 Running Back Plans to Enter College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWVycy0wWmR1NFRmbzlyYnJ4Zk5tQXlLUVV4ZFFIa0lfa2xPa2hCaDRObGE1MjVndjN5VUNkWk1OREZQZm44WkpKMDhLdFpzRVgxOWxDSmhCY0JucVVGUUtQLTJkRXQ2Z2NuM29Hb1ZrUXZVcTlaVWYxZVljX3JYUl9hNjE2U3JEb0tYdkVVUWVoVHk5UVFRV2Nfal9oS2x5cjRFRzdER204TnFJQVBmRFcydk00UWl4cWo1RGdRTmNjQTdxa3dVUg?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T14:47:09.000Z",
-   "first_seen_at": "2026-11-30T14:47:09.000Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWVycy0wWmR1NFRmbzlyYnJ4Zk5tQXlLUVV4ZFFIa0lfa2xPa2hCaDRObGE1MjVndjN5VUNkWk1OREZQZm44WkpKMDhLdFpzRVgxOWxDSmhCY0JucVVGUUtQLTJkRXQ2Z2NuM29Hb1ZrUXZVcTlaVWYxZVljX3JYUl9hNjE2U3JEb0tYdkVVUWVoVHk5UVFRV2Nfal9oS2x5cjRFRzdER204TnFJQVBmRFcydk00UWl4cWo1RGdRTmNjQTdxa3dVUg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUo5a3VOS245SW5CN19fdFBJcW5hSEs5N2VMS012aEpzbjhRRHhFNTlFNUVuaGVNS1p1eXpNaEx6d1ZYUGRJYzVjZHVrWDJwaEpocTlWWHQ2cHZ6Wnp2QjZrc0lCd0xsNm5GU3RzYkx6Wlp1bHVSem9iOFFoVFlUdzVRSGJ2Wlpub3NxWHUtVlYyZTFw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ed818ffab1049400",
-   "type": "visiting",
-   "player": "John Matthews",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida making strong impression on 2028 WR John Matthews despite missed fall visit",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLWFObjdRcHNkTzdLdnZxaGp0aXozVVg4NTFBemRGVkhjeEdQZmtiNHhsZFRNYm9FemJDWEJLRW85b2RRRzFuZGM3RUNmMnBhbk5HQjNKbEc1SlJ5aGpCb0Z4OFlsTzVxZDAzZFpVVWtVV0UxMzFoUW9oTTVuakZkdENnRHVIaEl3YWM1SUZzS2ZWWnUyUnM1ajZsZ2FVcGdlT3BSV0dxNVZWRWVSaHBsZU0yRmhpRjhyM1JjZmx4SDR2ZHNaSlBlV1BkLS1TZUVraVgxOENFeUVDWV9meFB5MlZn?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T14:43:36.000Z",
-   "first_seen_at": "2026-11-30T14:43:36.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLWFObjdRcHNkTzdLdnZxaGp0aXozVVg4NTFBemRGVkhjeEdQZmtiNHhsZFRNYm9FemJDWEJLRW85b2RRRzFuZGM3RUNmMnBhbk5HQjNKbEc1SlJ5aGpCb0Z4OFlsTzVxZDAzZFpVVWtVV0UxMzFoUW9oTTVuakZkdENnRHVIaEl3YWM1SUZzS2ZWWnUyUnM1ajZsZ2FVcGdlT3BSV0dxNVZWRWVSaHBsZU0yRmhpRjhyM1JjZmx4SDR2ZHNaSlBlV1BkLS1TZUVraVgxOENFeUVDWV9meFB5MlZn?oc=5",
-     "source": "Google News"
     }
    ]
   }
