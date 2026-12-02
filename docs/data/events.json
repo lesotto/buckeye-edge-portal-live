@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "3ce9c9cbcf8df77b",
+   "type": "visiting",
+   "player": "Breakfast Buffet",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "The Breakfast Buffet: Duke, Texas, Kentucky visits Virginia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaU9ueFVaMHJfX3RfemlxcGJGaURXZ1RqX1k4Z2Q1LW93UV9qU0lTWTVsV1Z1cW8tOXp6ZFV2RUkwNGtSd3dGQlpEWGxERG43U1RqXzFlNDZjZTZtT2E4YzdaNGtCRk9OVTgzNjlZZm9jZ3RPSU1FRkdkQXlJVzdFTW9QbTZqeG5HckJEaGV2QWFCZmY5c2FKWTZoQmJVLXlQR0ZGMTFVQUlveDdmajlQWnJCWjhNc2c?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T05:35:40.000Z",
+   "first_seen_at": "2026-12-02T06:12:14.547Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaU9ueFVaMHJfX3RfemlxcGJGaURXZ1RqX1k4Z2Q1LW93UV9qU0lTWTVsV1Z1cW8tOXp6ZFV2RUkwNGtSd3dGQlpEWGxERG43U1RqXzFlNDZjZTZtT2E4YzdaNGtCRk9OVTgzNjlZZm9jZ3RPSU1FRkdkQXlJVzdFTW9QbTZqeG5HckJEaGV2QWFCZmY5c2FKWTZoQmJVLXlQR0ZGMTFVQUlveDdmajlQWnJCWjhNc2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "0c10f86d9772bff3",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football’s initial portal attrition continues",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzJ5ajBDcUJXRHpEM0dvcmVsMFhicWdaWlgtbzdWNTJXWWV5V1IxLURHUE5sYzVDZVI0UHl0bGFFeTVIVUVWMXpPZ1l0WHlfcVptQXBaNmVLajJnWVE2dU9tb0V1NFJOZXJBbE5XcjUtWUxZU3A5OWVBSWhma3A5amZjc2VnRzl2U3UzWXlCbW8xc2NqbWRzZGlxdlhFNHViZ1N3bnNfOA?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T04:46:00.000Z",
+   "first_seen_at": "2026-12-02T06:12:14.547Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzJ5ajBDcUJXRHpEM0dvcmVsMFhicWdaWlgtbzdWNTJXWWV5V1IxLURHUE5sYzVDZVI0UHl0bGFFeTVIVUVWMXpPZ1l0WHlfcVptQXBaNmVLajJnWVE2dU9tb0V1NFJOZXJBbE5XcjUtWUxZU3A5OWVBSWhma3A5amZjc2VnRzl2U3UzWXlCbW8xc2NqbWRzZGlxdlhFNHViZ1N3bnNfOA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "688d0167bf4191ca",
    "type": "committed",
    "player": "Paisios Polamalu",
