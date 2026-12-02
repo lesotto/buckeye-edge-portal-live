@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "189a4df01e33770d",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Who's on the College Football Playoff bubble after committee's fifth ranking?",
+   "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:25:27.000Z",
+   "first_seen_at": "2026-12-02T00:32:00.560Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "5fd3aebe8160f2a0",
    "type": "entered",
    "player": "Which Memphis",
@@ -575,6 +598,11 @@
      "outlet": "Daily Memphian",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcVJneVdxSE9QaXNwX3dfRlRNbE40eGxGM1FkYkpUZ2pSMGRlMTBZVTlSOVFUVDNHMXYzX2FqSXV0SENMUmFFMGxXYUtrUXFZallwZFQ5R2xlRWpLWm1fVXk2X0paV3JBdXhxMmdJc3RKNFN3TlREcWRyc1M2dXp2YWNONXltd0N4NzZIcA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@clubhotashadultbar.bsky.social",
+     "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3nitc3dle2s",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -1028,6 +1056,11 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbldydnE0dmVCZUZfN0Etck0tRkRrM1JCVDNhdHRJbkNJTVZFUV9LWC1OSVRLOGhXYVpDWTNxS0FaN1pNdkVLUG1TY0xxUThFQ3FaR0ZHSFdlYmFCMTFiYV81WTR0bFZJYnMtUm5OcmliZC1lVXh2N1lUdExkeGFaT29wdmc5VWd0SUUxVjJ4aDY5VFhKSmtTSThoLXBtbmc2MlZzRWR4Yk45eVNuZHpMSFNqQlpsUjVTcjJScWFYaGN5SDN5S1FPZmthUFg1cUhxOTJmOEpjdVM4TTJmUzIxeXlB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "essentiallysports.com",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-former-ohio-state-wr-enters-transfer-portal-after-one-year-under-brian-hartline-bryson-rodgers/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1255,7 +1288,7 @@
    "player": "DI Men Undergrad",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
    "outlet": "Inside Lacrosse",
@@ -1268,6 +1301,11 @@
     {
      "outlet": "Inside Lacrosse",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaU9LX1diUlBpV3dPaUk1elJ5cldMQkU4WlhBMklVVXU0UHpIdVFCcVdXVEFLV0Qyb2xiSnlCRDdQZzFrdmt1SHVHWGVlZ3hQWmJiSTVSaTFGZTRwSlNHazBmck9rLWNVREVqN0FsY0FIcHR6N1pRV3poR2RMWjVuUDFOUDMtMjlTMkFvZGNPVzdtUC1WTmdfRnFPT2Y1Zw?oc=5",
      "source": "Google News"
     }
    ]
@@ -2124,6 +2162,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/etsu/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://www.247sports.com/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
