@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "key": "ffba0373cb6ceedf",
+   "type": "committed",
+   "player": "Sports Bulletin",
+   "position": "EDGE",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Recruiting – Page 18 – Buckeye Sports Bulletin",
+   "url": "https://buckeyesports.com/category/recruiting/page/18/",
+   "outlet": "buckeyesports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T14:32:45.342Z",
+   "sources": [
+    {
+     "outlet": "buckeyesports.com",
+     "url": "https://buckeyesports.com/category/recruiting/page/18/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "buckeyesports.com",
+     "url": "https://buckeyesports.com/category/recruiting/page/22/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "5a7dca8e65ca36e0",
    "type": "committed",
    "player": "DJ Davis",
@@ -18716,29 +18744,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYWZNRWgwV2JEenBBeHBNcWVhcVpJdjl1a3JJVGFSc3hQTG5DSTZSYzB6c3V6enhXczZFdFFnMW9LVE4wS2JXV0Zwb2tWY1NxdjM0TVJ0UVZ5RFRfTE9iYmJmNkx0d2gtTDg5ZEEtYkE2MWN6MThCMmNKWlYtUUNqcldDQUxSV056UDhLcVMzZjFCcmNILUhSWWRydFJMZ0dQZ3hDOUZQUzlmaTFlc1A5ZFZWYU9kN2ZEMkNXMGRpR2o?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c027a5bae57c2811",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "The Movement Begins: WVU Defensive Lineman to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTFZSFBNRmZGRDU3dmZGV1V6Nzc3WERCNjVXVEFjSWhRNlFYNnRDUmwtaU8teHFaVHhFcm1XSWVmeXJESkdoSjc5UEJaUF9jRTZrVzJkal9uTjhfRWo1eTc5TmVVT0kzOUl1c0dMd0JLdnEwWXpRWTVzVVNRaUFjOVJtZFZZcHhwYnFMZkN4S3hNTWl6NFhzM3pucmN0V041X0FwTFo1U1Y4ZW43ZldoM3EtNWoyWDJzaUEw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T21:57:54.000Z",
-   "first_seen_at": "2026-11-29T21:57:54.000Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTFZSFBNRmZGRDU3dmZGV1V6Nzc3WERCNjVXVEFjSWhRNlFYNnRDUmwtaU8teHFaVHhFcm1XSWVmeXJESkdoSjc5UEJaUF9jRTZrVzJkal9uTjhfRWo1eTc5TmVVT0kzOUl1c0dMd0JLdnEwWXpRWTVzVVNRaUFjOVJtZFZZcHhwYnFMZkN4S3hNTWl6NFhzM3pucmN0V041X0FwTFo1U1Y4ZW43ZldoM3EtNWoyWDJzaUEw?oc=5",
      "source": "Google News"
     }
    ]
