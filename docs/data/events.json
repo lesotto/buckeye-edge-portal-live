@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "4d6a0460add64d85",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football’s Top Six Players to Retain from Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHlYTEVDNktwQTViYnNGaFBXeE02OERQeFREVXNoOWxGbFB5VWhQZENGQ0R5cWwwNzhMN2lteVZnOTl6bjFCV29iczRmckNtbGR0Slh5UUU4UktObTdYQ3E5QS1haUNxQWhWcmtjeVNqWF8zZFdMeFpIT1A1SmZxaHlCcjZHemZMLUxFVzdtZVYwaGJwcmdXUUlIVkdLMzA?oc=5",
+   "outlet": "CollegeNetWorth.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T12:41:49.000Z",
+   "first_seen_at": "2026-12-02T13:02:30.204Z",
+   "sources": [
+    {
+     "outlet": "CollegeNetWorth.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHlYTEVDNktwQTViYnNGaFBXeE02OERQeFREVXNoOWxGbFB5VWhQZENGQ0R5cWwwNzhMN2lteVZnOTl6bjFCV29iczRmckNtbGR0Slh5UUU4UktObTdYQ3E5QS1haUNxQWhWcmtjeVNqWF8zZFdMeFpIT1A1SmZxaHlCcjZHemZMLUxFVzdtZVYwaGJwcmdXUUlIVkdLMzA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "695d910e110e6f49",
+   "type": "committed",
+   "player": "Braden Moles",
+   "position": "RB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Braden Moles",
+   "url": "https://buckeyesports.com/author/118697/page/3/",
+   "outlet": "buckeyesports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T13:02:30.204Z",
+   "sources": [
+    {
+     "outlet": "buckeyesports.com",
+     "url": "https://buckeyesports.com/author/118697/page/3/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "508469f84dca24a3",
    "type": "committed",
    "player": null,
@@ -18679,81 +18725,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7643de8c09900e73",
-   "type": "committed",
-   "player": "Wyatt Smith",
-   "position": "EDGE",
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Signing Day intel: Ohio State 5-star commit Wyatt Smith's visit to Mizzou continues Sunday",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDFmcFNTcW50bnU0VHd6NHBfSm11NF85SldmczhMUTc3MERZV1BUcVEtaFc0Rnd3ek1jY3Z3OG1vS3dBUXBiSG9rdmRuX0tBWTdUN1BjZ1hIeFk4RE51MHZxZE5QR05aSHZPRXBac2lfWEhzVUt6RzFMa3RNVkQzNmtrc0RCTHhYRXJDQVJLcDJQbHVxUTNLNkFhckFDbDFkV0JuZGZrcmZqSk9wY1pNeWNlNGFlWWVNZnA5SmVKSHBkdkJKMG4wVGRUcWZFczZ5ZXdnNTJfdTNKd3F0?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T14:48:03.000Z",
-   "first_seen_at": "2026-11-29T14:48:03.000Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDFmcFNTcW50bnU0VHd6NHBfSm11NF85SldmczhMUTc3MERZV1BUcVEtaFc0Rnd3ek1jY3Z3OG1vS3dBUXBiSG9rdmRuX0tBWTdUN1BjZ1hIeFk4RE51MHZxZE5QR05aSHZPRXBac2lfWEhzVUt6RzFMa3RNVkQzNmtrc0RCTHhYRXJDQVJLcDJQbHVxUTNLNkFhckFDbDFkV0JuZGZrcmZqSk9wY1pNeWNlNGFlWWVNZnA5SmVKSHBkdkJKMG4wVGRUcWZFczZ5ZXdnNTJfdTNKd3F0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNelpRN2pzNUE4YzR4S0JUbXNveVlRUnVJeHk5STl1REI5OFltdzNMR0JfOWJlVnF2b09HZW9Fbm0xcWVIaEtpTXlNU08yTzdOMW13QkZTcm9pel9URk5laXU1blV4bVdlTUZkeXQ0Q0lwQWxYOFdBMUoxdGMxbFVraHdoMnkzalUxM2Vnb1RLSDlBd1g3eUlTNDcxOU9tLVJPRkZ3QWlEMFpKVFpoM0k4Y1hROW53N0JUR1J2cUQ5bktzcXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3cyQi1jSk93YWpvV2gwNU1FRVFzWTU0ZDhVM1lWYUxWajFzNEtJdEhaOW5vNXRpMUNwNi1MX2ZkQUpJNGVwWks0eU9xTm5RWFBJbVFBMlVtSzZUUU9EUU05Z0VRWmRqMmg3YVdjLXh3ZmgwZ1djNjczcG5ROGtSaGlzYVZ3aEd1elJyaUtJMi1BSENZWDdoQy13?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkhLOUNydkE5WXJDMzFYZkRGelg5OUhzdlZEQVpkTmpmWGRYcjBoTkVQWjZVWFNOaUFNdGdEVG9CVzNXUnNvSWNHT1BUNEt4R3pkTWx3c19hZDRMeXY0N3JOM2NpMUVrVmFxb2pxa2F5alFEb2lUdGZpQk5CR1ZhRUJXTG5RaTdpZWItSUxDM0t1YnE4em5XckxTUGJtMS1MLUhwLV96Wi1Fc0pMT1RNYnR0d3lwSlQ2S2R5cFFmbU5LcVRVM1ZEbVp4YWtmQThZaG1F?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5381519",
-    "name": "Wyatt Smith",
-    "team": "SMU Mustangs",
-    "team_short": "SMU",
-    "abbr": "SMU",
-    "color": "#a80000",
-    "alt": "#0033a1",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
-    "pos": "DE",
-    "jersey": "95",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5381519.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5381519/wyatt-smith"
-   }
-  },
-  {
-   "key": "98c1b56570829d09",
-   "type": "withdrew",
-   "player": "Jess Park",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Jess Park withdraws from England squad with hip injury, set to be sidelined until 2027",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzJ0eFR0MndiTHoyS3JrTS0zRmVvYVV6Snd4ZjlicjhVX25lV1RHVHRUUnNFM2ZrUEhkdXJ5R1d4bkVfdFM3dG13ZElyVFgtMlo4OUpTaFFUQkxFNmRnc3cxVXdjcG13VTBRZ3FCVlU0b0VnbWlDWmw0aGNwRVpNeWNrbER3Y3VKQnhMVmk5VXVuYlhXTktrbkFKQ2hxMm9Ld1VMb0dvZGVWS1h2?oc=5",
-   "outlet": "The New York Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T14:01:51.000Z",
-   "first_seen_at": "2026-11-29T14:01:51.000Z",
-   "sources": [
-    {
-     "outlet": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzJ0eFR0MndiTHoyS3JrTS0zRmVvYVV6Snd4ZjlicjhVX25lV1RHVHRUUnNFM2ZrUEhkdXJ5R1d4bkVfdFM3dG13ZElyVFgtMlo4OUpTaFFUQkxFNmRnc3cxVXdjcG13VTBRZ3FCVlU0b0VnbWlDWmw0aGNwRVpNeWNrbER3Y3VKQnhMVmk5VXVuYlhXTktrbkFKQ2hxMm9Ld1VMb0dvZGVWS1h2?oc=5",
      "source": "Google News"
     }
    ]
