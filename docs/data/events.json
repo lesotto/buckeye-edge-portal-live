@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "b6386ffa02c01ba5",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tulsa QB Baylor Hayes will enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3hSTVpqVlhfUTgwUHdvWkNqbDgxTFo1UjkxckFFcEEwZFpkelAxaURkRlR5akUyT2NwZmVJc2htYjlIVGpxaFphdDlwT0Vfb1NEZTZwelo3a0VGTE52cjRUUE54eExfSUNCeTVUeUZXcWJKVjFXMWNNSkozVWNPSnN6YWEwNXp5RkZWc3JYOWxRM3JX?oc=5",
+   "outlet": "Tulsa World",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:23:08.000Z",
+   "first_seen_at": "2026-12-02T08:12:16.055Z",
+   "sources": [
+    {
+     "outlet": "Tulsa World",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa3hSTVpqVlhfUTgwUHdvWkNqbDgxTFo1UjkxckFFcEEwZFpkelAxaURkRlR5akUyT2NwZmVJc2htYjlIVGpxaFphdDlwT0Vfb1NEZTZwelo3a0VGTE52cjRUUE54eExfSUNCeTVUeUZXcWJKVjFXMWNNSkozVWNPSnN6YWEwNXp5RkZWc3JYOWxRM3JX?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "37f1c5ae7245fc7a",
+   "type": "entered",
+   "player": "Ryder Kurtz",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Cornell Tight End Ryder Kurtz Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVVBdHdWWDBiUkZ1U1JmckNFbElKYXFRMS0zQWZpS0JPUy13djNLRk50THZYMTBWZVFUNVZnUlVjUER4UGZzRmdsaEU5Y05FQVVuZDAyajlWVHdsaWpVMVdhclVySktjbTZZZkRSQTNWX25LOS1HLWFfWTRHMHIyaGw2ODAwTEpQUmExazRxcw?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:00:14.000Z",
+   "first_seen_at": "2026-12-02T08:12:16.055Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVVBdHdWWDBiUkZ1U1JmckNFbElKYXFRMS0zQWZpS0JPUy13djNLRk50THZYMTBWZVFUNVZnUlVjUER4UGZzRmdsaEU5Y05FQVVuZDAyajlWVHdsaWpVMVdhclVySktjbTZZZkRSQTNWX25LOS1HLWFfWTRHMHIyaGw2ODAwTEpQUmExazRxcw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5154184",
+    "name": "Ryder Kurtz",
+    "team": "Cornell Big Red",
+    "team_short": "Cornell",
+    "abbr": "COR",
+    "color": "#b31b1b",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+    "pos": "TE",
+    "jersey": "86",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154184.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5154184/ryder-kurtz"
+   }
+  },
+  {
+   "key": "325fcfcb8051135e",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "A Pair Of Kansas State Wildcats Set To Enter Football Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjBDRVpFWXdsOGJxUlZDRTJqQVQ4VEd1cVRfbDB6OVV3SkRSOTNxRS1VVXFXT0VINTJ3anR4MjV0LTdDTVo4Wk1fZUR1M05NV09pSWhJY09ySlItdmJ5V3NvVUp3anBuUFFKc01wX0JtM3RDVmY1bVY4TkQwa1RVSkRudkxvczVUTHdQN3RnY2stYXltZFNNNkdMV1F6c1hDSFVBdmFLR21Pc2Q3dlhnbmJYUXNQd25vdG9IMTFmd3NHX00?oc=5",
+   "outlet": "roundtable.io",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:33:43.000Z",
+   "first_seen_at": "2026-12-02T08:12:16.055Z",
+   "sources": [
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjBDRVpFWXdsOGJxUlZDRTJqQVQ4VEd1cVRfbDB6OVV3SkRSOTNxRS1VVXFXT0VINTJ3anR4MjV0LTdDTVo4Wk1fZUR1M05NV09pSWhJY09ySlItdmJ5V3NvVUp3anBuUFFKc01wX0JtM3RDVmY1bVY4TkQwa1RVSkRudkxvczVUTHdQN3RnY2stYXltZFNNNkdMV1F6c1hDSFVBdmFLR21Pc2Q3dlhnbmJYUXNQd25vdG9IMTFmd3NHX00?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e1769452ae7a71c7",
    "type": "committed",
    "player": null,
@@ -8238,7 +8321,7 @@
    "player": "KR Chad Alexander",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Georgia Tech RB/KR Chad Alexander Intends To Enter The Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWndPVHhRelRTbVhDVW1Sd3lVLUxYVDU2am80LXBkRHJ5eEJFUUJNYW1FbnFLcTViYmU2QkhmdWVGdHhxQzE0U3NqSENiWEF2T1hDb0lEbUFvb2NaakJHWURCNXZ2VXJKeEROQnRLajh3TVBiY3NKMGNlOF9rU3R1Mm9vcEtSTEpKOWtrd01lLXdZc0lwUjVEUzN1TDVCT2NsZDZpOWNsZEVyUEdBNVRGSHhEMW1oeXFWRTIxWUtxYVZPWTE1cWdZUXpWMA?oc=5",
    "outlet": "Sports Illustrated",
@@ -8251,6 +8334,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWndPVHhRelRTbVhDVW1Sd3lVLUxYVDU2am80LXBkRHJ5eEJFUUJNYW1FbnFLcTViYmU2QkhmdWVGdHhxQzE0U3NqSENiWEF2T1hDb0lEbUFvb2NaakJHWURCNXZ2VXJKeEROQnRLajh3TVBiY3NKMGNlOF9rU3R1Mm9vcEtSTEpKOWtrd01lLXdZc0lwUjVEUzN1TDVCT2NsZDZpOWNsZEVyUEdBNVRGSHhEMW1oeXFWRTIxWUtxYVZPWTE1cWdZUXpWMA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lKNU9ERm5JZVJEMTNjbEllRkNRQ3U4VTdYYkZqZVY5TmF6c1lOT1hPTVpyOXhhUG01YWVxdEZabklNTWhfdWdHR09OOXpMSllOS0dYd0JoN3JQVWlKTEZhdlNxSzVscWFqd0R5cUlWQVdkR0F4anZ5UlZMdFhraldvNWJocll1RUgzUlk3XzNfS0k?oc=5",
      "source": "Google News"
     }
    ]
