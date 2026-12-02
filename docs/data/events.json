@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "951cd6f4ccb5dcc6",
+   "type": "committed",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Bill Belichick, North Carolina Land New QB on Tuesday",
+   "url": "https://sports.yahoo.com/college-football/articles/bill-belichick-north-carolina-land-231706090.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T15:32:45.566Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/bill-belichick-north-carolina-land-231706090.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "ecaaff1ba878fa6a",
    "type": "news",
    "player": "Each Power Four",
@@ -18677,43 +18700,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "f147eac1da77d98c",
-   "type": "entered",
-   "player": "Peyton Lewis",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Report: Virginia RB Peyton Lewis Intends to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzA5TzJNbGNJQWVHa0NjNTk2X2tvR1Zkc1dfX3BYTkUtWVdxMGNuRDVYM2ZSSVJoNG0ycUNKVGNqUGpjcWxONlpMOHJzZGtUNXJMbEdhTG04RTRDczYyQ3NqXzZUZG1sRzNzZ3g2ckJjckNuQl9HaHFGNUhuUnhYV3E2M2E4VVVDdmxsTml3cktRTzIxVXR2WDBXSlVFVUFmYTZ5ZmpsbkJkTnVOTzZGZ0RoQV9YSXJlZ3ZmdDEtdGdlZ2d1?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T23:35:34.000Z",
-   "first_seen_at": "2026-11-29T23:35:34.000Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzA5TzJNbGNJQWVHa0NjNTk2X2tvR1Zkc1dfX3BYTkUtWVdxMGNuRDVYM2ZSSVJoNG0ycUNKVGNqUGpjcWxONlpMOHJzZGtUNXJMbEdhTG04RTRDczYyQ3NqXzZUZG1sRzNzZ3g2ckJjckNuQl9HaHFGNUhuUnhYV3E2M2E4VVVDdmxsTml3cktRTzIxVXR2WDBXSlVFVUFmYTZ5ZmpsbkJkTnVOTzZGZ0RoQV9YSXJlZ3ZmdDEtdGdlZ2d1?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5122553",
-    "name": "Peyton Lewis",
-    "team": "Virginia Cavaliers",
-    "team_short": "Virginia",
-    "abbr": "UVA",
-    "color": "#232d4b",
-    "alt": "#f84c1e",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-    "pos": "RB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5122553.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5122553/peyton-lewis"
-   }
   }
  ]
 }
