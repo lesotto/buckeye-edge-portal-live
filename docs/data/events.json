@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ae3b4415c55a34b0",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Buckeyes Wire (@BuckeyesWire) on X",
+   "url": "https://x.com/BuckeyesWire/status/2127915697493680599",
+   "outlet": "x.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T15:42:45.350Z",
+   "sources": [
+    {
+     "outlet": "x.com",
+     "url": "https://x.com/BuckeyesWire/status/2127915697493680599",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "951cd6f4ccb5dcc6",
    "type": "committed",
    "player": null,
@@ -18674,29 +18697,6 @@
     {
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWmFUeUFraElUQTl1N2xBcElZVUl0ek9YZGp3dVg0cVNLY3B3aUhiXzNNX0owR3BDN0JURGtiZHBIUjJ3bklDOG52enJsMmJoY3NHSFlrUnN4VF9BVHpVM2czdVJkczVuckdIZmxZcXNPYm5qWHExN2dNdHhxTkRwSHk4Mm00Zw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f85374604f7980da",
-   "type": "entered",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Edge to Exit WVU Football, Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2MDY1WFdaWDZfcEdUQnlBbjRYUmRvcXRPUU1pWU44cGZ3UXdSbng4YzNfeWNfbWpfVXo4a29CVHZtTEZrWXpLRXVjbDh4ZEtaYjVHVk14X3YxODJfVkp2VG5CZkFGWjV3WWJJQ1NQZHEzWkVJM2ZUNG9tdWc?oc=5",
-   "outlet": "WV Sports Now",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:10:28.000Z",
-   "first_seen_at": "2026-11-30T00:10:28.000Z",
-   "sources": [
-    {
-     "outlet": "WV Sports Now",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2MDY1WFdaWDZfcEdUQnlBbjRYUmRvcXRPUU1pWU44cGZ3UXdSbng4YzNfeWNfbWpfVXo4a29CVHZtTEZrWXpLRXVjbDh4ZEtaYjVHVk14X3YxODJfVkp2VG5CZkFGWjV3WWJJQ1NQZHEzWkVJM2ZUNG9tdWc?oc=5",
      "source": "Google News"
     }
    ]
