@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "e4a4bbf0b33451ec",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Northwestern Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWotd18tX08zd2hvSEw4bDYzOW11RUYtbjlmWnFTaC1XTzJuQmFDY1BEWTFfbXRQTlZqbm5KNGluUWZ3dzhhaG1SaEUwSm5fT3J2STdKTklQcFA4MFRUWTdkY09zajR0WFY3NjYyTk1rSXdCXzhHbHNxMHhQRWk1c0c3aw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:55:47.000Z",
+   "first_seen_at": "2026-12-02T00:12:00.508Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWotd18tX08zd2hvSEw4bDYzOW11RUYtbjlmWnFTaC1XTzJuQmFDY1BEWTFfbXRQTlZqbm5KNGluUWZ3dzhhaG1SaEUwSm5fT3J2STdKTklQcFA4MFRUWTdkY09zajR0WFY3NjYyTk1rSXdCXzhHbHNxMHhQRWk1c0c3aw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "259f0a2aab78ff77",
+   "type": "news",
+   "player": "Matt Campbell",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "5 Penn State players on transfer watch after Year 1 of the Matt Campbell experience",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVMzdC1pMExjNXdBemNoUTVpcGN4R2tIUFRfV3Jaa1JCZHFMTXdNVXFOa29mQUpYanRnanE3UUUtczFMVDIxbWE4TjFIRDd4NE03Rk5jNzFuUzVUSFliSndMa2pBX0dKd001VHdPRHVyX3RfbUZsRkpDTU5rQ1BnSE9ySk1IOUpkQUE5RGxmWUVjZXBSb2E2YVQ0bUxfdDlIZ3l5WTJfX2I1c1dCVmI0R0J3?oc=5",
+   "outlet": "Victory Bell Rings",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T22:35:56.000Z",
+   "first_seen_at": "2026-12-02T00:12:00.508Z",
+   "sources": [
+    {
+     "outlet": "Victory Bell Rings",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcVMzdC1pMExjNXdBemNoUTVpcGN4R2tIUFRfV3Jaa1JCZHFMTXdNVXFOa29mQUpYanRnanE3UUUtczFMVDIxbWE4TjFIRDd4NE03Rk5jNzFuUzVUSFliSndMa2pBX0dKd001VHdPRHVyX3RfbUZsRkpDTU5rQ1BnSE9ySk1IOUpkQUE5RGxmWUVjZXBSb2E2YVQ0bUxfdDlIZ3l5WTJfX2I1c1dCVmI0R0J3?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "2229623",
+    "name": "Matt Campbell",
+    "team": "Ursinus Bears",
+    "team_short": "Ursinus",
+    "abbr": "URSN",
+    "color": "#98012e",
+    "alt": "#fcb034",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2667.png",
+    "pos": "RB",
+    "jersey": "38",
+    "headshot": null,
+    "url": "https://www.espn.com/college-football/player/_/id/2229623/matt-campbell"
+   }
+  },
+  {
    "key": "09c9235dfbbca3a6",
    "type": "news",
    "player": "That May Surprise",
@@ -973,7 +1033,7 @@
    "player": "Majay Thompson",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Majay Thompson commits to NC State",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
    "outlet": "On3",
@@ -987,6 +1047,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/north-carolina-state/article/majay-thompson-wide-receiver-nc-state-commitment--293686061/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2448,6 +2513,11 @@
     {
      "outlet": "modbee.com",
      "url": "https://www.modbee.com/sports/article318341259.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "giantswire.usatoday.com",
+     "url": "https://giantswire.usatoday.com/story/sports/college/michigan-state/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027-season-pat-fitzgerald/93034502007/",
      "source": "Perplexity Search"
     }
    ]
@@ -7675,6 +7745,16 @@
      "outlet": "WBIR",
      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPREdEYVN0NEQ5RjlYbDNHcWdWSUtiYzFCdEQ1SXg5M0tuUDNJdGFSalhXcGUyOHF4b0M4WkJnTk9GR2ZNaXV0TWRjVl9BYjBNRHhkaXpKWWZnWk9ZOGVROEpDUFNYVEd2QkxSVHJNYmpmS0F2OENhU1lER3hJcS1mWFhHTkIyalVCZFNGa3NYYVlTNDc2NXphX0h5VGw2d0xfTWtoYVVTckNHMHYwVVBRUHhpTmc4QnNDOWJPeV9WSnF0WlhETW0wSGNjN3lQVVE5c1huS2dzdGx6ZVYxZ2RlTV9BLXJzWFMzYmFJeEgzY3pOdi1FTVN4SnE2UjZkNUg3czRvQndEc0NrdnVRTkxRNW9tSkFjbXp5UFBDbGxueXpaZmhIY3FJ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "localmemphis.com",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRXlIajZJZ21iLUJhYVRfekdrdWVNVGJLYXo5VlN0R3dYSk5vQ200SDMzNUUtM1hyclpETHY1Umc5dTdtUUVlR0ltTVBDdzNtaWFYOFJzbXBMU0JBV1NJVzU2aVVUV2h5OXZ1bmNFOF9lZDE4WVFsMEZfNjlUZmdMcW1SY0QyWllBQnhDR1VjTGpZQjI4S0VMUWcxNDFueURSUzVEWGQwaTlDdGp3VmxLQlpXVlI2LVdjQWJqX202c21sbS13S0JKMmgxMFFYLS1iS21tWnRQM0tnVUZoTXJueWJxeUZsekI5eVdJa3FYN2xOcXE1MEdIal80UDljUHR2eE1QSm82LWxuVzRHRUp0YWRvY3ZrRFM4QUlXMVQ5NGNXQ1J0Mlpsd0ZCRDJBLWFVMlE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "KTVB",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWUVORG9OSVFPMVNFMk8yVjBXbW00cjRlRFlYY19mX2xUV2ZzNlhUTEpEQ0lHcnh3bnNjOEZwRVBKTnVYSHJKV2Y0T2RSY083TGdVMWNES2Y0RVlDbVhFTm9Na3BWdFdhcmJZVzFBMk9rZlh5NnZDMXIwMmFoQ2NYTUF1Z09GS3FGZ09Hd0pSSjhaX1lfcFk0R0s4MXZGVGEwdUZBX3lCaHVadVlyV2tPN2stemtZMTl2RmhSajNvQ3c1c2tjZ3VaVzVhRjR4QmRBMEp1UlZ2anNrQnJGc3hHaDc1ZUZnMDJlR2tQZDU3NjZoRzI4NGtjcUVjd0Y0LVdBT2RmSjRQOUREYTY5cFcteEtUbS1fVVJtNU9lS05QdlJQQmRtR3BF?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -9761,6 +9841,11 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORFlhZkdhLTRCY0p2WllWRm1SNEJGeEZ2RjVSdnV0bURWN2cwRjlOR0JBVnh2ZHp6NnhsaW5VYWh1V1dJTXZvMjAzNWFjX0c5eWtSeHl2VFhFYWd0WjdkallxZ1RNMnZYTmJiUUF4Uk04T3NqTjJ4NU52QmFoekNDTW5qZ0JoVUg3c3lvQ1VnTlQ5M3k5ZGRzT3pweUp4NnFCQW14MlVibHRsbEMybmZCS0tMSHF6VDJHLUN0ekJ4SHFuTlg0WlFrMl9RWHRvZ05iNVBGVml6THRMMVJWUTN1Rm5USnd0Z2FhcFJIdVRzN1dFSjVaVFI2azZRdw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaWRjLUt0WFZJYmxUMVN6QllFLUNZb1RXbmVSYUJsYmloM3ZUZTZhb3hwM2xCLXhPcW9rNGxJa2llaFktczVJLTNBNmctLXFpWHc1TkV0QVBBZVFsaHVDTll4bmFJMUtMQ2F1UjlnNjg3am51dWw1SDkwci0wOWNXMkRyVTJiX3ZORThfZ2wwVzFVNlN6WkowNHk1U0k4VjU5YmRsSXVOcw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -10574,6 +10659,11 @@
     {
      "outlet": "Irish Star",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckVzbVlCU205MUxDNHctSXRweFhtM2RUNndFTTJjQUw0LV90M05uMHZkQ2xYLUh0RjVscks0dDJQLVFMVVJsQ0w4a2lwdERnZDh6bHlUOThScElLVzkwcDExUExRWVpwdDA1WXY2YlhYM2ZURVhxcGV1Rkl5cGdIN3hpZ25ZdUt6WDV5S2FBSmdOVjNOcnByU0h4cTFQN0hw0gGmAUFVX3lxTE12XzlpTnU2QkNRS1lhRlVLVURJUFh0OGZJUFBUYVJRVnhCSHpod0RfRVMzenZWc3JOY0VudEdTS3JiSVAwWi1uejJKU3VBYlF6aVhaalM3VEJyWWNIakdsZFpyZ0RpZV9EZW5ZcGxxamh1RElEZ2E1eWhzeGtpcmxIUTFmdGU0eDM3aDA0VFRSTDc1b0xOa0pzQmZGZXZzZDRLRTUyLWc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "MPR News",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjBxanZiN0dVajQzYTRoUEY5ZnkzMGUxelVoMGVWSWVWVUZQeThUQlpOa3NlMkljT1I1RFdrMDQ3bGV3LVM3VzRmcEVtYkRidWhGa2VMTUl0NlFQTXBnQzgwY2dyb0xYWlhoYzZIZGxDSlVIeFRIT284NV9wRFlJVGNpUEdQcHhnX3BHem93ejhFWFp5dEpwUElNWHZUNW82YVNXMXBIY3E2M0NyMnpXM2lDZ1JScjVpQUxmWlRhNHNfSnJiTmkwdzFn?oc=5",
      "source": "Google News"
     }
    ],
