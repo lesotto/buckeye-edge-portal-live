@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "da947b3a58a896ef",
+   "type": "committed",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oklahoma Sooners lose massive offensive lineman to transfer portal, and OU fans will be watching closely where he lands",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU21tV3NZcGNPN3FZYVdQSzZnRXM3djJESkhFamlrcXpVUUYyZ2N5UTlUY29QUERXMkpOWnozNlhVdWw3MlA5WWNIbmxlOWRpZWtMRWdJTzNaMzFTa0JWYVkzZEtYV1hub1h4ZkN2cHRuUGY0Y3JlTGMyTGpoX0tUeldDeUVSbWliekNYLWVGLWVKMGtMTjB1Y29INEo2bGFuVXJqdzFleEN4d0xlUzU3cG5xQ0JocmpqLVJEN1h4UE5wZw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:42:17.000Z",
+   "first_seen_at": "2026-12-02T01:52:00.667Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU21tV3NZcGNPN3FZYVdQSzZnRXM3djJESkhFamlrcXpVUUYyZ2N5UTlUY29QUERXMkpOWnozNlhVdWw3MlA5WWNIbmxlOWRpZWtMRWdJTzNaMzFTa0JWYVkzZEtYV1hub1h4ZkN2cHRuUGY0Y3JlTGMyTGpoX0tUeldDeUVSbWliekNYLWVGLWVKMGtMTjB1Y29INEo2bGFuVXJqdzFleEN4d0xlUzU3cG5xQ0JocmpqLVJEN1h4UE5wZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8782f4603d5cb71b",
+   "type": "news",
+   "player": "Window Dates",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal 2027: Window Dates and Rules | RFE",
+   "url": "https://recruitfitengine.com/transfer-portal",
+   "outlet": "recruitfitengine.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T01:52:00.667Z",
+   "sources": [
+    {
+     "outlet": "recruitfitengine.com",
+     "url": "https://recruitfitengine.com/transfer-portal",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "43801632c606b692",
    "type": "entered",
    "player": "Makhi Boone",
@@ -56,6 +102,11 @@
     {
      "outlet": "Spartans Wire",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGt2Vjg5UktwR1VMM2RsTTdvZE1Ib2pyUzRZc2QzQkJRTFJkOTZXbDAzdjNUNWtaUnRTaXNZRnB2bl9OU3JEMk9ncUNPVFVfcjNQQXNxSHVsYWh6Z0h3eFRlT3o4c0ttVEFVcmFsZG1KRHFyQU5nb0lCNVRIT0k2V1hPQmNvcE5fVEllRWhfX3V1OGwyWFFLSEJKc0N3WHpzc3IwSHVuYUJXQmVaODR4Smh5a0Fka0VyWVFQWC1pTUtkZDQ2OUc1dkdTTzBwWjZqRG1hQWZ5aDFJcTQ2ZVdoMUxkamlKUQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQjVKbkFsaldhSUV2TktIV28za1pLWS14VkRFcld6aVZIcmVaenF0dnpWUnVVcU5NMjJJSmpEZG1pb2RFbDVXWnZYMWVpZmFyNm1lVFlNaW1vYjlSWlByRkI3QnZVLWtxNmVTMldhdmUwUzJLN0dUVDdRdWlhYzJVZFdMcHVoeE13bDBfVU1fZjc?oc=5",
      "source": "Google News"
     }
    ]
@@ -3218,6 +3269,11 @@
     {
      "outlet": "giantswire.usatoday.com",
      "url": "https://giantswire.usatoday.com/story/sports/college/michigan-state/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027-season-pat-fitzgerald/93034502007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "news-press.com",
+     "url": "https://www.news-press.com/story/sports/college/michigan-state/spartans/2026/12/01/michigan-state-spartans-football-transfer-portal-tracker-2027-season-pat-fitzgerald/93034502007/",
      "source": "Perplexity Search"
     }
    ]
