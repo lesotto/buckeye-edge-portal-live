@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "028fce3e5ff2d218",
+   "type": "entered",
+   "player": "Rickey Gibson III",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Rickey Gibson III Enters Transfer Portal After One Season at Texas A&M",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UX0dPejhJeTRuSDN5R2Q5WVZmbkFEX1VxaXJyWjRaX1FBYUNzR2ZqeWNzN1lORnQtN2txaEk5TkdFZWxwanV1SV9KWGhHc00?oc=5",
+   "outlet": "懂球帝",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T09:49:00.000Z",
+   "first_seen_at": "2026-12-02T21:03:32.427Z",
+   "sources": [
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UX0dPejhJeTRuSDN5R2Q5WVZmbkFEX1VxaXJyWjRaX1FBYUNzR2ZqeWNzN1lORnQtN2txaEk5TkdFZWxwanV1SV9KWGhHc00?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4921509",
+    "name": "Rickey Gibson III",
+    "team": "Texas A&M Aggies",
+    "team_short": "Texas A&M",
+    "abbr": "TA&M",
+    "color": "#500000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+    "pos": "CB",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921509.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4921509/rickey-gibson-iii"
+   }
+  },
+  {
    "key": "c52b9ddb53893468",
    "type": "news",
    "player": "Richard Moodie",
@@ -404,6 +441,11 @@
      "outlet": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHNDYU9vNzNxcGR1QTdCeVlSRDhGVDY2MW5nZmNxVkItQXBqMHpTbFozMGMxSktfVkxEeUZoUUhva3NtM3dDVDdzdERBN3E3Uk5pU2I3WnZ1UXVTOUcwQ1Q3dmNsaTJTM1prSFFkWUdyaE9ONHZic1RBdjE4ekRIdXdYdEZ3MGVfX1IycndURGtNTlFreEk4c3djclotSDJYcjRRcjRn?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "CollegeNetWorth.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3pKT19xMWVfTWg3VVRGRlVfdVA5T01yMzY5N0dzQmJicTZTbjdtN3QzZTRQYmtxdlBVR2t5RUhUWVYxdzRwVXJmWTNSNGZvVFJDS19WV1FUbVJMWWN2Yk5ReEpSUVF2VEc1TVVjU2lwMUdWLXJhcXNBQ0R2dXBfRU5tU04wSjExTkxCQ3NUZ29kT1JpaS1vd1Z0ZEg?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -551,6 +593,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekVJNEtDdGZ4TjBZd3NJRGROMDJqSEdPcW5HNkUtTkN1eGhsNjg2RE5Ybno1dGFGOXZsTjJYOWo5MjBENDJyT0VTOXN5MWtwWXhXdWlxX3FwcnhxR3dRT1J1T3BMR2hHZndTbVBSeWMyZHNZUkRFdkRCLW1hMEtXOVdkMVJoRW4zd1NCOUlXc3ZMSEdOQUNOQkV6T1p3NUNIUmVMdVIzemU2czQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTFVjNzF6ejVubjZzbF9GaE9BNVBNUzJ0Tlh2bmhCSEYxa3pad3d4bU9wVEVPYTZRaURvalJKemlMZ2RXdjhNVVVLVGxvS3lBQ2pXaHdJamJhS3EtcVFiN3RWYnV6ZlhYdmY3dEVXTUw5bXcwQ0h1YXYtRnE0dnJaSTFubVZ5YzY1SVc1REFlanBNSTlxcV9R?oc=5",
      "source": "Google News"
     }
    ]
@@ -923,6 +970,11 @@
     {
      "outlet": "kget.com",
      "url": "https://www.kget.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "ksn.com",
+     "url": "https://www.ksn.com/sports/sports-illustrated/fd05c946/projecting-every-power-4-college-football-teams-quarterback-situation-for-2027/",
      "source": "Perplexity Search"
     }
    ]
@@ -1584,7 +1636,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "35-TD College Football Quarterback Makes Decision to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkxVRHNmSFh4akpKMFgxUFRLNVRGYVQ5bzZkTGtHUnNYRVhISDgwbmNMMjRxMEFnZWdBV2Z3ZllUWG9obVR5SlpjZVpsd0x5NVpXNEt1N0I1d216MnVxSDJYSzJ3b0dpZTJIUWV2SGdkaWpVVzZEVU45dVdfOE1hXzhTVzMxSmVGN09fUEJzVlFOWURYVG1rb0x4QXdKWXhuOGRJZGgzUS1FZVVVM1M3M0owWDBrWnNSNGhCdE92X1gwaFBBcUV5d05XTVlpZUNmYl9kVXN4NEI2Q05CMzRPdy0waWM5dFJC?oc=5",
    "outlet": "Sports Illustrated",
@@ -1597,6 +1649,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkxVRHNmSFh4akpKMFgxUFRLNVRGYVQ5bzZkTGtHUnNYRVhISDgwbmNMMjRxMEFnZWdBV2Z3ZllUWG9obVR5SlpjZVpsd0x5NVpXNEt1N0I1d216MnVxSDJYSzJ3b0dpZTJIUWV2SGdkaWpVVzZEVU45dVdfOE1hXzhTVzMxSmVGN09fUEJzVlFOWURYVG1rb0x4QXdKWXhuOGRJZGgzUS1FZVVVM1M3M0owWDBrWnNSNGhCdE92X1gwaFBBcUV5d05XTVlpZUNmYl9kVXN4NEI2Q05CMzRPdy0waWM5dFJC?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkl4VnVwRGMxMWkzU3I0bENtMGxRanA5LU84SHVCN19CNTRUR3RWSTN5SWpyVExjcWdNVjBuWlNndmMwT2QxaFVxeEF3YXhvbG40S0Yzd1VEaVFEWl9qbTYxcFFXcVJEdEN6enVGbEhZQTNpWHFoM2RDMW9GaDBubVhMc2p5QVJFSmdtN1BPak9aZFdMaVdjdlhDRTZyaDJGTXc?oc=5",
      "source": "Google News"
     }
    ]
@@ -7159,6 +7216,11 @@
     {
      "outlet": "A Sea Of Blue",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWx1akhJR1l4eUNOTjVEelhJOHI3MlYxN3k0NV9melBYbXk2N3Z2NG1ySExFVkxVV040RW9hN3hGLVRSQ2FCVWhjR2x6Tm83WTRHakxSZGoxVTNqcVNrSno4X0hLSGdmZGRnRmtUT183MUpCS0ZjUll2UnlxYkR3cTUxcVBRVlkxcUhVVkYxLXBSQ29zTDB0NHpLMHp5UQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTNKbHY5Z0pmeDRldjVQajNHbC1sZ29tbjdtbi11WWtYZGdDUXNaZ0ZoeDd0LWYxMzBvZEJ5Nk5OMWlqb0lkUjlmY3djRkthMHd5ZzJmbVY4a2F3V2w4OGVDdV9EWmJfTUFuZVAxSjNiall4VW5hbWx2NG1sOENaTTVEV2t5RV9QYjIwRGdDV19KTXc?oc=5",
      "source": "Google News"
     }
    ],
@@ -16840,7 +16902,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "4,700-Yard Quarterback Set to Enter College Football Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWxKN1hVY29WQThDN25RS2YtcEhMZjJCVFl3OF9vTW84X0FTS3VGaEpuYlJ5VjBBcDVvd1FNbVM5Mkh0WmlEQ040aWU5WE5VdF9pRDlONUcybXZaNUVBLWIxWEk4Q1Q2cEpTNUp0UXFrQU4xSl9VMGF4YV9jNEJBUDlIS0RabWFfcllyU2FteEZiclhFNEJSRWg1X2o5aEo4WnRlVnZSZHZ2WThyeHF3enJ3?oc=5",
    "outlet": "Sports Illustrated",
@@ -16853,6 +16915,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWxKN1hVY29WQThDN25RS2YtcEhMZjJCVFl3OF9vTW84X0FTS3VGaEpuYlJ5VjBBcDVvd1FNbVM5Mkh0WmlEQ040aWU5WE5VdF9pRDlONUcybXZaNUVBLWIxWEk4Q1Q2cEpTNUp0UXFrQU4xSl9VMGF4YV9jNEJBUDlIS0RabWFfcllyU2FteEZiclhFNEJSRWg1X2o5aEo4WnRlVnZSZHZ2WThyeHF3enJ3?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU3RmbkJhcWhyN1o0U2xjQTItR0lrRjRtd2RVWG5kMzJNMkl6MDl1c1c5RHlpQ25qZXItZnpEQ2lZc1ZEdDZsZlNhNFVHT3FjZ1hVeXNQZVFIMllIQzUwbURROWxyek0zV21fRHF5dTNuczdoNzZLUGVRZ3FaczdmaURhT1lCRjVVZkFVeXY3bEREVUExeWhN?oc=5",
      "source": "Google News"
     }
    ]
@@ -18235,29 +18302,6 @@
     {
      "outlet": "buckeyesports.com",
      "url": "https://buckeyesports.com/author/160439/page/10/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8b5b10940900489a",
-   "type": "visiting",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Buckeye Recruits",
-   "url": "https://buckeyerecruits.com/rss.xml",
-   "outlet": "buckeyerecruits.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T21:34:13.946Z",
-   "sources": [
-    {
-     "outlet": "buckeyerecruits.com",
-     "url": "https://buckeyerecruits.com/rss.xml",
      "source": "Perplexity Search"
     }
    ]
