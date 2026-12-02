@@ -1,6 +1,149 @@
 {
  "events": [
   {
+   "key": "43801632c606b692",
+   "type": "entered",
+   "player": "Makhi Boone",
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Makhi Boone set to leave WVU through transfer portal",
+   "url": "https://bsky.app/profile/dispatchtimes.bsky.social/post/3n3nmgy2z622h",
+   "outlet": "@dispatchtimes.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:31:24Z",
+   "first_seen_at": "2026-12-02T01:32:00.602Z",
+   "sources": [
+    {
+     "outlet": "@dispatchtimes.bsky.social",
+     "url": "https://bsky.app/profile/dispatchtimes.bsky.social/post/3n3nmgy2z622h",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5282571",
+    "name": "Makhi Boone",
+    "team": "West Virginia Mountaineers",
+    "team_short": "West Virginia",
+    "abbr": "WVU",
+    "color": "#eaaa00",
+    "alt": "#002855",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "pos": "CB",
+    "jersey": "26",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5282571.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5282571/makhi-boone"
+   }
+  },
+  {
+   "key": "bb45bcf4e88a4c0e",
+   "type": "entered",
+   "player": null,
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "MSU football cornerback reportedly entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGt2Vjg5UktwR1VMM2RsTTdvZE1Ib2pyUzRZc2QzQkJRTFJkOTZXbDAzdjNUNWtaUnRTaXNZRnB2bl9OU3JEMk9ncUNPVFVfcjNQQXNxSHVsYWh6Z0h3eFRlT3o4c0ttVEFVcmFsZG1KRHFyQU5nb0lCNVRIT0k2V1hPQmNvcE5fVEllRWhfX3V1OGwyWFFLSEJKc0N3WHpzc3IwSHVuYUJXQmVaODR4Smh5a0Fka0VyWVFQWC1pTUtkZDQ2OUc1dkdTTzBwWjZqRG1hQWZ5aDFJcTQ2ZVdoMUxkamlKUQ?oc=5",
+   "outlet": "Spartans Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:14:00.000Z",
+   "first_seen_at": "2026-12-02T01:32:00.602Z",
+   "sources": [
+    {
+     "outlet": "Spartans Wire",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGt2Vjg5UktwR1VMM2RsTTdvZE1Ib2pyUzRZc2QzQkJRTFJkOTZXbDAzdjNUNWtaUnRTaXNZRnB2bl9OU3JEMk9ncUNPVFVfcjNQQXNxSHVsYWh6Z0h3eFRlT3o4c0ttVEFVcmFsZG1KRHFyQU5nb0lCNVRIT0k2V1hPQmNvcE5fVEllRWhfX3V1OGwyWFFLSEJKc0N3WHpzc3IwSHVuYUJXQmVaODR4Smh5a0Fka0VyWVFQWC1pTUtkZDQ2OUc1dkdTTzBwWjZqRG1hQWZ5aDFJcTQ2ZVdoMUxkamlKUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "eee025b45296f1d0",
+   "type": "entered",
+   "player": "Rodney Gallagher III",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona receiver Rodney Gallagher III to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZyU2pabzBfOXRKSWc0aUVUdEdrQ01VQjFFRGFQU0E1LXRiV3FlYS1mS0xkQk03YUpQQkhadG5xN1V0eGV5djlxd3RSaWpaSHBCUHhOMzFmS1Q2Vjg5ekVqUnhNWnZBOG91T1ZwOS1hRC1XSVdURDJPRHNrYnkxS0ZBaEJzY3F1Wl90QUJnSTlndTlNalBPc0MwZTJrVVEzNkE?oc=5",
+   "outlet": "Arizona Daily Star",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:02:00.000Z",
+   "first_seen_at": "2026-12-02T01:32:00.602Z",
+   "sources": [
+    {
+     "outlet": "Arizona Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZyU2pabzBfOXRKSWc0aUVUdEdrQ01VQjFFRGFQU0E1LXRiV3FlYS1mS0xkQk03YUpQQkhadG5xN1V0eGV5djlxd3RSaWpaSHBCUHhOMzFmS1Q2Vjg5ekVqUnhNWnZBOG91T1ZwOS1hRC1XSVdURDJPRHNrYnkxS0ZBaEJzY3F1Wl90QUJnSTlndTlNalBPc0MwZTJrVVEzNkE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870754",
+    "name": "Rodney Gallagher III",
+    "team": "Arizona Wildcats",
+    "team_short": "Arizona",
+    "abbr": "ARIZ",
+    "color": "#cc0033",
+    "alt": "#003366",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+    "pos": "WR",
+    "jersey": "84",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870754.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870754/rodney-gallagher-iii"
+   }
+  },
+  {
+   "key": "274d2d74abed9f79",
+   "type": "news",
+   "player": null,
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Freshman safety departing Michigan State program for transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHNpOUVFZWE4WF9JZjdOVVRDbVRtRUZJbjVmZl82S2RCSEROYTJ4ZDJhSm1XTTBFSlRFam9zN19ZMXdBbmJ5V01sWXZ2VmZ0dWJjOGtOYkJjeFYxaWY4empJS2dSU0QtZ2pzcnk5eGdZa1oxYlJsaE55NDVCeUR3SEp2VXp0TzlrbmF3NjFWaGwtVVlwY1RoeV8wMXBfcENWRDB6amFxUTFVUQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:00:00.000Z",
+   "first_seen_at": "2026-12-02T01:32:00.602Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHNpOUVFZWE4WF9JZjdOVVRDbVRtRUZJbjVmZl82S2RCSEROYTJ4ZDJhSm1XTTBFSlRFam9zN19ZMXdBbmJ5V01sWXZ2VmZ0dWJjOGtOYkJjeFYxaWY4empJS2dSU0QtZ2pzcnk5eGdZa1oxYlJsaE55NDVCeUR3SEp2VXp0TzlrbmF3NjFWaGwtVVlwY1RoeV8wMXBfcENWRDB6amFxUTFVUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e8004bd44f5f1cd0",
+   "type": "visiting",
+   "player": "Drew Cabana",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Rising 2029 guard Drew Cabana details Purdue visit",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG03Y0dxVnVTVXREYldBN3hhSEpkNTlVU1RyZjhCSWllYklyeF9saEM4RUVHdG52MWpKd1dWYl9HaVJjWXhVODdfZld5SDYtdTJlZ0ltRExkZnotM1JFbGNIVFB2UFZZS0VsRlI5Nzc4WlQ4QVVrdEVfay03ZEhLaFE2WjR4RE45Qk44REJyTGVtd1NmVlRZclg4ZFNpZGx2S3l0QV8wZHkzTE0?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T13:03:35.000Z",
+   "first_seen_at": "2026-12-02T01:32:00.602Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG03Y0dxVnVTVXREYldBN3hhSEpkNTlVU1RyZjhCSWllYklyeF9saEM4RUVHdG52MWpKd1dWYl9HaVJjWXhVODdfZld5SDYtdTJlZ0ltRExkZnotM1JFbGNIVFB2UFZZS0VsRlI5Nzc4WlQ4QVVrdEVfay03ZEhLaFE2WjR4RE45Qk44REJyTGVtd1NmVlRZclg4ZFNpZGx2S3l0QV8wZHkzTE0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "11e4aa4ddbb7a3fb",
    "type": "entered",
    "player": null,
