@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "88f22871f1ab9391",
+   "type": "news",
+   "player": "Wyatt Crosher",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Wyatt Crosher – Page 12 – Buckeye Sports Bulletin",
+   "url": "https://buckeyesports.com/author/160439/page/12/",
+   "outlet": "buckeyesports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T18:02:45.442Z",
+   "sources": [
+    {
+     "outlet": "buckeyesports.com",
+     "url": "https://buckeyesports.com/author/160439/page/12/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "ec18d2a5789abedf",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Former Ohio State football player is entering the transfer portal for a second time in his college career | Yardbarker",
+   "url": "https://www.yardbarker.com/nfl/articles/former_ohio_state_football_player_is_entering_the_transfer_portal_for_a_second_time_in_his_college_career/s1_17313_44647805",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T18:02:45.442Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/nfl/articles/former_ohio_state_football_player_is_entering_the_transfer_portal_for_a_second_time_in_his_college_career/s1_17313_44647805",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "042782b2190b764e",
    "type": "news",
    "player": null,
@@ -429,6 +475,11 @@
     {
      "outlet": "buckeyesports.com",
      "url": "https://buckeyesports.com/category/recruiting/page/23/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "buckeyesports.com",
+     "url": "https://buckeyesports.com/category/recruiting/page/15/",
      "source": "Perplexity Search"
     }
    ]
@@ -18651,96 +18702,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOblJVSFpzODk0Tzh0RVcxZ1c5dy1sZ3pXUDJ1X2tMdmQ1b052RVk3bEs3Z1l2YU1GRUNJS3ZFbnlwQWlmY3BXN3lfNUpzdjdpX2pzTVo4cDRBNnBjSlM5MEhtSE93eHZqUFlSdnNaaFUwWXNrTnFXdnZoV3VHZmIwYlB6NGNiZXdGWXBMSmFCVHRvendkcGhRdi0wY1NpT1h3UWtpVDRhd1IxdkJ6cV91MVZxRDEycGVHQ1c5RjVqeElDNmFyZXFlMXNwOWs3X1lJbGF3TUtBYw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b5b9e36846f03719",
-   "type": "entered",
-   "player": "Nate Marshall",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Newsstand: Michigan EDGE Nate Marshall to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUVwQ0NNVnJHSlZ1VWZxaGVTZ3Etb3Z3SmViWTVwVHJ3VEJUbDY4bHpYXy1XM1hESGR2cmg5N283OU92VEwwYjZ1QnI1UThVY0g0aDBOSkRkNlhtcnpieDRUbXdXMzJHREhjRG1vbWdMTXVXZDFPSWJBYmNNSWg3R0tWSHBiRnBWa3NMa3VVNWRDa2lreGpDWEF0TmpxVjVJOHFGdGx5R2k2WVNlTFVIVWNDYlM?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T12:06:10.000Z",
-   "first_seen_at": "2026-11-30T12:06:10.000Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUVwQ0NNVnJHSlZ1VWZxaGVTZ3Etb3Z3SmViWTVwVHJ3VEJUbDY4bHpYXy1XM1hESGR2cmg5N283OU92VEwwYjZ1QnI1UThVY0g0aDBOSkRkNlhtcnpieDRUbXdXMzJHREhjRG1vbWdMTXVXZDFPSWJBYmNNSWg3R0tWSHBiRnBWa3NMa3VVNWRDa2lreGpDWEF0TmpxVjVJOHFGdGx5R2k2WVNlTFVIVWNDYlM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wolverines Wire",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa1c1cWwzbWtVTGt4UlZiMnZ1NVhJdml0U3pfZG1TMDkwamZaX0hCVkMzMGl5WnNSQldPSmloekxOLXlELUNyQ0ZxTUY3ZksxdG8wQ0dRX254UjQ4T0hiQjZxMnd2Q1ZLWnFjMHp1T2xSamlPSVpPT3J4NFlZa3Qzdm90LXRYMUU3VEdUVFZScU8wbUJNQkhwa1VtOHFoWERnZk0tZDBvY0R0S1JmaklmNDhNZUZUWjFtZmlFNHdVMnVNYmZZdk5teGZ2VjZKS1Q4RXdkcVY3NldZV0R6czdmN3dMaThET3FiYVFkeVdzTU5ZRW5uNlE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Maize n Brew",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWdCNWVSTnBpWjBTWjA5NHNUY3ZkZl94TmQ3Yk4yTFcwbVpvS1FPUG9HRFY5WDV1UExVeE5QU3E1NFdkN1pmNW9nSlFPTHRDWjNlNnpjZWxEYmJzUzE0VnF1SlZzMGZrV0tPbmJqMDRQUEZCX214TUxKdnFIei1jZGlLVTRTaWRkRDdhZ2pNU0xIZF9pVklMeG14d1JEYl9uU0J4ZjZGaFlSWVd3UUFEZEgzZnc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTElYeW9LNHhVdU41UUxQeXBaek0zYnJpdUZZV3Z3cVI4YXRCNDMwc0wxWlBNOHlqUVZrc1FuN1Y4aV9KZzJRdEQzdGlnS2F1V0I0dXVFcTNBR0tvSXRPZ05fSkI5WEYyeklsUDlxSUZlQ3RCYU4xZE5ZbnRmRndzdl8tcHNCc0dObDFadmtBZkFLZnlwVS04a1BjeXFxcE56YktkNEZR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVJzdFZWUFVlOEM4TlhuSGdHR2FxUWJaQzhOZ0haNWI4VktJNEpOVkxaY1NTcWFJY2FZaGFpUkg3LVh3MjlGNVVsS0JrYWtScnRkZF8xb0VwdDdMbFZVMGFFWWxJZTd3VjNVRG9wdVJSSDdGZnNhcENhcW80aGpVeGNyNXlmQi1KWDVmbkotZ2dud0U4OXV0bXNQWHVQaWk3Um5iag?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@maizenbrewsbn.bsky.social",
-     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3hgpveddi2q",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaVZUZTRBV1p3RDY2Q1VxU2x3NU9rbnNxV0xRTTQyMl9tYTBNTEpBWkllU1Y3RmdjQ2JhcGc2bHNVTkdDbHJGWXZDRlpCU3gyR2lrajl0RldhbmJ1SzU5T0MybVhpRFZLRDBSaVJBMnVCT0ROSXBxb1lONllNaXBIZEhheVR6LVJoU3Fwc2ZJeFFUb21mVE5QdlAtTzJKZ0lOblE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141534",
-    "name": "Nate Marshall",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "DE",
-    "jersey": "94",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141534.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141534/nate-marshall"
-   }
-  },
-  {
-   "key": "9dab2066c7ecaf40",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Duke Football Transfer Portal Tracker: Who's in, Who's Out",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXRzSkRJNHVvYUJONWVweDNsMlUwTHRINzY3Tm5Rd3JUcmRfYW1oNlVVNWRyS3FwOWIydXVqWTZMUkZHVmFVRnZSel9xSzEyTF96TzJWVGU2X184ZWNzSndOMXpjNThLMzJRQ0R1VzluU3FSVWRLalo3SzJYTFRRU2tEemRXdERBNThNVWkyQk4?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T12:00:02.000Z",
-   "first_seen_at": "2026-11-30T12:00:02.000Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXRzSkRJNHVvYUJONWVweDNsMlUwTHRINzY3Tm5Rd3JUcmRfYW1oNlVVNWRyS3FwOWIydXVqWTZMUkZHVmFVRnZSel9xSzEyTF96TzJWVGU2X184ZWNzSndOMXpjNThLMzJRQ0R1VzluU3FSVWRLalo3SzJYTFRRU2tEemRXdERBNThNVWkyQk4?oc=5",
      "source": "Google News"
     }
    ]
