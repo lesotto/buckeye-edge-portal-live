@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "key": "508469f84dca24a3",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "Ohio State Commit Jamier Brown Makes Decision on Signing Day",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUk1tUUZsblFlaTJTR0ViN1lYaE9TRmxrdjB0a3h2UERkSkszdWFwMThIazFrZmhjUC1WWGJVWFJ3RzJtWE9jQWo5UVVCbHgxZ1dyV0JUemYwVmlOb2JhdThWd1NERjhxZmR4UzEyQldsek9ySVhLeXdEcktZSldGbGhaTUZaMGNEVlc0UGtyQkpOclJyZEpOUldiOXMwbllaRE54M1REWGVOeUpZNEtGZDRzMXlsTDE4RVF3MA?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T12:40:37.000Z",
+   "first_seen_at": "2026-12-02T12:52:31.095Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUk1tUUZsblFlaTJTR0ViN1lYaE9TRmxrdjB0a3h2UERkSkszdWFwMThIazFrZmhjUC1WWGJVWFJ3RzJtWE9jQWo5UVVCbHgxZ1dyV0JUemYwVmlOb2JhdThWd1NERjhxZmR4UzEyQldsek9ySVhLeXdEcktZSldGbGhaTUZaMGNEVlc0UGtyQkpOclJyZEpOUldiOXMwbllaRE54M1REWGVOeUpZNEtGZDRzMXlsTDE4RVF3MA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-commit-jamier-brown-makes-decision-signing-day/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0f7ce10c3be9c897",
    "type": "news",
    "player": "Lincoln Kienholz Announcement",
@@ -7298,7 +7326,7 @@
    "player": "Tristin Hughes",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Blue-chip safety Tristin Hughes flips commitment back to Kentucky",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX0xIeHBfb2ZaVzFEajJFYXo0U1l4OWhidTV3MW4zVkdTY2F4V2lWT1FqNjk0SExSOUVNZ3Fud0RFeG1aT1RiNndFMkZ5Vk1XVlF0Ymh6ZEhVcG9NbVRSYUpvaFJjTWR3d0Z5N3Z2cDR6N29tdUZvNEd5YnhmMjg5M25BMjdFN1lXdFZpWVY0OEcwVzFmQzlTZDN0Mk1NY2JnLXJCRm5SbEV4dDF0Qkt0ZW1qbw?oc=5",
    "outlet": "On3",
@@ -7311,6 +7339,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX0xIeHBfb2ZaVzFEajJFYXo0U1l4OWhidTV3MW4zVkdTY2F4V2lWT1FqNjk0SExSOUVNZ3Fud0RFeG1aT1RiNndFMkZ5Vk1XVlF0Ymh6ZEhVcG9NbVRSYUpvaFJjTWR3d0Z5N3Z2cDR6N29tdUZvNEd5YnhmMjg5M25BMjdFN1lXdFZpWVY0OEcwVzFmQzlTZDN0Mk1NY2JnLXJCRm5SbEV4dDF0Qkt0ZW1qbw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0tFa1FkSzZFelhTc1lBalQ3ODB4clNHcERGVF81dWxnb2VFMk1ZdzlXbjE2M1J5YzNwTXRKUFdXQ25PQmNiZXJVamxpZ1VSbFJ3dXRNdFJkekNGcW9ZU3pKVi1kMmdBZHlkUzl5Rm5YRE1SSFg0ME5PMkx6ZW5hMGhxNXo5d05QU3drb19zMUJhSkpGMFRQWkZGMzNRc1BNWW9INWNpZExrMTBRdmc1X040OTQ4d2FvOHc?oc=5",
      "source": "Google News"
     }
    ]
@@ -18724,63 +18757,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "7b0483ee53a5100f",
-   "type": "committed",
-   "player": "Anthony Turner",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Anthony Turner, 2028's top uncommitted QB, set to commit Monday on CBS Sports College Football YouTube channel",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2RLZGhLcHBzMVpiWkt0WlZnUjBVbXpZV1liQU9vbFhsSGFIdmpmRlhqUGpILTk5aFJVUzVZdU5ZaUI4WDdFbm9lVWMyTG0tTzlzTGlORFdMa1NCQ3lvNzB6Z0dlWkRWMUlhNmVNNDlLUkRlNWROSnh1Q2szTGs5Vm5XR3ZYOWpaZS1EaEdtX3JzdmVCaDdfNkloWXA4ZFpMdU90R2tpdWotNEZJ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T12:59:00.000Z",
-   "first_seen_at": "2026-11-29T12:59:00.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2RLZGhLcHBzMVpiWkt0WlZnUjBVbXpZV1liQU9vbFhsSGFIdmpmRlhqUGpILTk5aFJVUzVZdU5ZaUI4WDdFbm9lVWMyTG0tTzlzTGlORFdMa1NCQ3lvNzB6Z0dlWkRWMUlhNmVNNDlLUkRlNWROSnh1Q2szTGs5Vm5XR3ZYOWpaZS1EaEdtX3JzdmVCaDdfNkloWXA4ZFpMdU90R2tpdWotNEZJ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/miami-ohio/article/anthony-turner-2028-top-uncommitted-qb-commit-293606019/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/eastern-michigan/article/anthony-turner-2028-top-uncommitted-qb-commit-293606019/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://www.247sports.com/college/jackson-state/article/anthony-turner-qb-recruit-virginia-tech-commitment-293665153/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblk1R1hkMGVOM3NMbEFQeENrN0IwQ29QUndEeGtXZ2luQnMxSmg4TjNlWjNGV0NVT0p2bE5XWUlTdmo3N3I3RTlXZ3VJelB1YXZBVU9WVHFFaHp3Qk9UVXdhdlBYSlYtbDQwOGNwWWNqTGpPY3hEQW9sUHJacGhyN0tGNjh5Y3J4a1RMQUpZTmI2MGJsNTc3RkNfVGM2QWlJVGR0aENn?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "540171",
-    "name": "Anthony Turner",
-    "team": "Arkansas Monticello Boll Weevils",
-    "team_short": "UA Monticello",
-    "abbr": "UAM",
-    "color": "#000000",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2028.png",
-    "pos": "LB",
-    "jersey": "41",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/540171/anthony-turner"
-   }
   }
  ]
 }
