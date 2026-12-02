@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "11e4aa4ddbb7a3fb",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Local quarterback enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa19BQzc4NElWbmltZWZPM09SdlFpU18zXzlabjRvdUxNLXVrTldjTEZqZEtpZ1laeTRtcjJiZGpNQ1lUYU1FTDByZE9UTU9jeU5jTldUNFhHZDBTbUloc1hIMm9tR2pxa0d2QnM2SVJPVHhPdzFHWF9xdTc4YjNtekRLdHFZQXBPQ2p0bmJrU3pocWZha1FnLVp3ZDFWMUtudU94TGhWS29YUQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T23:58:15.000Z",
+   "first_seen_at": "2026-12-02T01:22:01.319Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa19BQzc4NElWbmltZWZPM09SdlFpU18zXzlabjRvdUxNLXVrTldjTEZqZEtpZ1laeTRtcjJiZGpNQ1lUYU1FTDByZE9UTU9jeU5jTldUNFhHZDBTbUloc1hIMm9tR2pxa0d2QnM2SVJPVHhPdzFHWF9xdTc4YjNtekRLdHFZQXBPQ2p0bmJrU3pocWZha1FnLVp3ZDFWMUtudU94TGhWS29YUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "67b0cc5cdb7dc36a",
+   "type": "news",
+   "player": "Rumors Are",
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Buckeyes' Backup QB Transfer Rumors Are Still Just Rumors, For Now",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObm41dExWRmVBTUpUZjgtN0JuWUZnVFJycHZGTmp0M3Y3UzYxVDhmbDNmRWtMVVFUc1B4cU56amtpYTJoblBOY2dnTUNqTGVxN3NCeGZ6blVCVXlzVC14b1VOTklpX3Iya19NdlBGTlJ2NE15MndYX3prUjUtZUExY1V1Q1FIT01la2REQmVfZV9FNklGMXUwOVg1STZtb3FsdXc?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T23:05:03.000Z",
+   "first_seen_at": "2026-12-02T01:22:01.319Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObm41dExWRmVBTUpUZjgtN0JuWUZnVFJycHZGTmp0M3Y3UzYxVDhmbDNmRWtMVVFUc1B4cU56amtpYTJoblBOY2dnTUNqTGVxN3NCeGZ6blVCVXlzVC14b1VOTklpX3Iya19NdlBGTlJ2NE15MndYX3prUjUtZUExY1V1Q1FIT01la2REQmVfZV9FNklGMXUwOVg1STZtb3FsdXc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e38c6eeac8669c24",
    "type": "entered",
    "player": "Andrew Brinson",
@@ -3777,6 +3823,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/transfer-portal/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/etsu/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -6291,7 +6342,7 @@
    "player": "Kyle Whittingham Dealt",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kyle Whittingham Dealt Transfer Portal News After 6th Michigan Loss",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUVhUXZHXzdxMnNCM1JNaFVMM3RVVktsSWxMN2V0Y016WEkzMWRTZXVDQU05c2ctWVVUTEwwWEQwU01GczJTMXRiYmV3X1NLSzJtckxZWXIwUG1EbzVrZlBnampXOTJjekV1SW1jN3NyNXhoOE9jNjhSS0VhcG9TTlp6SXhNYm9iMDZkT0xqZGlQNGhxSmxHQ3dWeGpzQ0ZXWVBKeUFQVQ?oc=5",
    "outlet": "Yahoo Sports",
@@ -6304,6 +6355,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUVhUXZHXzdxMnNCM1JNaFVMM3RVVktsSWxMN2V0Y016WEkzMWRTZXVDQU05c2ctWVVUTEwwWEQwU01GczJTMXRiYmV3X1NLSzJtckxZWXIwUG1EbzVrZlBnampXOTJjekV1SW1jN3NyNXhoOE9jNjhSS0VhcG9TTlp6SXhNYm9iMDZkT0xqZGlQNGhxSmxHQ3dWeGpzQ0ZXWVBKeUFQVQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGE4UDhldnU0WXBkM0tXQ0thcXkycC1pcDExSURFMWJEdHNzY2tENDNJSGt1b0Y5bk5KYkM2NktiM2R6ZzBmR0NneXBMbjRlVThUblk0Q2dGYU1DUkVJN2tXTGl3RmhQVVpiWGpsdmJiYlhMcENyTktFWlZHOTlmRjlwaFl1OWlQVVE?oc=5",
      "source": "Google News"
     }
    ]
