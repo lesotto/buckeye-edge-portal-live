@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "f4a0d0fd86d8292b",
+   "type": "entered",
+   "player": "Men Basketball",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Men’s Basketball",
+   "url": "https://buckeyesports.com/category/mens-basketball/page/6/",
+   "outlet": "buckeyesports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T21:33:32.419Z",
+   "sources": [
+    {
+     "outlet": "buckeyesports.com",
+     "url": "https://buckeyesports.com/category/mens-basketball/page/6/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "c48878888580bfcd",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "ASU transfer portal tracker: Who is headed elsewhere",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93044635007?channel=sde526",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T21:33:32.419Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93044635007?channel=sde526",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2f6033dd5327ad97",
    "type": "entered",
    "player": null,
@@ -8618,6 +8664,11 @@
     {
      "outlet": "freep.com",
      "url": "https://www.freep.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "columbiatribune.com",
+     "url": "https://www.columbiatribune.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18251,52 +18302,6 @@
     {
      "outlet": "transferportl.com",
      "url": "https://transferportl.com/portal?status=committed&page=17",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "160c17060a5edd8b",
-   "type": "news",
-   "player": "Jourdan Butler",
-   "position": "TE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "JUCO TE Jourdan Butler flips from Mississippi State to Arkansas",
-   "url": "https://247sports.com/article/jourdan-butler-arkansas-flips-mississippi-state-football-recruiting-commitment-293623273/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T21:34:13.946Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/jourdan-butler-arkansas-flips-mississippi-state-football-recruiting-commitment-293623273/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "36f6b31c35315e7f",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma Set to Lose Offensive Lineman to Transfer Portal, per Report",
-   "url": "https://www.si.com/college/oklahoma/football/oklahoma-set-to-lose-offensive-lineman-to-transfer-portal-per-report-01m8prsnk9d0",
-   "outlet": "si.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T21:34:13.946Z",
-   "sources": [
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/oklahoma/football/oklahoma-set-to-lose-offensive-lineman-to-transfer-portal-per-report-01m8prsnk9d0",
      "source": "Perplexity Search"
     }
    ]
