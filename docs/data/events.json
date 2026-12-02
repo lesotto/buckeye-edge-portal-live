@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f42b69106a9841a4",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Potential FSU QB option to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1cwOWJGbHdLaWZvc0VJbUdsa0FPRW5DamdhYTlTUEZJeTY4ZWd6ZFRmVi1xZmZlMEFoMlpQOV9HcTJicjc4eUVIdlF4dHZpdWs4TVJpUzlYc2FNN3hjdjkwa0xIb3RfM0lhQVRQT2Q2TDQyLS1LMjh6R0FFSG9fT0xWRm9EbEs4LTBaa0VBR085cmROVF9sT1dtZWtmSVBtTWR4UGMxcmNPSkUxTEpNb2lEaDhHZmNDUlNNd1V1YWJOWVlEREREMFcyTllzdGRuWXNvQzZ1YUhyTXJaNGc?oc=5",
+   "outlet": "FSU Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T12:14:00.000Z",
+   "first_seen_at": "2026-12-02T12:32:30.260Z",
+   "sources": [
+    {
+     "outlet": "FSU Wire",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1cwOWJGbHdLaWZvc0VJbUdsa0FPRW5DamdhYTlTUEZJeTY4ZWd6ZFRmVi1xZmZlMEFoMlpQOV9HcTJicjc4eUVIdlF4dHZpdWs4TVJpUzlYc2FNN3hjdjkwa0xIb3RfM0lhQVRQT2Q2TDQyLS1LMjh6R0FFSG9fT0xWRm9EbEs4LTBaa0VBR085cmROVF9sT1dtZWtmSVBtTWR4UGMxcmNPSkUxTEpNb2lEaDhHZmNDUlNNd1V1YWJOWVlEREREMFcyTllzdGRuWXNvQzZ1YUhyTXJaNGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "7f65ced74ec2258c",
    "type": "committed",
    "player": "Ace Herman-Dawson",
@@ -8125,6 +8148,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/usc/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
      "source": "Perplexity Search"
     }
    ]
@@ -18750,29 +18778,6 @@
     {
      "outlet": "OU Daily",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT2IxY09sUWhoZEtlYUFqbjBNaXJJMGphTHFQNmF1dFFXZ0VMelFhMW9vRC1UY1U5X2dudE9wQTNFOEY3Y0U2eFJYWHV5N1dwZlBxVm5pT0JIbWZuMV9iZS0xT2VWQWM3VDN4SmFOWmstY19WeVFKdllSMm1mUGxwQ1huUUVRMnhfeWFaN2c3UXVfZ1h1Mm11Qk9NSnFWdkhxbUFEMDhmTHEtQnhmZGVQc3B0c2I1c0tqelp0eFhfaGNCaVhVUDBXay1oN2pGRkVqbi02UWUyaUdkUDJPNkdQekdRcFlDX3ZIc2RR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "791f2f49361b8e22",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "New crypto address withdraws 5,000 Zcash worth $3.62M from Binance",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNV92VEV4MjRGUEZiV01lZU42UHRRRkEyMDZKNjNJbjJfcW1fdG9tczNnUFpuWTNRMmR6d3RTNjJGZHNYWUZTVG9IbHJoa2pYaUFDMWI0MlpQZWhOLXNaaFZLVDEyZmx5Q1B0WFFibm1vNEJzQW1fTGo0b3FiZmVXNw?oc=5",
-   "outlet": "Pluang",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T03:53:31.000Z",
-   "first_seen_at": "2026-11-29T03:53:31.000Z",
-   "sources": [
-    {
-     "outlet": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNV92VEV4MjRGUEZiV01lZU42UHRRRkEyMDZKNjNJbjJfcW1fdG9tczNnUFpuWTNRMmR6d3RTNjJGZHNYWUZTVG9IbHJoa2pYaUFDMWI0MlpQZWhOLXNaaFZLVDEyZmx5Q1B0WFFibm1vNEJzQW1fTGo0b3FiZmVXNw?oc=5",
      "source": "Google News"
     }
    ]
