@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "688d0167bf4191ca",
+   "type": "committed",
+   "player": "Paisios Polamalu",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Safety Paisios Polamalu flips commitment from Stanford to USC!",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlpscjRHRC1mYXB6aVQxT05GTWlnNGI2TzRnTlJEY2FnVjBrWml2VzhfSERvcTBRTWtpOXVaMVFGOWZJbjVOdUZBc1pjTWltVXg0aENORjhfM3V4U0Q1R2JUQXl5aXZlNE1UbGJCdk82akF4ZVp6VmJnTXNGaGdQcFZOckFXcjhXdHMycnpFNEh0RGhWN3FhOElSM0stYVZidW1vSW8yRmc?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T04:20:11.000Z",
+   "first_seen_at": "2026-12-02T05:52:15.032Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSlpscjRHRC1mYXB6aVQxT05GTWlnNGI2TzRnTlJEY2FnVjBrWml2VzhfSERvcTBRTWtpOXVaMVFGOWZJbjVOdUZBc1pjTWltVXg0aENORjhfM3V4U0Q1R2JUQXl5aXZlNE1UbGJCdk82akF4ZVp6VmJnTXNGaGdQcFZOckFXcjhXdHMycnpFNEh0RGhWN3FhOElSM0stYVZidW1vSW8yRmc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b8a2a1b1a1af210f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona State Transactions: Transfers and Commitments",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHQ3MEZqNjhsNjZhZTVtOEVoS0RSdmo5VWlNLVQ3NkpPdzVnWTNxSk9OWFRaZ1U4UGFiYkltWmpjY01BeVc2cFRmSXl2NkdoT0pKbUx6Mk5kX2NqTXpVdlYtTFFNY0ZRV196WnFzbGV0ajJVZkkzYy11Zk0yQVNJMQ?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T20:54:12.000Z",
+   "first_seen_at": "2026-12-02T05:52:15.032Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHQ3MEZqNjhsNjZhZTVtOEVoS0RSdmo5VWlNLVQ3NkpPdzVnWTNxSk9OWFRaZ1U4UGFiYkltWmpjY01BeVc2cFRmSXl2NkdoT0pKbUx6Mk5kX2NqTXpVdlYtTFFNY0ZRV196WnFzbGV0ajJVZkkzYy11Zk0yQVNJMQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9a383818fe0a1d5e",
    "type": "visiting",
    "player": "Gio Jackson",
@@ -4898,6 +4944,11 @@
      "outlet": "Raleigh News & Observer",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsUmdfV2RYZmd4TjIxa0JhdmNLSnA1SjFtY0NNTmMxMU1aWUd5TXg3MlU0dFpFSVc1YTlNcmg0azE1TTItTFh0OHJVZ2l1c2hxM0hoNTd4R2E4TWRpZzRScjVVYXowbXg3?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkR4Y2JnOVNlTl9CRm5aLXhxS3YxWDF4OWRpbnMydHlSbkktdXZsTmlLTWwtTDcxdjA3azRqcGxUY3hIekVaOTRyYWprMzlWVS11S2xqU3JXaFZDMG1wZVRJbHdSVFUzSkRTVk1NeWtLRUJvT05sSzUybGlyeHBmUW9mRExtNnVkcXhkRml5V0ZHOThFOUVCWk9wSmk5cG5WNzFldEdGcW05ZlZsM2c?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -8820,7 +8871,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "5 spots Michigan State football needs transfer portal help",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTm5QblpKVTVLUzJBSVpGNl82N2dPbkx4MlNqSnZwQktNakdlZEJRTm1vX29nV0dydW91djd4czRXaW9fMEVOWElJNkdfdm1aRGF0LVVPQTdNLWNiWV9tWmRjWGNvcEJacG90QXYzRjNaVjNsWjc4MU5IZVFiYnN6OWFIb2ZtNWdxaGJEX0xLRUlLQmE2YTgzOV9XWXlBd1Nob1lFRHFlTUoyUVN4YkVPb202bFlHclVUdVZfUFBDU3NwNFhRanFjNzN0Q29UZVVWTzBTV0pDQi1wRTlpTGlzOUFEbHlkWjNKTXFKWmQzTVJ1V0dDWVlWaHoyOA?oc=5",
    "outlet": "Detroit Free Press",
@@ -8833,6 +8884,11 @@
     {
      "outlet": "Detroit Free Press",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTm5QblpKVTVLUzJBSVpGNl82N2dPbkx4MlNqSnZwQktNakdlZEJRTm1vX29nV0dydW91djd4czRXaW9fMEVOWElJNkdfdm1aRGF0LVVPQTdNLWNiWV9tWmRjWGNvcEJacG90QXYzRjNaVjNsWjc4MU5IZVFiYnN6OWFIb2ZtNWdxaGJEX0xLRUlLQmE2YTgzOV9XWXlBd1Nob1lFRHFlTUoyUVN4YkVPb202bFlHclVUdVZfUFBDU3NwNFhRanFjNzN0Q29UZVVWTzBTV0pDQi1wRTlpTGlzOUFEbHlkWjNKTXFKWmQzTVJ1V0dDWVlWaHoyOA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjlHVjZUUVVZM2xXWjJpeVItblEza2tiLWtUcEFMb09JRTRnbGxhRk9RZ2xiSElwdGZKZFRJTWlWODdSVExDNU9oWXU2TF9JbDdYaVIyX1kyamxHMEtXYUZkZHNaRnN2ZmF2Y1lRVmd1dzlnZnk0TkQ1dXA4WmFtSWRpYzFpcWl1aEpHY3JZb3pIVS1Qc2Yw?oc=5",
      "source": "Google News"
     }
    ]
