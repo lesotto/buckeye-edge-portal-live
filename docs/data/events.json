@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "16e3a97366e0e10a",
+   "type": "committed",
+   "player": "Heat Check",
+   "position": "CB",
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Heat Check: Flip buzz for top Sunshine State recruits leads intel on eve of National Signing Day",
+   "url": "https://247sports.com/college/ohio-state/longformarticle/heat-check-flip-buzz-top-sunshine-state-recruits-intel-national-signing-day-293670111/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T06:22:14.449Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/longformarticle/heat-check-flip-buzz-top-sunshine-state-recruits-intel-national-signing-day-293670111/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "85f5bc73cb5b40fa",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "BOOM!!! Ohio State opens week with multiple flips in 2027 class",
+   "url": "https://sports.yahoo.com/college-football/articles/boom-ohio-state-opens-week-100100830.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T06:22:14.449Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/boom-ohio-state-opens-week-100100830.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "fffb8e1a1b8af195",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "“For The Buckeye Fan Who Needs To Know More”",
+   "url": "https://buckeyesports.com/wp-content/uploads/formidable/2/2025-12-20_BSBOnline.pdf",
+   "outlet": "buckeyesports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T06:22:14.449Z",
+   "sources": [
+    {
+     "outlet": "buckeyesports.com",
+     "url": "https://buckeyesports.com/wp-content/uploads/formidable/2/2025-12-20_BSBOnline.pdf",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "3ce9c9cbcf8df77b",
    "type": "visiting",
    "player": "Breakfast Buffet",
@@ -9018,6 +9087,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/north-carolina/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
