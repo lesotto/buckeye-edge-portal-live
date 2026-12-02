@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "a4bddb8ee01ed2ab",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators Football Transfer Portal Tracker",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
+   "outlet": "WRUF 98.1 FM",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T16:25:29.000Z",
+   "first_seen_at": "2026-12-02T20:12:45.880Z",
+   "sources": [
+    {
+     "outlet": "WRUF 98.1 FM",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "437bb95a0486c060",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Alabama RB Recruit Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkh3VFVpMjM2YlNtdTFGYTRMclRyWnVDLW1oaHZkYURRWS1xWDJTMUlqdTNWSTFXdXZHQzVXeUUtQ2lmMkx0dnlmaGVqTm9lblZ0d0ZkMHM5aW5zdkwzWk5zSi1wZ0pZbGpmem5kUXJBX1dtM1d5ZDdCYkRlV0ZHa2JndGpQdjF6VG1qeE56dVpaeWVOejZscWQyc18xQ2M?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-11-30T20:50:09.000Z",
+   "first_seen_at": "2026-12-02T20:12:45.880Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkh3VFVpMjM2YlNtdTFGYTRMclRyWnVDLW1oaHZkYURRWS1xWDJTMUlqdTNWSTFXdXZHQzVXeUUtQ2lmMkx0dnlmaGVqTm9lblZ0d0ZkMHM5aW5zdkwzWk5zSi1wZ0pZbGpmem5kUXJBX1dtM1d5ZDdCYkRlV0ZHa2JndGpQdjF6VG1qeE56dVpaeWVOejZscWQyc18xQ2M?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ae2eec4a8ca1cbe4",
    "type": "committed",
    "player": "Red River Rivalry",
@@ -692,6 +738,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlhqS0g2cXR4NmRUSWQwcUF5MkVaaXhiUW1IVGZFY1VVbnVzSGQwUUl1VUdfZVp2ZV9rN0UwUXBMaXpOR1ZNVUF4VGxDZ3NFZUc4ak9pdXFmdm1lVHlIZzE1aE1pSmF1aS1nR1Z0bHpDRGxEUld4dUt0VWNhTFpTUGFjYTQ3MG80NVBXRGZLVzhpbHNmaVo5ZVdFR3VySDZsUnQ0?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3ZPZnd1ZTJ0TmJDOEI5eHNKb256Z3l6T0NpVXpETldNN1phc2ZzdVJSUW8tY2FCaUtvWXI1ZTE2aTVTdjdkZWhHTGpWc0RwX0pGLU9uNE5VNlNqeGtUenBtbmdUTUhPVDc4eTNzeFNuWVR4eWZmTHNkaENPNEtYaG50Y2x2UnF3bzVrNlIxSi1PeUNHT25YZC1Mei1DX3cyWWZ5VkV3cWZSMjQz?oc=5",
      "source": "Google News"
     }
    ],
@@ -9149,6 +9200,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0J1R1VTWWlaRW5PUFBKSUNDRDFFc3dId0UwZndVVk5ZM1FIVUJlc2dvUjRnZXM5NVlwTzdUci1RYUMxNmlBc1JHamplY0FIazB1Q25jNXU0Z3BiWFU2M1Q0dUdTa19Pbi1yWHlMQWlQNjZPdmZiMHpqQm1pVjBqZlBwcXhqYVBjTGNuNFBBY2g2NFo0N3pSQzBZdDNjelo5YkRaQ19n?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/2026-football-transfer-portal-tracker-205759896.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18291,67 +18347,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921509.png",
     "url": "https://www.espn.com/college-football/player/_/id/4921509/rickey-gibson-iii"
    }
-  },
-  {
-   "key": "c1d1578c98b1abe0",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Big Ten Starting QB Makes Decision to Enter College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFpheklIYmNiQTVPZUhybjE3MC1ZNlZUb2Q4MjhhcnZyUjRJWmV0NnpPbU1OOEtGb1FFWHk4TXlOOG93V3VIX1k2d3ZjUU5HSTRuRkItOERQUkF2M2VscXBqSHFfQUF6SUtlSFR0T2IzOF9HaFBHLVR2d3Y4LVM5aVZWdVJLemk4VzZGelRDRlNkZzBaOERpZHFjNTVZcllfYklod1hPdUhHbnZHamplRQ?oc=5",
-   "outlet": "Athlon Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:57:20.000Z",
-   "first_seen_at": "2026-11-30T19:57:20.000Z",
-   "sources": [
-    {
-     "outlet": "Athlon Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFpheklIYmNiQTVPZUhybjE3MC1ZNlZUb2Q4MjhhcnZyUjRJWmV0NnpPbU1OOEtGb1FFWHk4TXlOOG93V3VIX1k2d3ZjUU5HSTRuRkItOERQUkF2M2VscXBqSHFfQUF6SUtlSFR0T2IzOF9HaFBHLVR2d3Y4LVM5aVZWdVJLemk4VzZGelRDRlNkZzBaOERpZHFjNTVZcllfYklod1hPdUhHbnZHamplRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMWdrT1p3QWZrS0ZOblRLbE14TTlVZ3RnbXUxWUdRNWFlRkQ4TE1Za2ZIaUhZNk9qempLM0tGdmNKZEJYX2hLeDFxM2tqUWVQdEF4RFJBa3JCVk45emMwR3d6X29YMnEwQU1PZi1CcndBVnNZMHFtUTE4My1DXzhVUERHVUNHb0tkRlJCY3V6VjB2SExQT0E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/big-ten-starting-qb-makes-195720325.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yardbarker",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmtSd0k2U25VdHFHODl4eFlRU3RzMW10c0JOSWFzaVU2OXZqdWtuYXhqR0VHb2RDLUUzanJpZmZsc1huZk9sdGQwTWZLRVJJak9DWklyVlJONmlkWk5QeDJSTEswWWZWMFZiS19MMWhVcXZLRTJKYThiYktqZTNUb3h0elowX0ptbGgzVVV6U2Q1RVhHTlFkWUtZNWduaGdObW9jcWFxWkFTeVlKaGkzWUI5YjF4YkpXME1qZHhkeUYxeEh5cWFnY25oa1BhN29ER3pRM2E5bllLU3VOMzV6WA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bdf08255f5d1bb00",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma QB Makes Decision to Enter the College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOG4tV0t3Y3lWZmdwUHVBejNBVEZ4S1VPUzlGUWxjOU5BeU1OYl8xYWU4YkVxell1cmFXVlROejFZdWhkcDRtTUxKaWhJQ3BnTkFHUjRYZkhRcUFVeWIxd2RzQWZmUm5YVnRqc21CUU5NdVFEVlVNaS16SHpXT3EzeDYyMTlzMkh1cUNNelVtMVVVMnUxdGZJSTVheGxIYll1Y2t6UzlyYw?oc=5",
-   "outlet": "Athlon Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:43:50.000Z",
-   "first_seen_at": "2026-11-30T19:43:50.000Z",
-   "sources": [
-    {
-     "outlet": "Athlon Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOG4tV0t3Y3lWZmdwUHVBejNBVEZ4S1VPUzlGUWxjOU5BeU1OYl8xYWU4YkVxell1cmFXVlROejFZdWhkcDRtTUxKaWhJQ3BnTkFHUjRYZkhRcUFVeWIxd2RzQWZmUm5YVnRqc21CUU5NdVFEVlVNaS16SHpXT3EzeDYyMTlzMkh1cUNNelVtMVVVMnUxdGZJSTVheGxIYll1Y2t6UzlyYw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
