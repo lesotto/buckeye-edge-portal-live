@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "384fb5b7b3a86ff1",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Where are former Ohio State men's basketball players suiting up this year?",
+   "url": "https://www.fresnobee.com/sports/article318334023.html",
+   "outlet": "fresnobee.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-02T10:12:30.905Z",
+   "sources": [
+    {
+     "outlet": "fresnobee.com",
+     "url": "https://www.fresnobee.com/sports/article318334023.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2646c87942f78343",
    "type": "visiting",
    "player": null,
@@ -259,6 +282,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/sacred-heart/LongFormArticle/heat-check-flip-buzz-top-sunshine-state-recruits-intel-national-signing-day-293670111/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/longformarticle/heat-check-south-carolina-flip-buzz-memphis-trending-signing-day-eve-293670111/",
      "source": "Perplexity Search"
     }
    ]
@@ -18739,29 +18767,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbU9sUHh2VXdueUR4RDZfeG1vcHRRbjM2WkMwYUZZQThRUTY4LWJYMUp4dUlXUFg4MDV6UWcyVzdwam5scTBvYjZfREVIYWhCWk5TSmpDOHBfNkJfODVORGo5UzUzY2ZocmtUdHZtaUgydXdBMjJ1emJtbmVNcTBvbDJrOGsxQ2MxN04zMVdYZGJmSzRCaWJuaDA1SHF5NzRMRGRpTVJwZ3REa1dxbm1aZ2tCYkh2cnJrTTVKY3NfQ3owMFo1dVNOTlpkeTRSSFNpNkNvR3M2TzZKUE4yenZjQnBvZTY4YnBxclpsSUNidS0xNVljV2c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "415962ce2e0a5744",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State commits react to Buckeyes' monster 45-0 rivalry victory over Michigan",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFo3bDh0MDRZUmJrbldWMGJzU3NueDBEclREeGJfbVhackIwdVJjVU9nT1hhY0Fkdy1wTFJHU1FyM2xiZHliaVFVX21YYmREaDUwMkhhUDRhTEFUeTdialgxU2ZKNXNWbGJlSmtDWW5sU0U0S0k0UWIxcE5jRWVtUWRtZlBlVVRadTY5dG5wdnVLOThiMjJXU19VOWxRV3k2dWRqcURJZDZ0Rm42c1lMS0JVNk1DdldNM29QVGxLUWtSbjBBSXVSYUhudGlKMUNIOExBai13U2dySW9wVV9Dbg?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-28T21:34:00.000Z",
-   "first_seen_at": "2026-11-28T21:34:00.000Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZFo3bDh0MDRZUmJrbldWMGJzU3NueDBEclREeGJfbVhackIwdVJjVU9nT1hhY0Fkdy1wTFJHU1FyM2xiZHliaVFVX21YYmREaDUwMkhhUDRhTEFUeTdialgxU2ZKNXNWbGJlSmtDWW5sU0U0S0k0UWIxcE5jRWVtUWRtZlBlVVRadTY5dG5wdnVLOThiMjJXU19VOWxRV3k2dWRqcURJZDZ0Rm42c1lMS0JVNk1DdldNM29QVGxLUWtSbjBBSXVSYUhudGlKMUNIOExBai13U2dySW9wVV9Dbg?oc=5",
      "source": "Google News"
     }
    ]
