@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0c385d6a2c59e838",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State signs 24 players to its 2027 class in a drama-free Signing Day",
+   "url": "https://sports.yahoo.com/college-football/articles/ohio-state-signs-24-players-100100370.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T21:24:33.702Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-signs-24-players-100100370.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9bf05653f1f3ea98",
    "type": "committed",
    "player": null,
@@ -1866,6 +1889,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-blake-barnett-293827355/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "themercury.com",
+     "url": "https://themercury.com/k_state_sports/k-state-qb-blake-barnett-announces-transfer/article_4855b492-5647-4c07-9b03-0b7fb9c2d823.html",
      "source": "Perplexity Search"
     }
    ],
@@ -18549,29 +18577,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTXVzd3k5aHRkUFVBaHFMUnJjNzB0R3M3TWx1c3hsWVRNTzZ5X3BjbmVTV2xEaUlQRjlLMGs5eUJ1Y0k5dk56MEJNNV9NTGVaQ1hId1Nrb0xqMWwxbmxvd1dNbEJpQzBJNTgxbDlNa2txTlU4OXRjR0tTa1RWYjNhOXhEdTFxZXQ2d0wyNDZyc1E1dW9pWk1JSERNRl9kbENPV2JMSjN2WlV1ODhKdHNhWTVrRUZkR0tiX01rbUZ0Wkl2ZV94SzRKV3FkOUt6ejNCd3VnbGZiSmU4UGs1ZzZwQ0hUWTJGTU0?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8f32a3f6f97ba41b",
-   "type": "news",
-   "player": "Rumors Trend",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State’s Devin Sanchez Transfer Rumors Trend With Texas",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlhsUDBXZEpqS2VqZ2pHcF9BdTV3Zy1yeU9jQjg5enJOcUVrTm9Ddy00VzNVdjR0T0wzb09EblpGWG84NlJSYUs0OVBYV0hIU1RNTWNNQ3ZJbjdpZmFvUUdZc240ZnIwQ245UkV6dHp5dzVJV0hRd1ptekxEWlkyLXZOVlZNM29TSEtCdVQtT3N4YVlBancxOG40bWM3SDF5RTR1NU1Ea0xYOFRObGc?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T12:44:48.000Z",
-   "first_seen_at": "2026-12-01T12:51:29.792Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlhsUDBXZEpqS2VqZ2pHcF9BdTV3Zy1yeU9jQjg5enJOcUVrTm9Ddy00VzNVdjR0T0wzb09EblpGWG84NlJSYUs0OVBYV0hIU1RNTWNNQ3ZJbjdpZmFvUUdZc240ZnIwQ245UkV6dHp5dzVJV0hRd1ptekxEWlkyLXZOVlZNM29TSEtCdVQtT3N4YVlBancxOG40bWM3SDF5RTR1NU1Ea0xYOFRObGc?oc=5",
      "source": "Google News"
     }
    ]
