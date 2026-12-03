@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "7e032a3ddc4ca976",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "App State 50-Catch WR Makes Transfer Decision",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFZYZ2RDc3otUDVoNXRhS1VjNGViRmZvcDJJMnlaU2lQVVRJVzF0M1FBMjgzREIwWEJIZEstd3ROZGgxTHZNNG5oSDM5a2dVWHpUeDUycFl4V0RwSFpWZUExeXNQMXFYSURxbGJsc01MZmFZb0h4eWdWQV9FTkJCcDdQRTdTc3VwZ2ExNWthWHo?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T02:15:46.000Z",
+   "first_seen_at": "2026-12-03T03:03:46.801Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcFZYZ2RDc3otUDVoNXRhS1VjNGViRmZvcDJJMnlaU2lQVVRJVzF0M1FBMjgzREIwWEJIZEstd3ROZGgxTHZNNG5oSDM5a2dVWHpUeDUycFl4V0RwSFpWZUExeXNQMXFYSURxbGJsc01MZmFZb0h4eWdWQV9FTkJCcDdQRTdTc3VwZ2ExNWthWHo?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "684c111f98160dc7",
    "type": "entered",
    "player": "Another Texas",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Another Texas A&M Defensive Back Enters Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3hDNG5MWWYyblVTNHo1VTE2VjQ5VkVFVVhZREt5WUZTMWpJSDFTbFYwLWdQeFhjX0V1dGRtajVEWEdlU0JwMThyUDlnTG9ObEo2TnFPU04zeTNuU1VqNWthaFlRSWx3dmRWQ3hoNENwZF8tWURubVZMYVpLdFJOb1kyRzZWTmYwV0tQZm9jRmxHVlltUHZtRm82WQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -20,6 +43,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR3hDNG5MWWYyblVTNHo1VTE2VjQ5VkVFVVhZREt5WUZTMWpJSDFTbFYwLWdQeFhjX0V1dGRtajVEWEdlU0JwMThyUDlnTG9ObEo2TnFPU04zeTNuU1VqNWthaFlRSWx3dmRWQ3hoNENwZF8tWURubVZMYVpLdFJOb1kyRzZWTmYwV0tQZm9jRmxHVlltUHZtRm82WQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/tamu/football/another-texas-am-defensive-back-enters-transfer-portal",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18282,29 +18310,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
     "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
    }
-  },
-  {
-   "key": "d7774af235ad4b07",
-   "type": "committed",
-   "player": "Tranard Roberts",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMITMENT: 2027 RB Tranard Roberts commits to Alabama",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONjV6WmxEUC1BVnN1Nnl6UkE2YWRKdEJ2S09nY0lhdVQwcGxEeGxjMjAzUGcyN0ZwUWozOTMxbldlaV91S2lCM0pJLUdNazg0Rk5xU2Z6bV9VM2pVYnhHZE9JZGhtRG9BRlByWUs0RnlnQTJ1c0hnZ0ZpUjZISDdGZm1wSy1vVktzYUl6UE5TdEZWb2k4YjUxdkRVR2UxMjFaY0xRLVRXSWdKbC1LR1ZfOVRuRQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T20:20:23.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONjV6WmxEUC1BVnN1Nnl6UkE2YWRKdEJ2S09nY0lhdVQwcGxEeGxjMjAzUGcyN0ZwUWozOTMxbldlaV91S2lCM0pJLUdNazg0Rk5xU2Z6bV9VM2pVYnhHZE9JZGhtRG9BRlByWUs0RnlnQTJ1c0hnZ0ZpUjZISDdGZm1wSy1vVktzYUl6UE5TdEZWb2k4YjUxdkRVR2UxMjFaY0xRLVRXSWdKbC1LR1ZfOVRuRQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
