@@ -1,6 +1,149 @@
 {
  "events": [
   {
+   "key": "4ee0dc3a238af18d",
+   "type": "entered",
+   "player": "Hayden Benoit",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Grambling State Quarterback Hayden Benoit Plans to Enter Transfer Portal",
+   "url": "https://sneakershoptalk.com/grambling-state-quarterback-hayden-benoit-plans-to-enter-transfer-portal/",
+   "outlet": "sneakershoptalk.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T13:04:01.732Z",
+   "sources": [
+    {
+     "outlet": "sneakershoptalk.com",
+     "url": "https://sneakershoptalk.com/grambling-state-quarterback-hayden-benoit-plans-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5306457",
+    "name": "Hayden Benoit",
+    "team": "Grambling Tigers",
+    "team_short": "Grambling",
+    "abbr": "GRAM",
+    "color": "#ee8601",
+    "alt": "#ffd10a",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+    "pos": "QB",
+    "jersey": "3",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5306457.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5306457/hayden-benoit"
+   }
+  },
+  {
+   "key": "38b65332b0453c66",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Football Transfer and Roster Tracker - Four new additions, one more out",
+   "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T13:04:01.732Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "5494f70b03463b6a",
+   "type": "entered",
+   "player": "National Signing",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "National Signing Day top 25 recruiting rankings: Which college football programs landed the best classes?",
+   "url": "https://247sports.com/college/transfer-portal/LongFormArticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T13:04:01.732Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/transfer-portal/LongFormArticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "efc5208a51e8e3fe",
+   "type": "entered",
+   "player": null,
+   "position": "DL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Gators Lose Heralded Freshman DL to Transfer Portal",
+   "url": "https://www.si.com/college/florida/football/gators-lose-heralded-freshman-dl-to-transfer-portal",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T13:04:01.732Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/florida/football/gators-lose-heralded-freshman-dl-to-transfer-portal",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "f23cc84572dfac82",
+   "type": "entered",
+   "player": "Aaron Ford Jr.",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "TRANSFER PORTAL: Alabama State Defensive Back Aaron Ford Jr. Announces Plans to Enter NCAA Transfer Portal",
+   "url": "https://sneakershoptalk.com/transfer-portal-alabama-state-defensive-back-aaron-ford-jr-announces-plans-to-enter-ncaa-transfer-portal/",
+   "outlet": "sneakershoptalk.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T13:04:01.732Z",
+   "sources": [
+    {
+     "outlet": "sneakershoptalk.com",
+     "url": "https://sneakershoptalk.com/transfer-portal-alabama-state-defensive-back-aaron-ford-jr-announces-plans-to-enter-ncaa-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5302417",
+    "name": "Aaron Ford Jr.",
+    "team": "Alabama State Hornets",
+    "team_short": "Alabama St",
+    "abbr": "ALST",
+    "color": "#e9a900",
+    "alt": "#0a0a0a",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+    "pos": "DB",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5302417.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5302417/aaron-ford-jr"
+   }
+  },
+  {
    "key": "af3013017b439a4e",
    "type": "news",
    "player": null,
@@ -1543,7 +1686,7 @@
    "player": "Derrick Coleman Jr.",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "COMMIT: Arizona lands elite 2028 defensive back Derrick Coleman Jr.",
    "url": "https://www.247sports.com/college/arizona-state/article/derrick-coleman-jr-arizona-commit-wildcats-2028-db-293778937/",
    "outlet": "247sports.com",
@@ -1556,6 +1699,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://www.247sports.com/college/arizona-state/article/derrick-coleman-jr-arizona-commit-wildcats-2028-db-293778937/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "tucson.com",
+     "url": "https://tucson.com/sports/arizonawildcats/football/article_7d03ac71-b28f-446e-bd06-7e8c9d870ef4.html",
      "source": "Perplexity Search"
     }
    ]
@@ -2064,6 +2212,11 @@
     {
      "outlet": "football-techs.com",
      "url": "https://football-techs.com/story/former-alabama-db-makes-transfer-decision-after-arrest-dismissal-a5222ecce0/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "highlights.mainmarket.com",
+     "url": "https://www.highlights.mainmarket.com/news/former-alabama-db-makes-transfer-decision-after-arrest-1hihj6i",
      "source": "Perplexity Search"
     }
    ]
@@ -18019,150 +18172,6 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-losing-2-player-030957969.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "81323e3c912e5ad5",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "In-State Native, WVU Football CB to Hit Transfer Portal",
-   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-   "outlet": "@mountaineersfandom.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:17:40+00:00",
-   "first_seen_at": "2026-12-01T01:21:03.424Z",
-   "sources": [
-    {
-     "outlet": "@mountaineersfandom.bsky.social",
-     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "WV Sports Now",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM3RSMkhyRGE4eVNFWmlVSnh3QW9GSUMxOTdyU2xjVDJvMWU0RFFYT1FWWDQ5b2pscl9pb21DZWZRYi1WSHE4dkhQMTFZdEhfWjB6Mnh0OTl5TG1nTXVZLVMtMXNXeE9TUjZmWUNKT0MzUnNpbzlTdE1nVGpwd2tsLXd3cFFWQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "570747796832c93e",
-   "type": "news",
-   "player": "Bryce Underwood",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan’s Bryce Underwood Has Logical Transfer Fit",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUJmcE16SC1GTUFXYlFpVFp3STVNOXIwVzZiOExRdzF2UFF1MWRXM3dlWUQya2JobWpxTU5WUWlOSXN2N3pJaWprbFpuRVZqRWU2TVVVMVJnbW9vbV9NYWhpU1Q0d1lDam5OZlVtYVFKUEx4dGlPbG1iMFlONFFxLVlzZ2dTWWJfMGxTM2c0TnFoeWF5bkxBZm81aHlONnJIQmhwdEp4MGl3WDA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:52:03.000Z",
-   "first_seen_at": "2026-12-01T01:21:03.424Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUJmcE16SC1GTUFXYlFpVFp3STVNOXIwVzZiOExRdzF2UFF1MWRXM3dlWUQya2JobWpxTU5WUWlOSXN2N3pJaWprbFpuRVZqRWU2TVVVMVJnbW9vbV9NYWhpU1Q0d1lDam5OZlVtYVFKUEx4dGlPbG1iMFlONFFxLVlzZ2dTWWJfMGxTM2c0TnFoeWF5bkxBZm81aHlONnJIQmhwdEp4MGl3WDA?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141741",
-    "name": "Bryce Underwood",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "QB",
-    "jersey": "19",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141741.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141741/bryce-underwood"
-   }
-  },
-  {
-   "key": "1d1dc7cf39d89163",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Oklahoma Loses 1st Entry Into Transfer Portal",
-   "url": "https://sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T01:21:03.424Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://www.sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-loses-1st-entry-into-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5323a0fb9671dc9f",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma Set to Lose Offensive Lineman to Transfer Portal, per Report",
-   "url": "https://www.si.com/college/oklahoma/football/oklahoma-set-to-lose-offensive-lineman-to-transfer-portal-per-report-01m8prsnk9d0",
-   "outlet": "si.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T01:21:03.424Z",
-   "sources": [
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/oklahoma/football/oklahoma-set-to-lose-offensive-lineman-to-transfer-portal-per-report-01m8prsnk9d0",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1ad236af1a0ee969",
-   "type": "rumor",
-   "player": null,
-   "position": "QB",
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Ohio State transfer portal targets",
-   "url": "https://discord.com/topics/1204169619942801481/1577091393292210198",
-   "outlet": "discord.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T01:21:03.424Z",
-   "sources": [
-    {
-     "outlet": "discord.com",
-     "url": "https://discord.com/topics/1204169619942801481/1577091393292210198",
      "source": "Perplexity Search"
     }
    ]
