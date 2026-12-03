@@ -1,6 +1,112 @@
 {
  "events": [
   {
+   "key": "2c7558e7d09e4fb7",
+   "type": "entered",
+   "player": "Tylik Hill",
+   "position": "RB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Syracuse RB Tylik Hill will reportedly enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjBZXzBBVXozcVZWaFZoaFREX2h5NlBDNWZHbVdSWHE2eXBrUGg1V1dTVkVLcjZsV0IyeUg2aUtPM0tzdkJoMkdmZHIwbi02R1liWThSY2FZdTBMQmpUM09rOFl2eDZSTVhQaUJzVmFZMUQ5OUxxbU54UDVCeTJRRjFZVFZWV2dRZXJn?oc=5",
+   "outlet": "The Daily Orange",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T17:03:28.000Z",
+   "first_seen_at": "2026-12-03T23:54:34.149Z",
+   "sources": [
+    {
+     "outlet": "The Daily Orange",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjBZXzBBVXozcVZWaFZoaFREX2h5NlBDNWZHbVdSWHE2eXBrUGg1V1dTVkVLcjZsV0IyeUg2aUtPM0tzdkJoMkdmZHIwbi02R1liWThSY2FZdTBMQmpUM09rOFl2eDZSTVhQaUJzVmFZMUQ5OUxxbU54UDVCeTJRRjFZVFZWV2dRZXJn?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5261613",
+    "name": "Tylik Hill",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "RB",
+    "jersey": "20",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5261613.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5261613/tylik-hill"
+   }
+  },
+  {
+   "key": "21377b471b87ecde",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Arizona 'going to keep our ears and eyes open' for a QB in the transfer portal",
+   "url": "https://tucson.com/sports/arizonawildcats/football/arizona-going-to-keep-our-ears-and-eyes-open-for/article_21e5faee-181e-4271-a49b-6acd0da48cfb.html",
+   "outlet": "tucson.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T23:54:34.149Z",
+   "sources": [
+    {
+     "outlet": "tucson.com",
+     "url": "https://tucson.com/sports/arizonawildcats/football/arizona-going-to-keep-our-ears-and-eyes-open-for/article_21e5faee-181e-4271-a49b-6acd0da48cfb.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "959937671a993516",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama recruit under fire after hat-throwing commitment goes viral",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkR2ZmYwNzVrUm1rWjRJcFVlNVA2cmdtQmxMTldyQ3QzbGxnaWZ0TWViU21hS3dpakRSNThwMUZ4UnAwRW14VUxYeGNkZTd2WmtmM3BoSmc0S1h1eU0wUDc2VE51MS1Cd3ZhT2lyYUJ1VmdzU1B1QmFxQTZ3SXZpUF9MNXR6TFRkdTh4T0g2bmhzSFJTQWlUbTZHeVNKaVNIeVEzMVdUdFpsVXZiSWJuUlRrbHVCbWgzenRKYUNETDVrTzAt?oc=5",
+   "outlet": "New York Post",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T15:26:00.000Z",
+   "first_seen_at": "2026-12-03T23:54:34.149Z",
+   "sources": [
+    {
+     "outlet": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkR2ZmYwNzVrUm1rWjRJcFVlNVA2cmdtQmxMTldyQ3QzbGxnaWZ0TWViU21hS3dpakRSNThwMUZ4UnAwRW14VUxYeGNkZTd2WmtmM3BoSmc0S1h1eU0wUDc2VE51MS1Cd3ZhT2lyYUJ1VmdzU1B1QmFxQTZ3SXZpUF9MNXR6TFRkdTh4T0g2bmhzSFJTQWlUbTZHeVNKaVNIeVEzMVdUdFpsVXZiSWJuUlRrbHVCbWgzenRKYUNETDVrTzAt?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d3bc10a6151ae5b0",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Football Transfer and Roster Tracker - Two players, two commits also gone",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekw3dGNVaXVuT1NpM3ZjaW5MdzdubF91MlhIQmFsc1hqXzZIWGVRNks2aF9rQlc4SGgwQS1mTGoyVlZVY1pVeEZjbktObkRPTzB0T1FjS2ctUEFVZXh5dEJLVHFBMHlsSGdveVk1bm9xMEpQWnI2OGZtYXQtMmhuOUpjSG56WGpvQ1VlUG83anVkcnpOUjRCeUVjbHpkb2xOMktMMV9QUTEtVHoxTVRJc0hKLWdLMGZLMjRyakJKZ01FTzhhcVZvVUdBaHpYdGg5bldmSnN4c3VYSEdoR2c?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:30:00.000Z",
+   "first_seen_at": "2026-12-03T23:54:34.149Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekw3dGNVaXVuT1NpM3ZjaW5MdzdubF91MlhIQmFsc1hqXzZIWGVRNks2aF9rQlc4SGgwQS1mTGoyVlZVY1pVeEZjbktObkRPTzB0T1FjS2ctUEFVZXh5dEJLVHFBMHlsSGdveVk1bm9xMEpQWnI2OGZtYXQtMmhuOUpjSG56WGpvQ1VlUG83anVkcnpOUjRCeUVjbHpkb2xOMktMMV9QUTEtVHoxTVRJc0hKLWdLMGZLMjRyakJKZ01FTzhhcVZvVUdBaHpYdGg5bldmSnN4c3VYSEdoR2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8b6e9394087609f2",
    "type": "entered",
    "player": null,
@@ -1146,6 +1252,11 @@
      "outlet": "EssentiallySports",
      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUkpWcjd0Mm1PTmFXa0lhcWlCS2JFNzlKRTdnbjBMeFVubE9yMzNTSENXc29DSjMwUllUVDA1UVdUb3NqdTJSUFFsSWMxRkF3VFdkbXZDMnNhdFJab0tNU1FWeFV6QlZ1bl9aWmlWLWhsMGo1R0hRX213Qk9kdTNQSWdVLUdaVkN5N0pYdnppRnFDQjFSNXNFQzVlb0FHSWdZVkJTWjAxa09pRGY1SUdJWkF2OHR0V0tDQ1JuNXYycTlsdDE5emlJTl9OQVdkRHkzODFhcU4zOVB0Q2RKWXJ3cGl3TENjXy00LV9weXRSOUhjc0F6WWNUVXFMQUZ5SVRHOUxGa004WmZpQ1Y3eXYxS2c3WW9Sd25YOHRSVmFRbEI?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNajI3SGI2SnhqTGc4SlgtbGZGUzZVaEs0RHM5djRoX2RSYUpYODlhYTlmbm43SnF0TDUyeUdpV0xvb3RVLUNFXy1DdldEUy11Slg1T0NGNE1XNWtNbkdkajV1WTYxeDlTMW5tSHpqak00YkxTZ04zNUk3N0FsYXh4aXlWei1ialZBbDl5TXo1ZW5telVwb0RNNkhYVnU?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1943,6 +2054,11 @@
     {
      "outlet": "13newsnow.com",
      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNUTVjUXVhWDRKc0E4dXBxMDA2ODJObkZRQjNsVnlUQmt3bGREZVFPMElXQUZiQklGUzRleDJaSlFoOGtvTldMYk9MaHYwd2JjSGg5STJqdlU4NS1SRXAyeEhlZjJaeVhoaTdOYVRQejd5ejRyNTZVazhfbjMxelM3TXVSakEwSUdYVkMtLWFlWlJpTGkwOG0yWkhzc0hiMjVpX3doVHB1S0hTdUpZWl8yZDNiYXBOQVlqX1pvM1RNZ1FFWXdWMjNXWFRWTmJFOUd2Q2wtSTk4Y1lBMWhYUEhoaHJES3FWaC1XQXIxR2JEOW5FcG9Nbzh4aFV3c2JybVhuQ2FybUVuUkF0Wl9hVWVjdEI5blpOYk1mbm1aRC1ycWs2TEFZT09CcVc0M0N0S3pQeVhlaFAzaGFSQkZT?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "wfmynews2.com",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSUtOUmkwZ1RVaUt0YU5xVkZYbm11Tm1qc2huckZjNEdqdXVldi1wYUhxc2JZZVMyVGFlclh5S2xPMDJGVjRIVmw4LU04T3daTkU0R3h3RjlmUFlhbUJ4aUQ5Vi11QS1tdnVlN1V1aWlhYVQxbXp2bi1nUFp3aHpGSTdfWExjVjhJQnh1aE8tR29XNkhZTjcya2dZOGNjcTJZaDVERnQwckdPLVFwUERObWROUWZPY185TjRkeks4V2xZTzlXLXJQUHlPN3ItcEVVUlM3VFpvX3c0QmNpbVpwWk94Si11aXNIR2M3ODBQWWhIUzFRMm5VcldaME05Ykg3U0RSbnFCVFFvX2JrX2s1NjlZYW9ITW9GZE1aVU9qOFIwN25ZTkxIUFhhMElyc3FLYmRTZVJlelFSMl93?oc=5",
      "source": "Google News"
     }
    ],
@@ -6174,6 +6290,11 @@
     {
      "outlet": "FOX Sports",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW1ONk5vVkJXeTJNZlp4ZnFrZG5KdGQ1VmNsM2dEZkFYRXFWOXpDLW9ybVpCRnBnQmZaRHRMVVB6aXE4NmRURW9kbGItQ2RjRXNjUmlwY1VrazN1d2EtRzNWMlQzTURkNzF0TElxc2F1Njd0NDVwSE81aUtoVy1aZ0hObGlDRVhJYkJ6UVlSUm1fTW8tOFZzNnh2cHdwSzVrczRtMEdLVV9CY01Tak80RFBfcnlsU3l2TFlvRFdxQWJ3T0l5bFRr?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Pioneer Press",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXNramluNWt1ZUpkdWpxRThnLTcxNjVjNF9VckNxb3c0aGVUWlIzZk02VTc3UXNYZGZtcTgyQ3J2R0lIR0hZNkV0V0JCUHRPMGhqLXpyMnBicDZQd2dEM180QTh6NUtEZzhrQzdOVjJGbk9EY1UtM0Jrb1Fwb1VTNmdHdFJMa3NrTWdIaTlhNnNvZ0xDUm9IUktsRFBtRXpNMmlmNnliZkc1YlhjbElBZ0dhWHJwbkZPUTNZbTA0V1ZYMlpsdU1iNWgwS2s0Z1FyMXc?oc=5",
      "source": "Google News"
     }
    ],
@@ -14791,6 +14912,11 @@
      "outlet": "@clubhotashadultbar.bsky.social",
      "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3pzdz43hg2z",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmNpOVYxQnNMYi1oOEpEN1FIdF9rNDhxakwwSVNmZVdiTzducjdncG41VGpUeTBwckI4WUZLdkVNRGlXMWpsN2hfSF9ZZnNMbzFiTHVqdDNxckM4QmxnS084ZmVDbDFFVFUzNXc4Z3NXR245NlRVZGFNdFlXNnZDQlFmZU5GUUdjSnlLdEdZOTdQelRPaEtrd0gtYlg?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18390,123 +18516,6 @@
     {
      "outlet": "Chat Sports",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT056TVpQekZRQS1jdkJYWV91NXdQUXRkd05XaGVwNkpnX3BCOGRXSXVvdjFkYVd6RE9abDdYNDd3RlR5U1hNMHFuRWpjR2paTDJDZkNKeEJydWR0MTJRLTJmZV9oWjhrbS1NSGJKb09FSnVvRmFNYUF3WjJTYllxaUhtMnNwREgxNzVfVmFENDgwQVNKQ3RCRk1NMVVVcHl4WmR6OFNvX1RfMk1CeFpfOFRXbTYzaVRYWGJjNkd0X0s?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "57a88c2957ae0fe0",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida 4-Star In-State Product Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/florida-gators/florida-4-star-state-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T17:11:45.302Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/florida-gators/florida-4-star-state-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0E2N3U1LXhKcjBEMXNLalJkRmpPRXBqTWZKbGF0bWlHVEE1NngwUXJ5YTFOb1ZYYlFGUVZlN2FoN3EzZ1RxSVZxYVdxaU1vUXpYQmx5RmlVaEVCSVYyWWdkSTBjQlFQR0tPN3ByRTd4c243QXRpTnZ3ejZ0UzBCMm00Zmw2TFZaRkozbmtpcWRVcUt0QVljdWpR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d2e8a28df177d79e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "NCAA teams can rebuild quickly with transfer portal. How it works",
-   "url": "https://www.lansingstatejournal.com/story/sports/college/2026/12/01/ncaa-transfer-portal-football-dates-rules/93031545007/",
-   "outlet": "lansingstatejournal.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T17:11:45.302Z",
-   "sources": [
-    {
-     "outlet": "lansingstatejournal.com",
-     "url": "https://www.lansingstatejournal.com/story/sports/college/2026/12/01/ncaa-transfer-portal-football-dates-rules/93031545007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Lansing State Journal",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMl8xZm1kWWV6OXVEcENkNUNZNG4tVklfN1E0V1lCRTc0TEw0bWU2S2xwRUFPRmZ3d1RMMnpscGJIV0QxeFZEbWtsYVlnakhsX2RIQW52dmFYNzRfaE5rakZaVXZuR3RzU1hkcF8tUEtZZXZvX3Q0Q1EwNk15aUVaekpSMmd3TmYwOTNqY05XdlNmY25Hc2tEYnNoR2h4VllVdE1oR1dxMEdCSXJSREEzclphSDBXNmp5UWVnclJKaw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93031545007?channel=vqx101",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ncaa-teams-rebuild-quickly-transfer-163628315.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "057694336e453d4f",
-   "type": "committed",
-   "player": "Philip Rivers",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Philip Rivers lands first NC State Wolfpack commit from his own backyard",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1U4TkZhYVRETE5OZENDZjdYYkd0OHg0dUpicVZ1Z2txWEZqUTNGb25ENHJnZ2lLcmVQcUpwd1hFOVZZNDY5WUZIeFF6QUpmZ3ZXaG1XWWcxa2l6NGFGWDJsMklwZC1HT0pwb183ZDN3ZkNILXVHeEpDY1piT1Nway1McTM3ZC1ydnROS1hoT2hYc1ViM184NVJad2laTEVUYk5faUpwUlJTX0hKM2k2YzdxZF9KNENGSGNzcThoQ2JyNC1QU0ZWUDhoNGE?oc=5",
-   "outlet": "Lyndy's Sports Annuals",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:03:00.000Z",
-   "first_seen_at": "2026-12-01T17:01:45.004Z",
-   "sources": [
-    {
-     "outlet": "Lyndy's Sports Annuals",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1U4TkZhYVRETE5OZENDZjdYYkd0OHg0dUpicVZ1Z2txWEZqUTNGb25ENHJnZ2lLcmVQcUpwd1hFOVZZNDY5WUZIeFF6QUpmZ3ZXaG1XWWcxa2l6NGFGWDJsMklwZC1HT0pwb183ZDN3ZkNILXVHeEpDY1piT1Nway1McTM3ZC1ydnROS1hoT2hYc1ViM184NVJad2laTEVUYk5faUpwUlJTX0hKM2k2YzdxZF9KNENGSGNzcThoQ2JyNC1QU0ZWUDhoNGE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXhHbHRlTm1mX1NtUy1tRHl6VFhNTGFfc2plR2RJU2xvRXhuZ01EdGxIN1M1azBiaE9Ba295azctZVJUMklMaVdIXzRHakJVenRtVlVUVGlEZjhSWjBnbXdWdzlmRExDaWI0cDNCS3h2bXJGa0h3RXRldEtrSjViVE5FOWhqbVVNYk5JSXZvS1RWdlJwc2k3UGtR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "449a334dda6b5cc1",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Jackets' top tackler Harris to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONWJkME5kcklYU0g3cE5LWEFwMVlUa0Q2RWF1SmlEQVo1QjlJSkxKOFZJcWJLVk1iNmNZemZIcUZnbnh6TzJpS3lPbk1TN3ppOVA2N0NCOTNDNkduWmhDMWtGbmE1N2VxZ0tsR1dkYk1COXc4di10NDhqVDFJQW9ySmI3Mk1rSk5rbWxONF8wMktxUHlQOVp0Y0w1TQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:34:18.000Z",
-   "first_seen_at": "2026-12-01T17:01:45.004Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONWJkME5kcklYU0g3cE5LWEFwMVlUa0Q2RWF1SmlEQVo1QjlJSkxKOFZJcWJLVk1iNmNZemZIcUZnbnh6TzJpS3lPbk1TN3ppOVA2N0NCOTNDNkduWmhDMWtGbmE1N2VxZ0tsR1dkYk1COXc4di10NDhqVDFJQW9ySmI3Mk1rSk5rbWxONF8wMktxUHlQOVp0Y0w1TQ?oc=5",
      "source": "Google News"
     }
    ]
