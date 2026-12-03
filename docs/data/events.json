@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "1e1b226149f7f6dc",
+   "type": "news",
+   "player": "Don'ts Following",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Iowa Football's Transfer Portal Dos and Don'ts Following 2027 Signing Day",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW4xMm5iT3NQalJGNS1QT1B6M2FRVEZIVDZld01fNVNSYmFQMUJYQy1paUlWYzJVc1F3ZXlQZmpMdlZoT19EYXRTand6X196V05JS2o1OU5uMnVyQ01PUzVPdVV1QnNZNXVCR3dNSTU5MnNQa21nR2pHQ0FkVTV3dm9qS0RiOUZadUdqU05OTkpwdVJyR2FiYVczUW8tLVY5T2c?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T14:45:00.000Z",
+   "first_seen_at": "2026-12-03T19:04:15.792Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW4xMm5iT3NQalJGNS1QT1B6M2FRVEZIVDZld01fNVNSYmFQMUJYQy1paUlWYzJVc1F3ZXlQZmpMdlZoT19EYXRTand6X196V05JS2o1OU5uMnVyQ01PUzVPdVV1QnNZNXVCR3dNSTU5MnNQa21nR2pHQ0FkVTV3dm9qS0RiOUZadUdqU05OTkpwdVJyR2FiYVczUW8tLVY5T2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a9b65b4908c48628",
+   "type": "entered",
+   "player": null,
+   "position": "DL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Son of 7-Time NFL Pro Bowler Enters Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/case-mankins-logan-son-transfer-portal-rhode-island/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T19:04:15.792Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/case-mankins-logan-son-transfer-portal-rhode-island/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "b42318c65cb6b3f1",
+   "type": "news",
+   "player": "Telling Legend",
+   "position": "RB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Zach Smith Claims Ohio State Is Telling Legend Bey to Transfer",
+   "url": "https://www.theundrafted.org/articles/zach-smith-claims-ohio-state-telling-legend-bey-to-transfer",
+   "outlet": "theundrafted.org",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T19:04:15.792Z",
+   "sources": [
+    {
+     "outlet": "theundrafted.org",
+     "url": "https://www.theundrafted.org/articles/zach-smith-claims-ohio-state-telling-legend-bey-to-transfer",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "cd375088ebd96036",
    "type": "entered",
    "player": null,
@@ -140,7 +209,7 @@
    "player": "Jeremiah Johnson",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "WVU Edge Rusher Jeremiah Johnson Set to Enter the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
    "outlet": "Sports Illustrated",
@@ -154,6 +223,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/westvirginia/football/wvu-edge-rusher-jeremiah-johnson-set-to-enter-the-transfer-portal",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -553,6 +627,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/maryland/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/alabama/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
      "source": "Perplexity Search"
     }
    ]
@@ -1000,7 +1079,7 @@
    "player": "Sign No",
    "position": "WR",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Buckeyes Sign No. 4 Wide Receiver in 2027 Class",
    "url": "https://www.si.com/college/ohiostate/recruiting/buckeyes-sign-no-4-wide-receiver-in-2027-class-01m8vsxsj87g",
    "outlet": "si.com",
@@ -1013,6 +1092,11 @@
     {
      "outlet": "si.com",
      "url": "https://www.si.com/college/ohiostate/recruiting/buckeyes-sign-no-4-wide-receiver-in-2027-class-01m8vsxsj87g",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "ca.sports.yahoo.com",
+     "url": "https://ca.sports.yahoo.com/news/buckeyes-sign-no-4-wide-194344433.html",
      "source": "Perplexity Search"
     }
    ]
@@ -2581,6 +2665,11 @@
     {
      "outlet": "zerolabskorea.com",
      "url": "https://www.zerolabskorea.com/news/9301f72a-4fad-48f1-bb67-2653eec33725",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "clutchpoints.com",
+     "url": "https://clutchpoints.com/ncaa-football/alabama-football-news-dre-kirkpatrick-jr-to-enter-transfer-portal-after-october-dismissal",
      "source": "Perplexity Search"
     }
    ],
@@ -18324,110 +18413,6 @@
      "outlet": "247sports.com",
      "url": "http://247sports.com/college/arkansas/article/cyber-weekend-sale-get-hawgsports-for-75-off-190976599/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "286275f7d4d66b45",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "GONE: First Set Of Oklahoma Sooners OFFICIALLY Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQal9maVdUUXBaSk9oaklJNzRQMXN5REh0QWNtbDVEbFEyMGRZMUU2SDMxeEZJVjJkbG5oYUJ2dzIzTU1XTlhJQ0dOdjFVeGhfeG9MOEpPMlFfRl94QzlZeUYwY2ppS3Y0a2Zrd1RiLWV1S2d3NVlpbW1sT1YxT1pEOGV3UFV6V0ZMem5XajJkSDhOLVpzdVhSa0FKZ29wSkgzTGhrOU5TZ2tuVzhZcjJ2RWRJOHVNS3RXN1hydGJYVlQ5eU9Ya0g5U0hVNjU2aE8tUGhzYmpvWXJsZzJ1SUN1eldqUU1MQ2p0U0VFQk8weklNLURNaVFSUXVXTzdURGZtRks0NWRkemNmdklab0ZxNlZNSzlHdw?oc=5",
-   "outlet": "KTVB",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T04:38:00.000Z",
-   "first_seen_at": "2026-12-01T05:21:17.144Z",
-   "sources": [
-    {
-     "outlet": "KTVB",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQal9maVdUUXBaSk9oaklJNzRQMXN5REh0QWNtbDVEbFEyMGRZMUU2SDMxeEZJVjJkbG5oYUJ2dzIzTU1XTlhJQ0dOdjFVeGhfeG9MOEpPMlFfRl94QzlZeUYwY2ppS3Y0a2Zrd1RiLWV1S2d3NVlpbW1sT1YxT1pEOGV3UFV6V0ZMem5XajJkSDhOLVpzdVhSa0FKZ29wSkgzTGhrOU5TZ2tuVzhZcjJ2RWRJOHVNS3RXN1hydGJYVlQ5eU9Ya0g5U0hVNjU2aE8tUGhzYmpvWXJsZzJ1SUN1eldqUU1MQ2p0U0VFQk8weklNLURNaVFSUXVXTzdURGZtRks0NWRkemNmdklab0ZxNlZNSzlHdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WQAD",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQnFBS3FmUWxZNW9kUHBkWlF0ZFhkQjdFYzFkRmtjR3Y1VmZtaTNtc1NmV2Z3MkhnWmFmQ3U2Q3VzbmFfUjBUWkFYTEVubjgxeDdkNEo4dkl1dkw3V2dpZE5LVjBfVnV2X1dBNHlMeldPUEUzMnotU04zeDR0d3AxZTFHc0RienBLbGxmNWdUT3V4cnJjMXVESUxodlpiNnJXbjk4WUozVXhKTlo0d0xKb1R6NDE0TFUxajV4UEJqOERPbWlodURKaDhKNUp5QnA2ZEVkb3lDcEdXN0RmUHA3N2VERVpXOUR0SktHMzhvTEFjS2JDVTV0MnRSRHVDQXFSZnJGMVRUMjNHQjlnTWxVWHRpaDc0dw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "newswest9.com",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcEFmX3hCRWZwQ0xhRWR2UmtxMDhJMm41OTBOcTZpeDZndHZpLUFRTTZTQlNjdDFhMmVpdURVN2FBU2dibnQ2TDBmaFNENEhMVF9nRDJkTURsTmVuS2FHMGE3Y2UycUE4RlF6RzczU0Z4TWQ5VHBhemFNZ05kZm5WaVlwam4zQl9ITDU3Q1JqdVRFM1JqMnAxZnVnNF9lUHdzc054eEFKd1o4cEFBZnhrT2xRSFY1bVpnR0VyMnVBckxOZExNOWNOdlNBMndrYnM0YkY3Y3FFWmFPQ1B0LUw1aTE0OFNHWHgwT3BVdVZkWm0wbU5JWnZCWGFCbmNkWG00cl84SDB1cl9NekltUmxvblVHQUVSNndfTVhCcA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WCNC",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOOWQ2eEl5ZTd3bU1vblpTNk9DRlA2dV9yOFIxV01GUVJvMGVMdGZNSFJTUVZIcERTWjllejI2b0lYaVVaMUo2YWhhQmxGVzl6TDlKSEpHRDlPdTRyVEhMcW5Ibzd2eVJjR3hGQURoRTlpMmhNN0lIajNkZ2NZTDJULWtIRVRuaUt2dE93R3lOVnZlakF1RDdPRUl2M2d6Z3JoS0NRNzhid3MtcFdNdmQ1Snh6LXF6czZxZnF4a3RlT0hPSXVzckdKa0tkTklMR21leS0wMzV0QjE4WDN0TG1kb2NLZGtWYUdXc3F2a3g4SUFHTzdKQVV1ekxrWVlzbHFlWnRmLVJQUWFfalphdjJxUFpyN2t2UQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "5newsonline.com",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSUVLXzhUQm5kN1RfZTJ0ZTB1emVjWFlEWWtfbmZCSVFzOHhZT2hWZmFQeEdvZFhHckRBbnB6VEFxbWw0MXk2WXFUa1k4amNJRFpwY0t2ZHlVTjNVZGpYNGgydTQxU1VUUnM2M3FwOVNjcVNMdUI1d2F4d1F0UGtPcnJLMUxNTnJRMENVSDZzWGJNUVlsWkY3V1BpSFRxSHdnMFppV2dGV1VWaGx6VXRBOGhSNkRFRXM5LWtKOTdyZ3NJekNGRTdPUXNVejExOEtzZWtPemo5bng4T1JCMjlVeHU4bTJwSVNrcElONDl4bGRpRkRRaDBXZjlVcXd6ZmxpRkNZOGRWV0pwamI2N21QZGdWY2VhRUgtZWttdzZmNA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WNEP",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZjIxYkZ3aE42SVF3aVVXc0FuWUdHZ2NOMjl1blJDWXVKME9ueFN0M0tXRjRNdkNCaGItQ2lISWExY3ZEb2NsMG5oN05YLW02YW1pbTduUmEtaGhUdjEzRTY2WWNsYWpNVU5Hd2xxLWNESGI5eGdPQlVCWEtDQW5sMlBDZnpkelcwdDNrcXFha2pWZmgtcnR5NlNDNWJadW9TM0NBbXJ0WlZIWjVIU0pxckVCUndhSksxTWlHb0VHb3ZZR09yWVpMZC10UXFraDZ1WVQ1RV9GSDA0SFdWWVRLWnVKQ2tBRWg4elZoNTZ2V0YwNjJGMHpvY3lBYTd0QXRuSWJHckI5eUM3bGxfbkZkem03MUNrdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WKYC",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ09tNEpIOGRUZkVKeHZBVjFtcW9jVllsSzU3Tkx2X1FkOHhnZENMVzFVQm9TeDhYdnpYSEpSWjZUZkdGLTZkQ0FRWlgtQllQd3llVUZieXVXNWQwRHJzbmRUSGtwdTJzYmtza1pKWFY4UjJYWkdoYzNUVUlVVGZiN1ZFbzg4bWRNMjdmRzRCazh1WWIzQUNvaTEyeGR0dEx1cnAxMEFNSmlfTkhCbTFzMGZtSzVKdXRZcDMwOXhkcEFWSU5ZSnotZ3d3NC1CYWZtRjdpMmNtaWpFS1U4Z0NLWE91b0JOZ0ZSc0pnNTNnR0J5a0YyT01YaDJaYWxTbWlpWjdKX2UwTkNnVzctb3oydlNtU2J5UQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "newscentermaine.com",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNXzFWdkFtRWpWcE5iR1VIaFVXWHQyUE1KUGdvWUhVeGNOcFVpN1JINHZsY3ZqTEZPVGVOdUlubFhzbGJ0YnI0MEJuQ0ttblR1eVp6cHQ4THBRWk5nTi1wS3J2YjBQa1NOYnpTOGI5a0RHSk9WSUJvd1Jyd1MxdWJ3SEozVVY5OUlIaFBWVVJDVlkydVdZZGdrSDJWcG45MHBwcXF6aDBHSWtCb3FKdmNlX0RoREVIRXJqY3FKaXJrbzhDQmcyOGNhYWh1bVgzRkZETE9GaWRGNlVGZjY4WFZqZVZLdGR6QXdramJqUG1lbklTSUhTMzdFemdUak9VUU5QSG9QSllIejNENkNQWDEyS0dtcVZyc0NZN0d1SVpRdzdBM1dq?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1e849853032e26b0",
-   "type": "committed",
-   "player": "Mike Norvell",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas A&M players’ parents, commit react to Aggies' hiring Mike Norvell",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPajNRdGxxaE81a21ZeDY5X1BmdFpNTHB6QnFSc0NQVmYzSFJfVjBwOVp4VUczMUMyb3J2R2NSQ2xhVDNodXFaMGpnd1owMzl6OXRpc3hKWDNURk53QlVfQ1BSemM3Q0hOM21CVC1wOFctX3FoaEFsSVpnTGlpOXJ6ZWxXTGY1TXZYbUEwQUdiSEFmZTlfVFhRWnZBaDA1bk5faksycExHeS1Ic0sxb3VYZlRMcUVzQk9iMWRJVG5jOVdFSXFrbGphUm5GaGhEcEFFR3hkUnQtRTBVMXgtZFN1bjlCTG1oSWdna3Nz?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T04:17:06.000Z",
-   "first_seen_at": "2026-12-01T05:21:17.144Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPajNRdGxxaE81a21ZeDY5X1BmdFpNTHB6QnFSc0NQVmYzSFJfVjBwOVp4VUczMUMyb3J2R2NSQ2xhVDNodXFaMGpnd1owMzl6OXRpc3hKWDNURk53QlVfQ1BSemM3Q0hOM21CVC1wOFctX3FoaEFsSVpnTGlpOXJ6ZWxXTGY1TXZYbUEwQUdiSEFmZTlfVFhRWnZBaDA1bk5faksycExHeS1Ic0sxb3VYZlRMcUVzQk9iMWRJVG5jOVdFSXFrbGphUm5GaGhEcEFFR3hkUnQtRTBVMXgtZFN1bjlCTG1oSWdna3Nz?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ed923584c9339b99",
-   "type": "committed",
-   "player": "Weston Port",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "BYU Football Flips Michigan Linebacker Commit Weston Port",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEE3SE8xem9YXzY3MXFoLVh0OTB2bVNxamI4WVNUYXJKbDNNRjd5Z0ZQWHVtek1UOFAxUXFBaHdtQzhFdjkxcUpkcHVrZWd3a0FjZnVHMVlGUVFGbDFMVXFuc2JUcDhEUFA2eVdsQXJnVGgxR2x2Zzl0NHEyQlZhZmNkajZldDVjS1hxdTJqemRZOVNqZEVlbE42c2F3N0FjY1M2WnJUWQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T03:31:00.000Z",
-   "first_seen_at": "2026-12-01T05:21:17.144Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEE3SE8xem9YXzY3MXFoLVh0OTB2bVNxamI4WVNUYXJKbDNNRjd5Z0ZQWHVtek1UOFAxUXFBaHdtQzhFdjkxcUpkcHVrZWd3a0FjZnVHMVlGUVFGbDFMVXFuc2JUcDhEUFA2eVdsQXJnVGgxR2x2Zzl0NHEyQlZhZmNkajZldDVjS1hxdTJqemRZOVNqZEVlbE42c2F3N0FjY1M2WnJUWQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
