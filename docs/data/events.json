@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e5600f6a817bd9e3",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators Set to Lose Former 4-Star Recruit to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUlmd055eWNSdVl2UmYyQ21pb0N5cmo1QjZ6aFVBSkM3bVVGdE5SUnBFSEU4cGxrbGZEVGpqOE9zMVh6cUloY0xmRVd0a0FUSVlQQUtyc3ZXQW51ZElqR2dnQWNpSGh2d3lYNWhHWDN5bHB2YUs4cXN3QzdReWZNekJBOWg0Q1B5TVlPVVM1VXZYbFRiZGtzZUNoVGRJd0JLNldrQ0o3RQ?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T19:24:45.000Z",
+   "first_seen_at": "2026-12-03T09:54:01.448Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUlmd055eWNSdVl2UmYyQ21pb0N5cmo1QjZ6aFVBSkM3bVVGdE5SUnBFSEU4cGxrbGZEVGpqOE9zMVh6cUloY0xmRVd0a0FUSVlQQUtyc3ZXQW51ZElqR2dnQWNpSGh2d3lYNWhHWDN5bHB2YUs4cXN3QzdReWZNekJBOWg0Q1B5TVlPVVM1VXZYbFRiZGtzZUNoVGRJd0JLNldrQ0o3RQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "5f9f3c7323c5b58f",
    "type": "entered",
    "player": "In One",
@@ -584,6 +607,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkllbVBQaDFiVTROMTBGdmQ2WkVqVzFWRFZqUjRib09NMU4wTTQ5Si1paFNTbXJpc0N6VHBhakYwOEhORTNkYlhPUWFRanFoQ0o1LWFTMDdYT0k3MWFjZmprOTRXVGhSM0JRVVBuYVpDc0JzR0dzTlVUbnNjZXRfWTVqemZWdllRQnJjb3VhR25xTEZSVW5vTGJCcno?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "football-techs.com",
+     "url": "https://football-techs.com/story/another-texas-a-m-defensive-back-enters-transfer-portal-f6b224773e/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18203,34 +18231,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTE3WlkzYnBLYXk4UGN2ZDUxRGhzYUNGVFVSVlc1bDFTcWJnY3FFZDZRYVhvLXlxZUZVSVEyenFWNVp2akw2YjZQR3lqTW05NWIxaXhkZTRIS3NGZjZ0T3I3UFcwd3NKY1I2cXpOR08yT3h6cG1IWG9WTjB4Zm1SektWWE5pbEZ6Z09ESWRkTS1vazRXN0RZbnhqUGNXc1I2Qm9XNkdVcFFrZVJZeW1IQXZRMnpKWEcydWE0Qg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "0f2aeb871ff483ca",
-   "type": "committed",
-   "player": "Ryce Palepoi",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "COMMIT: Ryce Palepoi Flips to Utah",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRldNa2lnVm5GMzdja0EwMUFDcThKV24zRWNQdTVyWVZpaVdRaTJxS1Q3TURrQ1ZoZk0wYzc1NjRSTG9fNGpESGM3VFhmVnB3bG9RbnNYbmN6YnRiLWpuNDNkMlNqZDdjZ0ZuZkozU1JBa1lYcUQ5eWdvcmtJRTVrM0VuRlBMQUVhMFRFcE1uVUxzZGVsYjNzSkJYWkR4a3JfSFpfU0ZB?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:19:11.000Z",
-   "first_seen_at": "2026-12-01T00:21:03.909Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRldNa2lnVm5GMzdja0EwMUFDcThKV24zRWNQdTVyWVZpaVdRaTJxS1Q3TURrQ1ZoZk0wYzc1NjRSTG9fNGpESGM3VFhmVnB3bG9RbnNYbmN6YnRiLWpuNDNkMlNqZDdjZ0ZuZkozU1JBa1lYcUQ5eWdvcmtJRTVrM0VuRlBMQUVhMFRFcE1uVUxzZGVsYjNzSkJYWkR4a3JfSFpfU0ZB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "SuperWest Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSE5tckRpWVVicV94S1c0eFE5SVE4N1hYanhTd0szdW5XM0RXaHFGdzhlbjQ4MnhyNnFxOFpFVEdNYUpWMnFma2NsT0lxNkx0RTY1OWlheHlqbmxIYUJSOFpDekJGam5GbVZCR1ZDT0ZUT0JYX08tZjViblJJZlg2QzNqZWJWdTZEVl82VWZtV19vQ1hRMlc4VGhaMWpocGdNVmlB?oc=5",
      "source": "Google News"
     }
    ]
