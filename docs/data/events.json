@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e6739819c9c43dd4",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Can Texas Tech football keep top recruit? 5 questions around national signing day",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETTX92980691007?channel=fpe664",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T06:53:46.593Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETTX92980691007?channel=fpe664",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "c4239fc9b7c90d5b",
    "type": "entered",
    "player": "Marcel Reed",
@@ -18166,29 +18189,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5078810.png",
     "url": "https://www.espn.com/college-football/player/_/id/5078810/sam-leavitt"
    }
-  },
-  {
-   "key": "e1729d5b0e39b4d8",
-   "type": "committed",
-   "player": "Calvin Wofford",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Analyzing Texas A&M's newest RB commit Calvin Wofford and what it means",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1VCQUhNclJRWlRQTHNjYnd6enZCZGtvd1FIX3MwX1c2bFJoSDJRajk3TTV1VnJNUlR0VFl6S3dvLS1WYmMzODJPd3lFVHFhcG5uV2RyRDk0a3I1SmdFM25uWE9HWS1JbHhJdFJrLVRmcURxc00zcUQ5TXZHU0ZIMUM4U2xERWlabmQ2bVl4N1RhaWxZRVRiN1NPV2ppaGhncDZFS2g3WmtkSFlWZjNTNWdn?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T00:48:32.000Z",
-   "first_seen_at": "2026-12-01T00:21:03.909Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1VCQUhNclJRWlRQTHNjYnd6enZCZGtvd1FIX3MwX1c2bFJoSDJRajk3TTV1VnJNUlR0VFl6S3dvLS1WYmMzODJPd3lFVHFhcG5uV2RyRDk0a3I1SmdFM25uWE9HWS1JbHhJdFJrLVRmcURxc00zcUQ5TXZHU0ZIMUM4U2xERWlabmQ2bVl4N1RhaWxZRVRiN1NPV2ppaGhncDZFS2g3WmtkSFlWZjNTNWdn?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
