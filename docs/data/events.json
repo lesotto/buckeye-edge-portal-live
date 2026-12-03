@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "0c0f0254077d57c4",
+   "type": "news",
+   "player": "TFSA Contribution Limit",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "TFSA Contribution Limit and Withdrawal Rules for 2027",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXc4R0tHOE1yZXRPcHZYak45UUlYLUlqcDJRUFF2SC00TEZIRVN4TDFSZklwdW1SR3BIWTh4TVJwWXBGaUZqVGlFQWRtbEpNRW9qbHRWTlcyVWdxYWZkdWxjU1RZd3ZKOGtDX3pJd1dKMF8ydG80eXdvWUVyaU5qOFNmYXBpbnBidWFfSnNlTE95QQ?oc=5",
+   "outlet": "NerdWallet",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T08:00:00.000Z",
+   "first_seen_at": "2026-12-03T22:04:33.831Z",
+   "sources": [
+    {
+     "outlet": "NerdWallet",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXc4R0tHOE1yZXRPcHZYak45UUlYLUlqcDJRUFF2SC00TEZIRVN4TDFSZklwdW1SR3BIWTh4TVJwWXBGaUZqVGlFQWRtbEpNRW9qbHRWTlcyVWdxYWZkdWxjU1RZd3ZKOGtDX3pJd1dKMF8ydG80eXdvWUVyaU5qOFNmYXBpbnBidWFfSnNlTE95QQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f2194a03c76bcefe",
    "type": "entered",
    "player": "These Starters",
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State MUST Replace These Starters in the Transfer Portal!",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcTdzVGNTWkdhcDVfVWFVQk1HTDdBSFB1UnVfRjB3TkhUTlhjTHNDLS0tb0E2N0RLZ1czc2l6SUNGY1pqa09oVi1NMXBUbG9icmtpY21XYmpxNGJlRnhLaDZQcUpjZGx2akdDVGdlc281UmtxV29PZ2ZQZkIwbWVhVGtUZmN1UkZXcVRQRWtBVFFfSEZFVm9aMUZvZ3ViTGFJZUtVYVhoS2k1X3ltMGFXZVhXVExRR19YbVVlVUtwMUtjU2JFQ0E0UjVyTEdLVzVLc3BXTFMxVXJLZTNicTVmZTBlYmg2eWgyNUhXX2pGUVZfQ294MXZCWS0wZkpkNnJzRHRVVkEwUWd2NDdQMVpB?oc=5",
    "outlet": "kens5.com",
@@ -20,6 +43,11 @@
      "outlet": "kens5.com",
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcTdzVGNTWkdhcDVfVWFVQk1HTDdBSFB1UnVfRjB3TkhUTlhjTHNDLS0tb0E2N0RLZ1czc2l6SUNGY1pqa09oVi1NMXBUbG9icmtpY21XYmpxNGJlRnhLaDZQcUpjZGx2akdDVGdlc281UmtxV29PZ2ZQZkIwbWVhVGtUZmN1UkZXcVRQRWtBVFFfSEZFVm9aMUZvZ3ViTGFJZUtVYVhoS2k1X3ltMGFXZVhXVExRR19YbVVlVUtwMUtjU2JFQ0E0UjVyTEdLVzVLc3BXTFMxVXJLZTNicTVmZTBlYmg2eWgyNUhXX2pGUVZfQ294MXZCWS0wZkpkNnJzRHRVVkEwUWd2NDdQMVpB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "lockedonpodcasts.com",
+     "url": "https://www.lockedonpodcasts.com/video/sports/locked-on/lo-columbus/locked-on-buckeyes-hit/ohio-state-must-replace-these-starters-in-the-transfer-portal/535-1ea5f375-5016-43d8-912a-9d13ca52a7d3",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -66,7 +94,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Will Ohio State play in a bowl game? Roster math explained",
    "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/03/ohio-state-football-bowl-game-roster-math-jeremiah-smith/93074321007/",
    "outlet": "buckeyeswire.usatoday.com",
@@ -79,6 +107,11 @@
     {
      "outlet": "buckeyeswire.usatoday.com",
      "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/03/ohio-state-football-bowl-game-roster-math-jeremiah-smith/93074321007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-play-bowl-game-212453961.html",
      "source": "Perplexity Search"
     }
    ]
@@ -1182,6 +1215,11 @@
      "outlet": "NOLA.com",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYjcya2FNWkIzbEdnSEIyeEs3N3Jsa1RTd21INGxRXzZNckVDU2V0OGtkemZxeWN6azNraDFmQjNzbWNscGtuVldXRWhUTWRnc2kyQVVCcDJNTVNWX0ZrbGxoV0VsaUpPaFNRY3hySzhZcm8zN05pc1pVLUx1cjZWdDNkOXFNR0RZMVktZl9rYTF2SDlHMWRQbGRnc2t5ZkdwQkZSY0VSYlJTcW1iQTROQzNWWFkwbzNKYWpGR3otMGNmLVZQX29DcXMwOWJMb1dSMU1BMUZrWjRpXzBfYjgtWEV6dHbSAeQBQVVfeXFMUGI3MmthTVpCM2xHZ0hCMnhLNzdybGtUU3dtSDRsUV82TXJFQ1NldDhrZHpmcXljemsza2gxZkIzc21jbHBrblZXV0VoVE1kZ3NpMkFVQnAyTU1TVl9Ga2xsaFdFbGlKT2hTUWN4cks4WXJvMzdOaXNaVS1MdXI2VnQzZDlxTUdEWTFZLWZfa2Exdkg5RzFkUGxkZ3NreWZHcEJGUmNFUmJSU3FtYkE0TkMzVlhZMG8zSmFqRkd6LTBjZi1WUF9vQ3FzMDliTG9XUjFNQTFGa1o0aV8wX2I4LVhFenR2?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@nolanews.bsky.social",
+     "url": "https://bsky.app/profile/nolanews.bsky.social/post/3n3sbmewufl2r",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -15987,6 +16025,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaHBaajZHVG1wRGhlN2NSckZXZUFuQlJDc2hMSnFPeVJ1bUUwMmw3QmJsdDM2TGxfTVh3d0hzWWwtWlpxY0xacUlPRDBKa1F4dng4NjdZbmw0d1JFYnk3NmZJTlhwbWlmdjEwT2tKdnJUemlJcGNpTXlsa1lDNGZsbFdGX3F5MFMxTXJFbWxkbGM3Q2NRSXhBTy01VzlLVW42eHM5Mk9aRW9PalZ1UExLaWVsMFBiN2NvUE5lOFZJRHA0bUZ2RU1IUXBjdDBSNHNrU19fcjNFQWp2ZG9DdW9FMHZiMmNfMXVXSVE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVNmU19hcWw4TlRpY21za2Q5VTE1ZWVzakItV1E4MnJuMVJuWGVqbllHa20zdzhvb083VVpILVNwSUN5ZnI5TV80eUVrUE52X1ZjMTN6cTktYTgwaXEwbnFGeFdhMHNGZjBZM2JTTVg2VW1pcDhabWp5c0lHcE45UFFueHlSRnYzZDdjb0hteFJ5c0RyT2R1TFNmRm1uMXpmRmg2b3hWRlMyd2QxVGhMd2MwQjZXbUJsZ1VpdWFIOXNrY0EyRHlpcWJqY09sc1RMNDRndjVtQ1duVWJzVl85NVlYdExuN1E?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18571,44 +18614,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079567.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079567/wardell-mack"
    }
-  },
-  {
-   "key": "2431662ab5d23827",
-   "type": "committed",
-   "player": "Isaac McNeil",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Four-star Auburn commit Isaac McNeil has emerged as a late flip candidate",
-   "url": "https://247sports.com/college/idaho/Article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T15:21:43.982Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/idaho/Article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEtTcnA5UGJjcDdUcVZCQlZRUVEwZjBlN0RGblVrOUZRbE1XTDdLRE9NcTVScGJaV2NwM2hnbFJ2LVlyc3N6RlRTdEN2RGtCYXhiQ2JnemtyMEJHMV9WamVOb2ZrRWRtdzNkVXh2Vk5xa3pQSEFabGF1M1k2cXMyRTFJbU95akhsa0VFd3pLVDd3YzM2SEoyLWRoMHk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/idaho/article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/texas/article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
