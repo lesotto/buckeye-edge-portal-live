@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "d57d2c4b83bc1cdd",
+   "type": "news",
+   "player": "Bringing In",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "General Manager Mark Pantoni Says Ohio State’s Offseason Focus Is On Retention, Bringing In A Smaller Portal Class",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFg5NXVkNUZSei11Z3dVS0lyMkd6a3JkSFZSSWc3VTVvaV9TMlFtMUc2Q09Tc1ZFdU4zbDhMU0xKTmVoSEhYZm50NnBYSkYyN0hLbjFhbGhDYWtndmxHX0xsa3ZnRjRsUWgwMGFFVkZKRExpc2Y4cmswRVRERklYb01hQzg5Yk5hWm1BUEdNXzdzLVpvWE03ZTFWT0MzQmhjNkItVjY1OW13OXdMM3FEeklhT281QmlyTFZSaWZSb3VPQVFQb040blQyaFpISTJJMnd5Q2ln?oc=5",
+   "outlet": "Buckeye Sports Bulletin",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T19:50:41.000Z",
+   "first_seen_at": "2026-12-03T19:54:33.021Z",
+   "sources": [
+    {
+     "outlet": "Buckeye Sports Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFg5NXVkNUZSei11Z3dVS0lyMkd6a3JkSFZSSWc3VTVvaV9TMlFtMUc2Q09Tc1ZFdU4zbDhMU0xKTmVoSEhYZm50NnBYSkYyN0hLbjFhbGhDYWtndmxHX0xsa3ZnRjRsUWgwMGFFVkZKRExpc2Y4cmswRVRERklYb01hQzg5Yk5hWm1BUEdNXzdzLVpvWE03ZTFWT0MzQmhjNkItVjY1OW13OXdMM3FEeklhT281QmlyTFZSaWZSb3VPQVFQb040blQyaFpISTJJMnd5Q2ln?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d7774af235ad4b07",
+   "type": "committed",
+   "player": "Tranard Roberts",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama commit Tranard Roberts goes viral for hat toss video",
+   "url": "https://www.montgomeryadvertiser.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
+   "outlet": "montgomeryadvertiser.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T19:54:33.021Z",
+   "sources": [
+    {
+     "outlet": "montgomeryadvertiser.com",
+     "url": "https://www.montgomeryadvertiser.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "ba7e9b21f17efc56",
+   "type": "news",
+   "player": "Josh Heupel Discusses",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Josh Heupel Discusses Transfer Portal Timing With College Football Playoffs Imminent",
+   "url": "https://www.rockytopinsider.com/2026/12/03/josh-heupel-discusses-transfer-portal-timing-with-college-football-playoffs-imminent/",
+   "outlet": "rockytopinsider.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T19:54:33.021Z",
+   "sources": [
+    {
+     "outlet": "rockytopinsider.com",
+     "url": "https://www.rockytopinsider.com/2026/12/03/josh-heupel-discusses-transfer-portal-timing-with-college-football-playoffs-imminent/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "562bb5952562a7bc",
    "type": "entered",
    "player": null,
@@ -177,6 +246,16 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/auburn/article/bryson-washington-transferring-from-auburn-tigers-football--293838205/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE1fU3BIWk1ZZ29wUFJBeVc3Ulg4ZnFOWnMzb01FcHFOVWxTM2hPUnduaWhydE1LYlh2cGV3U0lzTjNqS25Wc28yM1lFNnAyb1BiRnl0YnQ2TXRpQ1dYUmc1eXdlXzlLeG15OWx2V0xOLU02WEpnNWxmRTVtZS1rdkNGYk1jTDJ3NHNlVHZ5YnZ3dS1RNEl4eV8tNlFCVXhyYjl3SkxYRQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "auburnwire.usatoday.com",
+     "url": "https://auburnwire.usatoday.com/story/sports/college/auburn/football/2026/12/03/auburn-football-transfer-portal-bryson-washington-enters/93072200007/",
      "source": "Perplexity Search"
     }
    ],
@@ -18410,100 +18489,6 @@
     {
      "outlet": "The Battalion",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkM0F2QjRDMnYwd3UxY1FqR2xuTzBEdTJHRndDcGc1SUNLVG42NUpjeVc0SHB4dlItb184Y1JIc3hjTTlWd3ltTmswV3kzWWZWTUZwTFFMUDFRVk1LY00xVWZPaXltRnZocjB0ZmdWc0pCeTQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "cf35b2e1837e2576",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Minnesota QB Lindsey enters transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEF3N1BpRzQ4T19aaVAzLTZBVzV4bFY2YjdHRnBsYkpXaldxRUxLb2NabFpPREZ0SkJpU2JoN3FCUmRUd0Q0dEhRaDRTelF1UThlSGxxZ2tURjJBRXE4cDhCbGc4NHFadjFoS3Exa2NBeTN3RVVHbnRjRWp1RXVaaUVpVE1VX2xQcHVsVmIwc1RHZlVsd3JIZ0JOZDZGNzNFUmRoNDU2eTBNMllSTzVzdHpoU0RsbW5DeG8zaVI4MHVjX2FYemxoSWp6clNreFVEaU0xV2g3SQ?oc=5",
-   "outlet": "The Journal Gazette",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:44:00.000Z",
-   "first_seen_at": "2026-12-01T10:21:29.799Z",
-   "sources": [
-    {
-     "outlet": "The Journal Gazette",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEF3N1BpRzQ4T19aaVAzLTZBVzV4bFY2YjdHRnBsYkpXaldxRUxLb2NabFpPREZ0SkJpU2JoN3FCUmRUd0Q0dEhRaDRTelF1UThlSGxxZ2tURjJBRXE4cDhCbGc4NHFadjFoS3Exa2NBeTN3RVVHbnRjRWp1RXVaaUVpVE1VX2xQcHVsVmIwc1RHZlVsd3JIZ0JOZDZGNzNFUmRoNDU2eTBNMllSTzVzdHpoU0RsbW5DeG8zaVI4MHVjX2FYemxoSWp6clNreFVEaU0xV2g3SQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7d198e8b1a62e613",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State offseason calendar: Key dates for signing day, transfer portal and more",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGNnczlncmNpZU9vQUU2cUhqdDFDRTN3UVZ6dTFkZ0MxbkxsdFVxNDhtSzNFZ0tqM3V1U3VzTkZWNFpHV0ZNeU9wdEF3aVZyZ0JKTGltTW9mbmx1NlYxQlZwQjJ4ZGdDTXd4NTc1UHhQU2Zja3g4T2dLak42aEMxdnM4bW94RV82V0daNWtSbnNwRUp3R0Q3TGlBTERNU2FWeGg3MlNsamJLbW53WlFSa2s0VkViZ1NZVl9ZdUE0QTJfb3pndzRxTndlZkdSNW9qUEotUGhITWt4MlJfcmc?oc=5",
-   "outlet": "The Columbus Dispatch",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T10:06:00.000Z",
-   "first_seen_at": "2026-12-01T10:11:29.731Z",
-   "sources": [
-    {
-     "outlet": "The Columbus Dispatch",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGNnczlncmNpZU9vQUU2cUhqdDFDRTN3UVZ6dTFkZ0MxbkxsdFVxNDhtSzNFZ0tqM3V1U3VzTkZWNFpHV0ZNeU9wdEF3aVZyZ0JKTGltTW9mbmx1NlYxQlZwQjJ4ZGdDTXd4NTc1UHhQU2Zja3g4T2dLak42aEMxdnM4bW94RV82V0daNWtSbnNwRUp3R0Q3TGlBTERNU2FWeGg3MlNsamJLbW53WlFSa2s0VkViZ1NZVl9ZdUE0QTJfb3pndzRxTndlZkdSNW9qUEotUGhITWt4MlJfcmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "dispatch.com",
-     "url": "https://www.dispatch.com/story/sports/college/football/2026/12/01/ohio-state-football-key-dates-for-signing-day-transfer-portal-more/93025639007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93025639007?channel=med415",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-offseason-calendar-key-100644139.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU9RdHprcFhkY0kxNTdSSEZndVZCVU5kQTZBbjc0a2N5cFItVy1lZFNaN2cwbWpmSkY3ekE2eDdCVVJNZlVJY1lNcEhUVlVPa0RGd083Qjk2TlpvOUZkdy16cnF2MG9ZeVJua2g4ZXNhOHFUVnJ3XzZ1T3VPN3FhU1dNSEJZSTVyNWpaX1Jtd25kZWJoZml0WDI0OWJxYXRk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "cincinnati.com",
-     "url": "https://www.cincinnati.com/story/sports/college/football/2026/12/01/ohio-state-football-key-dates-for-signing-day-transfer-portal-more/93025639007/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "50f536f2ab07ba2e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Clemson's 11 transfer portal additions fuel 8-4 season, 21-17 win over South Carolina",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qMkNDcGtzLTNkVkZyeHdKOWkxUFFicTBvZ212dWxsN1NwNXd0VmJiUURWNDgtaHd0Y3E1WUd6OVNTVmtjblBNWVVvM3FjMFE?oc=5",
-   "outlet": "懂球帝",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T04:02:00.000Z",
-   "first_seen_at": "2026-12-01T09:41:29.619Z",
-   "sources": [
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qMkNDcGtzLTNkVkZyeHdKOWkxUFFicTBvZ212dWxsN1NwNXd0VmJiUURWNDgtaHd0Y3E1WUd6OVNTVmtjblBNWVVvM3FjMFE?oc=5",
      "source": "Google News"
     }
    ]
