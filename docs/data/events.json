@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "af3013017b439a4e",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Twenty teams to watch in a 'weird' QB transfer portal market",
+   "url": "https://www.espn.com/college-football/story/_/id/50666103/transfer-portal-qb-shoppers",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T12:23:00.000Z",
+   "first_seen_at": "2026-12-03T12:34:01.676Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50666103/transfer-portal-qb-shoppers",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "66ba0aeb90ef2e10",
    "type": "entered",
    "player": "Fresh Start",
@@ -18131,34 +18154,6 @@
      "outlet": "discord.com",
      "url": "https://discord.com/topics/1204169619942801481/1577091393292210198",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c780dee63ff2c6c9",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Three Players Oregon Can't Afford to Lose in Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm5fVk4wOEZhLXptMjV5VnQxS2ktN2NSemFKMlpRUzg0ZE5yakRxM3h4WEQ3dGpRaTMweDhBSlB1MERfa1hEdWhzdWhrZ011czNGVHVmak9FcmRXdE5MWkNKX09paEZjbGkzTGktUXIxUXN0ckRPaXQtbmVJNWRRMzRsVENyY1FETXp1VGZ0MmpRamlJbkNmNktiX0Jjb0ZwNUtFMw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T01:05:53.000Z",
-   "first_seen_at": "2026-12-01T01:11:03.948Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm5fVk4wOEZhLXptMjV5VnQxS2ktN2NSemFKMlpRUzg0ZE5yakRxM3h4WEQ3dGpRaTMweDhBSlB1MERfa1hEdWhzdWhrZ011czNGVHVmak9FcmRXdE5MWkNKX09paEZjbGkzTGktUXIxUXN0ckRPaXQtbmVJNWRRMzRsVENyY1FETXp1VGZ0MmpRamlJbkNmNktiX0Jjb0ZwNUtFMw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMnJiUUFnS3paQlRLalJxSllmTTV5QlZEYWh5SFVrM3c5Wm02dEFublR3MjctRlU3b0F2TS0zNWg2Y2VFQ0ZJVWpEYldIRF9wQXAta0RqUTZRa0FxYjZ0ekRnWnRweXhqYTI0em5TakMxR0dDeEdHMkJlZWhnZjhJLUpEeFE5TXdXaUZzWkJ3R3VFZ3F6SGpoaVdLR2YyeWc?oc=5",
-     "source": "Google News"
     }
    ]
   }
