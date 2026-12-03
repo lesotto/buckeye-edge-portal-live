@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "f2194a03c76bcefe",
+   "type": "entered",
+   "player": "These Starters",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State MUST Replace These Starters in the Transfer Portal!",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcTdzVGNTWkdhcDVfVWFVQk1HTDdBSFB1UnVfRjB3TkhUTlhjTHNDLS0tb0E2N0RLZ1czc2l6SUNGY1pqa09oVi1NMXBUbG9icmtpY21XYmpxNGJlRnhLaDZQcUpjZGx2akdDVGdlc281UmtxV29PZ2ZQZkIwbWVhVGtUZmN1UkZXcVRQRWtBVFFfSEZFVm9aMUZvZ3ViTGFJZUtVYVhoS2k1X3ltMGFXZVhXVExRR19YbVVlVUtwMUtjU2JFQ0E0UjVyTEdLVzVLc3BXTFMxVXJLZTNicTVmZTBlYmg2eWgyNUhXX2pGUVZfQ294MXZCWS0wZkpkNnJzRHRVVkEwUWd2NDdQMVpB?oc=5",
+   "outlet": "kens5.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T21:43:30.000Z",
+   "first_seen_at": "2026-12-03T21:54:33.349Z",
+   "sources": [
+    {
+     "outlet": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcTdzVGNTWkdhcDVfVWFVQk1HTDdBSFB1UnVfRjB3TkhUTlhjTHNDLS0tb0E2N0RLZ1czc2l6SUNGY1pqa09oVi1NMXBUbG9icmtpY21XYmpxNGJlRnhLaDZQcUpjZGx2akdDVGdlc281UmtxV29PZ2ZQZkIwbWVhVGtUZmN1UkZXcVRQRWtBVFFfSEZFVm9aMUZvZ3ViTGFJZUtVYVhoS2k1X3ltMGFXZVhXVExRR19YbVVlVUtwMUtjU2JFQ0E0UjVyTEdLVzVLc3BXTFMxVXJLZTNicTVmZTBlYmg2eWgyNUhXX2pGUVZfQ294MXZCWS0wZkpkNnJzRHRVVkEwUWd2NDdQMVpB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "97a1e77c8e786eb7",
+   "type": "entered",
+   "player": "Larry Porter",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kansas State WR Larry Porter to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX0V6UUZNNEEwcXM2bFJkbVZJd0QzSWxrdk1PX1djM0ZkTU1SRzdYN0pkN05KWklGcl9XOEtpZ2hUUE0wV3FweHQ3d2RTTnBWYjRralJLT0U1Vkk5dEdDaE5mWWRoUjZSel9hbWM0bVRmcmRwREY0UWdYSXRNaGZUNUhPR2loTVdBSkNvTDVPVFhQQVpXSkhpWm5LamxXRkxERmpkYW9TdUotM2hWLUVzWjByekk1UURfSTRnVUR0b2FyOF94UUpOMndyVjFKN2gtOHJyQUFQQ2dUenc?oc=5",
+   "outlet": "The Topeka Capital-Journal",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T21:35:00.000Z",
+   "first_seen_at": "2026-12-03T21:54:33.349Z",
+   "sources": [
+    {
+     "outlet": "The Topeka Capital-Journal",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX0V6UUZNNEEwcXM2bFJkbVZJd0QzSWxrdk1PX1djM0ZkTU1SRzdYN0pkN05KWklGcl9XOEtpZ2hUUE0wV3FweHQ3d2RTTnBWYjRralJLT0U1Vkk5dEdDaE5mWWRoUjZSel9hbWM0bVRmcmRwREY0UWdYSXRNaGZUNUhPR2loTVdBSkNvTDVPVFhQQVpXSkhpWm5LamxXRkxERmpkYW9TdUotM2hWLUVzWjByekk1UURfSTRnVUR0b2FyOF94UUpOMndyVjFKN2gtOHJyQUFQQ2dUenc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5257270",
+    "name": "Larry Porter IV",
+    "team": "Kansas State Wildcats",
+    "team_short": "Kansas St",
+    "abbr": "KSU",
+    "color": "#330a57",
+    "alt": "#e2e3e4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
+    "pos": "WR",
+    "jersey": "18",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5257270.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5257270/larry-porter-iv"
+   }
+  },
+  {
    "key": "650d473b68b0f4be",
    "type": "news",
    "player": null,
@@ -575,7 +635,7 @@
    "player": null,
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Auburn 2305-Yard RB Leaving for Transfer Portal",
    "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
    "outlet": "heavy.com",
@@ -589,6 +649,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxiOFRyckFzT1lQbXdrNnpkZUZ5R0Y5VXdURFUtS3dWNkhITnU3UFBMVW1JVVIwM1dsM2l6UWFRclV2eVRVNVNRS19hZEtBQlU0Q1BLd1Yydm52NnFyZmRpWlRlRnRmbWFZLVR5MUIzVWplVDRycXYyakZWMjRfZjVnVW9aTW42dnY2LTRVRQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -598,7 +663,7 @@
    "player": "Nick Saban Only",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Nick Saban's Only Legacy Recruit Enters Transfer Portal After Being Dismissed by Kalen DeBoer Over Multiple Arrests",
    "url": "https://www.essentiallysports.com/ncaa-college-football-news-nick-sabans-only-legacy-recruit-enters-transfer-portal-after-being-dismissed-by-kalen-deboer-over-multiple-arrests-dre-kirkpatrick-jr/",
    "outlet": "essentiallysports.com",
@@ -612,6 +677,11 @@
      "outlet": "essentiallysports.com",
      "url": "https://www.essentiallysports.com/ncaa-college-football-news-nick-sabans-only-legacy-recruit-enters-transfer-portal-after-being-dismissed-by-kalen-deboer-over-multiple-arrests-dre-kirkpatrick-jr/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUkpWcjd0Mm1PTmFXa0lhcWlCS2JFNzlKRTdnbjBMeFVubE9yMzNTSENXc29DSjMwUllUVDA1UVdUb3NqdTJSUFFsSWMxRkF3VFdkbXZDMnNhdFJab0tNU1FWeFV6QlZ1bl9aWmlWLWhsMGo1R0hRX213Qk9kdTNQSWdVLUdaVkN5N0pYdnppRnFDQjFSNXNFQzVlb0FHSWdZVkJTWjAxa09pRGY1SUdJWkF2OHR0V0tDQ1JuNXYycTlsdDE5emlJTl9OQVdkRHkzODFhcU4zOVB0Q2RKWXJ3cGl3TENjXy00LV9weXRSOUhjc0F6WWNUVXFMQUZ5SVRHOUxGa004WmZpQ1Y3eXYxS2c3WW9Sd25YOHRSVmFRbEI?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -981,7 +1051,7 @@
    "player": null,
    "position": "DL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Son of 7-Time NFL Pro Bowler Enters Transfer Portal",
    "url": "https://heavy.com/sports/college-football/case-mankins-logan-son-transfer-portal-rhode-island/",
    "outlet": "heavy.com",
@@ -995,6 +1065,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/case-mankins-logan-son-transfer-portal-rhode-island/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVndreXBLRGNhQjlSeDM2Q2tja2cweExVQU5QbWo2R2lnNDZ1V3REWlV1MWFDXzRneW01OU11QV85cXY2end0ZUkxSHZrcWptd1p5dU1PYVVhby0tb2xjVW5rRTV0SEFEZ29CaFQyeUZkU3V4LVFEMTBEVU1wZU5oajRLdXdlb204V1B2Y2VOVGVyTURqLUtleklR?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1101,6 +1176,11 @@
     {
      "outlet": "NOLA.com",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMkd6MW03MzlhVzVtNjE5ZUNzQlA4emNRM0xSQVpwcVdlY1I4OUFPLXJfTmd4dUVXZWpSVGNBZjZJZEU3WmJ5Nk5SMndPTkF2TThTaUlMdnFIbjVqYUU4My16NnFERUFleEtBWVNucXNhUEdocEhWNEVHRnRmblRkM0kxZGk2MURMaXhNMGkwS3ZxZm1yMlpBNGVkLWNFclhsdkVrckNOMG1tOGdtQTlpV3pNVDVoRGxBb1d1MVA2bWo3YkFsUDJ2VklYcDJPenRCY2NNUTV2X3hGWVU4QUpF0gHkAUFVX3lxTFBiNzJrYU1aQjNsR2dIQjJ4Szc3cmxrVFN3bUg0bFFfNk1yRUNTZXQ4a2R6ZnF5Y3prM2toMWZCM3NtY2xwa25WV1dFaFRNZGdzaTJBVUJwMk1NU1ZfRmtsbGhXRWxpSk9oU1FjeHJLOFlybzM3TmlzWlUtTHVyNlZ0M2Q5cU1HRFkxWS1mX2thMXZIOUcxZFBsZGdza3lmR3BCRlJjRVJiUlNxbWJBNE5DM1ZYWTBvM0phakZHei0wY2YtVlBfb0NxczA5YkxvV1IxTUExRmtaNGlfMF9iOC1YRXp0dg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NOLA.com",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYjcya2FNWkIzbEdnSEIyeEs3N3Jsa1RTd21INGxRXzZNckVDU2V0OGtkemZxeWN6azNraDFmQjNzbWNscGtuVldXRWhUTWRnc2kyQVVCcDJNTVNWX0ZrbGxoV0VsaUpPaFNRY3hySzhZcm8zN05pc1pVLUx1cjZWdDNkOXFNR0RZMVktZl9rYTF2SDlHMWRQbGRnc2t5ZkdwQkZSY0VSYlJTcW1iQTROQzNWWFkwbzNKYWpGR3otMGNmLVZQX29DcXMwOWJMb1dSMU1BMUZrWjRpXzBfYjgtWEV6dHbSAeQBQVVfeXFMUGI3MmthTVpCM2xHZ0hCMnhLNzdybGtUU3dtSDRsUV82TXJFQ1NldDhrZHpmcXljemsza2gxZkIzc21jbHBrblZXV0VoVE1kZ3NpMkFVQnAyTU1TVl9Ga2xsaFdFbGlKT2hTUWN4cks4WXJvMzdOaXNaVS1MdXI2VnQzZDlxTUdEWTFZLWZfa2Exdkg5RzFkUGxkZ3NreWZHcEJGUmNFUmJSU3FtYkE0TkMzVlhZMG8zSmFqRkd6LTBjZi1WUF9vQ3FzMDliTG9XUjFNQTFGa1o0aV8wX2I4LVhFenR2?oc=5",
      "source": "Google News"
     }
    ],
@@ -15902,6 +15982,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeFZTc3haNGJOVlNsLW5fOTRyUlMxUXZDMHlfaDEtZDZDSWxnZjVpYk02ZjhwTmpoLURwWWs0TmdFeUkwSVZ6OEN6clZiMlNLdzlvN3o4RGxtVmVoR2VINnNST1pKQV9vVTcwaWlZQmczSWdGSlBmZEtaZFljZklpVF9YZTdOb0VHbWQ5SWEtempzTmFsWnl5MTBFRmFBWGZodWJQOWJOb3FOMUVlY0lwYXhkTWNPWFlBN3BIZ2JSVzZ1N2Y4SkowajhHYnJiZUs2NTBSQjFOX05SU2ZWS3VSYVJrZzZ1Q0M5RUI5Z2taYkZvdkV0WjhsSQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaHBaajZHVG1wRGhlN2NSckZXZUFuQlJDc2hMSnFPeVJ1bUUwMmw3QmJsdDM2TGxfTVh3d0hzWWwtWlpxY0xacUlPRDBKa1F4dng4NjdZbmw0d1JFYnk3NmZJTlhwbWlmdjEwT2tKdnJUemlJcGNpTXlsa1lDNGZsbFdGX3F5MFMxTXJFbWxkbGM3Q2NRSXhBTy01VzlLVW42eHM5Mk9aRW9PalZ1UExLaWVsMFBiN2NvUE5lOFZJRHA0bUZ2RU1IUXBjdDBSNHNrU19fcjNFQWp2ZG9DdW9FMHZiMmNfMXVXSVE?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18522,67 +18607,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/texas/article/isaac-mcneil-flip-pick-auburn-commitment-293685706/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "07617668513bbd31",
-   "type": "withdrew",
-   "player": "GST Refund Due",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "GST Refund Due to Transitional ITC Portal Failure: Revenue Withdraws SLP Before Supreme Court",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
-   "outlet": "TaxGuru",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T02:52:03.000Z",
-   "first_seen_at": "2026-12-01T15:11:44.206Z",
-   "sources": [
-    {
-     "outlet": "TaxGuru",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzh1ekdiN2NXWUZEMGJUcnZ6bjJzZXh5eXhTYnFQaVppeE5WeXhpMVFpVzFaMlJobHJxNVpuX2h3aVdpNDFsYktydlJ2WFRLWl9nMU1leXJEaGRlLXBJdDl3LWU1R2p5a0o2cmVrOWJGaDR4MWRaTm9ZQUpCNHVzdU94VXI0V19VLWN1ajBiTDBWSTA2TGhCdVFXWE5RYVh3VGxNd0lQVHRVeXNfYlAtYW1BRVI?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3330242ce2e40e33",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Who will be Alabama football’s next commitment with early signing period under 24 hours away?",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWd0MDRIX0wwZjhka0NyTUdHYWZ4R01ZeS01eVhqaDZDSzhkWG5uSHpzQjNGS1U1b0xOaUlzeE5NVWpqY3ZoTEw4Z19tYmo0Qi1QUTBOUHkxckowOWNSclNJYy1iY2xJWk9lc0UteElKb0RKVV9Gd2FBNzBmZldxcy03N3MxOHE0cVprclluS043MXJXN2tZQl9jM3Y3Y1VqeWFxTUhRNnVvOUMydmROM0RMTGxVekwyaHF4X05kNEhhUHEtazRsTlAxSHE5X1dzLWt0MVlSVU50NkFHWXF3akVn?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T14:12:25.000Z",
-   "first_seen_at": "2026-12-01T14:21:29.482Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWd0MDRIX0wwZjhka0NyTUdHYWZ4R01ZeS01eVhqaDZDSzhkWG5uSHpzQjNGS1U1b0xOaUlzeE5NVWpqY3ZoTEw4Z19tYmo0Qi1QUTBOUHkxckowOWNSclNJYy1iY2xJWk9lc0UteElKb0RKVV9Gd2FBNzBmZldxcy03N3MxOHE0cVprclluS043MXJXN2tZQl9jM3Y3Y1VqeWFxTUhRNnVvOUMydmROM0RMTGxVekwyaHF4X05kNEhhUHEtazRsTlAxSHE5X1dzLWt0MVlSVU50NkFHWXF3akVn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYk13dExYVkFNQ25zLW80Y1l5R3VoV0JTdHBQelpXSDduQ3g4M3VxSjZseGJDdG5Kb1VjNmQwcGRjTnNGNXFXcWJHdE9RRmFpR0lMazRZT1otZFo5eml0X0FjRGtkSmNiMjNmM1ZlUE5qcl9rS3FINW11R2c4R0xCQWJqS2FYdm1XOXUwMzJDTFhTM25mdDFaVGMxdzk0Ry1RV21qSkQtZ24zQ05hQnFySmgyd0Q1bEdVUVYzSnkybmV0c2VjUUc3UFowQlVPOVRveHFxdXNTVVVtX3k5NFBBQ3V3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjVCZThDOWV6RHR5S0pwbTliaVktb0RNU2UxSjBRck44Q0hIVzlsaDZ0YVM1WnBQZEZ3eExyaWFqdXptOEU5MVdBeVYxeUg2RjV0WkM5aGdoMWdrQlh1YV9wMlFwY0tjTy1seHcxcmVDVFpTMFVkZTdwT19PTXhXRmI2SGY5dmxRd002M0RnYVF4dmFKdTVNTVp5bUxDM3RpeWZwVElGRFJoNXE2SWtYRzNUWmw4Z3pBeGpXNDlpQlljX1Z5c2s4OGZnZVM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1FPOUhoSEw1MThpOVoxTWM1cnVzWkVEMzlHb3BGeGRvX1ZyYlRISE9PanR1SEJoNVNCY3NzaWFURmF4V09iN3Bxd1dKaFZGaWJfM0J3WmdLR3QtRDY3a0FPcGhidngyeGlzVW5hWVM2dFdKdVk4SmNXdjA3VFNkaDVZODRUM2dKNXNTS0k5M09DcGlNa1pWQlphRGpZN2lUWEQxbVRXT293cW5ZYkozanRRVVZVRmQ4Tm1na1Bxd1g0UGd4bDFjUWtKbmFUNHhxZnRHbk9yd2pGUmcyZkVwN0hqVUVmbjhzbTBYWA?oc=5",
-     "source": "Google News"
     }
    ]
   }
