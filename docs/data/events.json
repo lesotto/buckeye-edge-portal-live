@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "650d473b68b0f4be",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Will Ohio State play in a bowl game? Roster math explained",
+   "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/03/ohio-state-football-bowl-game-roster-math-jeremiah-smith/93074321007/",
+   "outlet": "buckeyeswire.usatoday.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T21:44:33.985Z",
+   "sources": [
+    {
+     "outlet": "buckeyeswire.usatoday.com",
+     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/03/ohio-state-football-bowl-game-roster-math-jeremiah-smith/93074321007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "e113ec66f200f3c0",
+   "type": "news",
+   "player": "Mark Pantoni",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Mark Pantoni, Ohio State staff 'opening up the hood' on roster-building strategy",
+   "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/mark-pantoni-ohio-state-staff-opening-up-the-hood-on-roster-building-strategy/",
+   "outlet": "on3.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T21:44:33.985Z",
+   "sources": [
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/mark-pantoni-ohio-state-staff-opening-up-the-hood-on-roster-building-strategy/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d5c08e2a124395fe",
    "type": "news",
    "player": null,
@@ -1688,6 +1734,11 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa3VlaFk4bHhUUmdvbXBxb3dVaFMyZ3J6MHUyR2FCM3ozejVSTno5SkZpV05pNTI0a1BzSFZub1JDVG5GVEc3MlBLR2ZRSkdsWlRhX1hyemsxV3llREpjZ0F6cjViXzZIb2hXT1ZzSE9JeFFaai1Ic2hPVDM4b1RVWDRjQ19QRXFBT0U5dWpsUGp0N0gtZ0ozUmxiQkx1MXIzQlhNWkdncm5LWmRsYWRvVm00VlJXdTlzbG0yTzlxaXlxYWU2dnMxSFZXVDVIemZCanl5OVVqdmJlSWpBLVJnRDZLM1hVVHdWXzZwLU5sXzB3dw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTS1CVFItNzBwNmlUbmhFOHZsYjJ5OUdRYWRJNHB5OFh5MTc0MG1vZ3Yxb2xOb1JGeW5lNk5YZjlYck81Ykx3SnU5Y3ZVaElFRmxSOXdnZmloNEVaMDh5VGtPeGxRR0F0MVRBXzNad3RCM3p0RTFWVTQzNjdCN0N1Z1NZLXVlS1BVbk16OFNRM3l2dnhsczA0WExIZENiS2c?oc=5",
      "source": "Google News"
     }
    ]
@@ -18532,52 +18583,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1FPOUhoSEw1MThpOVoxTWM1cnVzWkVEMzlHb3BGeGRvX1ZyYlRISE9PanR1SEJoNVNCY3NzaWFURmF4V09iN3Bxd1dKaFZGaWJfM0J3WmdLR3QtRDY3a0FPcGhidngyeGlzVW5hWVM2dFdKdVk4SmNXdjA3VFNkaDVZODRUM2dKNXNTS0k5M09DcGlNa1pWQlphRGpZN2lUWEQxbVRXT293cW5ZYkozanRRVVZVRmQ4Tm1na1Bxd1g0UGd4bDFjUWtKbmFUNHhxZnRHbk9yd2pGUmcyZkVwN0hqVUVmbjhzbTBYWA?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d298ec1d7b1a2f46",
-   "type": "committed",
-   "player": "Jeff Traylor Era",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "First 2 Commits of Jeff Traylor Era in Baylor Are Officially Flipping Commitment From UTSA",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb3ZNZ2FocEtPWkZCWjBhSkotLXEta3JFN0U4eC14U3BQWVg3VGVHdTJpNWZCRmJPZllZVWVHS1gxSEpSUWgwWWdvWWNESHdDUFhTajFEeVBzUWVSam04MzhOeld4RnA2WUQ1QURPelh4emZRYzVGdjNYWUxYeVdmTnBWb25SQ0lEdWVRT3VMSFhLRnNjTjBVYzBVMVdfcUg3UVZudWlza1VzSkcxbE8xdGNWWjVsQkk1QW10Q3EwVnVUUnFkcFYtemlGQzk3c3pE?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T12:13:04.000Z",
-   "first_seen_at": "2026-12-01T14:21:29.482Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb3ZNZ2FocEtPWkZCWjBhSkotLXEta3JFN0U4eC14U3BQWVg3VGVHdTJpNWZCRmJPZllZVWVHS1gxSEpSUWgwWWdvWWNESHdDUFhTajFEeVBzUWVSam04MzhOeld4RnA2WUQ1QURPelh4emZRYzVGdjNYWUxYeVdmTnBWb25SQ0lEdWVRT3VMSFhLRnNjTjBVYzBVMVdfcUg3UVZudWlza1VzSkcxbE8xdGNWWjVsQkk1QW10Q3EwVnVUUnFkcFYtemlGQzk3c3pE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8c3bdfe6b55ce4ec",
-   "type": "entered",
-   "player": "Change AGAIN",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Is the Ohio State Roster About to Change AGAIN?",
-   "url": "https://bvmsports.com/2026/12/01/is-the-ohio-state-roster-about-to-change-again/",
-   "outlet": "bvmsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T14:11:29.753Z",
-   "sources": [
-    {
-     "outlet": "bvmsports.com",
-     "url": "https://bvmsports.com/2026/12/01/is-the-ohio-state-roster-about-to-change-again/",
-     "source": "Perplexity Search"
     }
    ]
   }
