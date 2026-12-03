@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "0af62b1979030430",
+   "type": "news",
+   "player": null,
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Freshman Tight End Plans to Hit the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVZxU3V3ZzZoRkczd25aX3lBYl8xdE1lcjljdmVYSmY0ZGJBdkhZT1J0RHRybThTWmllUEtKZFlfd0JmVHhpbElxcTVPNEJvN09BWnhiYkpzOFg5R01jcXZCaHBLUDVET2pfMjlqb0Q4Q1NmYXhlT0x2cWRmZ0VESlV1RWZuNUlFaU5ibTQzdkFyY0pSY25jSExB?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T15:25:30.000Z",
+   "first_seen_at": "2026-12-03T20:04:32.608Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVZxU3V3ZzZoRkczd25aX3lBYl8xdE1lcjljdmVYSmY0ZGJBdkhZT1J0RHRybThTWmllUEtKZFlfd0JmVHhpbElxcTVPNEJvN09BWnhiYkpzOFg5R01jcXZCaHBLUDVET2pfMjlqb0Q4Q1NmYXhlT0x2cWRmZ0VESlV1RWZuNUlFaU5ibTQzdkFyY0pSY25jSExB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1706eb9d4c507737",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Who could be Alabama’s next commitment? 5 names to watch",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWNxYzZLem45cThONGV5UzRMNTUxODF3RW5JaU5VNml6QUgybkZLNTBXcG9sdmpJcE9BcWpBVXBCMjlhdTFfV0RVdlpteC1TVzI4aVZUcTRmM2JJSWk1bGRGeHIxSWdFOUViNzdNZlpyNFRuRVpRM0U5eHBvS2dBT0JyR1FuQzU4T0xxbm5scEl5MGFwaFkxWThSTzJENjd6RTMwYUdZRGtZYWFKTWVSMWdoT1dLMVVxVEhB?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T13:43:47.000Z",
+   "first_seen_at": "2026-12-03T20:04:32.608Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWNxYzZLem45cThONGV5UzRMNTUxODF3RW5JaU5VNml6QUgybkZLNTBXcG9sdmpJcE9BcWpBVXBCMjlhdTFfV0RVdlpteC1TVzI4aVZUcTRmM2JJSWk1bGRGeHIxSWdFOUViNzdNZlpyNFRuRVpRM0U5eHBvS2dBT0JyR1FuQzU4T0xxbm5scEl5MGFwaFkxWThSTzJENjd6RTMwYUdZRGtZYWFKTWVSMWdoT1dLMVVxVEhB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1fdbc650ef9e8316",
+   "type": "committed",
+   "player": "New Jersey",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Signing Day surprise: Syracuse football adds former Rutgers commit from New Jersey",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUhPUDQzMXVrMUpuS25zdjJ1Qy1xSW5TSHhod01YZktRLWJKN2JDWmx4YTc4RzVxWlZiSEhSbVAwNVBDQlJfMXZWbmlaMnhBdVRMNllmaWplME1kaWZfdXJ4N2FZZkZYcDhheEdvcklwVjk5OWZhS3dxS00tbTdaVWp2bk15eEt0anJvOHcwNElZX2R1WFEyN1lhd3lsNU1nMVB6VDEySXk5aDYzcGlGOTNCMmR0N0RoMDhTZEFsSE8zemlWNVpMaVJ3WjhfeU0?oc=5",
+   "outlet": "Syracuse.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T14:42:00.000Z",
+   "first_seen_at": "2026-12-03T20:04:32.608Z",
+   "sources": [
+    {
+     "outlet": "Syracuse.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUhPUDQzMXVrMUpuS25zdjJ1Qy1xSW5TSHhod01YZktRLWJKN2JDWmx4YTc4RzVxWlZiSEhSbVAwNVBDQlJfMXZWbmlaMnhBdVRMNllmaWplME1kaWZfdXJ4N2FZZkZYcDhheEdvcklwVjk5OWZhS3dxS00tbTdaVWp2bk15eEt0anJvOHcwNElZX2R1WFEyN1lhd3lsNU1nMVB6VDEySXk5aDYzcGlGOTNCMmR0N0RoMDhTZEFsSE8zemlWNVpMaVJ3WjhfeU0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d57d2c4b83bc1cdd",
    "type": "news",
    "player": "Bringing In",
@@ -29,7 +98,7 @@
    "player": "Tranard Roberts",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama commit Tranard Roberts goes viral for hat toss video",
    "url": "https://www.montgomeryadvertiser.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
    "outlet": "montgomeryadvertiser.com",
@@ -43,6 +112,11 @@
      "outlet": "montgomeryadvertiser.com",
      "url": "https://www.montgomeryadvertiser.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "The Tuscaloosa News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM3ZzZkRXTFJ4ejFBME9SSmNBLVNzTm9BMGpuRWsyXzgtbHJDWEhwTnNhU1FTVVUxa2lfOGN4aWhkSzFvdHcyeXh5R2JoOTNHUFZUMDR0NE9vTnNyUTU3T1poQTQ0MXc0QXJZaU8zUEZzcXlyeGlvbks2R3hwbmxXaUQzN1o5cmdzSE1EaHZKTmRueWFSZ2VzZUNaa1ZDRHdaQnVQMUp0R1IwOVdYeG1CQWR3LVJOWGV6dTZiZXNFSQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1493,6 +1567,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmNWRERPOGVjemFFLU1xOG5JWUhqS1dPX1QtVUxSWFlRbGxmTlFDelViOUJFclRtdWhVN1ljODl1dHlGSEw5MEJkVXBoQ1o4d0pEb0s5N1FtV1JfcWE2eDRYUE4ydEFsVDgyTHB3S1IzUzAxOEJwQ3AzOURIVWwwVWhlU25iZGhNWnJCOHE5Vzk1dld6M3RQOHJtd21Jc3V0LWVTYVFpeEgzMFZXOTFvT0FpQjhFTnlzSWFiQmxsQ20?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-blake-barnett-293827355/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1683,7 +1762,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "UCLA Football Transfer Portal Tracker: Who's In, Who's Out",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWU1UbDZmbDRKVTZHcHRyazBRV0JoRkRoQi16bS1Sb3o2T1k4VE90amdScUFjZDNCQi1acS1WdDQ1MTVxYm1Wb0ZTTjk1UTM2eUg3VjFveGtmc0FpNE9yWE1nVVBwSXUwT2xrVy15eWkxTkxXS0NWWnlFWQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -1696,6 +1775,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWU1UbDZmbDRKVTZHcHRyazBRV0JoRkRoQi16bS1Sb3o2T1k4VE90amdScUFjZDNCQi1acS1WdDQ1MTVxYm1Wb0ZTTjk1UTM2eUg3VjFveGtmc0FpNE9yWE1nVVBwSXUwT2xrVy15eWkxTkxXS0NWWnlFWQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVpBaVBTY0dZSFJodll2ZjRYRzJjd01GOXgyM0hJOHpJN2RqU0lnbUd4LWprR2M3TlQ3Wm1qTXJmNFBKZ1g3VVEzbHNXUEd2UzFjQVg5bjAtT1I3ZlFHTEo3X2d6RVZJUVU3UklPdTNDdG5Qd093aEpUa2hVSXFhSEVSVzlIR044ZlQzX1FvZHloR2ZkZzkyb3FXUW52ekxKSEtQWDVn?oc=5",
      "source": "Google News"
     }
    ]
@@ -18405,90 +18489,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd3MtRk9NbmQ1MGFrQktpWm5PV1U5dVNiV0FjcHNoSGU4NG9wSFluNjdNVlFfclBXTGZENlBtWTd5aGJTU1NUblgyNUFLQ2l0SHBBclNjSE1MQ0RLeXd6UjJETXZCQTJjaWNpX25ZZ09XVU14ZDRKejNDQkFGd0padVdJVmlqMUlWUm5QVWZNVWNUMDExNHVXWEl0MFhyZTRGSFJsWk9hU2dFVTQ3RnpVUDVFcEN1My1OSUN0eHJISGFoZmk5eXlyb1k3MG5acFZ4Zl9Sa2hFLVZxdV8zcmZ5RGtPTDdtcVNJ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "112f77656c352538",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kamba ready to make commitment official: 'I love South Carolina'",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjNnVUQxalZ1MnVDTkhSRXlPQ0tjc3d4aHBNX0ROV2R4blcxYTAwV3JzUmtrbjlCZVBGYUQ0NE5HaERkQVN6N0pQVXgwWnR0Ml9wTVFyZC1aZF9rT0VTWUhSZk1tTTAzMkZwZW5weHRFQkc1TDZZWGRfN3dRUjdvay1DSFBBU1QzLTM0bkVvcERCYXlnZEpPRzh2ZlRiV3FIZnNCYldoVURyR3NYWlFQcWlWOS0wcU9sTkpFZV92empQTGVtcjdkTE5hX1Y3ZmM3ODJWZXF4RVQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T11:02:45.000Z",
-   "first_seen_at": "2026-12-01T11:11:30.165Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjNnVUQxalZ1MnVDTkhSRXlPQ0tjc3d4aHBNX0ROV2R4blcxYTAwV3JzUmtrbjlCZVBGYUQ0NE5HaERkQVN6N0pQVXgwWnR0Ml9wTVFyZC1aZF9rT0VTWUhSZk1tTTAzMkZwZW5weHRFQkc1TDZZWGRfN3dRUjdvay1DSFBBU1QzLTM0bkVvcERCYXlnZEpPRzh2ZlRiV3FIZnNCYldoVURyR3NYWlFQcWlWOS0wcU9sTkpFZV92empQTGVtcjdkTE5hX1Y3ZmM3ODJWZXF4RVQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8ab5610885ada1bf",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State football 2026 transfer portal tracker: Keep up with changes to Buckeyes’ roster",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2thVndIbnFpTWRFbjFxNEd2QlpzTFlYZE5PclBZcHQyOW9OVkZtNjZoOE1Edm14MGd2cVNMR1hkMl9tTWtFRnlHbm1FSUJEZGRGWkRnSFNMbWNCRGpZa05OWUZCdlY4ZmJtTExvX0xPcmN3OVd3Wml0UTJOQ0VTdWFOXzVlaUd2SERXdzFtMUlsdTZkTzNUY0VEbDhQM21ZNnExeUVBMS1OdW5UZGxfWmxZSFM5M2FzdDZaTENjcTc3SUpVT2dEbFNhRQ?oc=5",
-   "outlet": "Cleveland.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T11:00:00.000Z",
-   "first_seen_at": "2026-12-01T11:11:30.165Z",
-   "sources": [
-    {
-     "outlet": "Cleveland.com",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2thVndIbnFpTWRFbjFxNEd2QlpzTFlYZE5PclBZcHQyOW9OVkZtNjZoOE1Edm14MGd2cVNMR1hkMl9tTWtFRnlHbm1FSUJEZGRGWkRnSFNMbWNCRGpZa05OWUZCdlY4ZmJtTExvX0xPcmN3OVd3Wml0UTJOQ0VTdWFOXzVlaUd2SERXdzFtMUlsdTZkTzNUY0VEbDhQM21ZNnExeUVBMS1OdW5UZGxfWmxZSFM5M2FzdDZaTENjcTc3SUpVT2dEbFNhRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "cleveland.com",
-     "url": "https://www.cleveland.com/osu/2026/12/ohio-state-football-2026-transfer-portal-tracker-keep-up-with-changes-to-buckeyes-roster.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-football-2026-transfer-110125859.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjFlbnNJQzdnaWgwY1MyZkFJTmR4ODZkVENfYklfWkJlTmhvZm1hdC15TlI0VmZuMEYtX1NISktEaWh2TmZReEpDM21EeElZd0h3SFJxbGoyaFJFZG8wRjNaZDFxc0hnbGRiSnd4ek5XY1Nyc3JkeW9XdVRnb1dmbk54M2d6VV96OUZ4bkZrTHRic3R4T1dmcUN6Q0lkU3Iz?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7d95bfd42dc142e7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "A&M football transfer portal tracker",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkM0F2QjRDMnYwd3UxY1FqR2xuTzBEdTJHRndDcGc1SUNLVG42NUpjeVc0SHB4dlItb184Y1JIc3hjTTlWd3ltTmswV3kzWWZWTUZwTFFMUDFRVk1LY00xVWZPaXltRnZocjB0ZmdWc0pCeTQ?oc=5",
-   "outlet": "The Battalion",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:07:37.000Z",
-   "first_seen_at": "2026-12-01T11:11:30.165Z",
-   "sources": [
-    {
-     "outlet": "The Battalion",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkM0F2QjRDMnYwd3UxY1FqR2xuTzBEdTJHRndDcGc1SUNLVG42NUpjeVc0SHB4dlItb184Y1JIc3hjTTlWd3ltTmswV3kzWWZWTUZwTFFMUDFRVk1LY00xVWZPaXltRnZocjB0ZmdWc0pCeTQ?oc=5",
      "source": "Google News"
     }
    ]
