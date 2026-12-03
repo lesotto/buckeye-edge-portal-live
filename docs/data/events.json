@@ -1,6 +1,112 @@
 {
  "events": [
   {
+   "key": "f448065652b889df",
+   "type": "news",
+   "player": "Drake Lindsey",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "College football transfer portal watch features Drake Lindsey, Xavier Atkins lead early top names",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUZ2N29SX0lkMy03bkN3V3RPYk9TTUROQ3Q3d0NHSkR2VVVnZGhoMm1vMVFwX3FWdmFNWGhCcFZQaGtzVnY0OV9yUHZhRW1EUG1jSnItMXN3Qm85SEJnLVpJSmptdkNIWVMtWkk5a0ZDeGd5RVdZRmI3OWtsbFUxZW5fSVowcVZQVUIxbjZTMHhCSjZSNGZ3anhBcGYtdw?oc=5",
+   "outlet": "The Big Lead",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T13:00:00.000Z",
+   "first_seen_at": "2026-12-03T00:23:32.834Z",
+   "sources": [
+    {
+     "outlet": "The Big Lead",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdUZ2N29SX0lkMy03bkN3V3RPYk9TTUROQ3Q3d0NHSkR2VVVnZGhoMm1vMVFwX3FWdmFNWGhCcFZQaGtzVnY0OV9yUHZhRW1EUG1jSnItMXN3Qm85SEJnLVpJSmptdkNIWVMtWkk5a0ZDeGd5RVdZRmI3OWtsbFUxZW5fSVowcVZQVUIxbjZTMHhCSjZSNGZ3anhBcGYtdw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144959",
+    "name": "Drake Lindsey",
+    "team": "Minnesota Golden Gophers",
+    "team_short": "Minnesota",
+    "abbr": "MINN",
+    "color": "#5e0a2f",
+    "alt": "#fab41c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "pos": "QB",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
+   }
+  },
+  {
+   "key": "83bc0610bd7d41db",
+   "type": "committed",
+   "player": "Derrick Coleman Jr.",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "COMMIT: Arizona lands elite 2028 defensive back Derrick Coleman Jr.",
+   "url": "https://www.247sports.com/college/arizona-state/article/derrick-coleman-jr-arizona-commit-wildcats-2028-db-293778937/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T00:23:32.834Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://www.247sports.com/college/arizona-state/article/derrick-coleman-jr-arizona-commit-wildcats-2028-db-293778937/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "260d5b30598fcfb9",
+   "type": "entered",
+   "player": "Full Video",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Day Full Video: Everything OSU coach said at signing day press conference",
+   "url": "https://247sports.com/college/ohio-state/LongFormArticle/ohio-state-buckeyes-football-coach-ryan-day-national-signing-day-press-conference-293762326/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T00:23:32.834Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/LongFormArticle/ohio-state-buckeyes-football-coach-ryan-day-national-signing-day-press-conference-293762326/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "a33a842903e212db",
+   "type": "news",
+   "player": null,
+   "position": "TE",
+   "osu": true,
+   "confidence": "reported",
+   "title": "The Beat: Ohio State recruiting primer as Buckeyes begin pivotal offseason with early signing period | Austin & Birm",
+   "url": "https://podcasts.apple.com/us/podcast/the-beat-ohio-state-recruiting-primer-as-buckeyes/id1812704526?i=1000805230408",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T00:23:32.834Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/the-beat-ohio-state-recruiting-primer-as-buckeyes/id1812704526?i=1000805230408",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "797d1d62dcf1e1c9",
    "type": "committed",
    "player": "Osani Gayles",
@@ -494,6 +600,11 @@
     {
      "outlet": "myrtlebeachonline.com",
      "url": "https://www.myrtlebeachonline.com/sports/article318365396.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "thenewstribune.com",
+     "url": "https://www.thenewstribune.com/sports/article318365396.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18202,113 +18313,6 @@
     {
      "outlet": "elevenwarriors.com",
      "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165971/2026-transfer-portal-class-evaluation",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "6b8f6a852f897959",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Big Ten QB hits transfer portal following 6-6 season in 2026",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHd2RjRBTEJFaWFUQXQ3VGZocElyVl94a3c5Y09VX2tJSU5EOFhOM3Axd3QxOUdQbEtHMDNId1QtLWRUMWJsM1dSZDFOdHVaS3JiU1lUdFZzVGNDYXVuYkMxVE5WVXZYb1o5QlNqZml4MGJrMzZJTFhKUWtnYkVSV2FYZGZoQkp4OVRlUFRsM1FqRHNPQ2c1VG04czhRZWN0d2JLTUpqZDRPOU9yb09NbDVDREMxQmhTYkJ1emdTUkZXZGJUbnN4Tk9xRmc?oc=5",
-   "outlet": "Sporting News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:03:00.000Z",
-   "first_seen_at": "2026-11-30T22:11:04.020Z",
-   "sources": [
-    {
-     "outlet": "Sporting News",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHd2RjRBTEJFaWFUQXQ3VGZocElyVl94a3c5Y09VX2tJSU5EOFhOM3Axd3QxOUdQbEtHMDNId1QtLWRUMWJsM1dSZDFOdHVaS3JiU1lUdFZzVGNDYXVuYkMxVE5WVXZYb1o5QlNqZml4MGJrMzZJTFhKUWtnYkVSV2FYZGZoQkp4OVRlUFRsM1FqRHNPQ2c1VG04czhRZWN0d2JLTUpqZDRPOU9yb09NbDVDREMxQmhTYkJ1emdTUkZXZGJUbnN4Tk9xRmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcEVNN1FTeE1KODdSeF9yZGttaE1jUXozVlJDRlBLY2NaOXM3RVQzV0ZNMlh1ZTN6eGVwVnNZOHdiYlhHOWNPTnRfYVpDY1RXT1RtVkpSUG9NdTJnUlBWZHF6OTVXUUg3WmkyNFNnUHhjRnRLUjd4NzJBdTVpNFJMdFJ6bTk3RkZYRGs2UUllaTJxakdW?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b7d4aaceb679bcf3",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Nebraska RB Recruit Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVFPWFRNeDJLWFN2NDJmQUhOOEN4OVRTNlNrUUNFOUp4UzZZcUtmWldVRWotbmU4Y0U0cTE5T1l3azF2TkVWUUZYM1lMSnQwcmRoc0wtQjF2S053UDJ1RlEyZGRXcEJHN1FxNEJ3YktjMEdBSElYajFabE1CUWM0MVZVS19sR1lQLUJEc1hhamJWY0xWRVVRQ2Vxc0dJbDV6cXhXSlNfTjJIYU85T3NPUkdIRQ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T21:51:00.000Z",
-   "first_seen_at": "2026-11-30T22:11:04.020Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVFPWFRNeDJLWFN2NDJmQUhOOEN4OVRTNlNrUUNFOUp4UzZZcUtmWldVRWotbmU4Y0U0cTE5T1l3azF2TkVWUUZYM1lMSnQwcmRoc0wtQjF2S053UDJ1RlEyZGRXcEJHN1FxNEJ3YktjMEdBSElYajFabE1CUWM0MVZVS19sR1lQLUJEc1hhamJWY0xWRVVRQ2Vxc0dJbDV6cXhXSlNfTjJIYU85T3NPUkdIRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/nebraska-cornhuskers/former-nebraska-rb-recruit-enters-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMThGX1M0aTFtblYzYjhjallvOUY2SnUzQnBoMnBMMWJsVlYzRWs0WDlVaG15RlAwWGE3cXJSVC1LNUtUNmdnaTdOOG5tZ0hackhHb21pYnNSVWxwajFRWVFfd1BRNWJXLU8tWjlGVF9EM3lxcHRGc2JTQVNFS1E4dmhiMC1JU1Y1TWIybDJxZHREZTFGSUIyekZ0X2FKaEti?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9b0d0fb2f5d78be5",
-   "type": "committed",
-   "player": "Jourdan Butler",
-   "position": "TE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "JUCO TE Jourdan Butler flips from Mississippi State to Arkansas",
-   "url": "https://247sports.com/college/arkansas/article/jourdan-butler-arkansas-flips-mississippi-state-football-recruiting-commitment-293623273/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:11:04.020Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/arkansas/article/jourdan-butler-arkansas-flips-mississippi-state-football-recruiting-commitment-293623273/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "4195885a5e457af1",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Transfer Portal",
-   "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165940/transfer-portal",
-   "outlet": "elevenwarriors.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:11:04.020Z",
-   "sources": [
-    {
-     "outlet": "elevenwarriors.com",
-     "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165940/transfer-portal",
      "source": "Perplexity Search"
     }
    ]
