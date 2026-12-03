@@ -421,7 +421,7 @@
    "player": "Osani Yates",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama Football Suffers Recruiting Blow With Loss of Osani Yates",
    "url": "https://ca.sports.yahoo.com/news/alabama-football-suffers-recruiting-blow-004410955.html",
    "outlet": "ca.sports.yahoo.com",
@@ -434,6 +434,11 @@
     {
      "outlet": "ca.sports.yahoo.com",
      "url": "https://ca.sports.yahoo.com/news/alabama-football-suffers-recruiting-blow-004410955.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/alabama-football-suffers-recruiting-blow-004410955.html",
      "source": "Perplexity Search"
     }
    ]
@@ -1227,7 +1232,7 @@
    "player": "Trent Seaborn",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama QB Commit Trent Seaborn Sends Message on Recruiting Class",
    "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-qb-commit-trent-seaborn-sends-message-recruiting-class/",
    "outlet": "heavy.com",
@@ -1240,6 +1245,11 @@
     {
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-qb-commit-trent-seaborn-sends-message-recruiting-class/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/alabama-qb-commit-trent-seaborn-224952000.html",
      "source": "Perplexity Search"
     }
    ]
