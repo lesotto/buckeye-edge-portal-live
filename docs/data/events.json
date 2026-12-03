@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "1255811205e4d8a6",
+   "type": "entered",
+   "player": null,
+   "position": "S",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Texas A&M junior safety will reportedly enter the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T10:13:12.000Z",
+   "first_seen_at": "2026-12-03T11:04:01.608Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8dada08e60903c00",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Signing day's strong finishers, overachievers, impact QBs - ESPN",
+   "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
+   "outlet": "espn.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T11:04:01.608Z",
+   "sources": [
+    {
+     "outlet": "espn.com",
+     "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "06bfaa903eac97f5",
    "type": "committed",
    "player": null,
@@ -18149,81 +18195,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "8e95c40965a55ded",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Tennessee midfielder to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1pNeHZxMTRfNlFibnNYVF80M0tBb04tUkcxdF9aSS01OERyT1dwMEVNOXByeUVlMkxiTnB1alFfeHA4Y1BUaEppbV9CRU5PREcwUFhfR1Z1Rk1hRnBFRnFVdnplU3puQXJvUXJfYTJQWnRxS3JuZUp1NVJjQVRyVG43VURIa0MtYlM3bGRNSTdER3gzVkN1OEkyS2hXdVB4dDloaVlQbw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:04:00.000Z",
-   "first_seen_at": "2026-12-01T00:41:03.507Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1pNeHZxMTRfNlFibnNYVF80M0tBb04tUkcxdF9aSS01OERyT1dwMEVNOXByeUVlMkxiTnB1alFfeHA4Y1BUaEppbV9CRU5PREcwUFhfR1Z1Rk1hRnBFRnFVdnplU3puQXJvUXJfYTJQWnRxS3JuZUp1NVJjQVRyVG43VURIa0MtYlM3bGRNSTdER3gzVkN1OEkyS2hXdVB4dDloaVlQbw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "0efabaa7cdf0fc6b",
-   "type": "news",
-   "player": "Marcel Reed",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Marcel Reed adds to the Texas A&M drama by shutting down report he's transferring",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEp6ZWpEOGV3WkJhdzRidjZDUUxwV1RaWnN2SkJab21oM3lYTGlYWndycU5aUWhRYWtkUzVxa1U1VTVINkYxWWY5MFNzMy04NnVFTWo0YmhEWU1yN3hTUU1GNWl1aGdsM3pTWndIbDl5R2ZSRWdYWjUzM1JLYnlmaFBYZnNMRUFXTjg1clM4OWR5VVRjclJ3NzAtTHQwcXQ4azdHX1JBNExCZw?oc=5",
-   "outlet": "Gig Em Gazette",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:13:04.000Z",
-   "first_seen_at": "2026-12-01T00:41:03.507Z",
-   "sources": [
-    {
-     "outlet": "Gig Em Gazette",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEp6ZWpEOGV3WkJhdzRidjZDUUxwV1RaWnN2SkJab21oM3lYTGlYWndycU5aUWhRYWtkUzVxa1U1VTVINkYxWWY5MFNzMy04NnVFTWo0YmhEWU1yN3hTUU1GNWl1aGdsM3pTWndIbDl5R2ZSRWdYWjUzM1JLYnlmaFBYZnNMRUFXTjg1clM4OWR5VVRjclJ3NzAtTHQwcXQ4azdHX1JBNExCZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcENBTHQxZVJDYUJvYjRGNEpXS213WFZjMmp4RUFqN0dmT3BVMkRYRnZhV1lyNWg3RFdKTG9CelZVZWFKTWtlSHIyQ2stc3ZOdUN6QjZnYnN4M3hDNXRQQ1NMRTAxbGZFRFA4eDA5ZG1SNnNraF9lQXNYLXRacmdyRS1YVWw2ZDFBUG84dUVOTVk2N1Z1UmV0ZUQ1dW40TjNPSlVYeFZSWQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOakVtRk1OY0xpM1FaUFBiXzVKTUZDSlJzZE1ZNGkwSDVYU0xoTklvNjFwdHVVYTBLMUI2Mm56ZlMzZXdzaGlHQ1NXZWdkYW85NzZaQlFpZWlfRXU0T1N5dnhhUTRmSGRNNUpTUWlMVFZNRl9jcUVNdHdBVkcyQ3ltejREVDlOYkVMcU5hS0hUT2tQTHVQRDZxMlFvSG1IVGt2R2tQVGhfSTUydTRtTU1sWWdJQWYzOUQ4X29vZjVILXkycVdBVmpmYURYYlRWRVQ2aWVaR1ZwN1hNU3B5ZVVOTmdCNmdMaUhWRGh2RUhnTzM0dDJZRnNfbWhucG9zY0paN2FYLUV2SU80SzREbHA0VVA1SW43UQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Athlon Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm9CMy15S1o0cTNqVVhXaVRVcVpmTTIzZU5iVVlHNk1uU0hSVVAtaVZOUHBzcjlyQmVQZFk4Y0IwRlJQcGZRTkRnMi1WZl9OVHdtQkxLSmpldW1vN1Vma2hzZmV0SlNhWVBVcGt0Q2Y0a2oydXR5V2ViZlUxM0wtYTRmVjJmT0VKZVFGcmJlb1hlQ1dyTW14c0FwZGdvN1BldFE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870971",
-    "name": "Marcel Reed",
-    "team": "Texas A&M Aggies",
-    "team_short": "Texas A&M",
-    "abbr": "TA&M",
-    "color": "#500000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-    "pos": "QB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
-   }
   }
  ]
 }
