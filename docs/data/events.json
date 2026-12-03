@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "66ba0aeb90ef2e10",
+   "type": "entered",
+   "player": "Fresh Start",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Vanderbilt Quarterback Enters Transfer Portal Looking for Fresh Start",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19EdFQ5U3NOWEpNZnlJSHNhdmh5Wi1YbkhQbkZ2WUMxX3J2bVJxcXNZMVlJR19PTUN5TGxJS0FtZG9Sb2VYMS0xZ3A5S1prMUVfLU9WOEhQamtrWGhPdzdTVV9GY243UmRXYjB4UnYxQTE4WTVzNzVUZnBJX0ptdHpQVWk3ZVB0bFVNdUFaUEpNZ1VxTThxQ2pyajdEUnpWNXFTWUhvUmZlUndyclNJXw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T11:00:00.000Z",
+   "first_seen_at": "2026-12-03T12:14:01.534Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19EdFQ5U3NOWEpNZnlJSHNhdmh5Wi1YbkhQbkZ2WUMxX3J2bVJxcXNZMVlJR19PTUN5TGxJS0FtZG9Sb2VYMS0xZ3A5S1prMUVfLU9WOEhQamtrWGhPdzdTVV9GY243UmRXYjB4UnYxQTE4WTVzNzVUZnBJX0ptdHpQVWk3ZVB0bFVNdUFaUEpNZ1VxTThxQ2pyajdEUnpWNXFTWUhvUmZlUndyclNJXw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "09829f713be21cb6",
+   "type": "committed",
+   "player": "Micah Fleming",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "West Virginia lands signing day commitment from CB Micah Fleming",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakx5cjYyMlc2d3dudV9iWGlKanFwRlBmMnprZWpoNDNpc1E5d1k2bTlheEt5MUxRVkVTNnFXamkwOEltNWVpVVlmb05oSTBHNkdIQVNSUS1wUU9MZGo2MFBweDhFLWVmMG11YUd1akk4dW11R283NVdUeTk5R05UNlg0NllKcGxXVlUzN3Z3?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T19:27:40.000Z",
+   "first_seen_at": "2026-12-03T12:14:01.534Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakx5cjYyMlc2d3dudV9iWGlKanFwRlBmMnprZWpoNDNpc1E5d1k2bTlheEt5MUxRVkVTNnFXamkwOEltNWVpVVlmb05oSTBHNkdIQVNSUS1wUU9MZGo2MFBweDhFLWVmMG11YUd1akk4dW11R283NVdUeTk5R05UNlg0NllKcGxXVlUzN3Z3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "26f0bba364da6bfa",
    "type": "entered",
    "player": "Rocket Ritarita",
@@ -454,7 +500,7 @@
    "player": "Elijajuan Houston",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Elijajuan Houston commits to Indiana: Hoosiers flip versatile defensive back from SMU",
    "url": "https://www.247sports.com/college/minnesota/article/elijajuan-houston-commits-indiana-hoosiers-flip-smu-293700402/",
    "outlet": "247sports.com",
@@ -468,6 +514,11 @@
      "outlet": "247sports.com",
      "url": "https://www.247sports.com/college/minnesota/article/elijajuan-houston-commits-indiana-hoosiers-flip-smu-293700402/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1U3QWNRZWJ4QnMwdUFsS0hVekV1N3RLZW9uTDlRMnY4TGhqYmIyN3gxdk1NRTh6MjRlYmZjY1ZLd0dsVWdnX3NZUjEtazBqQWZnUzYxbXRMTmRhN2U3RW5WY0M5cXpLMVM5UWxGeElKVlBrWGotekZfbmk5aEdpLUdVenFUa1ZY?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18110,76 +18161,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "08f4cce5d9c301a1",
-   "type": "committed",
-   "player": "Gio Jackson Jr.",
-   "position": "WR",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "In-state 2027 WR Gio Jackson Jr. commits to Ohio State",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamkzRUR3MGtLVmg4WkJaTDI4S05EMGM2NkZlZkdkaTlScDJ3TUVCbzUtdk1jZEFYWUllS1hmelFyUVBrOW9jTVhQV2ZkdUxsQjNhOWkwTTdnZS1aYnRBRXpST25PMU1nZEswSW01akxHNTF6eU9MOGxLUkZNZmt3ZW01NWhyUHJkVXp6V2w5ajlHcVI1TVl3RTk4bVNkcklpTkxLaml5NkVLcWxzLS1WWHdyOA?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:57:42.000Z",
-   "first_seen_at": "2026-12-01T01:01:04.091Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamkzRUR3MGtLVmg4WkJaTDI4S05EMGM2NkZlZkdkaTlScDJ3TUVCbzUtdk1jZEFYWUllS1hmelFyUVBrOW9jTVhQV2ZkdUxsQjNhOWkwTTdnZS1aYnRBRXpST25PMU1nZEswSW01akxHNTF6eU9MOGxLUkZNZmt3ZW01NWhyUHJkVXp6V2w5ajlHcVI1TVl3RTk4bVNkcklpTkxLaml5NkVLcWxzLS1WWHdyOA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/article/in-state-2027-wr-gio-jackson-jr-commits-to-ohio-state-football-293603303/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjNWclRxSUNnOUFtOGtFOEdWUDNELVdzQTE0ajlSQWdyZ1k5cWowcXI3VXQzaE4yOEFOWmhtcC1mSERwODZFckM3R2VXZmJrSEdQYXFUZmZMamtHSmt4U2t6czdjTWNPOERZNDVvU0xZOVVDU0NIUnRSQVlNXzJQYzdOaFZieklfQVFsQ2w4dUVvMTl5bXFQUGw4M0RIVTZ6TVZhdDQybWx0Y0FFeDR2a2VSWVp1bUhIS0txeE0yQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9aa302c69905115f",
-   "type": "entered",
-   "player": "Marcel Reed",
-   "position": "QB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Texas A&M’s Marcel Reed expected to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjducGRuTHBFQUFfVWtXX25Qc0NKSHp6el9DWW9KazZQOTZlZG80LTlqd1E4OTdYTVFoa0dDaENrcEhQdzFjZ2JLYXpBYnN3dGVTdTdXS2VPWTBPYXM4UlVxc185SUF3Zjc5RlNMV2h5N3NVblhiWHNyZUxodDlzTjh3aEtjVXF5dldqR0EyaXVaaWk5b1k3YnlR?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T01:01:04.091Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjducGRuTHBFQUFfVWtXX25Qc0NKSHp6el9DWW9KazZQOTZlZG80LTlqd1E4OTdYTVFoa0dDaENrcEhQdzFjZ2JLYXpBYnN3dGVTdTdXS2VPWTBPYXM4UlVxc185SUF3Zjc5RlNMV2h5N3NVblhiWHNyZUxodDlzTjh3aEtjVXF5dldqR0EyaXVaaWk5b1k3YnlR?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870971",
-    "name": "Marcel Reed",
-    "team": "Texas A&M Aggies",
-    "team_short": "Texas A&M",
-    "abbr": "TA&M",
-    "color": "#500000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-    "pos": "QB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
-   }
   }
  ]
 }
