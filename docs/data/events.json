@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "57192339bf906e37",
+   "type": "committed",
+   "player": "Teague Robinson",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "[Teague Robinson] What we learned about Ohio State’s top-5 recruiting class on a signing day free from drama",
+   "url": "https://www.reddit.com/r/OhioStateFootball/comments/1ybu1ce/teague_robinson_what_we_learned_about_ohio_states/",
+   "outlet": "reddit.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T17:34:15.326Z",
+   "sources": [
+    {
+     "outlet": "reddit.com",
+     "url": "https://www.reddit.com/r/OhioStateFootball/comments/1ybu1ce/teague_robinson_what_we_learned_about_ohio_states/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "707fe06d03b840ab",
+   "type": "withdrew",
+   "player": "Julian Sayin",
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ryan Day gives revealing answer when asked about Julian Sayin returning to Ohio State",
+   "url": "https://www.newsbreak.com/scarlet-and-game-317636479/5043626640967-ryan-day-gives-revealing-answer-when-asked-about-julian-sayin-returning-to-ohio-state",
+   "outlet": "newsbreak.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T17:34:15.326Z",
+   "sources": [
+    {
+     "outlet": "newsbreak.com",
+     "url": "https://www.newsbreak.com/scarlet-and-game-317636479/5043626640967-ryan-day-gives-revealing-answer-when-asked-about-julian-sayin-returning-to-ohio-state",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079712",
+    "name": "Julian Sayin",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "QB",
+    "jersey": "10",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079712.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079712/julian-sayin"
+   }
+  },
+  {
    "key": "bde2124a6fc533fd",
    "type": "news",
    "player": null,
@@ -18240,57 +18300,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUllMWFRYTNrbW9ZNUUyRzZJUWlmNW1GZFQxWnNRMjJQd3F3MHNsX2pQMExKU01RU0VxSzMxa0d2RHVkYVg4SnViTWVxZU1faGZ2ZFl3a3hMdnFqT1FqSjZPUnZhTEt5ZG53U1dWWDRBOGJYWkpKbGNIblRwN3diMnRhWlBWVzZJXzF5UUJUdGVEWVVUT0VRRnNQOXhiclBmNzZvTzVR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "6334b391b82fc12c",
-   "type": "news",
-   "player": "Kyle Whittingham Dealt",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kyle Whittingham Dealt Transfer Portal News After 6th Michigan Loss",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUVhUXZHXzdxMnNCM1JNaFVMM3RVVktsSWxMN2V0Y016WEkzMWRTZXVDQU05c2ctWVVUTEwwWEQwU01GczJTMXRiYmV3X1NLSzJtckxZWXIwUG1EbzVrZlBnampXOTJjekV1SW1jN3NyNXhoOE9jNjhSS0VhcG9TTlp6SXhNYm9iMDZkT0xqZGlQNGhxSmxHQ3dWeGpzQ0ZXWVBKeUFQVQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T21:17:32.000Z",
-   "first_seen_at": "2026-12-01T02:31:03.919Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUVhUXZHXzdxMnNCM1JNaFVMM3RVVktsSWxMN2V0Y016WEkzMWRTZXVDQU05c2ctWVVUTEwwWEQwU01GczJTMXRiYmV3X1NLSzJtckxZWXIwUG1EbzVrZlBnampXOTJjekV1SW1jN3NyNXhoOE9jNjhSS0VhcG9TTlp6SXhNYm9iMDZkT0xqZGlQNGhxSmxHQ3dWeGpzQ0ZXWVBKeUFQVQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGE4UDhldnU0WXBkM0tXQ0thcXkycC1pcDExSURFMWJEdHNzY2tENDNJSGt1b0Y5bk5KYkM2NktiM2R6ZzBmR0NneXBMbjRlVThUblk0Q2dGYU1DUkVJN2tXTGl3RmhQVVpiWGpsdmJiYlhMcENyTktFWlZHOTlmRjlwaFl1OWlQVVE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "adff53c377dceb65",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Boise State Faces Tough QB Transfer Decision",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkhRUldZSHFZT3VhQXRNMG12ZnBTbVBvR3lHMFh6eHZ6bUt0UGVZZG5nUnhhZmk5SUhURXNhWGo2ZFRUamtrV3htTGhlUkNnVU1nRktyM2dZalRjZUY0Q1hrZVJBSGc3X1pqVDU2OU5FN2t5X2hMXy1iZExKSmRyd3VjcFpBQkRJ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T13:37:16.000Z",
-   "first_seen_at": "2026-12-01T02:11:03.683Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkhRUldZSHFZT3VhQXRNMG12ZnBTbVBvR3lHMFh6eHZ6bUt0UGVZZG5nUnhhZmk5SUhURXNhWGo2ZFRUamtrV3htTGhlUkNnVU1nRktyM2dZalRjZUY0Q1hrZVJBSGc3X1pqVDU2OU5FN2t5X2hMXy1iZExKSmRyd3VjcFpBQkRJ?oc=5",
      "source": "Google News"
     }
    ]
