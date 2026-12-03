@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "7a795f8e68786e81",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Predicting Four LSU Tigers Who Will Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2phOXREbnBKdnMwckVmZzBmYXlramZucFBLck54TVNQUUxsQXI2T0lTM1ZWZFh4YURFYW1Fa29ReU5rRzNLaV81VGh6eGpDXzc1b01oVWY0QUhrdDByazZEb21neDZIbk9acjRtVDNmeHNPc2VfMkNhYlQ5U2hqNEVQX0pnbDhiajNvNkJTVE5pTFFhdkRMcUtDZVo0UWs?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:46:00.000Z",
+   "first_seen_at": "2026-12-03T03:13:46.338Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2phOXREbnBKdnMwckVmZzBmYXlramZucFBLck54TVNQUUxsQXI2T0lTM1ZWZFh4YURFYW1Fa29ReU5rRzNLaV81VGh6eGpDXzc1b01oVWY0QUhrdDByazZEb21neDZIbk9acjRtVDNmeHNPc2VfMkNhYlQ5U2hqNEVQX0pnbDhiajNvNkJTVE5pTFFhdkRMcUtDZVo0UWs?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "7e032a3ddc4ca976",
    "type": "news",
    "player": null,
@@ -602,6 +625,11 @@
     {
      "outlet": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmtfODNaWG1nRkFrSWkyckxCa2ZRODdNUHRjZzJhZTl3bF9VaWlteWVmOHlMWjBXTk9rUk1KR2N3WmN5ZmhvOExYWWhiQk5HNFlWZlJ3bnFrS2hiMTFWdXpmWXNrSVRDa3FUNVhtUDJDTzNJazZtaUNYTDBBTjVuMjVDaGNVV29RX0VXSmUyQWxZakhTMjJkMzBTR1AzWEtSOVVtLVMyUGRuVXdK?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Bring Me The News",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ19zMkdhNkVUanFYZHhDNnNfemNESGRIMFhZa2xQR3cxaTVXbXpvUF9mLUNiYUdoN244dmU2X1pxM2RXT3JqSlE3QkUxbGpOZF9Pa09hSS10a0M5VUl3d01qSTRTa0k3NzA3dHVnVjRJNHFsNk1jdEVXbWNCd1N0eTNoeEJYenpZWWxmUEZ3UjBKNUdKeGc5cklwdWVGdnlmNkJTRVdfVjY0aFhLZW9hYktobDRlaEZPVlI3dnBKYUtHWGJHbkNqQmg1N21VZWN0d1RJ?oc=5",
      "source": "Google News"
     }
    ],
@@ -2042,6 +2070,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWMtd242dmtwX01HVms0V3lnS3NhZzBzc0lSXzFSVHJaZkh2M2tpVWliRmloR0xlaHdVc3FBUnhSLWFueUdOWmlhQjk3aTFzMXlPZGZSUG9nV3NIdGp4eGlPX0Z0Mjd6YWhsd25oSDIyX1lJVWxtMG92Q0UyU2oyQmIzcUVZVnpkUlNYMkx1YWNucnBQU3FUVmdVZWZHNjA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWlNxV0Z5RWlWREI3S0gyZklWaEo1bG85UEpaV1JhSmRmZ3ptcGFVN2x2RTM1SHBBNk04b3ZkeXFUOFJWRTdZeVRqdDk1dUF2d1hUU1FDVTgzUHpFb2o5NzNKNkxES0tMYi1sWGpJWFpYZThQRlBiWHgyYlZKQmZmMFdvbHB2ZFdLaWRqelBQUTRzT1J5QldjQVdtai11QQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2763,6 +2796,11 @@
     {
      "outlet": "jacksonville.com",
      "url": "https://www.jacksonville.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "newsherald.com",
+     "url": "https://www.newsherald.com/story/sports/ncaaf/2026/12/02/college-football-signing-day-live-updates-2027-rankings-commits-recruiting/93040072007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18208,108 +18246,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "c4239fc9b7c90d5b",
-   "type": "entered",
-   "player": "Marcel Reed",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas A&M QB Marcel Reed plans to enter NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2t1RFBvenBBYlN5Z0VtMmpTXzFXUnM0SnBlZmVuZWtsR25WY3FnUi00R29vVnpDenI2NHRFUmlQdGJWMm5qUlVOVnlyTmpGRU5JbnB5VXhFbWlfMGRZQmJJZGNhN29fWnJBTWQwZkpfeG42QldINXpnSVRDQVAtUkROdkNDLTFGRVoyNTZYNC1XWEwwYjRaNmhETW5MNXg5Ny1Z?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:35:26.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2t1RFBvenBBYlN5Z0VtMmpTXzFXUnM0SnBlZmVuZWtsR25WY3FnUi00R29vVnpDenI2NHRFUmlQdGJWMm5qUlVOVnlyTmpGRU5JbnB5VXhFbWlfMGRZQmJJZGNhN29fWnJBTWQwZkpfeG42QldINXpnSVRDQVAtUkROdkNDLTFGRVoyNTZYNC1XWEwwYjRaNmhETW5MNXg5Ny1Z?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "ClutchPoints",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVWJua0ZxXzVpbkQ2c1psMmdrRzJtWndyZndVaHBROVdUb1pCUTBTaFprQ0lzajdKM2pJc2RIREVqSEMwTFZSYVpiZlA1UG9pajVGNlAtS194T05wYXhfV3FGTzBjMTNvajR1X1ktSEU5dklKYy13Z3NZSWRwa0dqZmxQWFpkVk5lTl9MQTBZbDQ0cU9RUEFSejRFM3ZlVXEwSzdQNHBJNVZhSzZoQ0E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/news/texas-am-qb-marcel-reed-plans-to-enter-ncaa-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcUdEWDY1MENwVkthTlVxM1pnM0VjRTRKbzlhemZxejNEWW80QWRTMlV4dml6T2hhSmJXZ2JRUmJCSGJiLS1kVVN4TjlLS0M1SDJRRUNNTXBJTlZzMDVKRVU2MThIUnBiZThsZl9aQmpCa3dCT1lIdG1rei1yal9jQkNIODJFWjlWMWJ4TzhjZnptUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Gig Em Gazette",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTHU3eDR5N0dpclBEQnRGcV9HcmljLXcyQ2RveDdBYmxpTlBMSExjNjJIQnNiblhJdU1DVTNmNDlSVU0xYUpOenlzMC1jV3IzN0lVV0lUWE51ODBmWE1FM2F6eVB6Qm1rU1daYWg4WWtwMjBPZHZaRDdnREplRjR3T010ekJLX3M2TmFRNzEySl9XbktqLWtLVU9UOTd5S2NlcmY5NmpFOGVTTExOdHNQZDI2Mjd2dWM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWnE1aGwtZ1RBTU5FcUNUdnpkeXhEOF9WRTh6OGc3VTZBVk9UZWdJaXNkVXRBd2RIU0RVdU1mU1A0WXl1Ykd5UGt6N0dEbEpsZUsxMXFCV1VFVW5JdXNGYlZpaTZkWkV1Q1BjNUdGRnM0X2RRdHg1NndpRDNYbGZEaTBuaVpSYTVhdlJfMjhhNDlGeGtrVTA3eDMwYUZJN044b0pNeHhqd0ZWZWtMdEstQTcyaTVqcE43bmwzc3FKbW1zYlRiMTlUUHRieTd0MDJVWDZhVUZnRjItRFFOZW9jUWtRM1ZkZmpNQm0xeEEtQlVDeTJRY2xUUDF2OW1WaXJXU3cyMGJweWtNM3hJOHhPZ19NUUhOQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/texas-m-qb-marcel-reed-223208160.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "theeagle.com",
-     "url": "https://theeagle.com/sports/college/aggiesports/football/article_7212d1c7-a891-480a-ad1b-2e41401a9bc6.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjducGRuTHBFQUFfVWtXX25Qc0NKSHp6el9DWW9KazZQOTZlZG80LTlqd1E4OTdYTVFoa0dDaENrcEhQdzFjZ2JLYXpBYnN3dGVTdTdXS2VPWTBPYXM4UlVxc185SUF3Zjc5RlNMV2h5N3NVblhiWHNyZUxodDlzTjh3aEtjVXF5dldqR0EyaXVaaWk5b1k3YnlR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQXy1xSnAya202bmlvU2VCbWozWkFEOGUySXpGWEtucXRJUEY2cVk2T0EzOWY0S0ZGUHFJcjUtUmpsakRBNEh2bjc4R0lwWEdSdGE0Qy1hRzZIYzdBT3pFLTRXdmt5b1M5T0NsV0lLSHhPeHFEYzE0VW14SHY4dk9wRkhXVGRidm5TdzFqQkRn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXlDbUhuTWxOZGFXSXpOQUg3MTAwTVFqUWJNdF9fbkVSSHJPR2lzS2kyS2Y4Y2pJTEtwMlc2MGZCYzh0ODJ0SjNKZm43aEhUR3hwc2JkVW9HUkxfSFZ3LWliSzE0S3ZqZDhRMk5YTU9sS2VDUm5HRnV0Q3hUSnp2LUtxTHA4TnFHOVlHMFZ0eTV3cTBnX0VPWDlkdmNNalB0eVNteg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "bsinews.id",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVU82MmlzeTUycTJHRXQya0xSeFFaMWVaWkZad011T0tHbE0tYlljODVEN3cxak9WVEhxaVVWdmhmMEJxVVJLU0tqZ0lmM0djZEdhUHZRTXN6VnVqU3c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://on3.com/news/texas-am-qb-marcel-reed-plans-to-enter-ncaa-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEpxbUR6Sm1ZejBKVjJyRkJHTExXUzFPb2RWV2RCQi1obmZ3RlZLTlM5T2s3c1RnNlBrVFFGQUt5b2NzNGNCeFhENndhRWhfMnFaWFQxUzJmbmlYOXE5eWdkNTE2dUt5cUVkclh0UFBHNjlzUjF2bV9oRTNQeUhIOWNtQVlSUG9aV3VjSGd0TkFKN1BwRjktSjgtTXozN1k?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870971",
-    "name": "Marcel Reed",
-    "team": "Texas A&M Aggies",
-    "team_short": "Texas A&M",
-    "abbr": "TA&M",
-    "color": "#500000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-    "pos": "QB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
-   }
   }
  ]
 }
