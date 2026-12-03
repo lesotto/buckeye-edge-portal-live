@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "b91789a4cacf3e2f",
+   "type": "news",
+   "player": null,
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Four most telling quotes about Ohio State's 2027 recruiting class",
+   "url": "https://www.cleveland.com/osu/2026/12/four-most-telling-quotes-about-ohio-states-2027-recruiting-class.html",
+   "outlet": "cleveland.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T16:14:15.324Z",
+   "sources": [
+    {
+     "outlet": "cleveland.com",
+     "url": "https://www.cleveland.com/osu/2026/12/four-most-telling-quotes-about-ohio-states-2027-recruiting-class.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "5895b18300fe38c0",
    "type": "visiting",
    "player": "Chapel Hill",
@@ -10761,6 +10784,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/florida-jon-sumrall-set-lose-220144283.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/florida-gators-news/florida-gators-may-have-a-big-problem-jon-sumrall-commented-dallas-wilson-bailey-stockton-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18228,39 +18256,6 @@
     {
      "outlet": "Big Red Louie",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFQxdTg3Slk4LUg2UnZHZGpsWWFpb3h6QUZqaFhnTlVFMGh6UmZlYUNzY1F4SEFOM1E3SXNpODBLb0pDN05XMjE3bmNhbC1zblpHT1RHQ1c1VU1Wa0RMRTU0UzA2ODNFUE4wS28zX29CcnY1VE5xSjZseDJsczdFT2w3U2cyYXV1VkZpOFl2dzdsajFvTEUxUGhTS0hXM0I1Ml8wRjVjYzlIMXBmbm9OcnVMWVB6QQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a5a8d8bb17052749",
-   "type": "rumor",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Texas A&M reportedly in pursuit of Big Ten transfer QB",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnN3TEpnZ29pSTY0bUNGRG1kZExSemFUTnZvbHRXRWdRNENBTUVfX1JZajF1SV91Z2ZhZmJUTm1Tc0ZmNEJCdVlLVTZuNW0xUXdrcy00MHJfenRqTmM5T0p2NXFiXzhJVjdRZGxUR3BGd2wwZGVPdHo5cElydmR0ejA3T2RGaFlNZ1o0T1YyNHRCaHN4aDQxTF96aFE?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T01:07:00.000Z",
-   "first_seen_at": "2026-12-01T01:31:04.136Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnN3TEpnZ29pSTY0bUNGRG1kZExSemFUTnZvbHRXRWdRNENBTUVfX1JZajF1SV91Z2ZhZmJUTm1Tc0ZmNEJCdVlLVTZuNW0xUXdrcy00MHJfenRqTmM5T0p2NXFiXzhJVjdRZGxUR3BGd2wwZGVPdHo5cElydmR0ejA3T2RGaFlNZ1o0T1YyNHRCaHN4aDQxTF96aFE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSGNMcHBoV3ozNjJ2RHRfQ09hTXhTM2tYMzVSc1VhNGZtWnkxOFFNSWpqSVpYRUF3NEQyZVVfSzZVeDQxaFB3NjdnYTZsSVZ5cFh4SWc3NXJjTzJSaWk3QmEwYW1veG5menBVWXpMU0RpVm9FRDMzVDQ0amVwaXM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Aggies Wire",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU0Z6Q0VBWEU0NEc5SXVKWnZXY2t4X19IeHRrSFBwTXRUVmpMQS1kYWZkSE1XUEZmc0MyblkxbnVTWTJ3N3BHLW4tNG9mVFJKdnBaaEVVVldicTBLSFFzT3hsdEtnN3lMc0R2eWxiZEZJenlldlN5TndFQjNEMU1LRUVMNEFtZ0lCLTRkdmtNN1Q4X1JoTDM2NHJFeGZ5U3o0ejRLU1ZyU2NpOFEyb3k0Z1ZBOU1xTUVPMWZTVVEyV2dZODdScHdpU3Z0YmlIM19iTDBXbHo4QnVOOHVFdTJxREhheS04MTdOci14QV9RdWE2TDRPSXlOSw?oc=5",
      "source": "Google News"
     }
    ]
