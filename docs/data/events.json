@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "6e4f6e9b03f20220",
+   "type": "entered",
+   "player": "Trey Holly",
+   "position": "RB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Southern football star RB Trey Holly plans to enter the transfer portal after two seasons bit.ly/4AbqcMo",
+   "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3rwdb4rpq2y",
+   "outlet": "@theadvocatebr.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T18:38:56Z",
+   "first_seen_at": "2026-12-03T18:44:15.972Z",
+   "sources": [
+    {
+     "outlet": "@theadvocatebr.bsky.social",
+     "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3rwdb4rpq2y",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870784",
+    "name": "Trey Holly",
+    "team": "Southern Jaguars",
+    "team_short": "Southern",
+    "abbr": "SOU",
+    "color": "#004B97",
+    "alt": "#ffc82d",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+    "pos": "RB",
+    "jersey": "6",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870784.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870784/trey-holly"
+   }
+  },
+  {
    "key": "49969877ee6a95ad",
    "type": "rumor",
    "player": null,
@@ -1179,6 +1216,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMk9QNWxQLXBDWVBucEdiNjJ0aWFJaUFpdF80X1didk4wLUpFOXlONXBiZS1BQ05GVTRZT2JRSGNMRDE4c3JDYUhMZ2RadlN2VjVReFB1dnFCTU11MHloVUk3MkV1SFB3S1BmT3pzY0hkTUFVZ1RhYWJpbjlXaGlSTE44d05pbU94YnFPZUVTV2lfS3Fka0FPZTlXOFV6dm55SHFQbW9pX2o2clVtTGRoNUhNT1E1clNzbjhIdHdYQTQ4cU1JNFpyVHlpb09CQm5x?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQlBpM0hiazNCTkdyZjNULXJSbDJZUk81SEVFRFVSVjBFU3FOODlWU3dmZHB3WlFOUWJBZVBaRmt1dmJ3NW4zVGJ5bzhSSGE4MmV5X0VfYk1Vc3pBSzNuUzRtNHZGTi1ETTg5VzJRTE5Wd1VHMGlReWtla2VDMjdJVmJsY3NQYldpWTN3aUhZWmJGdXJVUHFvd3QzcDk5SHp3ZXRkRnZuSEFXV0NtN3g1d0wzRzN0SGM2NTJCZWsyY1BDMmRXMDNsYWZPOU85TnkyTUViSTdpaGhXUjA0RVByVU5nUXJhSHM?oc=5",
      "source": "Google News"
     }
    ],
@@ -3193,6 +3235,11 @@
     {
      "outlet": "wcti12.com",
      "url": "https://wcti12.com/news/local/tarboro-to-host-edenton-holmes-in-10th-straight-regional-final?teaserSource=trending",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "wcti12.com",
+     "url": "https://wcti12.com/sports/content/tarboro-to-host-edenton-holmes-in-10th-straight-regional-final",
      "source": "Perplexity Search"
     }
    ]
@@ -18366,29 +18413,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaksyM2VUaFNLX2pJX25LdlNtMjMzMkllMzVBVDZyTEJNVV8zZHVvanJYTVRPbVoxMXlTSlhjeFZmeC1lM3Qtdl9YNmJvYmZjUFlnMlVobk9zOFNHZXA2RHpHeHlLZDRQbWtfQjQtYzB6NzJORFZIYlhZLVo1RlV2dWpuZEx1RktUa2hDVlM3Z0c1UEVmU3AwaVVkTDM?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "716507779d836d1e",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Clemson WR Signee in Transfer Portal After Dismissal Saga",
-   "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-signee-transfer-portal-dismissal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T04:31:16.589Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/clemson-tigers/clemson-wr-signee-transfer-portal-dismissal/",
-     "source": "Perplexity Search"
     }
    ]
   }
