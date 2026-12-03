@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "4cd236d44db0d3ba",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse Football: Orange Set to Lose Multiple Players to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmZqc0o1MDZUdWdqRTZ6M3paMThPVjExVFNKbmlRTHkxb05sZHVmTjFuS2NWUm5XSzEtdlhFSG01OXcxSWpaR1JTa3hCREFyVXFsNTg5Nkg1SUxqYnp3RkVRUzlBZXFnbFVnd3hTMzNQZENSMHFTcHdPcldVTnJGQktvcW5BMDN2Uk1HSXdSSE1na1pMbS1UbmZRRTVPTTdo?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T22:44:28.000Z",
+   "first_seen_at": "2026-12-03T23:24:33.445Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmZqc0o1MDZUdWdqRTZ6M3paMThPVjExVFNKbmlRTHkxb05sZHVmTjFuS2NWUm5XSzEtdlhFSG01OXcxSWpaR1JTa3hCREFyVXFsNTg5Nkg1SUxqYnp3RkVRUzlBZXFnbFVnd3hTMzNQZENSMHFTcHdPcldVTnJGQktvcW5BMDN2Uk1HSXdSSE1na1pMbS1UbmZRRTVPTTdo?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "cddb89cdec31d2bd",
    "type": "rumor",
    "player": null,
@@ -6640,6 +6663,11 @@
      "outlet": "newsbreak.com",
      "url": "https://www.newsbreak.com/usa-today-sports-media-group-561432/5043638518727-ryan-day-yet-to-commit-to-ohio-state-playing-in-a-bowl-game",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1ljcWIzaFFqVkV5MWFzUGhnTmw4U3RlRDdrQi1YalVybmljVm9Zd1lsLWlHYUhiQlQ5RmtXUDNLekpHLVUzNjJhSmh6WUhqTlAya0JWejVzbXFTSURYNWllRUVSWFJxc3lJZTFma3h6YmVMWkJxNV9YUHNPdTBSUGJRaW9TWTB6UnFRbktTMTFCaEhM?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18484,34 +18512,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcG12MEhrbEJDSXppUmRkS1NickpqbWFURnotTXpYWWZBTlIydE00MnRsNEdhaHE5ZUhnTnFhbTVwcTYzMjkyR3o2Yk1DUF8xX3l2N1ctcS1GeHdrZ1hsTUlxQktKUFZBSlFTRDJDU01mZWY4N3F4c2pJYlB1Vm1lRUVxZWZCX3BMUFQ5WEZfRGRhOWdkck1ZT2pFQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bc68cdff0ce599a6",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - Another corner into the portal",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUlhaHJEd3ZVX0xRZUJGWTBIVVZONDgwZklIdURBUzR6U3lHMmdoRnhQOTJfek56V0xtNV95Zy1kR2ROV3pBWWpiZ21ka3NGbHVHR2swTUNBV2ZjMXdIcm44T2VkS3Vrcm02RTh4VVk3a3RISXBTZk4yQWJVNWhZSTRXZ3lPb2lYdnFPYy03LV8tQU1Jb0gwUEFBM21UMkMzTEhBQkN4am5CUUhCVGs5UTVnUXFUOW5tYVhGUldlUktEeWRETkZ2cUk0clhZZ2Q5NzdF?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:45:00.000Z",
-   "first_seen_at": "2026-12-01T16:31:43.489Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUlhaHJEd3ZVX0xRZUJGWTBIVVZONDgwZklIdURBUzR6U3lHMmdoRnhQOTJfek56V0xtNV95Zy1kR2ROV3pBWWpiZ21ka3NGbHVHR2swTUNBV2ZjMXdIcm44T2VkS3Vrcm02RTh4VVk3a3RISXBTZk4yQWJVNWhZSTRXZ3lPb2lYdnFPYy03LV8tQU1Jb0gwUEFBM21UMkMzTEhBQkN4am5CUUhCVGs5UTVnUXFUOW5tYVhGUldlUktEeWRETkZ2cUk0clhZZ2Q5NzdF?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVVJYa29VUlRHaWpFaV84aXhtTkltc0t0cGdSSzRnSkl3MEUydkd0TjJscEg3cUpmWE0tMExuNjZic3lpd255ZUdYcFlMR1kza2ZmT2tuZXFhYzVlVk5ab1lRcVQ1cS1DTmZYTGs0a1FMemZKYlByc3pHYno0bkJ2ZmVjMDVPM3BfeF90OU5Ub0lwSDZ0VTUyUDJ4Y204ZXl0NmQtR2dXblJGUmVrM0tmNEhWc1QtUW9BaWZHZWZ0V3RyQzVzOGNUY2F5VEh5VEE0OHc?oc=5",
      "source": "Google News"
     }
    ]
