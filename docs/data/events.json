@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "07a67f465a3beef7",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "With no game in sight, this is what's next for Ryan Day and Ohio State",
+   "url": "https://billrabinowitz.substack.com/p/with-no-game-in-sight-this-is-whats",
+   "outlet": "billrabinowitz.substack.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T23:04:33.797Z",
+   "sources": [
+    {
+     "outlet": "billrabinowitz.substack.com",
+     "url": "https://billrabinowitz.substack.com/p/with-no-game-in-sight-this-is-whats",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "3ae726499cc82521",
    "type": "entered",
    "player": "Tried Jump",
@@ -306,6 +329,11 @@
      "outlet": "lockedonpodcasts.com",
      "url": "https://www.lockedonpodcasts.com/video/sports/locked-on/lo-columbus/locked-on-buckeyes-hit/ohio-state-must-replace-these-starters-in-the-transfer-portal/535-1ea5f375-5016-43d8-912a-9d13ca52a7d3",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "5newsonline.com",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNSTVJNmxkV3JFV2tGcnU1RWVYak1MRHA5Mzl1WEFLMTE1MEtwZGtndXNBOU4tZHNpMGdjQXI5dnJOZ0l3YllWUURzZ1NIRlZDOTRVdmNoSXIzczFwSGZZSUM3Y0NudVZzYmZEMkE4a1ppTDdxYmt3bEpiQ2pzYUExRGxmMTFrREVzbU5zTDk2ckFlNnNIeWZjeGY5TU9QSlJpRHhCbjF1UlJVZ2ZmOU1JT2piZTNMeVNzMXAxakVSNmNYTGFZZl9KdUk4SXdUUWhSV2lFdWppeF8xM2l5d0Ytb1lqYk5mZGl3aC1FcmVGMkNPOE1tSDFydjF0aHFQc3NIUk1sc19pTUxfQ005ZzNHMlJYUFgtczQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18479,29 +18507,6 @@
     {
      "outlet": "GBMWolverine",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeklicW5FVXJFWTgyNWtOWVNkUjJodGRnb1d3RHlWLUh5UVlENUo2clkycjJkY1FiSTQ2N0FwWlBfamY1MGU1S00xX1pLRi1VclFHUm93SjY1cU5VbWhzTWExX0hLUkFKV0hzYnNray1sQnZ1TnNmS0l6ZU9oQ3dtR1F4VkhYczVMcGMzSEJ4N28zTWJPeVNyZXB3Vl9vUWk4NUlnMzVGSUM3RXdIdkxlbWR5cTV0ZGhvUnFNb2txLUUxOTNHUlcw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "99cfe939db12c48d",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State pre-transfer-portal offensive roster breakdown for 2027",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGNzVE05Y1hhMWZLYzBvd2R2VUttbWVRd3luQ3BYNXhPeVZwUFVvZlNuaURCUDRvb2c5SjNMVW1DMkZMcmtRSk1fcUM3N3Z4bzB6a25qWGdlU2tEOHVjT1pjQ19aRlVTbHFhYW9Mbl9MNlFQbWE0LWtlYWhnMEJIS0FCb0Q1YlFSTW1SaGRUY2ZfSnl3dXl0WUphSzVadENHU2lvWFhHUG9nVXlyeE96c3ZHWnlTcFZRTGc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:07:45.000Z",
-   "first_seen_at": "2026-12-01T16:21:44.116Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGNzVE05Y1hhMWZLYzBvd2R2VUttbWVRd3luQ3BYNXhPeVZwUFVvZlNuaURCUDRvb2c5SjNMVW1DMkZMcmtRSk1fcUM3N3Z4bzB6a25qWGdlU2tEOHVjT1pjQ19aRlVTbHFhYW9Mbl9MNlFQbWE0LWtlYWhnMEJIS0FCb0Q1YlFSTW1SaGRUY2ZfSnl3dXl0WUphSzVadENHU2lvWFhHUG9nVXlyeE96c3ZHWnlTcFZRTGc?oc=5",
      "source": "Google News"
     }
    ]
