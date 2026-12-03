@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "6dd1a3d9403afb58",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Urban Meyer Urges Bryce Underwood to Enter Transfer Portal and Leave Michigan",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTVKbzEtRU5XOTdCd1E4TEVOVnVTTmY1Z1ltQ3RaWXY2R1psLTUta0Zvbk5fS2xIM2I4SnVqaUhmc21xQWtzbndjRl9ueVIwaHMtSlZkVWswOW5UX2djMjUzaG5VNnlxNllIV2c1WjgyU0cyTXJjR3JRZXhjUlVJRE9NTGZ2Y3VsSkhCMGZhSC02OFVNQVkxbzlfam9KVS0tQm9OTXdMQkY0b1lmVGdjc3Z5MmszOXBmZ3ZOdEhYcU8xc0JtaEk0bU1XS3JvMkNRSVM2QTNB?oc=5",
+   "outlet": "EssentiallySports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T01:27:00.000Z",
+   "first_seen_at": "2026-12-03T01:33:32.414Z",
+   "sources": [
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTVKbzEtRU5XOTdCd1E4TEVOVnVTTmY1Z1ltQ3RaWXY2R1psLTUta0Zvbk5fS2xIM2I4SnVqaUhmc21xQWtzbndjRl9ueVIwaHMtSlZkVWswOW5UX2djMjUzaG5VNnlxNllIV2c1WjgyU0cyTXJjR3JRZXhjUlVJRE9NTGZ2Y3VsSkhCMGZhSC02OFVNQVkxbzlfam9KVS0tQm9OTXdMQkY0b1lmVGdjc3Z5MmszOXBmZ3ZOdEhYcU8xc0JtaEk0bU1XS3JvMkNRSVM2QTNB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d6d8a94384cf6a61",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Alabama Defensive Back Plans to Enter Transfer Portal",
+   "url": "https://www.tigerdroppings.com/alabama-sports/former-alabama-defensive-back-plans-to-enter-transfer-portal/125969990/",
+   "outlet": "tigerdroppings.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T01:33:32.414Z",
+   "sources": [
+    {
+     "outlet": "tigerdroppings.com",
+     "url": "https://www.tigerdroppings.com/alabama-sports/former-alabama-defensive-back-plans-to-enter-transfer-portal/125969990/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "7c46079d85a9ffe9",
+   "type": "news",
+   "player": "Osani Gayles",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Five-star WR Osani Gayles flips from Alabama to Washington on National Signing Day",
+   "url": "https://www.247sports.com/college/minnesota/article/osani-gayles-flips-alabama-washington-national-signing-day-293784498/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T01:33:32.414Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://www.247sports.com/college/minnesota/article/osani-gayles-flips-alabama-washington-national-signing-day-293784498/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "12792cf7a2c12d38",
+   "type": "committed",
+   "player": "Two-Year Anniversary",
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "On the Two-Year Anniversary of His Ohio State Commitment, Brady Edmunds Fulfills Childhood Dream of Being A Buckeye",
+   "url": "https://www.elevenwarriors.com/ohio-state-football-recruiting/2026/12/166032/on-the-two-year-anniversary-of-his-ohio-state-commitment-brady-edmunds-fulfills-childhood-dream-of-being-a-buckeye",
+   "outlet": "elevenwarriors.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T01:33:32.414Z",
+   "sources": [
+    {
+     "outlet": "elevenwarriors.com",
+     "url": "https://www.elevenwarriors.com/ohio-state-football-recruiting/2026/12/166032/on-the-two-year-anniversary-of-his-ohio-state-commitment-brady-edmunds-fulfills-childhood-dream-of-being-a-buckeye",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "b281f6423b2ab000",
    "type": "committed",
    "player": "Junfu Han",
@@ -2282,6 +2374,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLTEzWG5QYThzSU5mS08wQmNpWV9WajR2RHN2T1N6YWM5ZDEwbDRYdUVjZ2t0U3VkWHZDOTJFLXZnal8yenRhSXE0a0wtcXYwelRiblpnRWFHaXdVTUVVMVBqNG43MnoyVWt4TVpDaDNjYld1LWdRYzZMQjFwWGpoQzQyd3cyR3c?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/transfer-portal/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18146,127 +18243,6 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/oklahoma-loses-1st-entry-transfer-204214321.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "42615b87ae45388b",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Transfer Targets",
-   "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165965/transfer-targets",
-   "outlet": "elevenwarriors.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "elevenwarriors.com",
-     "url": "https://www.elevenwarriors.com/forum/ohio-state-football/2026/11/165965/transfer-targets",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "4d00b354ac8eb474",
-   "type": "news",
-   "player": null,
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former 4-Star Edge Rusher Set to Leave Michigan Football for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-29T15:00:04.000Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1lGNHAwZ2tpQTZKN3R5UXdwT2lPR3lHNEZYUDhDTHh6OU9EMVVJSVplQ2x1YlNaRlE1ZTRLeHQyMnZUcGdmM0UzRTczNmN4NnN5Y2c3bjFwbklPUXZwWTh2RzM0QVc1aE1pZWUya0xxVFlQZlpHVnl1LXIwX3RWUWcyNUhQZHpuS0hnNzJhZTNPZWk1V3c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "fb8b792a091f97fd",
-   "type": "entered",
-   "player": "Ka’Morreun Pimpton",
-   "position": "TE",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "TCU senior tight end Ka’Morreun Pimpton will enter the transfer portal, according to multiple reports. Pimpton had four touchdowns this season.",
-   "url": "https://bsky.app/profile/star-telegram.com/post/3n3fk7njwym2h",
-   "outlet": "@star-telegram.com",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-28T20:30:13Z",
-   "first_seen_at": "2026-11-30T22:41:03.431Z",
-   "sources": [
-    {
-     "outlet": "@star-telegram.com",
-     "url": "https://bsky.app/profile/star-telegram.com/post/3n3fk7njwym2h",
-     "source": "Bluesky"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5084293",
-    "name": "Ka'Morreun Pimpton",
-    "team": "TCU Horned Frogs",
-    "team_short": "TCU",
-    "abbr": "TCU",
-    "color": "#4d1979",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
-    "pos": "TE",
-    "jersey": "88",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084293.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5084293/kamorreun-pimpton"
-   }
-  },
-  {
-   "key": "a45ee99cf786d146",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State is losing a defensive back to the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUJ5eDFxZmRyS0JVeEt6SDk1LXFyMmhPdzgtb1Y3eFJ5UXItaFJUdENTSW9FZ2I0dTV1QXNLQjZNOEprbWR3MXh2UHlLaFU0MERLaG93d213cnl5RUtQclczQ2d5VHg4dkhVZS05QW83TmdWMldEZDVoRmprS0F4R1Z2S0d0Umt1cWNvOEtpSHhOYzU1eFZpV3FGVXIzcWdTX0xUOHZR?oc=5",
-   "outlet": "Cleveland.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:24:00.000Z",
-   "first_seen_at": "2026-11-30T22:31:03.471Z",
-   "sources": [
-    {
-     "outlet": "Cleveland.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUJ5eDFxZmRyS0JVeEt6SDk1LXFyMmhPdzgtb1Y3eFJ5UXItaFJUdENTSW9FZ2I0dTV1QXNLQjZNOEprbWR3MXh2UHlLaFU0MERLaG93d213cnl5RUtQclczQ2d5VHg4dkhVZS05QW83TmdWMldEZDVoRmprS0F4R1Z2S0d0Umt1cWNvOEtpSHhOYzU1eFZpV3FGVXIzcWdTX0xUOHZR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "cleveland.com",
-     "url": "https://www.cleveland.com/osu/2026/11/ohio-state-is-losing-a-defensive-back-to-the-transfer-portal.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODFwM0ZjY1NscmhfZi1KVWoyTDJRMXlITHRkRDF4VG5odWs5LW50ZkVtUmg5YUY3aHQ5YWwzSm41NlRHekQ5a1k4SnJIX0RSVUFJZkszQXZaaHA0SnZIeXp3MXduTjdBWkt2cFVDbTUxQ204akRnd3NSSFIzTjM0MlJBSWw3VW01SmVVSUdzOE5oMEtOT0FLRTdMb1pKams?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "yahoo.com",
-     "url": "https://www.yahoo.com/college-football/articles/ohio-state-losing-defensive-back-223007688.html",
      "source": "Perplexity Search"
     }
    ]
