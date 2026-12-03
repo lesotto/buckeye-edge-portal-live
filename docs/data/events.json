@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "49fd3e03888231dd",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "PODCAST: What did we learn about Penn State's transfer portal class this season? (LIVE at 2 pm)",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T18:11:21.000Z",
+   "first_seen_at": "2026-12-03T18:14:16.160Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b2e67175b43356f7",
+   "type": "entered",
+   "player": "KU Sports",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Starting safety Davis headed for portal, per reports - KU Sports",
+   "url": "https://www2.kusports.com/sports/college/football/2026/dec/03/starting-safety-davis-headed-for-portal-per-reports/",
+   "outlet": "www2.kusports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T18:14:16.160Z",
+   "sources": [
+    {
+     "outlet": "www2.kusports.com",
+     "url": "https://www2.kusports.com/sports/college/football/2026/dec/03/starting-safety-davis-headed-for-portal-per-reports/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a9a8517b8ae6c22a",
    "type": "entered",
    "player": "Fran Brown",
@@ -196,7 +242,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Boston College Football Transfer Portal Tracker: Updates, departures, offers and more",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObU11Z3hubG1WS2Y3QVl1ckpZMEgzNlo5eENmc0xfT2NlRWFmeExEeFJ0SEdHOE5hSGVSNzRKd0RPNWNIaFE5RjJfNHBjLXZGR1JNcHVidkZFWlp0TjBxMktXaS1hR0cyREdUdGUwNUxBMk1ZXzlWeXVUZElmMzNHaVV3UG5fckFqMW9IUFg0S3JvYXV3QjlBeWNTdFY0WGx0ek1MZmFtbVBKM3VuUml1cm5kbkhDR0pPWkdRVklSNWJhSVpJeUIyVFhweldLNzFsbUxveGIzNmYyak00TmRWb3NB?oc=5",
    "outlet": "247Sports",
@@ -215,6 +261,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQXy1nZXI2SFpfUmZvbTU5OGZTUlhLQ250ZHVEM0xLTUpKZlV0NnhhZVZ0aU9JcVJXOENfdU8wZy1oVlFEVzNuU3JuZUstUmZiVEh0dG1GNnAxaHdvWkw4LUFMSUJpaUw1d0g4Xy1TU1lqejMyUDBGVFhBSVEwelNXUHNrMjlHbGtXdUtXTXZyRWRTRU14ZHYxM2NabW9Nai1CYThkS0VCeXhsUmc0VW84MktqajYyOWVNaE5TRzlLQ1RSSWw5Rk56SExqNWRRYnhEUnJiZVZFTTI5RXppejBqSlZfcWg5R2Q2YVE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/maryland/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18292,62 +18343,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYlROdi1zNzRVYkVUZXhHMHo3Y0Yzc1VoX096NzQtUmVUV3F2eF9OQmttNXBNWk1DWXhiRUQ2V0FIN3R0YWkwSktxQjFFY3FUQkpvdndjR1VFbFR5RGIyanZsUGhWeWUtTGktVUpjWUozekprcDFZanN0ekdPdmpESnJUd25nX1kxSzlCb2JEQU1wTk9TdnZndml4RWNRTDZsRmRjSDdtcFJlcUIxYUhCSDJvUFlyMEZmM2IxUFJGcm5wSnYtaUZlY09DT3k?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "906c82b6ca94332c",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Tennessee Vols defender is entering the transfer portal for the second time in two seasons",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHNrX19NZWhDX0V1ZEdyTEtVcTE5SXRlMS1IM0FOMlpaR0huNWMyanlOcnRERXNiTVFCelE3OHI3RkJvaVFCcEJhc2lfNm13VklVTXFid1V5cWkwVHdDZmlWeVNEVTljaHBQV1d4Z0xXMTMxSVhyWUJzYkU4UURSVUk1RGdISXdDbnFQSXdBRjFCbFpubVNSQmtlSTZKVDdhelktdG41dTg?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:41:39.000Z",
-   "first_seen_at": "2026-12-01T03:01:04.035Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHNrX19NZWhDX0V1ZEdyTEtVcTE5SXRlMS1IM0FOMlpaR0huNWMyanlOcnRERXNiTVFCelE3OHI3RkJvaVFCcEJhc2lfNm13VklVTXFid1V5cWkwVHdDZmlWeVNEVTljaHBQV1d4Z0xXMTMxSVhyWUJzYkU4UURSVUk1RGdISXdDbnFQSXdBRjFCbFpubVNSQmtlSTZKVDdhelktdG41dTg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f279f72169d083bb",
-   "type": "committed",
-   "player": "Evan Via",
-   "position": "CB",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "BREAKING: Ohio State adds premier CB Evan Via to 2027 recruiting class",
-   "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-adds-premier-cb-evan-via-to-2027-recruiting-class-293604847/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T02:51:03.272Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-adds-premier-cb-evan-via-to-2027-recruiting-class-293604847/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/sites/cardinal-sports-report/news/4-star-evan-via-chose-ohio-state-over-stanford-what-the-cardinals-db-history-says-about-the-flip/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUh0QUdFeTlhUnQxb2J2M1lzV2VjVTBaeDJ3bzNPV2RMZHdOUnNBYXotM2tXOWwxQWhrdHFaWmdteE5SdVJNeXNPOWtOYTlpVVJxRFdmUUJfVzBUbFFackNMSHpqd0NGdHdNazFsMnY0d2dCZUhlM0xVX3JwTHdhNlNkVTNxSThSeEk2cFNBQmlRRzBXWjZPOFdGLUpYdGhEeDJVWnd1UWNSSGRWWFR3TmNTMzQtbU5ncFRRZW9nOVlndExwT1JYa0xBMUVpTXBtNl9kRw?oc=5",
      "source": "Google News"
     }
    ]
