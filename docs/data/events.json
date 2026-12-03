@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "0efabaa7cdf0fc6b",
+   "type": "news",
+   "player": "Marcel Reed",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Marcel Reed, Father React to Texas A&M Quarterback’s Transfer Portal Report",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm9CMy15S1o0cTNqVVhXaVRVcVpmTTIzZU5iVVlHNk1uU0hSVVAtaVZOUHBzcjlyQmVQZFk4Y0IwRlJQcGZRTkRnMi1WZl9OVHdtQkxLSmpldW1vN1Vma2hzZmV0SlNhWVBVcGt0Q2Y0a2oydXR5V2ViZlUxM0wtYTRmVjJmT0VKZVFGcmJlb1hlQ1dyTW14c0FwZGdvN1BldFE?oc=5",
+   "outlet": "Athlon Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-01T15:21:16.000Z",
+   "first_seen_at": "2026-12-03T11:34:02.137Z",
+   "sources": [
+    {
+     "outlet": "Athlon Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm9CMy15S1o0cTNqVVhXaVRVcVpmTTIzZU5iVVlHNk1uU0hSVVAtaVZOUHBzcjlyQmVQZFk4Y0IwRlJQcGZRTkRnMi1WZl9OVHdtQkxLSmpldW1vN1Vma2hzZmV0SlNhWVBVcGt0Q2Y0a2oydXR5V2ViZlUxM0wtYTRmVjJmT0VKZVFGcmJlb1hlQ1dyTW14c0FwZGdvN1BldFE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870971",
+    "name": "Marcel Reed",
+    "team": "Texas A&M Aggies",
+    "team_short": "Texas A&M",
+    "abbr": "TA&M",
+    "color": "#500000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+    "pos": "QB",
+    "jersey": "10",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
+   }
+  },
+  {
    "key": "1db61474e8676195",
    "type": "entered",
    "player": null,
@@ -18142,34 +18179,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
     "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
    }
-  },
-  {
-   "key": "96414771312bbc0d",
-   "type": "news",
-   "player": "DeSoto Product",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "SMU Losing 4-Star DeSoto Product to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWdtTVo2amR3U2R3alp0bXU4a2poZlpoNU14LS16Z0VsS05QOEdLSlBPUlBYRFMzV2JJRG9WbEsybzU2bGZaejY3cEhaQ3hwbHR6cjVRUzZzN0RqbXRBQ3A5ZjNsRjcxcE9weVlXYWdqVEQwNGZJek8xU3JQSElYdkp3VjFVS21SMkgwZXZJUDl0ZTYtemc?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:32:00.000Z",
-   "first_seen_at": "2026-12-01T00:41:03.507Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWdtTVo2amR3U2R3alp0bXU4a2poZlpoNU14LS16Z0VsS05QOEdLSlBPUlBYRFMzV2JJRG9WbEsybzU2bGZaejY3cEhaQ3hwbHR6cjVRUzZzN0RqbXRBQ3A5ZjNsRjcxcE9weVlXYWdqVEQwNGZJek8xU3JQSElYdkp3VjFVS21SMkgwZXZJUDl0ZTYtemc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/smu-losing-4-star-desoto-product-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
