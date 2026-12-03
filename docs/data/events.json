@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "eaff238071e4e2ed",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "OSU Insider- Massive Super Star Returning To Ohio State?? Signing Day!!",
+   "url": "https://podcasts.apple.com/us/podcast/osu-insider-massive-super-star-returning-to-ohio-state/id6826310600?i=1000805376662",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T04:43:47.017Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/osu-insider-massive-super-star-returning-to-ohio-state/id6826310600?i=1000805376662",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "51d35539e15eb8b7",
+   "type": "news",
+   "player": "OSU Insider",
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ryan Day Media National Signing Day | OSU Insider",
+   "url": "https://podcasts.apple.com/us/podcast/ryan-day-media-national-signing-day/id6826310600?i=1000805376505",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T04:43:47.017Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/ryan-day-media-national-signing-day/id6826310600?i=1000805376505",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "7da6ed6c4db4d176",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia signing day updates — Latest signing news, recruiting rankings",
+   "url": "https://www.onlineathens.com/story/sports/college/bulldogs-extra/2026/12/02/georgia-football-signing-day-live-updates-latest-recruiting-news-kirby-smart--live/92964305007/",
+   "outlet": "onlineathens.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-03T04:43:47.017Z",
+   "sources": [
+    {
+     "outlet": "onlineathens.com",
+     "url": "https://www.onlineathens.com/story/sports/college/bulldogs-extra/2026/12/02/georgia-football-signing-day-live-updates-latest-recruiting-news-kirby-smart--live/92964305007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f78080727739fefb",
    "type": "news",
    "player": null,
@@ -3803,6 +3872,11 @@
     {
      "outlet": "star-telegram.com",
      "url": "https://www.star-telegram.com/sports/article318356104.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "charlotteobserver.com",
+     "url": "https://www.charlotteobserver.com/sports/article318356104.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18169,75 +18243,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeUhCNGppSHZrRkoxWEx2THNOb0JKWjBhbnFueEE4X2s2cGRad0dIS1g4SjA4R2g1emtqMUtIbTB3QThGTG4tUzREbmNjTFQycXBuY1E2RDBrNFFaM2drSDV0WjVEc2UySHlTanFsNWRzQUZobTBxYTA2bU80ZW9JYlloVzhWaENaZGtDZUxhdFN6TVRXd29LMnV3WWRLTUU2QUJDOUVzWld3bnl3aVBaMnVibUVIblY3eUc4alN2S0NmR2N1Vnl6U1lERFhMRGR6aHU0NjFtb29IaE1FTmpV?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "dce8ab67ec506026",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "In-State Native, WVU Football CB to Hit Transfer Portal",
-   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-   "outlet": "@mountaineersfandom.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:17:40+00:00",
-   "first_seen_at": "2026-11-30T23:21:03.965Z",
-   "sources": [
-    {
-     "outlet": "@mountaineersfandom.bsky.social",
-     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-     "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "2d4ae254ccbf3f79",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "GigEm247 Texas A&M Transfer Portal Tracker: 2026 Roster Departures and Additions",
-   "url": "https://247sports.com/college/texas-am/article/texas-am-transfer-portal-tracker-2026-roster-departures-additions-293654239/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T00:00:00.000Z",
-   "first_seen_at": "2026-11-30T23:21:03.965Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/texas-am/article/texas-am-transfer-portal-tracker-2026-roster-departures-additions-293654239/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "047fa4ba450bdd44",
-   "type": "news",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "In-State Native, WVU Football CB to Hit Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM3RSMkhyRGE4eVNFWmlVSnh3QW9GSUMxOTdyU2xjVDJvMWU0RFFYT1FWWDQ5b2pscl9pb21DZWZRYi1WSHE4dkhQMTFZdEhfWjB6Mnh0OTl5TG1nTXVZLVMtMXNXeE9TUjZmWUNKT0MzUnNpbzlTdE1nVGpwd2tsLXd3cFFWQQ?oc=5",
-   "outlet": "WV Sports Now",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T22:58:03.000Z",
-   "first_seen_at": "2026-11-30T23:11:03.925Z",
-   "sources": [
-    {
-     "outlet": "WV Sports Now",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM3RSMkhyRGE4eVNFWmlVSnh3QW9GSUMxOTdyU2xjVDJvMWU0RFFYT1FWWDQ5b2pscl9pb21DZWZRYi1WSHE4dkhQMTFZdEhfWjB6Mnh0OTl5TG1nTXVZLVMtMXNXeE9TUjZmWUNKT0MzUnNpbzlTdE1nVGpwd2tsLXd3cFFWQQ?oc=5",
      "source": "Google News"
     }
    ]
