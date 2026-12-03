@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "26f0bba364da6bfa",
+   "type": "entered",
+   "player": "Rocket Ritarita",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "MM 12.3: Maryland men’s soccer’s Rocket Ritarita enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2hrUlJqZ19rdThid1BaX2RNcGVmTkdYdlJ2UVoxbUhWbnRvcGc4T05DTEVYY1hKWXNWTWFCTk13LXAzWE5OWEdFcW5HZ0hYQ1FsRUlLOHdqRFVSUW52Ykx4d2NtQXE2NXpkaWIzQU5nWHNOSUlSOXBEcTZfOVhZVk5zSGlDWFFNT3E1Yg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T11:30:00.000Z",
+   "first_seen_at": "2026-12-03T11:54:01.725Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2hrUlJqZ19rdThid1BaX2RNcGVmTkdYdlJ2UVoxbUhWbnRvcGc4T05DTEVYY1hKWXNWTWFCTk13LXAzWE5OWEdFcW5HZ0hYQ1FsRUlLOHdqRFVSUW52Ykx4d2NtQXE2NXpkaWIzQU5nWHNOSUlSOXBEcTZfOVhZVk5zSGlDWFFNT3E1Yg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6878d97e9adf8ca2",
    "type": "visiting",
    "player": "Evan Via Points",
@@ -18152,29 +18175,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
     "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
    }
-  },
-  {
-   "key": "f371a4fdf3b685a7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Alabama leaves its CFP fate in the committee's hands",
-   "url": "https://www.espn.com/video/clip/_/id/50648774/alabama-leaves-cfp-fate-committee-hands",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:33:14.000Z",
-   "first_seen_at": "2026-12-01T00:41:03.507Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/video/clip/_/id/50648774/alabama-leaves-cfp-fate-committee-hands",
-     "source": "ESPN News"
-    }
-   ]
   }
  ]
 }
