@@ -1,12 +1,58 @@
 {
  "events": [
   {
+   "key": "7664d87318b5876b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Vanderbilt’s All-SEC Starter Leaves for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXNSakZWTDU5UGU3SUhPRDJoWGNzdDJlZU5teGlON2dyWmpEdTNJSnVKYktvRnk2RUdqM2NOYU9pRWx2NkZiWXBiM2hHV1hoUUVsbloyTUhBVHFqeXo0aE1VeVpkcFQ2Yi1BOXQza1d5QkZUdF9WX1ZxRGExZlV2WGlpWS1NU0M5OUlPelVpYndUcG04RWF6RlV6VmtBQXFTajBPX2pUUQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T23:36:25.000Z",
+   "first_seen_at": "2026-12-04T01:04:33.797Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXNSakZWTDU5UGU3SUhPRDJoWGNzdDJlZU5teGlON2dyWmpEdTNJSnVKYktvRnk2RUdqM2NOYU9pRWx2NkZiWXBiM2hHV1hoUUVsbloyTUhBVHFqeXo0aE1VeVpkcFQ2Yi1BOXQza1d5QkZUdF9WX1ZxRGExZlV2WGlpWS1NU0M5OUlPelVpYndUcG04RWF6RlV6VmtBQXFTajBPX2pUUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "2f3980ad56ebbf1b",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Southern University football stars to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORW9ZYmF6UnFiNXZXeXhCWkZmX2ViSXY0dEJPTjRFQXBOUzlhZkFwQjkycGZpcHBOZ1o5QVRuX0dubU9OY2ZxYlJaSkFDUzdwSHkyMUNsXy1QMllUdTZwaXo1WlFzWEZQT1ZrbnIzRlZaTE5rVWVJdV9hQ2pCTllaQThfeW1RN0Vkd1BHNnBUS1hIYnMyQWd5WA?oc=5",
+   "outlet": "WBRZ",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T18:48:02.000Z",
+   "first_seen_at": "2026-12-04T01:04:33.797Z",
+   "sources": [
+    {
+     "outlet": "WBRZ",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORW9ZYmF6UnFiNXZXeXhCWkZmX2ViSXY0dEJPTjRFQXBOUzlhZkFwQjkycGZpcHBOZ1o5QVRuX0dubU9OY2ZxYlJaSkFDUzdwSHkyMUNsXy1QMllUdTZwaXo1WlFzWEZQT1ZrbnIzRlZaTE5rVWVJdV9hQ2pCTllaQThfeW1RN0Vkd1BHNnBUS1hIYnMyQWd5WA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "568ca2ce2218429e",
    "type": "entered",
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State football QB enters transfer portal",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXpna21CTC1SRXp2dm90RGJVNGM3c3FodVZoZ1ctT0JGeGhNanFhYUJBTkZsX1ZGMTQwMkhjOENtdXpuZU1IYXZDUTB5MUZiYlN6ZW1iY1FWckthNFkxMThya3p5SmFkNkJqUXdwSE1xV3FVdEpfdmdDYUJYbHZ5UFpKUQ?oc=5",
    "outlet": "AOL.com",
@@ -20,6 +66,11 @@
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXpna21CTC1SRXp2dm90RGJVNGM3c3FodVZoZ1ctT0JGeGhNanFhYUJBTkZsX1ZGMTQwMkhjOENtdXpuZU1IYXZDUTB5MUZiYlN6ZW1iY1FWckthNFkxMThya3p5SmFkNkJqUXdwSE1xV3FVdEpfdmdDYUJYbHZ5UFpKUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Spartans Wire",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakZpMVdBYmRzUkNDbWtRLXU2MWNqWm1LTllGZzVNS1hTQ2Y4a2JtaEluQTlrQVVBdFJSRkZEX3NobGJSR0FNSXkzU1NVd01QMEg1ZlRKcTZxQ0g3M0hydVFyVmwxU0RjUFZqUEJYc21CWUxsMDVEZXlKVm5lakZUQ1psMEp2Wm9Ob092eG05V1Jrc0xjc2hENENtWTRHX2g5Q0c2VncxZHJ2SjRyQ3ZhZ2ZabndBd3N1cWxLaDJVX2xPOU5aeGEyQXhiaWYtN1ZqVkFEWXRGWXlaRzhKUkJj?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -29,7 +80,7 @@
    "player": null,
    "position": "OL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Mississippi State OT, class of 2026 signing, to enter transfer portal",
    "url": "https://www.saturdaydownsouth.com/news/college-football/mississippi-state-ot-class-of-2026-signing-to-enter-transfer-portal/",
    "outlet": "saturdaydownsouth.com",
@@ -43,6 +94,11 @@
      "outlet": "saturdaydownsouth.com",
      "url": "https://www.saturdaydownsouth.com/news/college-football/mississippi-state-ot-class-of-2026-signing-to-enter-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Saturday Down South",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbHRrSzNDZnFSQ1U1c3NxLXVmLWVvbEhvUnltTFRpZTBveXF1Um5rdDI3NThBbVY3WWljNVdpWlptNXo0MGJiaWZScWVMZG5uYTdxTDR4OVJDOUNXeXZQSDhmYzRsbENZUXdfeExpS3pWakY5b1pXRVN1UWRxckUzeFFDNXNsdUNlOC1CZ1FmcEY5c3hCelVONThyZHNRQzBQdzlFcUlVV2cwUEEzaF9ITnFqSkNmYVNYczhGSTB5UldLdw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -697,7 +753,7 @@
    "player": "Larry Porter IV",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kansas State WR Larry Porter IV to enter transfer portal",
    "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-larry-porter-iv-293845786/",
    "outlet": "247sports.com",
@@ -711,6 +767,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-larry-porter-iv-293845786/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2tQaUpCVFc1Q2dhOUJkZVhodTNWeEhEQjBoU295QUJ1dlRmMHZKWEJDdFU3dEJHeTE5UmdDX2p2SUw4RzEzcExoT3loODBzSDBTbDR4a3pXRVp4QllJYU84c3o4WjVXNmFPZXV6WDhOZS1SanJja0NqSTF6WVRycUVHUk5YRm9aRE9HZ1RyU3RqZEtObHpxWHV4OE9NLTlFemU3cFhPa3g3RkdqNUxYMkpSOWRvQS1RNkQyOXA2NjZMRlE?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -2083,6 +2144,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/fannation/college/cfb-hq/transfer-portal/college-football-rb-transfer-portal-tj-horton",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTTdVZ215QjNHUXJYdXFlQTk5MkVCMGgtaGlDN2NtQ3Z2X0dQel9ETWtWZjF3OUl2UnUydGhYRzBYSlJlYUJuM3FiTlJlbTVmTUJKYVFvZXVRNjN1YV9NdTA0Y19wOU1KX0FJRFlxaDZBd2h2WF9wckFmWnZNbUZjZjBEVUN1Sl9ZbVlpUzZ1UU1zTlVUVHdCb1c5a3JmOG1PLWJF?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -6712,6 +6778,11 @@
      "outlet": "indystar.com",
      "url": "https://www.indystar.com/story/sports/college/purdue/football/2026/12/02/purdue-football-transfer-portal-departures-additions/93055031007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTZZVjNlYnkwdWpZaXFHWEFBU2lYeEc0S2FPcjRka2l5Y2xrdkRWUGdXbFJyQzFwcXRsWExQS0VUYU82cnNDcFNmRWxJUUkxMjAyN1I2NFhhejBTbWNjWnJXRGtBS3U3NjRVREVPbV9uekR4WFpIR0xhYnhNTHB3SVloemF4WDVwUzlnQUJkdmJNd3F4aDV6dGJLTFFRbVdKWk1FM1NCN1Q?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18415,86 +18486,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "395a7fd62f43e36b",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Louisville RB and Kentucky native enters Transfer Portal for second straight year",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXZ3bXlwSkFxYWh2VXRWWFZrS1BHRDdpWFJVRnhZM28wOHpndHA0TDV4OWdjUXJJR3c4UDNiamFmNmc3Mmk1cXBPaW5mV0Y2RDdtMjlnMzdHaDFUOTJ6NDNnMW94NUJGOVh6c0t4SmVtc1hqOXYybFN5X3Zmb2lXbDhPTjVGZk5rcFI0TjQ0OHhFb3o0MkhrOFZhXzIxdWlWeWFRYlhpakpsVEhReExUcW9CZw?oc=5",
-   "outlet": "Big Red Louie",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:05:18.000Z",
-   "first_seen_at": "2026-12-01T17:21:44.471Z",
-   "sources": [
-    {
-     "outlet": "Big Red Louie",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXZ3bXlwSkFxYWh2VXRWWFZrS1BHRDdpWFJVRnhZM28wOHpndHA0TDV4OWdjUXJJR3c4UDNiamFmNmc3Mmk1cXBPaW5mV0Y2RDdtMjlnMzdHaDFUOTJ6NDNnMW94NUJGOVh6c0t4SmVtc1hqOXYybFN5X3Zmb2lXbDhPTjVGZk5rcFI0TjQ0OHhFb3o0MkhrOFZhXzIxdWlWeWFRYlhpakpsVEhReExUcW9CZw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9f14e476b0e3e6cc",
-   "type": "entered",
-   "player": "JaReylan McCoy",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida DL JaReylan McCoy plans to enter NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpLdVJCM0s2ZWNTM21NN2xmZ1BUTlNZaXBZeWw1MERaQWZiX2IwME5raE9sb0dyQm9yQjlodTJRODBRdlowWjZYbkxDTTg0bGlHN25mM3JzN042dnV3TFJxcGM5b0ZMYjhKTEtSVGg2N2tiSjVRNnNweUNJQ0FlWGM1VkFqZXdtNzd6X0htMWo?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:36:27.000Z",
-   "first_seen_at": "2026-12-01T17:21:44.471Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeHpLdVJCM0s2ZWNTM21NN2xmZ1BUTlNZaXBZeWw1MERaQWZiX2IwME5raE9sb0dyQm9yQjlodTJRODBRdlowWjZYbkxDTTg0bGlHN25mM3JzN042dnV3TFJxcGM5b0ZMYjhKTEtSVGg2N2tiSjVRNnNweUNJQ0FlWGM1VkFqZXdtNzd6X0htMWo?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmVDcUNxUmFtUWp5ODM2bDNpc3V2QVkyQXhfOVpyQnhqUG80VE5fTjd4RTQwUnNwUFh6bEowZ0FINjNWWHdIR24xczQzcXJwMFhHOVBmcF90ZEJsLUlhckZtbVdyZldCN29oOWljWXBxUEwxS1loOHkwYXJKN0paaEdHS0FZaFYxWGE5VzBCZ09DRUxDcFdETjctM01ORFVBV1Rpazk2bDNDOTVXUFVFamZoNnVQbFFs?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1BwSzZESEROcGYtbkdiSWR5dmF4aFBScGNqT0hpRlN6d2JCbDVxQ1pmWW9wVUdUQlZ6aWJhMUk2WGN1N0N1MkJzTVN3N2VUVHIydmptbVAwTlhLTEpkdDRCdlZxOHdYaDROQVVRckIxVVlsdGNzdTJ6cEM4YlF5OEk5R1gxV2lTVW5YUEV3akRNRnJhU05Zd1gwQXpBOGk2S0JUNg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeE13OEtIbWdSUUhiQnJLVUxtWld6a25wbzhWWndhaHpaempZS211QVhwQXlwWm5WNHhyb3VBbkZVUzNHLXZCWTk5cWF5enppX3lCMkxOSkJucFNjdUZsc3dWTVRyYzJla0c0cHZSM2Fjbm9vLUN1UWlIc2Z5blVMbjlWbmY4YTRLR3FSUmg0aUliWmFsYnF3eW9RaXNFX1ZRT29FcTVSbFhOMDA2aVNlMXRWbmZ3WGI4aXhsOFBUSE0walJmRllTVGM5d2d5cVk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjJtZUhzUi03Tk5lUG5lUmhwRmtMWF9uYmxKQmltSTktYjRSNTdhUzNTSWd1WjZLVl84Mk1RU1pLc2hqUXBBaVN1N2VQY0FHTjdLWnRpcVJVNndqc09vQ01icDhZV2RRbXNTdTF4c00tczZMTUJ5TlAwQ2dWMlFpMHp6TjBIMEZ0cExNVkhjVkxwdU1aMFN4a3Vmd2hQOVl1cVpySDJRbzdKbDNXQjIwVmE3Vjhzc0cyUEE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5159067",
-    "name": "JaReylan McCoy",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "DL",
-    "jersey": "96",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159067.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5159067/jareylan-mccoy"
-   }
   }
  ]
 }
