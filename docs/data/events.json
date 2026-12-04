@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "1bbb8d9fef45caad",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Set to Lose 6-Foot-4 WR to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1FHQTJ5ZkhQdk1tZ2s2bHVjNTI4QVUtZFBOWHc4NGZ4TkVLbHI2TWZubURCN0JYZEdURm9ZaExVTnAyMlZTZjRIYXBQM3pFZWdQUExxSnZVOC1XRUFIUUNVVlZrSlRpTURfUVFNRThBNm1zSjlBUHNlSk53RTloc01GZFNCNThCWVNYT0YwRm9qVWZK?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T18:32:56.000Z",
+   "first_seen_at": "2026-12-04T19:25:40.500Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1FHQTJ5ZkhQdk1tZ2s2bHVjNTI4QVUtZFBOWHc4NGZ4TkVLbHI2TWZubURCN0JYZEdURm9ZaExVTnAyMlZTZjRIYXBQM3pFZWdQUExxSnZVOC1XRUFIUUNVVlZrSlRpTURfUVFNRThBNm1zSjlBUHNlSk53RTloc01GZFNCNThCWVNYT0YwRm9qVWZK?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c65f46639a2ecb9e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football transfer portal tracker: 2027 offseason",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVFma2lhclBhSW9ZSVd1WXNHc1lLd3VKQ09UNlBCNG9WUHktWnFPQWlINzZmajJweEpRQ0NlYlVjOXdZOHk4ajdrT2JZVjFiUnZoX1VtaDBmbmxNYzhMX29NdWpSbnpwZzVvdE5WUWZnbTFYbEZ4YkJaLURVa1Q0bmRianJOZmU0Zk9WUExQbVlrMldjN1ROR3BrZEhieVdtb2NHaWZNZzNiZTNRb09sOUFyOXFuT0FvX3NWNFpqdy1BN0ZveVE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T19:22:39.000Z",
+   "first_seen_at": "2026-12-04T19:25:40.500Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVFma2lhclBhSW9ZSVd1WXNHc1lLd3VKQ09UNlBCNG9WUHktWnFPQWlINzZmajJweEpRQ0NlYlVjOXdZOHk4ajdrT2JZVjFiUnZoX1VtaDBmbmxNYzhMX29NdWpSbnpwZzVvdE5WUWZnbTFYbEZ4YkJaLURVa1Q0bmRianJOZmU0Zk9WUExQbVlrMldjN1ROR3BrZEhieVdtb2NHaWZNZzNiZTNRb09sOUFyOXFuT0FvX3NWNFpqdy1BN0ZveVE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "66e12454356cf07f",
    "type": "news",
    "player": null,
@@ -43,6 +89,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/michigan/recruiting/4-star-troy-bowens-commits-to-michigan-what-it-could-say-about-wolverines-2027-edge-room",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmdxQk80U1p3TmxOb3RKd0MtYTl2YTJhRE5TMkx6QTUzdmstbHpsZ1ZWRnhNLVotdEZSZzhiZHA1dFRiS3c5YlFmSHJCTDN2d1Myd1A4NXhwODAtcFpMbzEwQXFzSWoyUUM0bGg3dUtrMUJFVXVoY0llSjZwRUxza1B1R0JRR056Q3ZRenNwVjlRWnlYLTlJWTdhajh1T1U?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -872,7 +923,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "FSU Football Quarterback Plans to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVkdaRU8yVTlscWo0SE85eHFfWVp2SnBJeEhnOEg0Um1vWEZ4NnQ1bDhqUzNNSG1UMXp5Y2JNbDh3QlRsNzh0LTRfZGxQSGlrMFhlQlFwUkdqRXhaTU9pd3dwS3REZXVXb00zbkEtcERhNTBtSmF2X05SU2VLSDFBMzcydnVIZGxCazFXY2dSME1jZllIWUdtNlZNOVlLTTNiYV9iYjJsT25JVDZYREpGdDNkaGJ6VUJkaEVuNUZIRDYzTnRObHgtbGt3WEQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -886,6 +937,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVkdaRU8yVTlscWo0SE85eHFfWVp2SnBJeEhnOEg0Um1vWEZ4NnQ1bDhqUzNNSG1UMXp5Y2JNbDh3QlRsNzh0LTRfZGxQSGlrMFhlQlFwUkdqRXhaTU9pd3dwS3REZXVXb00zbkEtcERhNTBtSmF2X05SU2VLSDFBMzcydnVIZGxCazFXY2dSME1jZllIWUdtNlZNOVlLTTNiYV9iYjJsT25JVDZYREpGdDNkaGJ6VUJkaEVuNUZIRDYzTnRObHgtbGt3WEQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sacbee.com",
+     "url": "https://www.sacbee.com/sports/college/article318397746.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1698,6 +1754,11 @@
     {
      "outlet": "Fresno Bee",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Zk1RWHk4T3F0VkRqM0tkRUMxb2tSZy1lMXMyUmpUTm9Lel9NRHNxZ3FydElPRkg0ZTM0YWxzM1Qxa0NPVS1UVjlMbWZHSHRrVDFhRGVYM1ZZM1JGVUs4TjFEMVI?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LR2RqZ1MyNzlGeHNkYnhYcXRHZWR4WUJTRll4TExzY2phYW50VFI5Zmhxd2FiUDRFeDMycVFTRmVIT19ZWE5DUlY2N2NVY1E?oc=5",
      "source": "Google News"
     }
    ],
@@ -18393,57 +18454,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVG03Y0dxVnVTVXREYldBN3hhSEpkNTlVU1RyZjhCSWllYklyeF9saEM4RUVHdG52MWpKd1dWYl9HaVJjWXhVODdfZld5SDYtdTJlZ0ltRExkZnotM1JFbGNIVFB2UFZZS0VsRlI5Nzc4WlQ4QVVrdEVfay03ZEhLaFE2WjR4RE45Qk44REJyTGVtd1NmVlRZclg4ZFNpZGx2S3l0QV8wZHkzTE0?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "11e4aa4ddbb7a3fb",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Local quarterback enters transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa19BQzc4NElWbmltZWZPM09SdlFpU18zXzlabjRvdUxNLXVrTldjTEZqZEtpZ1laeTRtcjJiZGpNQ1lUYU1FTDByZE9UTU9jeU5jTldUNFhHZDBTbUloc1hIMm9tR2pxa0d2QnM2SVJPVHhPdzFHWF9xdTc4YjNtekRLdHFZQXBPQ2p0bmJrU3pocWZha1FnLVp3ZDFWMUtudU94TGhWS29YUQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:58:15.000Z",
-   "first_seen_at": "2026-12-02T01:22:01.319Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa19BQzc4NElWbmltZWZPM09SdlFpU18zXzlabjRvdUxNLXVrTldjTEZqZEtpZ1laeTRtcjJiZGpNQ1lUYU1FTDByZE9UTU9jeU5jTldUNFhHZDBTbUloc1hIMm9tR2pxa0d2QnM2SVJPVHhPdzFHWF9xdTc4YjNtekRLdHFZQXBPQ2p0bmJrU3pocWZha1FnLVp3ZDFWMUtudU94TGhWS29YUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "67b0cc5cdb7dc36a",
-   "type": "news",
-   "player": "Rumors Are",
-   "position": "QB",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Buckeyes' Backup QB Transfer Rumors Are Still Just Rumors, For Now",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObm41dExWRmVBTUpUZjgtN0JuWUZnVFJycHZGTmp0M3Y3UzYxVDhmbDNmRWtMVVFUc1B4cU56amtpYTJoblBOY2dnTUNqTGVxN3NCeGZ6blVCVXlzVC14b1VOTklpX3Iya19NdlBGTlJ2NE15MndYX3prUjUtZUExY1V1Q1FIT01la2REQmVfZV9FNklGMXUwOVg1STZtb3FsdXc?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:05:03.000Z",
-   "first_seen_at": "2026-12-02T01:22:01.319Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObm41dExWRmVBTUpUZjgtN0JuWUZnVFJycHZGTmp0M3Y3UzYxVDhmbDNmRWtMVVFUc1B4cU56amtpYTJoblBOY2dnTUNqTGVxN3NCeGZ6blVCVXlzVC14b1VOTklpX3Iya19NdlBGTlJ2NE15MndYX3prUjUtZUExY1V1Q1FIT01la2REQmVfZV9FNklGMXUwOVg1STZtb3FsdXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEtyM0tUX3NlZDhxLXpxZjFkVWlMT0hFVlFQbHlWTEhLeGROVFVXMkw2bm40cnFkTkhPTm5zVzJOUUlsMmpIbFg1ekdLay12RVNHTF9iMUdZVjJfSVVTbjVqa2x2THBvWDJFY3c2aWg0cGRxN1hqN05reV9sQ1Rjd3F2cV94WVAzNGc?oc=5",
      "source": "Google News"
     }
    ]
