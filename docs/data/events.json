@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "fcc6d33b098d2263",
+   "type": "committed",
+   "player": "Jermaine Cobbins",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "4-star CB Jermaine Cobbins reclassifies to 2027, commits to Vanderbilt",
+   "url": "https://www.espn.com/college-football/story/_/id/50685213/4-star-cb-cobbins-reclassifies-2027-commits-vanderbilt",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T16:40:24.000Z",
+   "first_seen_at": "2026-12-04T16:45:21.891Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50685213/4-star-cb-cobbins-reclassifies-2027-commits-vanderbilt",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "0beb6c8dc0d02a98",
    "type": "entered",
    "player": null,
@@ -121,7 +144,7 @@
    "player": null,
    "position": "WR",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Boise State WR With Ohio State, Georgia Offers Leaving for Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTkxejhrUUlxMkxSV040aUFtWHlleTNGRkhTanBLWjdXNTlsZThmclJZNVVfZlUwNXByWDM1UDhuSXE1NG5KRV9RT2lqbHB4WkN3MnFjc25kVG5iV3FWRUNUdmVkRDhIRnNTY0duNlE0X3Z6RzNWNUE5VXhmb2w5S1F5VXpJTVpjYXdJU002YTJxOE1wcC1iTzFFSk82Wm9ROFlBdA?oc=5",
    "outlet": "Heavy.com",
@@ -135,6 +158,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYTkxejhrUUlxMkxSV040aUFtWHlleTNGRkhTanBLWjdXNTlsZThmclJZNVVfZlUwNXByWDM1UDhuSXE1NG5KRV9RT2lqbHB4WkN3MnFjc25kVG5iV3FWRUNUdmVkRDhIRnNTY0duNlE0X3Z6RzNWNUE5VXhmb2w5S1F5VXpJTVpjYXdJU002YTJxOE1wcC1iTzFFSk82Wm9ROFlBdA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/boise-state-kamryn-jones-transfer-portal-ohio-state-georgia/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18282,29 +18310,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/transfer-portal/article/jaden-bayonne-commits-kentucky-wildcats-flip-dl-293696396/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e889c3f9deee4589",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "JUCO Commit Jourdan Butler Breaks Down Commitment to Razorbacks",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFJUQ1U5QW5pZVhVbllEZkMwVDRMdjB1ZHN6UTVBdkhDUjlWeUw4dlBVbTNUMnBYaVQyRXpBWndkR3JYMmFrVnBBMHJHY0VBMnBRRElNTG5Rd2ZpdnRnZWtmb1QtRUZaZnpwdElqYWVzR0NHMVhkeTE5RG9Xc0xnMlRGR2J0VUs0Z3NYVFhyVkFFV0J2bERYWmVRaUlKUThp?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:40:52.000Z",
-   "first_seen_at": "2026-12-01T22:52:01.135Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFJUQ1U5QW5pZVhVbllEZkMwVDRMdjB1ZHN6UTVBdkhDUjlWeUw4dlBVbTNUMnBYaVQyRXpBWndkR3JYMmFrVnBBMHJHY0VBMnBRRElNTG5Rd2ZpdnRnZWtmb1QtRUZaZnpwdElqYWVzR0NHMVhkeTE5RG9Xc0xnMlRGR2J0VUs0Z3NYVFhyVkFFV0J2bERYWmVRaUlKUThp?oc=5",
-     "source": "Google News"
     }
    ]
   }
