@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "11c864cdfde90302",
+   "type": "committed",
+   "player": "Johnny Hamilton III",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boston College lands late commitment from '27 Texas QB Johnny Hamilton III",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEpVWGlYR3hMcDZyeDNXVm81eExpcnJMMk1UZ2VKMjVLZm5Jd1UxRjZpMm9jd3k3by1vakR5ZGNmLTkzcVNucHo1amowbTJfR0RndXZzNnAyWmhuSUcyUmd5LVAyWFduaGNmcWlQbUdoOWdSTW5sa0NaSFFxb3JiNkJEbV9ROVZfQnFZeEVJY3U5b1gtZHRwdU9YbHRTWG1nR2lBZ2R2ekxvNEYxUml4dlU2YUU2NU9Xdk55TkVvUDh3dlFBZlZoZDdNeHR0MWloQVNn?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T08:19:40.000Z",
+   "first_seen_at": "2026-12-04T17:05:21.676Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEpVWGlYR3hMcDZyeDNXVm81eExpcnJMMk1UZ2VKMjVLZm5Jd1UxRjZpMm9jd3k3by1vakR5ZGNmLTkzcVNucHo1amowbTJfR0RndXZzNnAyWmhuSUcyUmd5LVAyWFduaGNmcWlQbUdoOWdSTW5sa0NaSFFxb3JiNkJEbV9ROVZfQnFZeEVJY3U5b1gtZHRwdU9YbHRTWG1nR2lBZ2R2ekxvNEYxUml4dlU2YUU2NU9Xdk55TkVvUDh3dlFBZlZoZDdNeHR0MWloQVNn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "fcc6d33b098d2263",
    "type": "committed",
    "player": "Jermaine Cobbins",
@@ -29,7 +52,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "FSU football QB to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXFXYmtsVnMyTlY5dy1QOTNXeVF4MFB3aUJmMzVzNVNURnRJUlh4b2VvaE1TRUtqVHFXaHBNdUJHRkJ0b0pCSElmUFdKRXE5bm9IcUpIOGNqWVFWRlRRN2kzbnFpT3dGRFpjZmtwRXBfdkpKX1lsaV9sNEZTU2RqNERCNzQ5WW1DTWQ1aE1rdVFQOXp3dTlzbHd2X3lCRHo2V1F0LWU5MllQZFNmcXpJdm41SmllTWlGZlVrS1BwR25FRzNVem1XQUdLZTg2LUU?oc=5",
    "outlet": "FSU Wire",
@@ -42,6 +65,11 @@
     {
      "outlet": "FSU Wire",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXFXYmtsVnMyTlY5dy1QOTNXeVF4MFB3aUJmMzVzNVNURnRJUlh4b2VvaE1TRUtqVHFXaHBNdUJHRkJ0b0pCSElmUFdKRXE5bm9IcUpIOGNqWVFWRlRRN2kzbnFpT3dGRFpjZmtwRXBfdkpKX1lsaV9sNEZTU2RqNERCNzQ5WW1DTWQ1aE1rdVFQOXp3dTlzbHd2X3lCRHo2V1F0LWU5MllQZFNmcXpJdm41SmllTWlGZlVrS1BwR25FRzNVem1XQUdLZTg2LUU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa002LW1LYXFpdU9GMk9aeVBOdVM0aG9lLXZhRFpyQlk1X2V4VnlndkxGNDdhX1pkc1hYVnUzLXNFbWtTdW5tTjJjQmFfSGpjUFNFNFhHelU4R2JVSF94c3FyN0VEVEV4Wlg2NjFVYnowVHAwXzZzaE1QOTV5ZHBNX184WXNSS0pvMWxSai1XMXJndU9vRjduX0wwa0w?oc=5",
      "source": "Google News"
     }
    ]
@@ -924,6 +952,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/georgia-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1210,6 +1243,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-recruiting-class-2027-120308263.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "charlotteobserver.com",
+     "url": "https://www.charlotteobserver.com/sports/article318392964.html",
      "source": "Perplexity Search"
     }
    ]
@@ -2130,6 +2168,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/kansas/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/usc/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
      "source": "Perplexity Search"
     }
    ],
@@ -3202,6 +3245,11 @@
     {
      "outlet": "nittanylionswire.usatoday.com",
      "url": "https://nittanylionswire.usatoday.com/story/sports/college/nittany-lions/football/2026/12/03/penn-state-football-faces-quarterback-uncertainty/93066107007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETPA93066107007?channel=mwl322",
      "source": "Perplexity Search"
     }
    ]
@@ -17945,6 +17993,11 @@
      "outlet": "clarionledger.com",
      "url": "https://www.clarionledger.com/story/sports/college/southern-miss/football/2026/12/01/southern-miss-football-transfer-portal-tracker--live/93039194007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2s0UEdFVmVVTkxWMHFBMHdENU9rQ3ZqUUg0V0dwVzRrZWhKc1lvZVIwbTI4LThDcjhJVnRaYUl6WjRSeDJHYm0xYVRqajE4QThKV1pvTFB3N2s2RWg4Y2NSRU5VOE5uMXBMQ09jMlNUUmFqY1FabFlqME1lQjl0YTg4MjYzZDdkdlF5T05MakNsZ3lKTEVLWE0yZGQ5ZXNoRlFiMGlHVlgzbEIzVlBYTUthbXFMMk1SQnR2dWpBSTNGN08wZXc?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18282,39 +18335,6 @@
      "outlet": "Hail Florida Hail",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVlJzN2psbDJKVnF1RDkwMUJuSmJsQnBaOXBDS3pZU2NuYTlQLWt2TUxkY2YzV3dPdkp6bEUxU3hxU3VKNWstcmV4VXFBUHZDaGRLbmpJNzlNSWFBVU9yTGNmeWRrV2dUNVY5SkpuY19NSXNsdGhyUlFVU0ZQZTNPbDF4d3dCNkI0Q21OSWZFN3lDNEExaGlGUWFSY21Rem00c3lrTGRzRUY3MFBkOEhkaWVta2oxcWNLdThucmdB?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "67d9407e96f2b0bc",
-   "type": "committed",
-   "player": "Jaden Bayonne",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kentucky is trending to flip Mississippi State commit Jaden Bayonne",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXpNcFp4bEp4aHR6ZDZJQ0hsMnJ1R1RQOUpjSU1mNGNZQ1RDbkFzSHZBRFdJZEVJXzVCQ29RZDlzdVlaYUxlNElEZ3o1aVY1aVVJdHU4UWtZUW5WcmVJOEZKVzA4MERDTHJOSmJpR0dIdjkwNVFtRkpLUWdsRnpKc2VrZ3FweXo1bWE0ODJ3QmFLU3MyUkVxNV9rRHo4eXgwUGZXd1d0Zk82aDk1X2c?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:00:21.000Z",
-   "first_seen_at": "2026-12-01T22:52:01.135Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXpNcFp4bEp4aHR6ZDZJQ0hsMnJ1R1RQOUpjSU1mNGNZQ1RDbkFzSHZBRFdJZEVJXzVCQ29RZDlzdVlaYUxlNElEZ3o1aVY1aVVJdHU4UWtZUW5WcmVJOEZKVzA4MERDTHJOSmJpR0dIdjkwNVFtRkpLUWdsRnpKc2VrZ3FweXo1bWE0ODJ3QmFLU3MyUkVxNV9rRHo4eXgwUGZXd1d0Zk82aDk1X2c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/article/jaden-bayonne-commits-kentucky-wildcats-flip-dl-293696396/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/article/jaden-bayonne-commits-kentucky-wildcats-flip-dl-293696396/",
-     "source": "Perplexity Search"
     }
    ]
   }
