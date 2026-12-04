@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5763cbedb54e3ca8",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Meet the 5 players already committed to Ohio State's 2028 recruiting class",
+   "url": "https://www.cleveland.com/osu/2026/12/meet-the-5-players-already-committed-to-ohio-states-2028-recruiting-class.html",
+   "outlet": "cleveland.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T10:35:07.422Z",
+   "sources": [
+    {
+     "outlet": "cleveland.com",
+     "url": "https://www.cleveland.com/osu/2026/12/meet-the-5-players-already-committed-to-ohio-states-2028-recruiting-class.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "77bfabe5cf030dba",
    "type": "news",
    "player": null,
@@ -761,6 +784,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/virginia/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/missouri/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
      "source": "Perplexity Search"
     }
    ],
@@ -18248,29 +18276,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141549.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141549/david-mccomb"
    }
-  },
-  {
-   "key": "5e7bde1daf0cf61d",
-   "type": "news",
-   "player": "Rivers Hire",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "NC State Loses In-State Star to Transfer Portal After Philip Rivers Hire",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHhGNkdDbHJ1bWVxRnhTeHktZkI3LW9wSy1UUmhSTFJpd2VqWHB4dzB6dGRhMU9vNGtJTDBFVzJFUGJBdXJ0Tk11TFdUQ0h3S053RXB3WWRsTXhyWkJrTXNNSWE2VEdINnFkbGZrSGNQY002R3BCQzU2S3g1aGo1Vzl5QnhYRm9CMXBJMFZsaF93dUVnT1hZ?oc=5",
-   "outlet": "heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:50:24.000Z",
-   "first_seen_at": "2026-12-01T19:51:45.190Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHhGNkdDbHJ1bWVxRnhTeHktZkI3LW9wSy1UUmhSTFJpd2VqWHB4dzB6dGRhMU9vNGtJTDBFVzJFUGJBdXJ0Tk11TFdUQ0h3S053RXB3WWRsTXhyWkJrTXNNSWE2VEdINnFkbGZrSGNQY002R3BCQzU2S3g1aGo1Vzl5QnhYRm9CMXBJMFZsaF93dUVnT1hZ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
