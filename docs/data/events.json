@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "4630177cea6ad8bb",
+   "type": "withdrew",
+   "player": "NFL Draft",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State withdraws from bowl consideration, citing injuries, NFL Draft and portal",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
+   "outlet": "The New York Times",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:30:49.000Z",
+   "first_seen_at": "2026-12-04T20:35:41.178Z",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ccedb83cf8ac23cf",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Buckeyes bow out of bowl consideration",
+   "url": "https://dayton247now.com/sports/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
+   "outlet": "dayton247now.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T20:35:41.178Z",
+   "sources": [
+    {
+     "outlet": "dayton247now.com",
+     "url": "https://dayton247now.com/sports/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "51131b3ff33595d3",
+   "type": "entered",
+   "player": "Davis Seaman",
+   "position": "OL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State OL signee Davis Seaman ends prep career with third straight state title",
+   "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-ol-signee-davis-seaman-ends-prep-career-with-third-straight-state-title-293869674/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T20:35:41.178Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-ol-signee-davis-seaman-ends-prep-career-with-third-straight-state-title-293869674/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "8f376cb71ae7402c",
    "type": "withdrew",
    "player": null,
@@ -1759,6 +1828,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/boise-state-kamryn-jones-transfer-portal-ohio-state-georgia/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdENKek5xUnpqRW95WG1PSjgtMHBlQWN1Y21jZlZnUzB2YzFQSjZVbGl1dzVuNlIyUzZZaWhrcFFUdGlzYVpVSmswdzdKSzdmQ2ktdENEeEdod0JlS3hyTEVqYkFqS0pWOXR6d3VoNTdZRlZNYVYwTHFkWWJ3Q2c3VW1mY1Y2QS02b1JReG14QlRiNUxsQWc?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18317,104 +18391,6 @@
      "outlet": "myfox28columbus.com",
      "url": "https://myfox28columbus.com/sports/ohio-state-visits-no-18-nebraska-after-bynums-27-point-game",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c2395e17cfcaa4a1",
-   "type": "entered",
-   "player": "Mother Addresses",
-   "position": "QB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Transfer Portal News: Ohio State CB Set to Leave, Buckeye QB's Mother Addresses Rumors",
-   "url": "https://www.essentiallysports.com/ncaa-college-football-news-transfer-portal-news-ohio-state-cb-set-to-leave-buckeye-qbs-mother-addresses-rumors/",
-   "outlet": "essentiallysports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T04:02:14.816Z",
-   "sources": [
-    {
-     "outlet": "essentiallysports.com",
-     "url": "https://www.essentiallysports.com/ncaa-college-football-news-transfer-portal-news-ohio-state-cb-set-to-leave-buckeye-qbs-mother-addresses-rumors/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ca4e1b47d46d65a8",
-   "type": "entered",
-   "player": "Jacob Kauwe",
-   "position": "K/P",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Jacob Kauwe to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcG4xQlRBWmQ4U3phYTQzV3M3UHhjRWhvYVdVdG5iY2RISmZSTzFBcG55dGtkS1NOLUV4alh1UEduZDBzbmNtWThWT1gyLTVOaVdjdHJMVk53Zm5xcWF6Ulc3S0hQbm8ta21CZWJEMlZ6VVltWkxuUTl2YWVpaExqTi1CRzFTUWhDUldvRE90S2tvUHZucGNyamxheVlMNWQ1?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T02:58:00.000Z",
-   "first_seen_at": "2026-12-02T03:52:15.182Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcG4xQlRBWmQ4U3phYTQzV3M3UHhjRWhvYVdVdG5iY2RISmZSTzFBcG55dGtkS1NOLUV4alh1UEduZDBzbmNtWThWT1gyLTVOaVdjdHJMVk53Zm5xcWF6Ulc3S0hQbm8ta21CZWJEMlZ6VVltWkxuUTl2YWVpaExqTi1CRzFTUWhDUldvRE90S2tvUHZucGNyamxheVlMNWQ1?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "A Sea Of Blue",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMWx1akhJR1l4eUNOTjVEelhJOHI3MlYxN3k0NV9melBYbXk2N3Z2NG1ySExFVkxVV040RW9hN3hGLVRSQ2FCVWhjR2x6Tm83WTRHakxSZGoxVTNqcVNrSno4X0hLSGdmZGRnRmtUT183MUpCS0ZjUll2UnlxYkR3cTUxcVBRVlkxcUhVVkYxLXBSQ29zTDB0NHpLMHp5UQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTNKbHY5Z0pmeDRldjVQajNHbC1sZ29tbjdtbi11WWtYZGdDUXNaZ0ZoeDd0LWYxMzBvZEJ5Nk5OMWlqb0lkUjlmY3djRkthMHd5ZzJmbVY4a2F3V2w4OGVDdV9EWmJfTUFuZVAxSjNiall4VW5hbWx2NG1sOENaTTVEV2t5RV9QYjIwRGdDV19KTXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/jacob-kauwe-enter-transfer-portal-025805791.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5147946",
-    "name": "Jacob Kauwe",
-    "team": "Kentucky Wildcats",
-    "team_short": "Kentucky",
-    "abbr": "UK",
-    "color": "#0033a0",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-    "pos": "PK",
-    "jersey": "91",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5147946.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5147946/jacob-kauwe"
-   }
-  },
-  {
-   "key": "2878984d25f9a910",
-   "type": "committed",
-   "player": "Andre Adams",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Colorado commit Andre Adams ready to join Buffs, compete for spot",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJHWFN3ckdOeFNwQXVVcE1hNGtYVXlUNWVWWEZRXzdoZURBNHVTUnlDNWFUeW90UzNMZGhZamF2RFl6M1BjdmhOeTJOSHhZRTFTemh1MzllTTZVbG5xZUlkd2ZlR2s5bklEWUdQZDIzWEJlcnZfeHZnNjRPNXdwVFRFM19vTG93WnlDOXEtQUFtQVhVZ29SZGRXMDlubC1Ta3JSeUxYZXhFMzQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T03:00:55.000Z",
-   "first_seen_at": "2026-12-02T03:32:14.703Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJHWFN3ckdOeFNwQXVVcE1hNGtYVXlUNWVWWEZRXzdoZURBNHVTUnlDNWFUeW90UzNMZGhZamF2RFl6M1BjdmhOeTJOSHhZRTFTemh1MzllTTZVbG5xZUlkd2ZlR2s5bklEWUdQZDIzWEJlcnZfeHZnNjRPNXdwVFRFM19vTG93WnlDOXEtQUFtQVhVZ29SZGRXMDlubC1Ta3JSeUxYZXhFMzQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
