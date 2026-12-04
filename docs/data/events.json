@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "0fc62515e02ef4ec",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "The 5 players already committed to Ohio State football’s 2028 recruiting class",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzJLVDkxeUctSFNITXRfWEh3aDBaYWpMYlNHTjROaEFjVUlMTktDODRSZ3dZaWxENWxyaG83cm9yVVNDY01Ud05uanNuSTZvM0QzRjE5eDc3T3JOb2lCLTNJZjhld3BoNEN2bExoRngtaVBrYU1LNXRNN0JFNkZyblk1Yl9ranJmakRxQ2NQaWxWdW1Ibmc4M2xGNlhQS0VKa2NONk5ON1FaR09DZEVtaWtvNmNkZms?oc=5",
+   "outlet": "Cleveland.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:06:00.000Z",
+   "first_seen_at": "2026-12-04T15:45:22.224Z",
+   "sources": [
+    {
+     "outlet": "Cleveland.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzJLVDkxeUctSFNITXRfWEh3aDBaYWpMYlNHTjROaEFjVUlMTktDODRSZ3dZaWxENWxyaG83cm9yVVNDY01Ud05uanNuSTZvM0QzRjE5eDc3T3JOb2lCLTNJZjhld3BoNEN2bExoRngtaVBrYU1LNXRNN0JFNkZyblk1Yl9ranJmakRxQ2NQaWxWdW1Ibmc4M2xGNlhQS0VKa2NONk5ON1FaR09DZEVtaWtvNmNkZms?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4d273e9be53043e4",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "3 Opponents Tennessee Could Face in College Football Playoff",
+   "url": "https://sports.yahoo.com/college-football/articles/3-opponents-tennessee-could-face-205726540.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:45:22.224Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/3-opponents-tennessee-could-face-205726540.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "c4ba18e4800e084b",
    "type": "news",
    "player": null,
@@ -135,7 +181,7 @@
    "player": "Keelan Smith",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Nebraska receiver Keelan Smith enters transfer portal",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
    "outlet": "Omaha World-Herald",
@@ -148,6 +194,11 @@
     {
      "outlet": "Omaha World-Herald",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZlJNb096d25kd29lT2g3UU1rR1lXbXNGVGVzZ3FSODY1UXBiS2tLdFBxOFN3a0VaSlUzR2I3OFZ1R0gwenpSUE5HY2lWVHZtLXpFQmdnZTVEdGptNjJvTHAyRVlCcHJLb1pDSUZ3ZHJPX1dGQk1zc0xtSV9lQnVZYWNLSVZZNFloY041emltZ3A3ejZrZ1RSWFRITDJMZ2tVNUljS3BmV2JZdzZLSzZTTFIzTFdEU3BNNEVidw?oc=5",
      "source": "Google News"
     }
    ],
@@ -11514,6 +11565,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0hHX24zUUpBckw0OXBETnMwb0VxMGFZWkpLQWNEeDdtVGxPcTZyTlh4RWh3NklZWTNJbEJrRGpacXNzR0F4d0Nscm1yQVI1SU9GQzJOd0NoSEpmZ1BhNjRwVXpuS0x6cE50Rm9nT3prdjZmaXY5MmlVTE52VFVHcXRQX2c0eU05YWpscXdBamlSY1ZhSjhLS1I5ajQ3c0R0by1HMk9Qdw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWJrN05tWGpzN1F6QnZid0JPSE8tRFgteFM3WnhBU2hnRFBVYlNKVlZ0NzVEckdDbHNLQXhuT3RHUzJ3MUpDeldibTJWNURpNndTTlRPU3NfSzFRd1lFY1VzV1ZReWRSSzlkdmRkQlA3UzVaYnFkX2J0b214ZGJPaUtMa200ZlRqR1hlNkFaZFVtaXNrLTlZTWhXRUNCOXhhOElSU2FDN29hb2c?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18192,76 +18248,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "59d06f0cb90f2deb",
-   "type": "news",
-   "player": "Talking CFB",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Talking CFB: BYU Makes Major Recruiting Flip, SMU Loses WR to Transfer Portal, Harvard Makes FCS Playoff History & More",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbS1kakxQZkFEOUZjUVhjZ24zYlJJUjltQnNDMjFNNjVYVjRWY0ZneEJJSXI4UURKemI4THF0Mk9TZk5VM2J4aTluZzVIWEpPNnJLY0V2LWd1cmNUUVpZUkdndVdwRE13WlVESHhfV2QwZFhPcXJiRFBhM0Nod1d3YmF6ZHl5eFMySnhmdzNZWDJ6YUp6NlJ4YnhqVEZydzVlcjVGaTk2ZTJtX2xzWklLbUZFQ3YtYUF1WE5DYzZHN3lyQy1MMHlLUGh2ZmFGaEgxcGItdVZveHdjcDhNUjNyR2NJSUFNWGRETi02MndiVUlSYzlfWlJ1UkNsQnJ5cEFQTW5YNEFqZUJpSlR4WjUxRg?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:42:51.000Z",
-   "first_seen_at": "2026-12-01T21:52:01.098Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbS1kakxQZkFEOUZjUVhjZ24zYlJJUjltQnNDMjFNNjVYVjRWY0ZneEJJSXI4UURKemI4THF0Mk9TZk5VM2J4aTluZzVIWEpPNnJLY0V2LWd1cmNUUVpZUkdndVdwRE13WlVESHhfV2QwZFhPcXJiRFBhM0Nod1d3YmF6ZHl5eFMySnhmdzNZWDJ6YUp6NlJ4YnhqVEZydzVlcjVGaTk2ZTJtX2xzWklLbUZFQ3YtYUF1WE5DYzZHN3lyQy1MMHlLUGh2ZmFGaEgxcGItdVZveHdjcDhNUjNyR2NJSUFNWGRETi02MndiVUlSYzlfWlJ1UkNsQnJ5cEFQTW5YNEFqZUJpSlR4WjUxRg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e28c19bd6ebc4d3c",
-   "type": "news",
-   "player": "Dru DeShields",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kent State quarterback Dru DeShields heading to transfer portal: Report",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWlfWHdxSXF4YnpyQUNWX2Y0bE0xZDc5U0ZGV2RZcTdpT3c3X1gyUWpYRFp2M0FzQmNVLUtNaHBseXczVUJUY09WcXNiZTh4M0JNR3NZc0pzb3RPMXVtc2pHQk5CYXR1MkJUSlN4am4zOWxadmJiZWxxYk1ROFpWb25LOHR1eGpScllWZjNUd0hVTklSbmhfWmpicXc1ZnpuUHlaSw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:16:26.000Z",
-   "first_seen_at": "2026-12-01T21:42:00.929Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWlfWHdxSXF4YnpyQUNWX2Y0bE0xZDc5U0ZGV2RZcTdpT3c3X1gyUWpYRFp2M0FzQmNVLUtNaHBseXczVUJUY09WcXNiZTh4M0JNR3NZc0pzb3RPMXVtc2pHQk5CYXR1MkJUSlN4am4zOWxadmJiZWxxYk1ROFpWb25LOHR1eGpScllWZjNUd0hVTklSbmhfWmpicXc1ZnpuUHlaSw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Akron Beacon Journal",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ3RHMDBFZFVITVBJS09nUTVKRWVkcHZ2R0EzR1p3WG1ZZjRIdmVLYUNkOFBleEVxTDRBLU1ZNDBNTm5fcTVXSlVkbUlFeVlyMEFMeXc4T05rbUMxUXVUOU5mSGtvV3dGbUdXTUE0bmM5NncwdVk0dkY2UWxkYWtmREV4RWpUTkNLaFlYYVhaQkc1X1ZjTUhIbjMwaEREdklEdlkyRkRFSXlOcXpmVGZnWnlfN2h1Y0Izc0VPaUV2QUFnZlR2bk55MUNYLXdKYzN2?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Massillon Independent",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZzd0UDVzdUhEbXhIYjBfQnhnNThEb01zQnZod3NoaGtyQXhMY292SzB6Wk1vSHRuc2JONUs0a05OUVJuVmtBckdmVDFUY0hjMVFSazJVZjhyOWRFeUNFRlNzTWlrZ0F2UHgtOGdCa0pqZE1ZMjh1Z3dmcTVHSjNUTExKNV9RVUhyX2JSWW9vUzJDTDZ2UUNvWlk3WlN2NE0yVVg4ZkwzbHE1andCcjQxeC1Bd0t3SF8xcnJ2NjZ3QjJPQjV4b3RlUFpiS1M?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5119841",
-    "name": "Dru DeShields",
-    "team": "Kent State Golden Flashes",
-    "team_short": "Kent State",
-    "abbr": "KENT",
-    "color": "#002664",
-    "alt": "#eaab00",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
-    "pos": "QB",
-    "jersey": "12",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5119841.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5119841/dru-deshields"
-   }
   }
  ]
 }
