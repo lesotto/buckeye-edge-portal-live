@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "d8d1c0945791d990",
+   "type": "entered",
+   "player": "Anthony Iliano",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "UMaine co-captain Anthony Iliano enters NCAA transfer portal after 1-10 season",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iLTlaM3o1amlkalpLdnZUQU56dDg4UnhEalBNX0l2Y2hpVG1ZbEU4UWJwRFV3Sm15VjRIS0FSQk4wblA5cndIRUVXZTBMQkk?oc=5",
+   "outlet": "懂球帝",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T08:36:00.000Z",
+   "first_seen_at": "2026-12-04T13:55:22.012Z",
+   "sources": [
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iLTlaM3o1amlkalpLdnZUQU56dDg4UnhEalBNX0l2Y2hpVG1ZbEU4UWJwRFV3Sm15VjRIS0FSQk4wblA5cndIRUVXZTBMQkk?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5153831",
+    "name": "Anthony Iliano",
+    "team": "Maine Black Bears",
+    "team_short": "Maine",
+    "abbr": "ME",
+    "color": "#127dbe",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
+    "pos": "OL",
+    "jersey": "74",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5153831.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5153831/anthony-iliano"
+   }
+  },
+  {
+   "key": "ac31a4299166af27",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Earlier I posted Days comments on portal ideology. Pantoni dove into roster building and big game hunting in the portal a little deeper:",
+   "url": "https://www.reddit.com/r/OhioStateFootball/comments/1yc6ari/earlier_i_posted_days_comments_on_portal_ideology/",
+   "outlet": "reddit.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T13:55:22.012Z",
+   "sources": [
+    {
+     "outlet": "reddit.com",
+     "url": "https://www.reddit.com/r/OhioStateFootball/comments/1yc6ari/earlier_i_posted_days_comments_on_portal_ideology/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "80567766eb8c07ca",
+   "type": "committed",
+   "player": "Marcus Fakatou",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Commitment Analysis: Close up look at what Marcus Fakatou brings to the Buckeyes",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGFXU2JKdF8xdU93WDRpbFlRdDJsWGgzd2djMlcwclVCbDdqM2FhbU9MOERkN0tKTm9PdUJRajhSTU5GOEN5eEl1alZjQXBpT1A1WF9SLWp6TGs1SlpEb18wbzVLY2pkZlhQWnJ6cjZiaEQyaVItT1VGSGRlUWJSWDA3Q2E1TGhJcjBvWnI1ZVdhcjNkQ3h0LWt6b2Y4QWVYV3FHWElwQnNiRHlWdDlCLVNUXzRLRGNJWTM1clU0WTlLVElYWnd6YUZB?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T21:11:34.000Z",
+   "first_seen_at": "2026-12-04T13:55:22.012Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGFXU2JKdF8xdU93WDRpbFlRdDJsWGgzd2djMlcwclVCbDdqM2FhbU9MOERkN0tKTm9PdUJRajhSTU5GOEN5eEl1alZjQXBpT1A1WF9SLWp6TGs1SlpEb18wbzVLY2pkZlhQWnJ6cjZiaEQyaVItT1VGSGRlUWJSWDA3Q2E1TGhJcjBvWnI1ZVdhcjNkQ3h0LWt6b2Y4QWVYV3FHWElwQnNiRHlWdDlCLVNUXzRLRGNJWTM1clU0WTlLVElYWnd6YUZB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "1268d5d423141a59",
    "type": "committed",
    "player": "Recruiting Class Means",
@@ -3780,6 +3863,16 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbHNVNjYtOGljTzBobnJEcFQ5U3JzcUNpLTNlWm1jTGlZQVJIems2VDBsRkd1UklvR2pHblpuRnUzOUZNMmhoQjR4NFRPSWI1Wk9hLWt3X2R2U2lPWWV5OTN6SklYM3diRnJ6TG10dDVwc2Nma2RaTFRYX0JMVGtzU0JXSFpBNUZIcFd0OWpVSjVUMXhNV09uMkRXT2JVQkk?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The Advocate",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORVowRFRFdjVleXJuWDluX2ZvbDE2SU9ONm1XeHp5Z1dNckdxd1dnRFhRTFhRbEFPV3A1UXZWdk5hZmx3MVFsd1BaVmdKMFNlcnVEcUpkQ3lQdXdLVzliUGtGdXhQRUp6dTIySm5xSE95MEU4NTFiblVnUEJQc2xpbnBEQzhyRmFiVGtSZmY1STVzSlJjaEp1WV9CQlZGbkU5SG5UVG5RVXRTNnVSZEtpc1plemEwME04Uk9mdlRlQ296d0NSbFE3OFFnUVVwRUgtMHJDNUl1Z0toNUNiOXlzeTMza1c4R0NkZ0g0RTUzc2ltSHZXelh2dg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HTnUzUzExd1A4Ynl1TFNWQW5Xem0tS1ZMaDREb0ZlU05uWXhuRW9lNEU1R1A2UFlKakZpT0lBalRLZnFjTzJMXzJKeXdKUmc?oc=5",
      "source": "Google News"
     }
    ],
@@ -18192,115 +18285,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFhRMFpueTItOFU0THVRMUY2LVJsVVJKYXFsVldIek4zalZCTnViVWx4THpTVkdPalljU1dpN0lCTjhPemV0V1U2bkNDaFcyaWQ3QXd6SjFtOFBhaUVMRnJwdEEzNF9YSE9UeWZWTEtHQTR5V3B0Wmlkb25UZW96cHg5NmtLREktMmhJZ0tFeGRnOFQyaDhQNmZ6Z3BNMktvWHJxajhn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ca16773ec65d7d1d",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - Fourth cornerback enters the portal",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTW9uRWczOGxWZlNILUU3T1hlZkFIZHZPekNCcmx2LUo5WWd6ZkFMdHMxd2FXaGZrR0g1SVFPTURiTFc2a1p1dWQzdFlMUHZQT0E3X25aZkNBUVUxZUJ0RFFIRnFack81VGNRaGtHMlY3WmROR2hWX1VWYldlUXEzOUgzcEFaclVFVk1nZmhiOHZBZk9KYTdwZzZPNzVMS2ZyODBXUTItQXhJd2JhYno1WU5lLW5aeUFFdFNMa2VJTXV5OERNbDZkSkhiYzdWYUw1ek9UMVQtXzlkblZ2N1FmXw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T15:45:00.000Z",
-   "first_seen_at": "2026-12-01T20:51:44.781Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTW9uRWczOGxWZlNILUU3T1hlZkFIZHZPekNCcmx2LUo5WWd6ZkFMdHMxd2FXaGZrR0g1SVFPTURiTFc2a1p1dWQzdFlMUHZQT0E3X25aZkNBUVUxZUJ0RFFIRnFack81VGNRaGtHMlY3WmROR2hWX1VWYldlUXEzOUgzcEFaclVFVk1nZmhiOHZBZk9KYTdwZzZPNzVMS2ZyODBXUTItQXhJd2JhYno1WU5lLW5aeUFFdFNMa2VJTXV5OERNbDZkSkhiYzdWYUw1ek9UMVQtXzlkblZ2N1FmXw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBDTFhBaGdJWkVPZzlrX3hNVHowUkNSU2U3TlZHT2tRQkRFUG5qc2EyZkZUczVnNzNFOTl0SVIybnNnOFlqcFR4RTFYZ01WSzl2YW9uQ1dzXzY2TVFldEppS3luVE1SOVJKS3h0MXF0cUFiVnMyTGtKQTdENVB4TGI5UWplM0thZTZTa3ZrcFlob3E5cUlEVXFHQVJGaXY3YXFXVS1vQ1c4NUhMMl9TSTI5OEZvTUYxaVFEcXJrV3MtdjQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "60c59609e2e4c25d",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State transfer portal updates: Woods out, QB room in flux",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQenlVSWhNV2lmbHAxbC1SVzZ5eDFrbXBNbUJXSUtWNTZJalZWSHhLak9QREtiYkJ2eHpBNWM5cDJ1NVg2SXA5MlprUVNleDcyZ1A4RUNNalItSTFJaVlRbzdDZTd6ckFSUE5fbVJ0LUNmWTZfUWo1X0hPQmhmM0hTNmt3Skl5NkdHYUhEQnJveklzM0w2OTVlNHI3QUdWaDlLc1VCMkJHUUlfM21wUmVBU19saGlxVmpiVHZtb2JzVTNYOHFTbDY4MFEwQ3ZXdWFxWGVuNGh4Zm9jaTBlelZ3bw?oc=5",
-   "outlet": "Buckeyes Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:22:00.000Z",
-   "first_seen_at": "2026-12-01T20:41:45.143Z",
-   "sources": [
-    {
-     "outlet": "Buckeyes Wire",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQenlVSWhNV2lmbHAxbC1SVzZ5eDFrbXBNbUJXSUtWNTZJalZWSHhLak9QREtiYkJ2eHpBNWM5cDJ1NVg2SXA5MlprUVNleDcyZ1A4RUNNalItSTFJaVlRbzdDZTd6ckFSUE5fbVJ0LUNmWTZfUWo1X0hPQmhmM0hTNmt3Skl5NkdHYUhEQnJveklzM0w2OTVlNHI3QUdWaDlLc1VCMkJHUUlfM21wUmVBU19saGlxVmpiVHZtb2JzVTNYOHFTbDY4MFEwQ3ZXdWFxWGVuNGh4Zm9jaTBlelZ3bw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "buckeyeswire.usatoday.com",
-     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/01/ohio-state-football-transfer-portal-woods-st-clair/93037254007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-transfer-portal-updates-202221321.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "miamiherald.com",
-     "url": "https://www.miamiherald.com/sports/article318344032.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93037254007?channel=med415",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUTRZelpYTk1JeVdIdHpiY3VqTTYzRk1CN0JndVprMmx0ME1Lb1BucXJ3R2E2WW5yTl90dWNWenI4UFdBZHBfcU96NHN1LWRqX09SR2tGV1h2UXdaQlhWd2FaWng1NllySE1NMFlwT05HUWMxNUJGbWZLN0kzaFFabERnc0M0WEdPRXlpeVRmWW5SSUluZUUzU1pGQVdoTTJCUmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Macon Telegraph",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kTU8wQnlscHFudTduWFFheDE5eUR6U0sxMVg3NjJjMXZ6Wm83LXd0S0YzamxEVXZDT0NnS2R1cFJLUjI1eVVBMWw4MHYzWFpCdXpFY25SUVNWZDhVMnY4?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Tacoma News Tribune",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DaVR2NUtuSGNVZk4wemNXNzBJMUN1bjRlMlRkdFR0Yk1hRE5hcnFXXzdPaTZUTjhqUk1SLVRjT3dyZDNSWm9BWkJJd3A0dG1WeE1tb2gwVnFSMy1vXzdid1VqS0JIYXNiVVFz?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a81a8b7228121948",
-   "type": "news",
-   "player": "DeFi Rate Limiting",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "DeFi Rate Limiting: How 24-Hour Withdrawal Caps Work",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
-   "outlet": "FinanceFeeds",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:04:12.000Z",
-   "first_seen_at": "2026-12-01T20:41:45.143Z",
-   "sources": [
-    {
-     "outlet": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
      "source": "Google News"
     }
    ]
