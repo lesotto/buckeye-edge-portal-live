@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "638f2aa4cd1f34ee",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wyoming’s Sack Leader Entering NCAA Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcGJKNWNQdEhydk9iRktCQkJRc3E0VUpIZHZqenVWWXlsZUdmM0NuQ1AtM1l1aWN2dnM0R0FLYTJJeVhEbGg2N3hTQkl5YlFIcy1QUFhWUGxzTk9jeGUyOUIxczVHU005LUQydHlNNHFUUkZlMHhr?oc=5",
+   "outlet": "7220 Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T04:42:28.000Z",
+   "first_seen_at": "2026-12-04T04:54:52.114Z",
+   "sources": [
+    {
+     "outlet": "7220 Sports",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tcGJKNWNQdEhydk9iRktCQkJRc3E0VUpIZHZqenVWWXlsZUdmM0NuQ1AtM1l1aWN2dnM0R0FLYTJJeVhEbGg2N3hTQkl5YlFIcy1QUFhWUGxzTk9jeGUyOUIxczVHU005LUQydHlNNHFUUkZlMHhr?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a1ad90a6c8733143",
    "type": "entered",
    "player": "Colin Simmons",
@@ -213,6 +236,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/nfl/chicago-bears/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
      "source": "Perplexity Search"
     }
    ],
@@ -1592,6 +1620,11 @@
     {
      "outlet": "THV11",
      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMGsycUZJS0dKRVVIaXpGSFl5WXFSLWFpdG5seVdWUFNLaVJZa3EtVVd3NE5icG5oUTU3Wlc0UlpuMnowWDF5X0J5V2trZGdJOGFJU3BwdXZBdG9nVDJEWE1BcTEwMjdjTnB5bUV4RDhvMEdzeVJIeUxLWVRfcnBBbEpxV0c1bGdmMTI4ZGhwWDN0OUd0S3YzTERZRnVNQ0V3UENVakswa1YxODBGd0VyQ0VLWXNKbWR5aXBoZllBRzVxcnktSzh0Q0llQWlnaEdYUGRtdHpKZDFDRVc4Qmd5ZFBPMXVpTnhka0pQekZicWtoY2h0SUl0a05ZVy10NG1xYWlXeUF3T1lFQlN1N1hB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "newscentermaine.com",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMExjNzNibUtIcC1US3dLS19iMy1MMFNyYmVWTGdpQkJXMm8yeTN2SFBQQVQxUy1ILXpPeW1wUWdwZ2NXZ0RKU2tBTGxfZEo3Y29ranVJT1FlUU4wQnlMZFg4djZuNkxlaGFUdDl4b2pLUHBHT1BXVVpNaGtWYVV1VlBpelE2VEVNUTQ3dVRpTURGaUJmXzdGWG45UDhRX0pwRVhPdEQwejZQYnR4ZDdudm9xSUtyT2t6ZnZYcEc5a3pzaXhCazE5c2NSM09jTUJ2Y053dU5JWTJlQnByVmxheF9PZHJLQnJ6aWd1akE2Tkk3Y2R1ZXFZZVZJa29wU0NxVHFGaGRubU41ZXRMR0Q2NFFqWlpabHBRai1DNg?oc=5",
      "source": "Google News"
     }
    ]
@@ -18255,34 +18288,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXdIZ0F1WUdTLWt3cUlXUC1ITVJkT3kwNmVJUUhZek1fNWR4bE1QM1ByUGJueHB4Z2JPNkEyZE8wbnVEX3F4bnRDNUM0NER4dGFQR3JoUG1lSmRiSVVSSzZSQ1M4UnZxNWhidGtBMjRKdG00X1NmbWR5VkRteHpiTFZRMS1IdUd1VFhZR0pCNzFHX0twNmNHX3pMdklQenBWWVpkd09JNmwyVldJRllQdWRSaGdzYmZwbWhKSkVzRnNiS2lJQURtRg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "54e7c222cfcfc08a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Mississippi State Losing 2 Players to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTlwX0YxbHp4V3ZLWE54SFJuSkhvOXBmQzZvNmhoVXduOFlSeFdKTzVaaGk1bFlGTlVudWk0WEFpY1JVZXVmZUZpenVvSk5zYnRZNEloQjJJclpNRXJaZXllLTRlOVFiTkRnTXpaZ1kxb2hsUGJsUXNsLTl4Z1dldWE2RXh2aW9ISS1ZYzVrU29DcDJMc2lWYg?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:37:59.000Z",
-   "first_seen_at": "2026-12-01T18:51:44.887Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTlwX0YxbHp4V3ZLWE54SFJuSkhvOXBmQzZvNmhoVXduOFlSeFdKTzVaaGk1bFlGTlVudWk0WEFpY1JVZXVmZUZpenVvSk5zYnRZNEloQjJJclpNRXJaZXllLTRlOVFiTkRnTXpaZ1kxb2hsUGJsUXNsLTl4Z1dldWE2RXh2aW9ISS1ZYzVrU29DcDJMc2lWYg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORjZxOGU1TFdKX25jUEdBN1BUQnp1LXg5bkxDR3lSdTBfRVBucGMtQ2c5ck5SREE4QnI1ajJHTlNna0trQWFIOVQ4Sy1SdUpOV0xWd2FxM243c0pxQktGQTREQmpKenNsVWNCd3NkSWV2NEpQN1dvTzBLRE9PVmpWalktUVR6VnhnTE90Z1BDZ2hKYm1aVXhGdmc3MkRMOXVqYkE?oc=5",
      "source": "Google News"
     }
    ]
