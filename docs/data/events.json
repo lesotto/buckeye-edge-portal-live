@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "62a7e6b1563d08da",
+   "type": "news",
+   "player": "Dane Weber",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "UCLA adds four-star QB Dane Weber to 2027 recruiting class",
+   "url": "https://www.espn.com/college-football/story/_/id/50687481/ucla-adds-four-star-qb-dane-weber-2027-recruiting-class",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:19:36.000Z",
+   "first_seen_at": "2026-12-04T23:25:40.543Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50687481/ucla-adds-four-star-qb-dane-weber-2027-recruiting-class",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "1dcfae7e7ca6e2e1",
    "type": "entered",
    "player": null,
@@ -2763,6 +2786,11 @@
      "outlet": "@elevenwarriors.com",
      "url": "https://bsky.app/profile/elevenwarriors.com/post/3n3uubwgcbd25",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "elevenwarriors.com",
+     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166081/ohio-state-lb-eli-lee-entering-transfer-portal-after-two-seasons-as-a-buckeye",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -3105,6 +3133,11 @@
     {
      "outlet": "Spectrum News",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHZ5Mmg3ek5QX3BUbGFDR243RF9wM2VfR1EyRmVfSHFFY0pNc2lmd3lnRkVZMUhIMlZRRjJ1Z0VvWDlrR2FFZm1jRGE5NkxaMV9rT3k5R0RNU3h1dFZtSTFiSm9PSWYwWndRTmt5bHY1UmNKd1NrMW51SzNvcl9Db0pzRlBjZnoyTXVpWVhfYy1uYTlqbnhoZ1lka3ZjbE5xMzVZenVocw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NBC4 WCMH-TV",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQk9oeVo4RkpHS004aWNSeDQySi1OVkRoZ3hTQVdzUWFXaEh5UXdEdk10MW9PZjJwNld6NnJCalZpNGJDeXlXM3dhc1F4STRwWHgtRENIVVpFTHc4UEV1cHh0MkhJRnE3WlJIVl9scU5pTVFJelFNZUUwR2p4VUtoUFFLSGg2dzlOdU1jWEFWTGt5dzZCWG9BUmtR0gGaAUFVX3lxTE9CT2h5WjhGSkdLTThpY1J4NDJKLU5WRGhneFNBV3NRYVdoSHlRd0R2TXQxb09mMnA2V3o2ckJqVmk0YkN5eVczd2FzUXhJNHBYeC1EQ0hVWkVMdzhQRXVweHQySElGcTdaUkhWX2xxTmlNUUl6UU1lRTBHanhVS2hQUUtIaDZ3OU51TWNYQVZMa3l3NkJYb0FSa1E?oc=5",
      "source": "Google News"
     }
    ]
@@ -18068,43 +18101,6 @@
     "jersey": "45",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5378098.png",
     "url": "https://www.espn.com/college-football/player/_/id/5378098/tex-vaughn"
-   }
-  },
-  {
-   "key": "bcf3c1b93aaa5de3",
-   "type": "entered",
-   "player": "Carter Jackson",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Carter Jackson (Nevada) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Nevada",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5148658",
-    "name": "Carter Jackson",
-    "team": "Nevada Wolf Pack",
-    "team_short": "Nevada",
-    "abbr": "NEV",
-    "color": "#041e42",
-    "alt": "#8a8d8f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
-    "pos": "RB",
-    "jersey": "4",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148658.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5148658/carter-jackson"
    }
   }
  ]
