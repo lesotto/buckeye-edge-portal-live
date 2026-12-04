@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "2158495914da3595",
+   "type": "entered",
+   "player": "Early Signing Period",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "The 2027 Early Signing Period: The Dates, What a Signature Means Now and Where the Classes Stand | Yardbarker",
+   "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T07:25:07.384Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "24b005af54a5779a",
    "type": "news",
    "player": "Mom Addresses Rumors",
@@ -840,7 +863,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Transfer Portal Preview: USC's Biggest Roster Needs",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlBUVHNVT1NqSk1VM2xMXzZINk9mVERqb1hGWU5NWG5jRFBYYWRPUGNvQWljODA2ZEtXLV94OTdad1VHM1lnd2JnMEh0SUZha2tjY041ZUh0NjdEQXYwSWNPeEpDWFlWWFV0czk1UTVrM2JwcWdGWTFWdWw1dTlVS0hFaDFEY2kwSHJVUTc0OG1OVDV3NkVwVWY4ZWw?oc=5",
    "outlet": "Sports Illustrated",
@@ -853,6 +876,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQlBUVHNVT1NqSk1VM2xMXzZINk9mVERqb1hGWU5NWG5jRFBYYWRPUGNvQWljODA2ZEtXLV94OTdad1VHM1lnd2JnMEh0SUZha2tjY041ZUh0NjdEQXYwSWNPeEpDWFlWWFV0czk1UTVrM2JwcWdGWTFWdWw1dTlVS0hFaDFEY2kwSHJVUTc0OG1OVDV3NkVwVWY4ZWw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGhiZVBUd21PZGtSMTRCVVpJMkhBM3Z0UkFRTGozXzdRU2ZLQk1kUXl6eXBnVXBLNjZYU3ZKejVXcW5JY2tJc2JpQjZXal9QYjVYRVBTbU5WS1l5OE0wM2VVaDZxY1JaZjFoQXByV2dpN0tHLUZQZnZxLWJ0bnZNUVNQdUhCd2dQVXhXR0p2U0hSTDV5YWhsbFRncTBtYUxHOHNoMg?oc=5",
      "source": "Google News"
     }
    ]
@@ -1632,6 +1660,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmxZZUJZSG5ER0U4UzZHUXU1UW5LQWRVTmRkdUlhVHpvTDBRR3dXelNiQUFyUUZMZXBpTi1GbTVHanplTnFMTTZpWlFHZW9oTGtadUNCeFNiZmQybHhUQkUtaUwwakg5N0pXRFZkT1hjSUZhYmpjd2VEellScDlVU3Rzbk1BazVKckJOSW9XU0I2bkJkc3E0N2FNNXJ1Z3M?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/wardell-mack-enters-portal-texas-032003868.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18330,39 +18363,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-jordyn-woods-sends-221822591.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "be8ddf360bc53d20",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "2027 K-State Football Transfer Portal and Offseason Tracker",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmZ6R3hoWmFEcENaaUxnZVJjc3JpZmwtRTAydnhYcExmN3BkRGNHTDI0Z3lBZkNweDg5MmlUTVFsNDI4QTVDRHhJU3FwRG13RkZ3VEhFZ3p2QTYtVklBOWtaR0laOG1kSkRLU1U4eTFPUzZYa3dLb19iS1BQelJrV05Sbm5pM2g3OWNEd1cyeVBzLV9tOEhYN3M3TmNqeVczYzJ0Qy13cVBidnh3OXJnWW9vMkZqaWt4dlE?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:15:49.000Z",
-   "first_seen_at": "2026-12-01T19:21:44.611Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmZ6R3hoWmFEcENaaUxnZVJjc3JpZmwtRTAydnhYcExmN3BkRGNHTDI0Z3lBZkNweDg5MmlUTVFsNDI4QTVDRHhJU3FwRG13RkZ3VEhFZ3p2QTYtVklBOWtaR0laOG1kSkRLU1U4eTFPUzZYa3dLb19iS1BQelJrV05Sbm5pM2g3OWNEd1cyeVBzLV9tOEhYN3M3TmNqeVczYzJ0Qy13cVBidnh3OXJnWW9vMkZqaWt4dlE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/kstate/latest-news/2027-k-state-football-transfer-portal-and-offseason-tracker-01m8sgasagfg",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGdvOTNOa1dzWkswYmRiRjUxNGdoRTd5T1F6cUhLMHFvSkstdkFMZXVZZ29zRzE0ejFVb3NCbGZqeWg1My1uQkhpT2FMc0M3NlpaR2Ruek93VXk2V2NfanZNUEE1QU92U05PQXFHSDhhSFR1dkFtcFkwOWs1c09qZFFORnY4TGJjeFZUc0I1RnNQV2toZGl1a0F4eE0?oc=5",
-     "source": "Google News"
     }
    ]
   }
