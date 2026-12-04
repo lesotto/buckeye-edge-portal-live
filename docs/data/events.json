@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "615360381d0342f1",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Bucknuts (@Bucknuts247) on X",
+   "url": "https://x.com/Bucknuts247/status/2128665476746072423",
+   "outlet": "x.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T08:05:07.331Z",
+   "sources": [
+    {
+     "outlet": "x.com",
+     "url": "https://x.com/Bucknuts247/status/2128665476746072423",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0669bd7868dbf567",
    "type": "entered",
    "player": null,
@@ -1136,6 +1159,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTR0eTlvZlF1LWJaNjdOSTJYalRKeHJwUzk4MWZrZ1lHMlJWR3lneXpoSzlocnZOQ1VRYnlzbWlfNUozUUZ6TElaQUJJOHlTajBXYUttallUb3JYZkhNcDdEUEdYeUpQRF9rM0tyMzA0cEQ0LWF0TXFVUHZDeWRaS2lxRmlicmszV2ZXelJ0Q0k0am9jT0RKVlNoWUw4OHBT?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Rock Hill Herald",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qTDlrX3BCSGlETklGUUF0Zl80SFdIeDhSN1YtZ1VQSllHQ29TZWEzV25jWm1WSEg3RUY0STA1UncxakFvMnNpX3hSVHZiRmN5aEtxanhaOXVLZ3I3NG9GMnNxdUVaVGxz?oc=5",
      "source": "Google News"
     }
    ]
@@ -2842,6 +2870,11 @@
      "outlet": "Montgomery Advertiser",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa1k5aGV0YVNsWHg0ODNOWWFwTEgtSGdkaVFmMDJuMHhCRzh5TXVXOGl3aUZPcXk1XzlvdEJNT1kwNTJVMjluR1l4SmtyV3ZZMUd6OXJOUHFIX3RIQl9BM2J0b3RMS3ZIdE1IZ1JCT09DNzlRZlJpTlpDVTBIS1dDQlZyX25HelBScEhlWHV1MlVYeTduUFZXNlZlbFBtZHpzOHR4aDQxZDIwaXJxR1BPWlFyTWoySHJaSkdTUk5CV2NDQXd1TjBSb3p0ZU1PVC1FZTJyYg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/bryson-washington-becomes-first-auburn-193528684.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -3552,6 +3585,16 @@
     {
      "outlet": "KHOU",
      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOYUtBa0Y0VWtrV1AxRmZwd0RDU3NWeHpMR0RuNjFDTl9vVWozU3NNQlFvTmRQV1o3YUo3Ri1QT1I2UFFzYTA0ZUhNVC1TS09RNnFWdEV6OUdBMWVZdWdPQ0I5bGwyWTRVM0pNckRCTklVZmJ3Qm5FMmZTMy1BQVhqZmdubElMTzFNTTFjaFFaUHJWRV84dXNoZzAxcGVCUjJvLUlaSERGNTU4dHVZcnQxVHZxWlo2OXVqNDJXUHVXbDRBajVyX3hMa2Eyd0NrMjUwWXJqSVVxLWI2OGxqajZIRjdwdEg3R0s0Z0ZhQ3BrUEJ4V21zUkt1QjZBakd1OUpIckJBQ1dHWnYtc0tWTEJDTmd4TG9QWFFmWGJqQ0FaOEExeGdQcDlKNFg1NzZfTWFZX3dFU0J3?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "13WMAZ",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRWp3N1pDYWxLcFRrblNhT2cyV2V3YlZUVzhHdjQ4RTJyS3RGQVRNTnBGMmxBY1dxRHV6UWJBWmlwY1hreDkxVDluN2RzTjQ4N1JtOXhjS2tjSjEwZURNVF8weDJHNU41SDAweFlkZ0d1TFd3bVNYS2NlMFZDazhISF9DOFpzMUxXOU90VmZQb1JJbG1PN3gtQTRMZ2UwVTBaakxZbUtVdG5ZR3NuRmVidE9fdVVtdE85bTd2MjhsaFJkSW1wSFpBQjZzSjh5Q2dicVFFUDFJcFJKSUZtMm1SUFFUU2VQajdJRlB0NlhVZHFHTmNaTksyS3BIZmR6T3Nmd1k4VW1CLVpEc1ZqYXhOZ0R2SWF3dXc2LWhkZ0V1REZ3VVBObEYyUUhfa1hwZ201b0lSSk9NVlU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "12newsnow.com",
+     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOblpfcDdEb19YQ25neFpRSVhTT195d2NRaUYxeWZKNHBrZVZ2TkdlRklzTFFQTUNPbjFObUVMUXZPSVZ1RjhHdXFlbXg2YTVZdS1lWDdWbmF6TnZjVDAxQzFjN3dsVURQeER1VlVmRjk4SWxIVUFFdk9iYTJPRzFnTG1RUmxJWFRZWHljUTh4QS1oVlBleEJ1Z1JndXVsNkpGVkJLd2R2RUZ3QXdreFNwTGUtOHVYSzNpdURGc3BJRlREWXVGVXRwM3JsRU96Ni1IaldaNE5DeXhjb1owUnB2a1BfU3B6QkRLZzltZUZYc3pWSEhKTEt5alhUZzlTa1VPOVV6UG1oTEJuS0Y4YmowdGZPWWVpNHJQNnRPaEg0UXE2ZE5NSmdOMUt1UUd1NDdFNUl6ek1aU1pOb0JB?oc=5",
      "source": "Google News"
     }
    ],
@@ -18316,29 +18359,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/longformarticle/heat-check-flip-buzz-top-sunshine-state-recruits-intel-national-signing-day-293670111/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5252e41dee12123b",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Alabama RSA shuts down retirement portal after suspected cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
-   "outlet": "Beinsure",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:06:11.000Z",
-   "first_seen_at": "2026-12-01T19:31:45.148Z",
-   "sources": [
-    {
-     "outlet": "Beinsure",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Mjc1NGY1OENoYXd5Q3NRUGpKb3BMUFpfZ0dRbXZKVHhBc2U2WTFWRWd2ZS03cmd4dVZBMUI0VDlMdlAwOFp0VXVQdEtiM3VLS1liM1RjSy1aR0p5Uy1N?oc=5",
-     "source": "Google News"
     }
    ]
   }
