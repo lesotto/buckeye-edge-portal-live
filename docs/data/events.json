@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "f0c9409d72499cb8",
+   "type": "entered",
+   "player": "Jacob Simpson",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Minnesota tight end Jacob Simpson plans to enter the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUptRy1BZno4VnVvNE1pRGdhSEVhSEliOUVQWlkzMVVZWldnN2JiODJ3RlJSZXhMWVUwY2ExbHg5Tm5qRTJRNmNocDN4dGx1bmlIMjZWUGRUazdWdmE4eFRMNXY5eUZOZnlQRGhCckZ4N1E1TGJ5aUFOTFFPQ2kxaDhveFpOSGZnNGlXNnZUUFB6ZlpENnNMQ3h6X0lwTU54WU9iREhLWHhkSG01NGRjSkVxQ1BlRVZkckZnWkpoN1JmR2tXR1E?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T11:08:03.000Z",
+   "first_seen_at": "2026-12-04T02:24:52.083Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQUptRy1BZno4VnVvNE1pRGdhSEVhSEliOUVQWlkzMVVZWldnN2JiODJ3RlJSZXhMWVUwY2ExbHg5Tm5qRTJRNmNocDN4dGx1bmlIMjZWUGRUazdWdmE4eFRMNXY5eUZOZnlQRGhCckZ4N1E1TGJ5aUFOTFFPQ2kxaDhveFpOSGZnNGlXNnZUUFB6ZlpENnNMQ3h6X0lwTU54WU9iREhLWHhkSG01NGRjSkVxQ1BlRVZkckZnWkpoN1JmR2tXR1E?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146754",
+    "name": "Jacob Simpson",
+    "team": "Minnesota Golden Gophers",
+    "team_short": "Minnesota",
+    "abbr": "MINN",
+    "color": "#5e0a2f",
+    "alt": "#fab41c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "pos": "TE",
+    "jersey": "88",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146754.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146754/jacob-simpson"
+   }
+  },
+  {
    "key": "b58345864a913426",
    "type": "entered",
    "player": null,
@@ -18374,29 +18411,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5150125.png",
     "url": "https://www.espn.com/college-football/player/_/id/5150125/brandon-tullis"
    }
-  },
-  {
-   "key": "15bef3e33378c83b",
-   "type": "news",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan State Spartans Ready to Lose 567-Yard RB to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSGt2WU5tbl80SDBpamhHZTJFNnFWSHgxNlF0TWxqdjlMWlh2YXU1clRsOUNyOW9ZVHZkWkdkWWdhb29sb3NMcjBjalNUX1ByYTNseXRRTlhZRW9QY1Roc0FhcHUxd3hxbkVtckg5NGoyYnRFbHVxc05aazl2UkpHeVl4MVRNcmJIa2xRRnN1Sk9fUGd3WGdJTkp3OFVjZDVjNWVyYS1zQXFCRFExWEwwbjAtR3B3bzYwUUJTTVpOSEFaX05VLTR2Rzd0M242dWt1dDBQUjhjeS0wdw?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:37:15.000Z",
-   "first_seen_at": "2026-12-01T17:51:44.431Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSGt2WU5tbl80SDBpamhHZTJFNnFWSHgxNlF0TWxqdjlMWlh2YXU1clRsOUNyOW9ZVHZkWkdkWWdhb29sb3NMcjBjalNUX1ByYTNseXRRTlhZRW9QY1Roc0FhcHUxd3hxbkVtckg5NGoyYnRFbHVxc05aazl2UkpHeVl4MVRNcmJIa2xRRnN1Sk9fUGd3WGdJTkp3OFVjZDVjNWVyYS1zQXFCRFExWEwwbjAtR3B3bzYwUUJTTVpOSEFaX05VLTR2Rzd0M242dWt1dDBQUjhjeS0wdw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
