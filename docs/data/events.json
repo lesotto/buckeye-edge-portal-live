@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "key": "971a53fc5477a4e6",
+   "type": "entered",
+   "player": "Andrew Marsh",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Michigan WR Andrew Marsh entering transfer portal: Report",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm1pVF9WUHdjZUFWRW9sVDVOdEllOWRPaEpNYVJaN20wVDVlLUJLb3c2NlJJYi1zVWRSYkdXMXNSaEhjRVVacjJUYUR0aktiYlFwb3JGODJtZ0xzSHRST1g0cGFtOUdWV1N1QUZvU2FIVkxENk9JUWVRMjQxMlBJZHczRVl2cG0xS3FOM0ZHWjRabm9UbE5pN2xMelVxMVpiX25GVW1oMlJYdC1Ua3NoSVRrc3QxV2hXdjc5bGgxaXZfNEZUWWd5SmJOMnktQmtJV2pnTFhYNG1Tdkp0Q2h5WjR6cmNtNDZTX3c?oc=5",
+   "outlet": "Detroit Free Press",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T17:52:00.000Z",
+   "first_seen_at": "2026-12-04T17:55:21.302Z",
+   "sources": [
+    {
+     "outlet": "Detroit Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm1pVF9WUHdjZUFWRW9sVDVOdEllOWRPaEpNYVJaN20wVDVlLUJLb3c2NlJJYi1zVWRSYkdXMXNSaEhjRVVacjJUYUR0aktiYlFwb3JGODJtZ0xzSHRST1g0cGFtOUdWV1N1QUZvU2FIVkxENk9JUWVRMjQxMlBJZHczRVl2cG0xS3FOM0ZHWjRabm9UbE5pN2xMelVxMVpiX25GVW1oMlJYdC1Ua3NoSVRrc3QxV2hXdjc5bGgxaXZfNEZUWWd5SmJOMnktQmtJV2pnTFhYNG1Tdkp0Q2h5WjR6cmNtNDZTX3c?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVgxd0l6cDNyaHVHUXRhOFJ1RXlNbjZmRnVKTUpZMldnakJWQ0F0cVBUcHZvQWxtWS1MVkVaNDctbE5zQV94akpZZzhmb1doVzhHSG9wbWtua0tMbndiLTRUXy1Vb2Q2Q0RZS1d4amo0dzIyN2ZxZFZub1RIREhfUHd2YmEzMC1vX3NlVm1OLXRueDFkRGtlV0t0d1U?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "@maizenbrewsbn.bsky.social",
+     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3udtllogr2v",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141572",
+    "name": "Andrew Marsh",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "WR",
+    "jersey": "3",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141572.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141572/andrew-marsh"
+   }
+  },
+  {
+   "key": "ccbe2d82d032d9d1",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Former 4-Star Michigan Playmaker Expected to Enter Transfer Portal: Report",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWnlqX092ZnJWdFlMZHY3bGxadnBkb0xHdF9qdER2LTI5bVlhaENBaEdfSWhnT1pOYk5mYW4tMWdESDI0X1RuR0NVYUNRSW9WenJST243M2VtUnZlbWdhaU45Q3kyMDc5SXA4bkwxbEVpSW5GcTQ1S2ZrTG51RE92Z3lrSVlOeWFPUTZRSjhGNXMxLURsb3U0Q0FkV08tMlVNVFlF?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T17:50:50.000Z",
+   "first_seen_at": "2026-12-04T17:55:21.302Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWnlqX092ZnJWdFlMZHY3bGxadnBkb0xHdF9qdER2LTI5bVlhaENBaEdfSWhnT1pOYk5mYW4tMWdESDI0X1RuR0NVYUNRSW9WenJST243M2VtUnZlbWdhaU45Q3kyMDc5SXA4bkwxbEVpSW5GcTQ1S2ZrTG51RE92Z3lrSVlOeWFPUTZRSjhGNXMxLURsb3U0Q0FkV08tMlVNVFlF?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f02860b3b5df10c3",
    "type": "rumor",
    "player": null,
@@ -18237,81 +18307,6 @@
     "jersey": "38",
     "headshot": null,
     "url": "https://www.espn.com/college-football/player/_/id/2229623/matt-campbell"
-   }
-  },
-  {
-   "key": "09c9235dfbbca3a6",
-   "type": "news",
-   "player": "That May Surprise",
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "5 Ohio State Transfer Portal Predictions That May Surprise Buckeyes Fans",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaHRObmxmc1pkZHhBSWpzdjNkT3h4MzZtOUZJdE83TEsxOFFrMnpwSU5NeFB1TkswNDA2LVRndW9LcXItTC1FU2hweEV6VWkzNW5DeDhVdXcyblhsSldCX3ppaE1rc3M2WmxIV054UTVsaXVMVDA3eVE3RE9yMlJZd2Z4TG5OVTBmUlJhTW03dVpTRkJCamVnbVNWZEpSTU5QXzQ1aE1qOXYycU53OFpZTHVGSGt0dTZ5a0VwVXFvVUNnTF9mcjlRMjZXSQ?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:41:07.000Z",
-   "first_seen_at": "2026-12-01T23:52:01.260Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaHRObmxmc1pkZHhBSWpzdjNkT3h4MzZtOUZJdE83TEsxOFFrMnpwSU5NeFB1TkswNDA2LVRndW9LcXItTC1FU2hweEV6VWkzNW5DeDhVdXcyblhsSldCX3ppaE1rc3M2WmxIV054UTVsaXVMVDA3eVE3RE9yMlJZd2Z4TG5OVTBmUlJhTW03dVpTRkJCamVnbVNWZEpSTU5QXzQ1aE1qOXYycU53OFpZTHVGSGt0dTZ5a0VwVXFvVUNnTF9mcjlRMjZXSQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "article.wn.com",
-     "url": "https://article.wn.com/view/2026/12/02/5_Ohio_State_Transfer_Portal_Predictions_That_May_Surprise_B/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "take.news",
-     "url": "https://take.news/news/50d18837b0b9-5-ohio-state-transfer-portal-predictions-that-may-surprise-buckeyes-fa/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/5-ohio-state-transfer-portal-234107278.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b3340dce06fafc4f",
-   "type": "entered",
-   "player": "Hudson Aultman",
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan State DT Hudson Aultman to enter transfer portal; What it means & what's next",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjRiTUJPcXBsMXBySV80c1VhdFZIYjlnYUgyNjJRb3ZlZDNtM19ncmxHMjlSSDRyc0hpMUV4cURIVzRxUVRNc3piNmx2SWZOc2FPMWczLTFHZkhaMXN0a0pHbHVqX3JCejBsNHBEeVVTT1JxdGpzZHlXMjBJNndqQlQ5VC1VeFBRRlZja24zY1lPeEYtV3dqZXQwY0lIRVBtZ1lFRlRoWE5LTU5hcHoySU5SMzJsX0ZGenU2R3VaZkZDNlJuYXc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:30:28.000Z",
-   "first_seen_at": "2026-12-01T23:42:00.523Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjRiTUJPcXBsMXBySV80c1VhdFZIYjlnYUgyNjJRb3ZlZDNtM19ncmxHMjlSSDRyc0hpMUV4cURIVzRxUVRNc3piNmx2SWZOc2FPMWczLTFHZkhaMXN0a0pHbHVqX3JCejBsNHBEeVVTT1JxdGpzZHlXMjBJNndqQlQ5VC1VeFBRRlZja24zY1lPeEYtV3dqZXQwY0lIRVBtZ1lFRlRoWE5LTU5hcHoySU5SMzJsX0ZGenU2R3VaZkZDNlJuYXc?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5275212",
-    "name": "Hudson Aultman",
-    "team": "Michigan State Spartans",
-    "team_short": "Michigan St",
-    "abbr": "MSU",
-    "color": "#173f35",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-    "pos": "DL",
-    "jersey": "57",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5275212.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5275212/hudson-aultman"
    }
   }
  ]
