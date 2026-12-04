@@ -1,6 +1,103 @@
 {
  "events": [
   {
+   "key": "4e5e895b6b74e5f1",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR entering the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmVWMXM4c1p6WW5pejN4bXZCcG4tSU83WWtjaTE1QzBUSlEzRUpuRWhveE9RMmNhWXdPaGdsS29XbnB5dGtSNmxvZk9ndENFUmpCSWM4bTVpckFHTzJFT2FXd2ptT1l5MVpCWVY3akJGZEJjN1AyalpvZ2ozaEtxSmRLUU1KTmxtYmpVcWVnOURhNUF2ZFA4Yjk4b1JBX0I2czhSdllSRQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:10:00.000Z",
+   "first_seen_at": "2026-12-04T15:25:22.054Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmVWMXM4c1p6WW5pejN4bXZCcG4tSU83WWtjaTE1QzBUSlEzRUpuRWhveE9RMmNhWXdPaGdsS29XbnB5dGtSNmxvZk9ndENFUmpCSWM4bTVpckFHTzJFT2FXd2ptT1l5MVpCWVY3akJGZEJjN1AyalpvZ2ozaEtxSmRLUU1KTmxtYmpVcWVnOURhNUF2ZFA4Yjk4b1JBX0I2czhSdllSRQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5dfc211842f743a0",
+   "type": "entered",
+   "player": "Jamar Browder",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR Jamar Browder entering the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
+   "outlet": "Maize n Brew",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:10:00.000Z",
+   "first_seen_at": "2026-12-04T15:25:22.054Z",
+   "sources": [
+    {
+     "outlet": "Maize n Brew",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5215236",
+    "name": "Jamar Browder",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "WR",
+    "jersey": "81",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215236.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5215236/jamar-browder"
+   }
+  },
+  {
+   "key": "018d3c02523d4006",
+   "type": "entered",
+   "player": "Keelan Smith",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska receiver Keelan Smith enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
+   "outlet": "Omaha World-Herald",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:25:22.054Z",
+   "sources": [
+    {
+     "outlet": "Omaha World-Herald",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144160",
+    "name": "Keelan Smith",
+    "team": "Nebraska Cornhuskers",
+    "team_short": "Nebraska",
+    "abbr": "NEB",
+    "color": "#e31937",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "pos": "WR",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144160.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144160/keelan-smith"
+   }
+  },
+  {
    "key": "90bdd013ec3ff03f",
    "type": "entered",
    "player": "Another Michigan",
@@ -214,6 +311,11 @@
      "outlet": "landgrantholyland.com",
      "url": "https://www.landgrantholyland.com/ohio-state-recruiting/127457/ohio-state-needs-to-parlay-its-strong-recruiting-class-into-an-impactful-transfer-portal-class",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-needs-parlay-strong-143100269.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -259,6 +361,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/michigan-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/washington/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
     }
    ]
@@ -569,6 +676,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHJhbjJDVWh1RVF4QzB2ZEZnMEpLWlpXMHNQUzVQRm00dkJaSjFXWllPR0syaUI0YjZEdTJ6MFVOWnQ4a3BXM3RSZ2xhc256b3RsbENNWFA4djNJeDlTb2JSVTJmb2dHVmI1cnAxQk1SSjRwSkRDXzhQU2VFQk5oM3YyQkxkREwwN0JQSVNDR3NaemRmS3REY0g3b01ITTg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbjhUMzN1S0pkbFNZRHNHZXg1MlhYSmQyMFJ5Tkw3R1k1SjVLUXhjUTQxdWNjUFhYTlhWaHZoWlFfY3NBTTM4bjV4ekZWbTAyQ0d2THM2Yk1CWjl4aXRmSnBHYnBpVm52QmNMNXlRaGFZc3VFWU53ZkZkcFdNV0Jld1JyamVpZEliRDFsRVFrLUhtMHYwbkJWeXF2U2hHMmk0dFFlSGtWT21TNWR2Yk1ZT2RhUnFEa1J4c2hhZGFzZE9SNnhuY2U2bzQ3NjcwcWJpOFgyaUNRLV8tengyRXUzdDdJc3kxcFlOSzJWMGY0TWdaS2VQSjJiZXFIZ2p1Zw?oc=5",
      "source": "Google News"
     }
    ]
@@ -18163,85 +18275,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/north-carolina-state/article/majay-thompson-commits-nc-state-signing-day-293686061/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "41366ac7616a13f9",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Georgia Tech Offensive Coordinator Hot-Board",
-   "url": "https://247sports.com/article/georgia-tech-offensive-coordinator-hot-board-293614678/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T21:42:00.929Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/georgia-tech-offensive-coordinator-hot-board-293614678/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "2f28660d967183de",
-   "type": "committed",
-   "player": "AJ Fry",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Rutgers flips Old Dominion commit AJ Fry, grandson of former Scarlet Knights coach Dick Anderson",
-   "url": "https://247sports.com/article/aj-fry-rutgers-scarlet-knights-flip-old-dominion-dick-anderson-293576678/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T21:42:00.929Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/aj-fry-rutgers-scarlet-knights-flip-old-dominion-dick-anderson-293576678/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSW8xVEwzMDlsRk5PcjlxRVF2TWV6YUFLSVMxbWxfTmNJREZSdXZKSFZoNTU1N2dtYzNNZUdPdGJxWDlvQS1ZSDd5b19fUUs5ak51MGZhVXVvUHBqbWZIZFZRaUFBUHVoRjJfdHNSSU1PNnVaTWcwcjR0WlpuSE1Gem5WeVkwNDVPbHRXcURTQU81Sk96aHRHcWViWktLVWNtU01tQUludWtqU0paMDBESkhjZGJ0cS04?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ea2db01500be3e5c",
-   "type": "news",
-   "player": "DI Men Undergrad",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
-   "outlet": "Inside Lacrosse",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:00:00.000Z",
-   "first_seen_at": "2026-12-01T21:32:00.978Z",
-   "sources": [
-    {
-     "outlet": "Inside Lacrosse",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaU9LX1diUlBpV3dPaUk1elJ5cldMQkU4WlhBMklVVXU0UHpIdVFCcVdXVEFLV0Qyb2xiSnlCRDdQZzFrdmt1SHVHWGVlZ3hQWmJiSTVSaTFGZTRwSlNHazBmck9rLWNVREVqN0FsY0FIcHR6N1pRV3poR2RMWjVuUDFOUDMtMjlTMkFvZGNPVzdtUC1WTmdfRnFPT2Y1Zw?oc=5",
-     "source": "Google News"
     }
    ]
   }
