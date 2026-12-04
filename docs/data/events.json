@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0016418531f329ba",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "How many starters could arrive via the transfer portal in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16SExGZXBnU1dqdmx5REllN3NfaHQ0dkpCUjlrRVNUdDZxbGhOS1VaejlGZ3BhVlhqbjRuQ2hjYjhQY3kzd05ETUdfR2FSeGQ4QmVNRjZiVk42N3NYMWlYSkhfRFE5bEdDWWlfLXJ3cERramxEVVh6TnFLR04?oc=5",
+   "outlet": "Inside The Lions",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T11:02:10.000Z",
+   "first_seen_at": "2026-12-04T11:15:07.634Z",
+   "sources": [
+    {
+     "outlet": "Inside The Lions",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16SExGZXBnU1dqdmx5REllN3NfaHQ0dkpCUjlrRVNUdDZxbGhOS1VaejlGZ3BhVlhqbjRuQ2hjYjhQY3kzd05ETUdfR2FSeGQ4QmVNRjZiVk42N3NYMWlYSkhfRFE5bEdDWWlfLXJ3cERramxEVVh6TnFLR04?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ab1aa2f72b9c5d34",
    "type": "committed",
    "player": null,
@@ -18262,29 +18285,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWtuOWg2OFF4a1J6Q3pPczFpOURnbHNRNmxycXR3YTNCUTQ4M2RmZGpmdUdtTHQ2WTMzaWF2MmRPMXloU2tLMG5JX0laaG0tckJkazFobGtoeEEtTFlpN09fdk1fbFlkcWMyMjRUNk4yeGVaNVZMa2R3YzJ4S3h6UFhoYnNiV2NqNWtPQ1hiRjZCU2gwckE?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2d641989f1ee3baa",
-   "type": "committed",
-   "player": "Tech Make Use",
-   "position": "LB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "How will Georgia Tech Make Use of the Portal - Offense",
-   "url": "https://247sports.com/article/how-will-georgia-tech-make-use-of-the-portal-offense-293436443/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T20:11:44.840Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/how-will-georgia-tech-make-use-of-the-portal-offense-293436443/",
-     "source": "Perplexity Search"
     }
    ]
   }
