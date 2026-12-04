@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "4a5cd72d87fcd794",
+   "type": "entered",
+   "player": "Well Gee Ohio",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Well Gee Ohio State, Tell us how many of your players are entering the transfer portal without actually telling us...",
+   "url": "https://bsky.app/profile/emptya.bsky.social/post/3n3uqqpu2kk22",
+   "outlet": "@emptya.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:37:04.746Z",
+   "first_seen_at": "2026-12-04T21:45:41.010Z",
+   "sources": [
+    {
+     "outlet": "@emptya.bsky.social",
+     "url": "https://bsky.app/profile/emptya.bsky.social/post/3n3uqqpu2kk22",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "27a5db4ea1538868",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Colorado football transfer portal tracker: Every offseason addition, departure entering 2027",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdnlFWV90ajl4WnhoWmIxVGxlZHdGRjZfSkhWdmVPd09vTU5yZDNrWVpza3N2amFsSDNRb3UyaE1SaUx4ZHM4R3UwRlBId0ZrVmhhVzIwc3dzZElFa2JaUVFkOUJqQkZveU1LSVhHZWx0c0hhQ3d0ZWxPR3pVZ3pVRERXSl94V2c5WmxlVl9HUzEtdkd0WFpBeHlRZnNkcGR6Mmt4SGxNUE9xTlQ2YmdmVXFvc0RJRlNVaTlTYnVMQWthbHY2ekp5Yko2OHByemlTMWxSX3VHbDV6TUZzU3FFUFJwdVQ2R1FpVURheDR5ZzBLdE81?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:04:53.000Z",
+   "first_seen_at": "2026-12-04T21:45:41.010Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdnlFWV90ajl4WnhoWmIxVGxlZHdGRjZfSkhWdmVPd09vTU5yZDNrWVpza3N2amFsSDNRb3UyaE1SaUx4ZHM4R3UwRlBId0ZrVmhhVzIwc3dzZElFa2JaUVFkOUJqQkZveU1LSVhHZWx0c0hhQ3d0ZWxPR3pVZ3pVRERXSl94V2c5WmxlVl9HUzEtdkd0WFpBeHlRZnNkcGR6Mmt4SGxNUE9xTlQ2YmdmVXFvc0RJRlNVaTlTYnVMQWthbHY2ekp5Yko2OHByemlTMWxSX3VHbDV6TUZzU3FFUFJwdVQ2R1FpVURheDR5ZzBLdE81?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "2d32a9c70e594516",
+   "type": "news",
+   "player": "Marshall Faulk",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Southern football transfer portal tracker: Who’s in, who’s out for Marshall Faulk after 2026 season",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcjZ3U3JVbk5MdkVKQVFZeDhkaDcybndzVWtCbFczRXRXR0Y5MEJRTi1HZ0tFUlBsRUFYYVVON0l6ZjNBU085UHJ1LTltUFNidll1YW9NdDZpeWRKNlV4WEI5X014enhIZ3B5ZFVMMWhGdEFyeTU4MFk4SlpDb21RRGpJUnNjQ09heUdYM1BhSFFoeThMaHZ0WEQtSWI4eFVjRDMtckVQUzVsaTRlWHRqa3F3SElrWlhrQkx0U1FTRDFEalQ0VW9qLXhYWDJvaTRReFNZWUpqX3VVMVdUZ0t5TUJqWW91NnZkQ2tkXzZvRjVISEZDWENzX3B3?oc=5",
+   "outlet": "The Advocate",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T19:44:55.000Z",
+   "first_seen_at": "2026-12-04T21:45:41.010Z",
+   "sources": [
+    {
+     "outlet": "The Advocate",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcjZ3U3JVbk5MdkVKQVFZeDhkaDcybndzVWtCbFczRXRXR0Y5MEJRTi1HZ0tFUlBsRUFYYVVON0l6ZjNBU085UHJ1LTltUFNidll1YW9NdDZpeWRKNlV4WEI5X014enhIZ3B5ZFVMMWhGdEFyeTU4MFk4SlpDb21RRGpJUnNjQ09heUdYM1BhSFFoeThMaHZ0WEQtSWI4eFVjRDMtckVQUzVsaTRlWHRqa3F3SElrWlhrQkx0U1FTRDFEalQ0VW9qLXhYWDJvaTRReFNZWUpqX3VVMVdUZ0t5TUJqWW91NnZkQ2tkXzZvRjVISEZDWENzX3B3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "8ec7e9bd9e18bf6a",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida sees experienced offensive lineman opt for transfer portal after 4 seasons with Gators",
+   "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
+   "outlet": "saturdaydownsouth.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T21:45:41.010Z",
+   "sources": [
+    {
+     "outlet": "saturdaydownsouth.com",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "efa8055a22f9c9a6",
    "type": "news",
    "player": null,
@@ -140,6 +232,11 @@
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-second-transfer-portal-decision-no-bowl-game/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWDlwNkluMGJwdU9PRGd5LXpGa2laS00tZVJZaXZaQTZIRVV1UVN1Nk02ZEVXbFl1UUxWcmpJZDZRampLTVV1U0FFOUVaY05sc1EwczhqcTNHbVh4X1RaM21aNHJVOFZhb1M1c1hhRlQxSGxyNnNqUlhxSmhuQzFPMjR3QUpMX2h3ME9NQktsVjBEU0lKVUlHNWxDam5wcnBIRGV1anVNTVJ3SnZaMG9iSWVQYno1eFY2dDZSNTJFTnNMV19wOVpObWtkS0JOaVVVRF9XYUlmUl9YcTZFSjBYcmVLZEd4X0sxcUd4RzUteHBYUWlWenY5Smpsb1BKWlF2X1FHWXpsSVBQdzJQZ0JZ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -518,6 +615,11 @@
     {
      "outlet": "@nytimes-news.bsky.social",
      "url": "https://bsky.app/profile/nytimes-news.bsky.social/post/33fnj4dly4i6t",
+     "source": "Bluesky"
+    },
+    {
+     "outlet": "@fnyt.bsky.social",
+     "url": "https://bsky.app/profile/fnyt.bsky.social/post/3n3ur5shs4523",
      "source": "Bluesky"
     }
    ]
@@ -1740,6 +1842,11 @@
      "outlet": "SuaraGarut.ID",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxNVFsNWZpSnJ0UTVIbU11WUtrbXVLRjV6TUtId3NZWWprNnU1bHdKbk9peGwtdmZPTGpvM2cxM3djbVhjc0h4Ty1UblF1bmhYU1Y2VDdzdm14Q2ZZV1V0VjJzWUhJV01TZy1ocjVpUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1FoajVPREE5T0xiNkg0S1NTbmJGejFycTJWTVJZSEc4eUpxYnluazY5aWhLUzV0NkVVN0ZYdXN2cElkcVdzZ21YZ2h0X0JpSDYydTJjUE0zRThURzZyakkzaGMxamUyYmpocFFVd28yWnpoQkVfUmJiWlVOZjN5VWQ5R2JCb29VOXBHUFJOaTBFWEk0czZDV3A4NEU?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -2006,6 +2113,11 @@
      "outlet": "charlotteobserver.com",
      "url": "https://www.charlotteobserver.com/sports/college/article318397746.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0VROE9IMDBDNXU2UVRzZ2Zkd1d0UW5OZWZwVWF5RTMzS1U4RDNWaVpmOF9qYmh3TExEZ1ZCZmVfaG9faHFNY3VTOHlMRXY1YTF0U1dmYk96Y1NQTGlHZGxVTFN0SWM2ZGN3VVNSMTlOd1FpUXFDdGdZdGZZWG5JTGZOZDhXR1Exb1NUdGxFSWIwRGRzWFU4VnZxRm10REFhMjdxOQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -4172,6 +4284,11 @@
     {
      "outlet": "laramielive.com",
      "url": "https://laramielive.com/ixp/1004/p/esaia-bogar-wyoming-football-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "y95country.com",
+     "url": "https://y95country.com/ixp/1004/p/esaia-bogar-wyoming-football-transfer-portal/",
      "source": "Perplexity Search"
     }
    ]
@@ -7883,6 +8000,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQXR2dXdlZ3JqejYxWjY1dU1BUDE0VWhiMDRlVXdaQ0RlNWNBNGIwckdidFlsTFR2NHY2WXVQUGhwcWFsaUNZZW1rRVBvQWpCY1k1b3NpVXNyaG5ROXVWd0pKNGpOLU5lVy1tLXhpSUxSRXd4aVR0eFpOQnNPTVE2Sm5PSWJqbUtBWnpBQXEwekhlSENTVTNEN2VVbWRIVlFHRkdsTmJ6VXVCR0hHZVBXQ2hEU2xHV0NBa1JUY0dxeEhRbUhBUDNlTzl6WEtabGpBOTlwTWdnbWZTdzcyOFJiTw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNjFBTlVkMlRvYUtQTVJwY1llcFlSWEFQd1lFa05UaHlNTVNyZnFoRjloOHNyd2hJal9CNXlYWWFXTzJWYUY1aTdwZVFEQmpCRWJ5SDRFRHFDdFd6ZDRmU0twUGJKSnl1QUkxVnhJQ2daNkJIVU9nNnVPbDBaTDZkckxjdXVhaWlhVy15SDNBcFRNM2MwZ2wzQ1YxUEJWa1lKb2ZoNlMwdVJicHhsYi14REdCQ2lXa2FRSmZEa2pncEs1THdNbmdRZWVQTkprY3pxOTBqVGpvSWtSS2t1S0hhbXRR?oc=5",
      "source": "Google News"
     }
    ]
@@ -18269,98 +18391,6 @@
    "from": "Arizona State",
    "to": null,
    "published_at": "2026-11-19T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "eef4b609b05a0efb",
-   "type": "entered",
-   "player": "AK Dear",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB AK Dear (Alabama) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Alabama",
-   "to": null,
-   "published_at": "2026-11-18T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "a15722fe84fde659",
-   "type": "entered",
-   "player": "Chuck Kennon",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Chuck Kennon (Florida State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Florida State",
-   "to": null,
-   "published_at": "2026-11-18T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "4ad7ea595852ab0f",
-   "type": "entered",
-   "player": "Cephus Harris",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Cephus Harris (Davenport) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Davenport",
-   "to": null,
-   "published_at": "2026-11-18T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "95f36f6a76bea833",
-   "type": "entered",
-   "player": "Jason Hewlett Jr.",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Jason Hewlett Jr. (Lake Erie) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Lake Erie",
-   "to": null,
-   "published_at": "2026-11-17T00:00:00.000Z",
    "first_seen_at": "2026-12-02T05:02:14.732Z",
    "sources": [
     {
