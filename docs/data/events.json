@@ -1,6 +1,112 @@
 {
  "events": [
   {
+   "key": "a47e7fd742b6402f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Where do transfer portal players end up? 7 takeaways from new NCAA data",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
+   "outlet": "The New York Times",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T19:45:18.000Z",
+   "first_seen_at": "2026-12-04T19:55:41.296Z",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "dfc1947e600c216a",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kyle Whittingham's Michigan Suffers Tough Transfer Portal Blow on Friday",
+   "url": "https://www.essentiallysports.com/ncaa-college-football-news-kyle-whittinghams-michigan-suffers-tough-transfer-portal-blow-on-friday-andrew-marsh-jamar-browder/",
+   "outlet": "essentiallysports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T19:55:41.296Z",
+   "sources": [
+    {
+     "outlet": "essentiallysports.com",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-kyle-whittinghams-michigan-suffers-tough-transfer-portal-blow-on-friday-andrew-marsh-jamar-browder/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "e66f92785464d875",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "NCAA launches transfer outcomes dashboard to help student-athletes make informed decisions",
+   "url": "https://www.ncaa.org/?p=24032",
+   "outlet": "ncaa.org",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T19:55:41.296Z",
+   "sources": [
+    {
+     "outlet": "ncaa.org",
+     "url": "https://www.ncaa.org/?p=24032",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "43801632c606b692",
+   "type": "entered",
+   "player": "Makhi Boone",
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Makhi Boone set to leave WVU through transfer portal",
+   "url": "https://bsky.app/profile/dispatchtimes.bsky.social/post/3n3nmgy2z622h",
+   "outlet": "@dispatchtimes.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T01:31:24Z",
+   "first_seen_at": "2026-12-04T19:55:41.296Z",
+   "sources": [
+    {
+     "outlet": "@dispatchtimes.bsky.social",
+     "url": "https://bsky.app/profile/dispatchtimes.bsky.social/post/3n3nmgy2z622h",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5282571",
+    "name": "Makhi Boone",
+    "team": "West Virginia Mountaineers",
+    "team_short": "West Virginia",
+    "abbr": "WVU",
+    "color": "#eaaa00",
+    "alt": "#002855",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "pos": "CB",
+    "jersey": "26",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5282571.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5282571/makhi-boone"
+   }
+  },
+  {
    "key": "efc4295ce0272708",
    "type": "entered",
    "player": null,
@@ -18315,113 +18421,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/129643.png",
     "url": "https://www.espn.com/college-football/player/_/id/129643/jon-sumrall"
    }
-  },
-  {
-   "key": "0ad3ba3fa8834ff5",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Buckeyes Transfer Portal Report: Offseason Week One",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczN6MzF4Z1E0S0t0QlRRZmRSMGFZdW9FWmw4U3U5Mk5WMjkxcTZybGJlOG5vUzZ2clNIb1pXN1F6anR3YlB3UklNeXl2ZC1yb19QQlE2OENEYllnaDhRV2JRUUlFUlNQM0s2Y2ZoY2NvLWFVbHNvMENEemNDUENldG9wenJ6eVo0ZlY4allXaUFhdnVFbGlfYmVJV09pYzhPT1daQTdQaw?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T02:49:35.000Z",
-   "first_seen_at": "2026-12-02T02:52:14.752Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczN6MzF4Z1E0S0t0QlRRZmRSMGFZdW9FWmw4U3U5Mk5WMjkxcTZybGJlOG5vUzZ2clNIb1pXN1F6anR3YlB3UklNeXl2ZC1yb19QQlE2OENEYllnaDhRV2JRUUlFUlNQM0s2Y2ZoY2NvLWFVbHNvMENEemNDUENldG9wenJ6eVo0ZlY4allXaUFhdnVFbGlfYmVJV09pYzhPT1daQTdQaw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "roundtable.io",
-     "url": "https://roundtable.io/sports/ncaa/ohio-state/football/buckeyes-transfer-portal-report-offseason-week-one",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTE4a0hBb1gwSXdHOGZVOEtWS1lOai1DdUwzVzNhdGJGRFg2d3RVOHE0bFNQX1p1cmsxSGFMc1VqVzVJSUZZVXdCSHVHYks2R0U0MXl2dFZKdXhYWTBSNWxQcWZlSUJmWDRpdkROWDhLb0RpWEVZejc4cm51d1BqZUM0dWFXV1YwNXpZaEFsZzNVVXdiY0FLQXhURi1YYnZBQWhySHlsOGRTWWs?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/buckeyes-transfer-portal-report-offseason-024533641.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "995b868306570427",
-   "type": "committed",
-   "player": "Are Tigers",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Clemson Commit Enters Portal: Are Tigers in Trouble?",
-   "url": "https://www.headlinesplus.com/story/former-clemson-commit-enters-portal-are-tigers-in-trouble",
-   "outlet": "headlinesplus.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T02:22:00.927Z",
-   "sources": [
-    {
-     "outlet": "headlinesplus.com",
-     "url": "https://www.headlinesplus.com/story/former-clemson-commit-enters-portal-are-tigers-in-trouble",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "05f0f145a258f7d6",
-   "type": "committed",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMIT: Iowa Adds 2027 Three-Star CB and Hawkeye Legacy AJ Hodge",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGdZRUtnMmFycnZDSmdRSXZJLTVQQmljMDJFMDYwV3lpbW5IREZnMTA5NmRQUU5PdmV2Z0F6YXlGZVhDUUw0RDR5czdyNVRlcXVubGJ4NUxKWmRlNEFsX0xveE5Bd21ZWm5BclhFQWJGcWdYUFRyQThQUEp2bDZ4Rl9LMW1melRHQWl6bkpyMmEzMWloNDBZeU42Q01jdlQ1VzFycWFjV0dYbFk5a0pjUkxfSHJqdmRJ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T01:23:56.000Z",
-   "first_seen_at": "2026-12-02T02:02:01.201Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGdZRUtnMmFycnZDSmdRSXZJLTVQQmljMDJFMDYwV3lpbW5IREZnMTA5NmRQUU5PdmV2Z0F6YXlGZVhDUUw0RDR5czdyNVRlcXVubGJ4NUxKWmRlNEFsX0xveE5Bd21ZWm5BclhFQWJGcWdYUFRyQThQUEp2bDZ4Rl9LMW1melRHQWl6bkpyMmEzMWloNDBZeU42Q01jdlQ1VzFycWFjV0dYbFk5a0pjUkxfSHJqdmRJ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b3f63a2eb64fedbb",
-   "type": "committed",
-   "player": "Ismael Camara Enrolling",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Latest on 2027 Texas OL commit Ismael Camara Enrolling Early Status",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkcxc0ZOdVlpZjZOU2VpRmowNlNWdEpRVGVKV3J1ak1kV216dkEyeFhPcWQxUGtmaGczV3BmYkl1OTNQdjJZeWRtei1CLWt1UTl2R3pIeWdLaDQxaTFrS0NrTkE3cF9WWEFKQWduSktkTW94a3pjM2l0OGp1UEhMV1ZWd1NGMlNmUWZoUTgxWjRWVmJFU2liTm9WX1hKbk5fc3NkMVBWTjAtYVdqU2s5clNGTTBWQQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:36:20.000Z",
-   "first_seen_at": "2026-12-02T02:02:01.201Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSkcxc0ZOdVlpZjZOU2VpRmowNlNWdEpRVGVKV3J1ak1kV216dkEyeFhPcWQxUGtmaGczV3BmYkl1OTNQdjJZeWRtei1CLWt1UTl2R3pIeWdLaDQxaTFrS0NrTkE3cF9WWEFKQWduSktkTW94a3pjM2l0OGp1UEhMV1ZWd1NGMlNmUWZoUTgxWjRWVmJFU2liTm9WX1hKbk5fc3NkMVBWTjAtYVdqU2s5clNGTTBWQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
