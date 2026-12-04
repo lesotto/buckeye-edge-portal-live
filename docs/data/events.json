@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "35368a007fade7a6",
+   "type": "news",
+   "player": "Calvin Russell",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse’s Calvin Russell Announces Plans Before Transfer Portal Opens",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUMtcG8zQzVzS0lyNVJHTnJXZHBPejlORjl2MzNrSlZ5U056aHhtZVBuZnZXSTVHRDZjM1RKXzlUcUdadDdKQzd0OGc4X3B4M2VWUVlLb3JYTndOYlN2aFVuOXRKWVducUdjMU9jMUJGUXdIaGNOMldPTllWb2RYa3FmSTlnWkdsa0F2R0lGMnp2dkFjNjNZVEdoME1ELUV1MHo4U3dXcUotMVVEc3JsUQ?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T20:48:46.000Z",
+   "first_seen_at": "2026-12-04T18:45:22.191Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUMtcG8zQzVzS0lyNVJHTnJXZHBPejlORjl2MzNrSlZ5U056aHhtZVBuZnZXSTVHRDZjM1RKXzlUcUdadDdKQzd0OGc4X3B4M2VWUVlLb3JYTndOYlN2aFVuOXRKWVducUdjMU9jMUJGUXdIaGNOMldPTllWb2RYa3FmSTlnWkdsa0F2R0lGMnp2dkFjNjNZVEdoME1ELUV1MHo4U3dXcUotMVVEc3JsUQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5159036",
+    "name": "Calvin Russell III",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "WR",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159036.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5159036/calvin-russell-iii"
+   }
+  },
+  {
    "key": "5f7fe5abdc7957dd",
    "type": "entered",
    "player": "Derry Norris Jr.",
@@ -383,6 +420,11 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
      "source": "ESPN News"
+    },
+    {
+     "outlet": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55YU1EX2FsX29wLWgyZWRwUGMwZkRRNVdlT2l6WmR4MmR5MjNrWkxtdGlPaWFRSF84bzNId0ZkYmtyVVk3UEVoZmkzemxnUGdtbEoxS09sdGc3aE9EdG1RVA?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -1217,7 +1259,7 @@
    "player": "Market Works",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "The College Football Transfer Portal in 2027: How the Market Works and What Every Conference Needs | Yardbarker",
    "url": "https://www.yardbarker.com/college_football/articles/the_college_football_transfer_portal_in_2027_how_the_market_works_and_what_every_conference_needs/s1_17668_44662193",
    "outlet": "yardbarker.com",
@@ -1230,6 +1272,11 @@
     {
      "outlet": "yardbarker.com",
      "url": "https://www.yardbarker.com/college_football/articles/the_college_football_transfer_portal_in_2027_how_the_market_works_and_what_every_conference_needs/s1_17668_44662193",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "ballexclusives.com",
+     "url": "https://ballexclusives.com/the-college-football-transfer-portal-in-2027-how-the-market-works-and-what-every-conference-needs/",
      "source": "Perplexity Search"
     }
    ]
@@ -18346,29 +18393,6 @@
     {
      "outlet": "Top Drawer Soccer",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFJhSDJLN2Z1MEh4SVpobVBWYS00MVBIVGE2X2JOcWtNaWYzcjdQYUY2Z3liZzlHME5xRm9pclkxN2h5ODdxUm5oRWdBZmhfN3dEQ01vajZpNzFVWlBUNWEzMWZzRGkyTFlBZmYzbnNpc3RLYTRYcWIxWEdjUGxXa0NVUDd3Z1AwOEQ5Zlc0N2luVEdzRU9qbHBUY0I0cmN2T3dCTw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b26dd5f28f77a0ea",
-   "type": "committed",
-   "player": "Jeff Traylor",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Baylor Flips TCU QB Commit After Jeff Traylor Hire",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGNhUVdpalhabUZtY2QtOXJ4XzJsc2p1WmpQMENuTWJVcUY0TTlTbzdvbzRCZjE4eWtPX0d3dWd3d1ZVLU9Obnk3QnF6ZEdJR0Y1MVhfMXhRQmVrTFowUWxqRFh6SjdRbzI0N24wOVF5RnloYXJ4ejRNRWJLc0I0aEE1T1ZLYjVrY2pwUEJGbnR4QQ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T23:00:01.000Z",
-   "first_seen_at": "2026-12-02T00:52:01.074Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGNhUVdpalhabUZtY2QtOXJ4XzJsc2p1WmpQMENuTWJVcUY0TTlTbzdvbzRCZjE4eWtPX0d3dWd3d1ZVLU9Obnk3QnF6ZEdJR0Y1MVhfMXhRQmVrTFowUWxqRFh6SjdRbzI0N24wOVF5RnloYXJ4ejRNRWJLc0I0aEE1T1ZLYjVrY2pwUEJGbnR4QQ?oc=5",
      "source": "Google News"
     }
    ]
