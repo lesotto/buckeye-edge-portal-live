@@ -2748,5 +2748,34 @@
  },
  "door-ajar": null,
  "jermaine-cobbins": null,
- "johnny-hamilton-iii": null
+ "johnny-hamilton-iii": null,
+ "freshman-all-american": null,
+ "jimmy-gregg": {
+  "espn_id": "5290980",
+  "name": "Jimmy Gregg",
+  "team": "Syracuse Orange",
+  "team_short": "Syracuse",
+  "abbr": "SYR",
+  "color": "#000e54",
+  "alt": "#ff431b",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+  "pos": "P",
+  "jersey": "41",
+  "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5290980.png",
+  "url": "https://www.espn.com/college-football/player/_/id/5290980/jimmy-gregg"
+ },
+ "noah-vaughn": {
+  "espn_id": "5078110",
+  "name": "Noah Vaughn",
+  "team": "Virginia Cavaliers",
+  "team_short": "Virginia",
+  "abbr": "UVA",
+  "color": "#232d4b",
+  "alt": "#f84c1e",
+  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+  "pos": "RB",
+  "jersey": "3",
+  "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5078110.png",
+  "url": "https://www.espn.com/college-football/player/_/id/5078110/noah-vaughn"
+ }
 }
