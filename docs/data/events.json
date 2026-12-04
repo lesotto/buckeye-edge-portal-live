@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "008a81d59846bcfc",
+   "type": "committed",
+   "player": "Nate Carson",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Four-star OT Nate Carson explains UGA commitment on National Signing Day: 'It's the No. 1 team in the nation'",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd29GNjVPcEdyMjBndVRSZlJDakF6MEItOGJkWWVyV3FTb0lWMks1VW5qYVNpSnF2MHRlVUI0SEg2UmcwU0hoMXFYYnBpNHR2VmY0Vmp4cTlXUXBNSUlrenN1WDJmT0RLbHVuNUpxeFZ2bGhOdmpiWU9ucnp0MEVGb2JBRVhQOVdzM19WVWdPMHQ1V0VtZVRQUXpCZjE3em5XS2k1dVFBVQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T13:04:00.000Z",
+   "first_seen_at": "2026-12-04T12:45:07.916Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd29GNjVPcEdyMjBndVRSZlJDakF6MEItOGJkWWVyV3FTb0lWMks1VW5qYVNpSnF2MHRlVUI0SEg2UmcwU0hoMXFYYnBpNHR2VmY0Vmp4cTlXUXBNSUlrenN1WDJmT0RLbHVuNUpxeFZ2bGhOdmpiWU9ucnp0MEVGb2JBRVhQOVdzM19WVWdPMHQ1V0VtZVRQUXpCZjE3em5XS2k1dVFBVQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "68d14ecf552ac72f",
    "type": "visiting",
    "player": null,
    "position": "RB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State recruiting class 2027: superlatives and fun facts",
    "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/recruiting/2026/12/04/ohio-state-football-recruiting-class-superlatives-2027/93079253007/",
    "outlet": "buckeyeswire.usatoday.com",
@@ -19,6 +42,11 @@
     {
      "outlet": "buckeyeswire.usatoday.com",
      "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/recruiting/2026/12/04/ohio-state-football-recruiting-class-superlatives-2027/93079253007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93079253007?channel=med415",
      "source": "Perplexity Search"
     }
    ]
@@ -1142,6 +1170,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdENhV1lmUGJxc0JSU2ljRU0xMHVlNjcyRDduRGtNUEk3NEJySTByZjE3WVBXVEVfVXN6aUxJRTVqdVB1Z05OQU9PYzI2OU5tN3EwMUtEUXh1Y0lKSTdIeVdtZUp6Q1Q4Sjc0S0NHR0tSMURXVHJSY1g1dzBiNFB5VG9lY2JXNjkzLTlzVlhZTUR0N3JEbFVwU19kVEtSV2pCSTlHRnlkSmtVQ3lGbU1DUG9raUQxMFhocHEydlI2eEt4bHRYZ3NGU25teHFjNzlUREFKNlpTUm9iYlU?oc=5",
      "source": "Google News"
     }
    ]
@@ -18275,29 +18308,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5245108.png",
     "url": "https://www.espn.com/college-football/player/_/id/5245108/darien-whitaker-jr"
    }
-  },
-  {
-   "key": "6be3b41a7ab6d6c6",
-   "type": "entered",
-   "player": "Todd Golden",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida's Todd Golden on Duke’s ceiling, Blackwell’s breakout and the battle inside",
-   "url": "https://247sports.com/article/floridas-todd-golden-on-dukes-ceiling-blackwells-breakout-and-the-battle-inside-293688220/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T20:21:44.571Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/article/floridas-todd-golden-on-dukes-ceiling-blackwells-breakout-and-the-battle-inside-293688220/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
