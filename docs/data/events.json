@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "1268d5d423141a59",
+   "type": "committed",
+   "player": "Recruiting Class Means",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "What Penn State's 2027 Recruiting Class Means for the Program's Future",
+   "url": "https://sports.yahoo.com/college-football/articles/penn-state-2027-recruiting-class-200021834.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T13:35:21.648Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/penn-state-2027-recruiting-class-200021834.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e5b810713b0f0a5e",
    "type": "rumor",
    "player": null,
@@ -18279,29 +18302,6 @@
      "outlet": "FinanceFeeds",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVEtlVTN5VWFDcUNkenV4Y3l4WG93ZnlBM3plV1dmNExsQzZJdlFsZWFNT3FFajMxY3JFOU1Dc01zQm94LW9LNG04MDBRaF82Y1lwUm5yaTI2MlQtd3NTa3RkRFpSbWg0ZTloWnNFR3libE0?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8869a7f31380e787",
-   "type": "rumor",
-   "player": "Ron Rivera",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "College football coaching carousel: Latest intel on Michigan and Kyle Whittingham, Cal and Ron Rivera and more",
-   "url": "https://247sports.com/college/florida-international/article/college-football-coaching-carousel-kyle-whittingham-michigan-293662375/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T20:41:45.143Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/article/college-football-coaching-carousel-kyle-whittingham-michigan-293662375/",
-     "source": "Perplexity Search"
     }
    ]
   }
