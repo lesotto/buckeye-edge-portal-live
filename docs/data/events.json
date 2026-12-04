@@ -1,12 +1,58 @@
 {
  "events": [
   {
+   "key": "66e12454356cf07f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal: The 5 most important positions OU must add at",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHB6S2lCM0p2dHEzWDhBSGFjWThSV3VJcEl6eEFWVFdrYnFZMEpBRVAzTDFDUzBvU21IZDJnMDE0aFVtaEszTzREMG1tODZ2Wjkxb0xHWGVmV2pPVE9CN3ZtMG11WEExNExzRXJoMTdaeDVlZnJ6UzRXaEcxN3czTlJqaVRibEJUZUR2aVlnMmZSNGstN2VjSGREeXpZV3c2QjBqYkRjTlRHM3BUYnZN?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T13:00:36.000Z",
+   "first_seen_at": "2026-12-04T19:15:40.497Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHB6S2lCM0p2dHEzWDhBSGFjWThSV3VJcEl6eEFWVFdrYnFZMEpBRVAzTDFDUzBvU21IZDJnMDE0aFVtaEszTzREMG1tODZ2Wjkxb0xHWGVmV2pPVE9CN3ZtMG11WEExNExzRXJoMTdaeDVlZnJ6UzRXaEcxN3czTlJqaVRibEJUZUR2aVlnMmZSNGstN2VjSGREeXpZV3c2QjBqYkRjTlRHM3BUYnZN?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "125f72e9d9254891",
+   "type": "committed",
+   "player": "Troy Bowens",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "4-Star Troy Bowens Commits to Michigan: What it Could Say About Wolverines' 2027 Edge Room",
+   "url": "https://www.si.com/college/michigan/recruiting/4-star-troy-bowens-commits-to-michigan-what-it-could-say-about-wolverines-2027-edge-room",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T19:15:40.497Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/michigan/recruiting/4-star-troy-bowens-commits-to-michigan-what-it-could-say-about-wolverines-2027-edge-room",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "bbabdd1776b3652c",
    "type": "entered",
    "player": null,
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Reports: Michigan receiver facing legal issues plans to transfer",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbkdrQ3ZTMG8teXNWRUk4cjh6QjJzSTFLWGcyQVE5aHNRY2hlLVpJR2VrRURpVjJMZC1iVG54a0oyZEhMS3VTYktJVlRJWVhoWFFfQm1WUzA1ekxVNnoxS1RNVjgyd0g5TGswenJTSzJDcEctRG1BN0dCc0RRM2tfWGI5eVc4Wk0tYnd0TUxwT29TaE5yZ3ZlbE9Wb0NLSzl6R19IV2c3LUc5RWRGTXR0YzNMeFVsaUJBRlNubzM1UlNFTDVPeU9qc1hjalFTdldoS1FRTTJud3JmT3RVTjRFZ1RQNjM0aWNaY2hlTDduYV9vekN2Q2w3eHJwMVdmNlRmeUNYWjU5eUNGQlVHbDRrRnlybUc?oc=5",
    "outlet": "The Detroit News",
@@ -20,6 +66,11 @@
      "outlet": "The Detroit News",
      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbkdrQ3ZTMG8teXNWRUk4cjh6QjJzSTFLWGcyQVE5aHNRY2hlLVpJR2VrRURpVjJMZC1iVG54a0oyZEhMS3VTYktJVlRJWVhoWFFfQm1WUzA1ekxVNnoxS1RNVjgyd0g5TGswenJTSzJDcEctRG1BN0dCc0RRM2tfWGI5eVc4Wk0tYnd0TUxwT29TaE5yZ3ZlbE9Wb0NLSzl6R19IV2c3LUc5RWRGTXR0YzNMeFVsaUJBRlNubzM1UlNFTDVPeU9qc1hjalFTdldoS1FRTTJud3JmT3RVTjRFZ1RQNjM0aWNaY2hlTDduYV9vekN2Q2w3eHJwMVdmNlRmeUNYWjU5eUNGQlVHbDRrRnlybUc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWU8yYlluclFQWC1SUGdBT1hpWnRYY1FFVDhtbENKSHpFbVNMUDlVZmJDbER4dWxTdkZKZkJnWWhweVpFVnM5YkVvMDBvaTRpYWJYdUg3R01EU1lqcEJpcVJrb3NTY2M0YkdNeE1RYk1nakQ0aVZhdGxVQ3FZQ1ExMk5Jc3pqLTlya2V6cUgtRFZjUEV0R3ZEUHpHZERfM19qV1lpVTh2NA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -29,7 +80,7 @@
    "player": "Caden Jones",
    "position": "OL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida Gators offensive tackle Caden Jones entering transfer portal",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3NJY3JlN29zVFNxTmt2SURJcXFBaUg0YUoxdlBSbTMwcFZveUY4UWRHZW5SdlhKbDBNXzhnQWhmbnZnMzQxVHRvZEUyTjlUYk1wZmpXMWRoMUQxbHM5eGx4OWRHNWpaelFaSXVBbWNvbGs4WDIyN1VfaWJtRUp0c0ZfaFFUOTJ4bFJDSVRvR3daOXB6VXlxRkdfb3g3NHJhSWZvaVJObXNfbS1wa3EyQzJUWndRWmF4UFJB?oc=5",
    "outlet": "On3",
@@ -43,6 +94,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3NJY3JlN29zVFNxTmt2SURJcXFBaUg0YUoxdlBSbTMwcFZveUY4UWRHZW5SdlhKbDBNXzhnQWhmbnZnMzQxVHRvZEUyTjlUYk1wZmpXMWRoMUQxbHM5eGx4OWRHNWpaelFaSXVBbWNvbGs4WDIyN1VfaWJtRUp0c0ZfaFFUOTJ4bFJDSVRvR3daOXB6VXlxRkdfb3g3NHJhSWZvaVJObXNfbS1wa3EyQzJUWndRWmF4UFJB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/florida/article/florida-gators-football-caden-jones-plans-to-enter-ncaa-transfer-portal-293880712/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -3299,6 +3355,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/article/the-fast-five-top247-commits-maryland-sec-293842802/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHpVRDE5R2tTNExyNFc2TWhXOEJYYWwtLVFFNFBBMFJrbURfZUVIVU9abjNVcDFraEZuR3ZrbWFkU0QzNmxvWjFwSlJlZmY4bjhSYVhMeERsT3d2MmpHNTJPcUExaTl4QUpQcFl4OUdBV0gzVENiUzZ4Q3V3Wlo2Q2hrLURoOE1oNkE?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -5352,6 +5413,11 @@
     {
      "outlet": "tuscaloosanews.com",
      "url": "https://www.tuscaloosanews.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAL93069700007?channel=kgv383",
      "source": "Perplexity Search"
     }
    ]
@@ -18381,95 +18447,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "e38c6eeac8669c24",
-   "type": "entered",
-   "player": "Andrew Brinson",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "MSU cornerback Andrew Brinson to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmxyeXVuN1Q0dk43LVBkaHdkdzhBZzNLWTVJUGxkd0thNV91MzNUdVpzUXlWalFpVHkzWVNxU1J3dDJTdGMxN2dWS2NJdDh3ZkVjRzVVNDNJNE04N1NCUGlocjN1QThRS3pkN0ZYWnB1aUJXSE1BVlVxWkNDTXhaWGEyWXFwWTJRWUZiWWs0OTB4OWsxRFRhWklERGU1bS1fQ3pv?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:43:00.000Z",
-   "first_seen_at": "2026-12-02T01:12:01.234Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmxyeXVuN1Q0dk43LVBkaHdkdzhBZzNLWTVJUGxkd0thNV91MzNUdVpzUXlWalFpVHkzWVNxU1J3dDJTdGMxN2dWS2NJdDh3ZkVjRzVVNDNJNE04N1NCUGlocjN1QThRS3pkN0ZYWnB1aUJXSE1BVlVxWkNDTXhaWGEyWXFwWTJRWUZiWWs0OTB4OWsxRFRhWklERGU1bS1fQ3pv?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdnhXYkNzcmhmMjh0YmtUSVZ0UGdPQ2V0TFkzMXpoS1R2eVZCZkY0Q0NrWm15OE9BYW0xOEJUSUNZZ3ZwMXBOUFp1bFBjaWg0RlIwZTM4b0piN2NoVHVfaUJ1MDNvSWg2YWFaSFBOZXZTcXAzTDBuZWZDQWJ4NHJnTVFrUUVpOVJpQkdJSTNtcElYS2xiS3F0cjhndHRMeTVKbm85ZnU2NUtYeUhLYlZGbUxFUW53QkkxMTQ1WXhn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Olympian",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xaXpEdFdXOWxqRkJDdTV0RFJhdDNFOUpScVozZWpYSVRtNHRfcXhSbGZnMkt1bDc2Qy1uYldVZHFUS24wRGk4Um1SLUZ0REJHWDlLSEFoUXJrT1hkOERxVVNxMkFqUzg?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5147374",
-    "name": "Andrew Brinson IV",
-    "team": "Michigan State Spartans",
-    "team_short": "Michigan St",
-    "abbr": "MSU",
-    "color": "#173f35",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-    "pos": "CB",
-    "jersey": "14",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5147374.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5147374/andrew-brinson-iv"
-   }
-  },
-  {
-   "key": "6a482420bc2525a0",
-   "type": "entered",
-   "player": "Gavin Rush",
-   "position": "K/P",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Arkansas Punter Gavin Rush To Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0VUbW1vRXc2UDAwV1JBRFJscTRwSFZTVWd6dWkyS3dNdmRadG9RcXZLWDJKelV6djZVUV90SFBtVmdDbG1qRXItWTY5dnVRVmFvUVMxQ2ZpRHRSSWxHdlhtUElscG5UUHBaSGQwUERaM0ozU0RvbWlsX2NWajJmX3ktLTA4RHBHUURMcGlILWluNUpoQjFsUVlqMUtmQQ?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:40:58.000Z",
-   "first_seen_at": "2026-12-02T01:12:01.234Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0VUbW1vRXc2UDAwV1JBRFJscTRwSFZTVWd6dWkyS3dNdmRadG9RcXZLWDJKelV6djZVUV90SFBtVmdDbG1qRXItWTY5dnVRVmFvUVMxQ2ZpRHRSSWxHdlhtUElscG5UUHBaSGQwUERaM0ozU0RvbWlsX2NWajJmX3ktLTA4RHBHUURMcGlILWluNUpoQjFsUVlqMUtmQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2lyU1Q1Z0hJeFhmOFpNaEl3bDVocy0yMC1ILUw5R1pidnJUM1MzbVZYSE11d0dsQ3hxQW94Mlg2T1gwRGNPWVBMZzM2THF1U1pTS1hnblVSTnU2Y1pIWFgwZzkxV0RUcDljaHQ2bGs1akZFMnNEOUhySzFvY2V0V2JnN2ZtUkpidnFoOWQxRTlQT2dSeDc2SVo4VUJ1a2c?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5257399",
-    "name": "Gavin Rush",
-    "team": "Arkansas Razorbacks",
-    "team_short": "Arkansas",
-    "abbr": "ARK",
-    "color": "#a32136",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-    "pos": "P",
-    "jersey": "37",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5257399.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5257399/gavin-rush"
-   }
   }
  ]
 }
