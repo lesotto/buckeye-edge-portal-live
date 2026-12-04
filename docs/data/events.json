@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "695786192120bd46",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn RB, former 1,000-yard rusher in Big 12, announces plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNekw5ckJydVRvbDdGSG4wODJ2QktvMzNBSGkybV8zTTVzRm9kazhVTXBWc3Y2Mk1YaDhHbk9md2dsN2NLWkM5QzBZRUwtTlVJdEtNQ0FTLXgtcnloWk5jRWZoamU1NHZSNnJOTVA4S2o3Um5yX0tkckZaSGVab2lWTWtqWVdqZERfNkVUVUVZRklYcWxRVXhqM19QeXlscUZRVmk0UGY1bEJYaEFqRDNhR3RDdmhHeTdTR2cyc2ZHSjg3WEp0eWhRSzgyLUJDbXEwa3R2amd6XzQ?oc=5",
+   "outlet": "Saturday Down South",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:46:00.000Z",
+   "first_seen_at": "2026-12-04T06:54:51.957Z",
+   "sources": [
+    {
+     "outlet": "Saturday Down South",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNekw5ckJydVRvbDdGSG4wODJ2QktvMzNBSGkybV8zTTVzRm9kazhVTXBWc3Y2Mk1YaDhHbk9md2dsN2NLWkM5QzBZRUwtTlVJdEtNQ0FTLXgtcnloWk5jRWZoamU1NHZSNnJOTVA4S2o3Um5yX0tkckZaSGVab2lWTWtqWVdqZERfNkVUVUVZRklYcWxRVXhqM19QeXlscUZRVmk0UGY1bEJYaEFqRDNhR3RDdmhHeTdTR2cyc2ZHSjg3WEp0eWhRSzgyLUJDbXEwa3R2amd6XzQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "14f0878408f334b7",
    "type": "entered",
    "player": null,
@@ -219,6 +242,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/mlb/twins/Article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/mount-st-marys/article/cb-jordan-hicks-top-five-schools-early-commitment-293811607/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -385,6 +413,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/nfl/chicago-bears/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/wichita-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
      "source": "Perplexity Search"
     }
    ],
@@ -968,6 +1001,11 @@
     {
      "outlet": "Spartans Wire",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakZpMVdBYmRzUkNDbWtRLXU2MWNqWm1LTllGZzVNS1hTQ2Y4a2JtaEluQTlrQVVBdFJSRkZEX3NobGJSR0FNSXkzU1NVd01QMEg1ZlRKcTZxQ0g3M0hydVFyVmwxU0RjUFZqUEJYc21CWUxsMDVEZXlKVm5lakZUQ1psMEp2Wm9Ob092eG05V1Jrc0xjc2hENENtWTRHX2g5Q0c2VncxZHJ2SjRyQ3ZhZ2ZabndBd3N1cWxLaDJVX2xPOU5aeGEyQXhiaWYtN1ZqVkFEWXRGWXlaRzhKUkJj?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTR0eTlvZlF1LWJaNjdOSTJYalRKeHJwUzk4MWZrZ1lHMlJWR3lneXpoSzlocnZOQ1VRYnlzbWlfNUozUUZ6TElaQUJJOHlTajBXYUttallUb3JYZkhNcDdEUEdYeUpQRF9rM0tyMzA0cEQ0LWF0TXFVUHZDeWRaS2lxRmlicmszV2ZXelJ0Q0k0am9jT0RKVlNoWUw4OHBT?oc=5",
      "source": "Google News"
     }
    ]
@@ -3354,6 +3392,21 @@
     {
      "outlet": "kagstv.com",
      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPNDRUNGp0dF9UZ1BKTEhKb2lld1Vpc01Pb1dvYzZnZHdqd2FvVXBlaWFydkNzYzlHVHA1TGNtRnNOWWRpUlQ4ZmJ6cmw2d0hLeWx0UjVwS0Rib0pBcm16NW11WlhVNUpJZFJKSGRlbXBUaHZ3R3laUWtjRGswVTdEYzAyalhzRW1qQ2NBcGFkTUpuaGxYUnFJYzloVDQ5dWh2ZkszNXhJT25Bc1o5RGJNSTRrU1VweURhektfbVlseTZVdk1kZlFQeE4zTnZqb0YwVnhDVldjamtrMFNrZGdEVnpjNy1uQ1dHS0tFUXpfc1JWbnFiMERxMGFRS3JRdE1wQjlQM3Vya0RLc3E3UWQzREluUjNHOUxKRDRVY0pNZTM0bGpyUTc0ZG5NSjJPdWRoOUlNdXVTc3o?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "KREM",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNQmJUazMzdnJ0N1JSOXVqWU13R0JwSVNhaER5eEh0QUlFU29lbTM0aEhLY2xjMWExbmVlRU4wX2Z0VS1GbDlBNlJobjYxd24wSTVaS1d2MjVtM1o5WGU0Z01iVmF3MVpBRWJqRzdaVEpZZkZ2RkxuVkJOLTFyTkJ2Z0JKaUotVGdiQVhITUVmM3N6TTdFZ1ZRTl9sa0ozY0JtUG03M3VuOFdJdjRZRndNVzlnXzZ5dXFqTDdCM2E5UXR5QWJrSTZZRHFSalA3R3lROGlSQWFXdnZMTk9sclVETDdrbTVvTEcxOW84eV9sM0tuODI0M2NsOU14eUoyM3Q5YlFmaVhWN1B1N3Q4OC02WHg1dnZrNTdwaTBMcGRqU1JBdDJuelQwdFIxMlpkUkpzYmw1c19n?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "localmemphis.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPR2JaRXRoQ0M2VkpiOWl3UkFKT3lkajJCV0tPVzhPY0FRaFdxZDZUMG9mam1YWHUtSy1MVTlZSmlycTRGTHhIRFJuOEtwakFjd0lYUlZFOTdVbmVNQmctQ3lSaEFZTjdHOVZXRWx4UTJ6ZmNrU1lRNzBUVTRSLTlaeEVEY1BuRVMyR1VfbndTa0w5UnJyc3dYUDJ0R3lwWnQ3M0owU29FYjZnOUphLWY1ZVdWVlNWQ1ZicWhYLUtWZE00NVRBVGlDejY0MjlJdU1MOVhoLXhfazF4S0dqWXA3Ty04bGprUHdvRFBqbWh0S2dDWEhtSkJDYTl2OHZVVWpyWlJQeEszaFhZVkJXWnMxZEZDV3VjU1pfWTVZVjJDQndBdlF4RTZmUVRXSVJ0OEtmeVdCUGxwU3I5N3JyUlZoMg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "KHOU",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOYUtBa0Y0VWtrV1AxRmZwd0RDU3NWeHpMR0RuNjFDTl9vVWozU3NNQlFvTmRQV1o3YUo3Ri1QT1I2UFFzYTA0ZUhNVC1TS09RNnFWdEV6OUdBMWVZdWdPQ0I5bGwyWTRVM0pNckRCTklVZmJ3Qm5FMmZTMy1BQVhqZmdubElMTzFNTTFjaFFaUHJWRV84dXNoZzAxcGVCUjJvLUlaSERGNTU4dHVZcnQxVHZxWlo2OXVqNDJXUHVXbDRBajVyX3hMa2Eyd0NrMjUwWXJqSVVxLWI2OGxqajZIRjdwdEg3R0s0Z0ZhQ3BrUEJ4V21zUkt1QjZBakd1OUpIckJBQ1dHWnYtc0tWTEJDTmd4TG9QWFFmWGJqQ0FaOEExeGdQcDlKNFg1NzZfTWFZX3dFU0J3?oc=5",
      "source": "Google News"
     }
    ],
@@ -18299,29 +18352,6 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPck10cktzUXlfVEEtenBsRkEybnQwRzczYTA4TzVnSkoxYWdPbWJ5V2tOdUNlbkluTElYN3dwSXpITmUtOGNwcGt4WTJ3czhxZDZtZlJhUWM3VkRiZi1HcUM2SDdrbkg0V2FoQWs5ZUJ6OVdVYWlMdWJPWkhfczFlcUxwRmtGN1czNTI3WXJ1WW1iWThzZnJvQm9XRWRJUnF1emFtMXZScXFlQXFOb0RCcEgtWnRtNTZE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "79f85f0a221d638e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kansas State Playmaker Leaving for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDJPLTJ6R1dZQzMzTUwzeDYxRTYzQmVRU3FVZmxzZkRwUGpDU3E3NmlTZ1ZPYmZOVlVkNndPMzZDeWdXTllvRHdIcjYyNmk0d0hhTDlKc0JhVVNuM1c4SlFKNEpPTExIWHQ2QXhBUzJpRThXRk1JNjNaS1Fqa3BVTFlkSmxjNnZfNGJTTHoxR1BrbGc?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:06:57.000Z",
-   "first_seen_at": "2026-12-01T19:21:44.611Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDJPLTJ6R1dZQzMzTUwzeDYxRTYzQmVRU3FVZmxzZkRwUGpDU3E3NmlTZ1ZPYmZOVlVkNndPMzZDeWdXTllvRHdIcjYyNmk0d0hhTDlKc0JhVVNuM1c4SlFKNEpPTExIWHQ2QXhBUzJpRThXRk1JNjNaS1Fqa3BVTFlkSmxjNnZfNGJTTHoxR1BrbGc?oc=5",
      "source": "Google News"
     }
    ]
