@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "92c8ac4ccd917497",
+   "type": "news",
+   "player": "Dawn Plitzuweit",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Dawn Plitzuweit talks portal success, replacing Amaya Battle",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbmNlTUhzZnlDQjhyZTZYTlZ4QmhELXBKaHhPaXpfNS0tcTB6VVphRy0yN0ZWV25VOFZabFFtVkRFdHowOE5ZZ21HSlhwRnozX0E0Z25GRVBRSEM3OHNxbk5uSlV0c0dfa3NybmJmaDZTYlB5d1dZNTJPdmFVMi1RckNRTDUwNk1Xam5yNEpKM0F5akRjUXNPNkp0UG5yYUpEYm5NWHdhbGlrWUdIWVJqSFZUMFNSLUtDclhYbzR2OENza2tSeGdMUjNhQzdNSmRhUXdPVU9KV09FaWxUSjlEMzlYaE52S0p1MDJ3?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-02T18:25:00.000Z",
+   "first_seen_at": "2026-12-04T12:55:08.171Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbmNlTUhzZnlDQjhyZTZYTlZ4QmhELXBKaHhPaXpfNS0tcTB6VVphRy0yN0ZWV25VOFZabFFtVkRFdHowOE5ZZ21HSlhwRnozX0E0Z25GRVBRSEM3OHNxbk5uSlV0c0dfa3NybmJmaDZTYlB5d1dZNTJPdmFVMi1RckNRTDUwNk1Xam5yNEpKM0F5akRjUXNPNkp0UG5yYUpEYm5NWHdhbGlrWUdIWVJqSFZUMFNSLUtDclhYbzR2OENza2tSeGdMUjNhQzdNSmRhUXdPVU9KV09FaWxUSjlEMzlYaE52S0p1MDJ3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "008a81d59846bcfc",
    "type": "committed",
    "player": "Nate Carson",
@@ -18271,43 +18294,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "67fb8566bcddf240",
-   "type": "rumor",
-   "player": "Darien Whitaker",
-   "position": "LB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Kansas State Transfer Tracker 2027: Darien Whitaker expected to transfer",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFR1S3FTcXZQeGp3SnU2WFJ6R0Y2QVg3ekdzTWsxZ0MycmZJT3kwNVpIeklVa09OMjNxSkxacTYtVVdkYkxGeVdYUE9Zd3A5bGY5WVlGeXhDMU5JRk5PYVpfM1N6ekYxMHU5U3NRUUpkUXNQakZ6T3huUUxOdk45M2huYjhDbjd0d0xBd19tWW15UERlaDh2Q2p4UUd2aTNLUjIxYVQtZGYwTHo1QXFpVkJpbF9pLU1vUDUwWkxzcmJRMDg?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:49:35.000Z",
-   "first_seen_at": "2026-12-01T20:31:45.071Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUFR1S3FTcXZQeGp3SnU2WFJ6R0Y2QVg3ekdzTWsxZ0MycmZJT3kwNVpIeklVa09OMjNxSkxacTYtVVdkYkxGeVdYUE9Zd3A5bGY5WVlGeXhDMU5JRk5PYVpfM1N6ekYxMHU5U3NRUUpkUXNQakZ6T3huUUxOdk45M2huYjhDbjd0d0xBd19tWW15UERlaDh2Q2p4UUd2aTNLUjIxYVQtZGYwTHo1QXFpVkJpbF9pLU1vUDUwWkxzcmJRMDg?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5245108",
-    "name": "Darien Whitaker Jr.",
-    "team": "Kansas State Wildcats",
-    "team_short": "Kansas St",
-    "abbr": "KSU",
-    "color": "#330a57",
-    "alt": "#e2e3e4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "pos": "LB",
-    "jersey": "6",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5245108.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5245108/darien-whitaker-jr"
-   }
   }
  ]
 }
