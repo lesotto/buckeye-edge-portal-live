@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "14f0878408f334b7",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wright eases hard-line stance on UTC players who enter transfer portal, opens door for return",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHRpdms4V0Nnb1dSQmlNUEhCOUhHblBzRURhTFA0allxQ0I4Y1c1WWozdlI2SWNqMmUwVzY0SU1KRThxOVh5S1FVN2RpMkxiRHJNeThERUVFQ0xJMnVNR1Bzd2FSQVJKNGRiTC02M3ZrTDZSVTlTY0txTnpOeFl3NHhIUUpQXy1yc2ZZWDEyZE9MeUJaZUZRQV9oQ2xKV3h0U0RBTG5ST3hvRllVS3FuSzhIaHExcDQ2WmxrTHlGRjE5QlZoX2VNWUJZTnRnZ2xaSEoyVktDYmo?oc=5",
+   "outlet": "Chattanooga Times Free Press",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T23:00:00.000Z",
+   "first_seen_at": "2026-12-04T05:44:52.002Z",
+   "sources": [
+    {
+     "outlet": "Chattanooga Times Free Press",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHRpdms4V0Nnb1dSQmlNUEhCOUhHblBzRURhTFA0allxQ0I4Y1c1WWozdlI2SWNqMmUwVzY0SU1KRThxOVh5S1FVN2RpMkxiRHJNeThERUVFQ0xJMnVNR1Bzd2FSQVJKNGRiTC02M3ZrTDZSVTlTY0txTnpOeFl3NHhIUUpQXy1yc2ZZWDEyZE9MeUJaZUZRQV9oQ2xKV3h0U0RBTG5ST3hvRllVS3FuSzhIaHExcDQ2WmxrTHlGRjE5QlZoX2VNWUJZTnRnZ2xaSEoyVktDYmo?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1c49b4bc03b6108f",
+   "type": "entered",
+   "player": "Esaia Bogar",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wyoming DE Esaia Bogar plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckJXMFREVDhvUElXWE9YY2tQSDlKNWstWmV4b0pSMEFKaUtJQm9sbGw0d2p1OGh5ZzBIZHZlbU5iSF9Hb0t5Y1E3MFdWMTRsczlKSlhmVmJ5U2VFal9lT0xRWXp0SE9jNGIxSkRPM1VJS0xKTGM1a0tFTWVsa1paa3hWcUlYdjFEVTkwNjhpTHdYSGJTcXF0ajVHeGxxb1NXcjJ4ODFrTXVXNS1yc25oQVRoRFBsa1dJWVBkRHpuXy1hYkk1ckM0eUpwVDdsNTlrWGpBcC0tamlDRWFCLU9SQjhnOWVYQ29Xa1d3elBJSVNyUnNpQmc?oc=5",
+   "outlet": "WyomingNews.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T22:58:00.000Z",
+   "first_seen_at": "2026-12-04T05:44:52.002Z",
+   "sources": [
+    {
+     "outlet": "WyomingNews.com",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNckJXMFREVDhvUElXWE9YY2tQSDlKNWstWmV4b0pSMEFKaUtJQm9sbGw0d2p1OGh5ZzBIZHZlbU5iSF9Hb0t5Y1E3MFdWMTRsczlKSlhmVmJ5U2VFal9lT0xRWXp0SE9jNGIxSkRPM1VJS0xKTGM1a0tFTWVsa1paa3hWcUlYdjFEVTkwNjhpTHdYSGJTcXF0ajVHeGxxb1NXcjJ4ODFrTXVXNS1yc25oQVRoRFBsa1dJWVBkRHpuXy1hYkk1ckM0eUpwVDdsNTlrWGpBcC0tamlDRWFCLU9SQjhnOWVYQ29Xa1d3elBJSVNyUnNpQmc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5296624",
+    "name": "Esaia Bogar",
+    "team": "Wyoming Cowboys",
+    "team_short": "Wyoming",
+    "abbr": "WYO",
+    "color": "#492f24",
+    "alt": "#ffc425",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+    "pos": "DE",
+    "jersey": "11",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296624.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5296624/esaia-bogar"
+   }
+  },
+  {
    "key": "30dcd6c8aa141765",
    "type": "news",
    "player": "Obsess Over",
@@ -18242,72 +18302,6 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZDJPLTJ6R1dZQzMzTUwzeDYxRTYzQmVRU3FVZmxzZkRwUGpDU3E3NmlTZ1ZPYmZOVlVkNndPMzZDeWdXTllvRHdIcjYyNmk0d0hhTDlKc0JhVVNuM1c4SlFKNEpPTExIWHQ2QXhBUzJpRThXRk1JNjNaS1Fqa3BVTFlkSmxjNnZfNGJTTHoxR1BrbGc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "cbc39986b17408d0",
-   "type": "entered",
-   "player": "KR Chad Alexander",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Georgia Tech RB/KR Chad Alexander Intends To Enter The Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWndPVHhRelRTbVhDVW1Sd3lVLUxYVDU2am80LXBkRHJ5eEJFUUJNYW1FbnFLcTViYmU2QkhmdWVGdHhxQzE0U3NqSENiWEF2T1hDb0lEbUFvb2NaakJHWURCNXZ2VXJKeEROQnRLajh3TVBiY3NKMGNlOF9rU3R1Mm9vcEtSTEpKOWtrd01lLXdZc0lwUjVEUzN1TDVCT2NsZDZpOWNsZEVyUEdBNVRGSHhEMW1oeXFWRTIxWUtxYVZPWTE1cWdZUXpWMA?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:45:10.000Z",
-   "first_seen_at": "2026-12-01T19:21:44.611Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWndPVHhRelRTbVhDVW1Sd3lVLUxYVDU2am80LXBkRHJ5eEJFUUJNYW1FbnFLcTViYmU2QkhmdWVGdHhxQzE0U3NqSENiWEF2T1hDb0lEbUFvb2NaakJHWURCNXZ2VXJKeEROQnRLajh3TVBiY3NKMGNlOF9rU3R1Mm9vcEtSTEpKOWtrd01lLXdZc0lwUjVEUzN1TDVCT2NsZDZpOWNsZEVyUEdBNVRGSHhEMW1oeXFWRTIxWUtxYVZPWTE1cWdZUXpWMA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1lKNU9ERm5JZVJEMTNjbEllRkNRQ3U4VTdYYkZqZVY5TmF6c1lOT1hPTVpyOXhhUG01YWVxdEZabklNTWhfdWdHR09OOXpMSllOS0dYd0JoN3JQVWlKTEZhdlNxSzVscWFqd0R5cUlWQVdkR0F4anZ5UlZMdFhraldvNWJocll1RUgzUlk3XzNfS0k?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c5d32fd748d535a1",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former Oklahoma 4-Star Commit Heading for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3dkY2NUQldKNTI1SGJ3QTV1YUQ0N3FDdWZnX18xbndGQlNrTnlsOUNpdHRzQ2NWRnp6SmdNaTRwMnpjaVotWmlPNkkwOU1jZm93RU1lemtYTXhUSURyYkJKN2xMY1doVWlEMlJxUE5pMUNjYVg1NW9fZVdKNEU1a3FWODVVeVQzM2dGYU52VExjdHFIZVVydDV6YkVpZnFxNjM0aHUtSTY?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T18:45:43.000Z",
-   "first_seen_at": "2026-12-01T19:01:44.447Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3dkY2NUQldKNTI1SGJ3QTV1YUQ0N3FDdWZnX18xbndGQlNrTnlsOUNpdHRzQ2NWRnp6SmdNaTRwMnpjaVotWmlPNkkwOU1jZm93RU1lemtYTXhUSURyYkJKN2xMY1doVWlEMlJxUE5pMUNjYVg1NW9fZVdKNEU1a3FWODVVeVQzM2dGYU52VExjdHFIZVVydDV6YkVpZnFxNjM0aHUtSTY?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/oklahoma-sooners/former-oklahoma-4-star-commit-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/former-oklahoma-4-star-commit-214543272.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1lDa1kycXNWam1sNFhWVHZELVl2U0gyR3pHNVZOM3JuQzR5R3NsN0ZYOTFEbUl1WTdMOFdEdC12djdiUGVuN092YUc4eWlDaDd5WVVobnBNei1aRnR4Sk05NDVKLTdPMjA5SnpBZVR5cTlLc1h6b05ZQlRUcUFoeVVtMXk5eHJSTXlaRUtiTGRhQWhXXzZHVFpsNA?oc=5",
      "source": "Google News"
     }
    ]
