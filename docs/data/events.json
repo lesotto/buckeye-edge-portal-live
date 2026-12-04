@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "e422a0b3c138d778",
+   "type": "entered",
+   "player": "Nolan Chambers",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Veteran Alcorn State WR Nolan Chambers entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUy1XbEUwRXY5aU9sTENSWTQ0c2JDZnhERjBGWE9TVlAwb2h5TXZ2YWNHZzdsM2Z5QzIwTlNKUkJQcENLOEVZUEsxWGx4QTMtNklFdlRaVkhEUkdZUVJCdnRHYUFKcHZTQ0ZreTFqZlYtLXMtcW5kSi1Dc3R0LXdRRkkxVHRmMXlKU0REckc0YmM?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T03:45:37.000Z",
+   "first_seen_at": "2026-12-04T03:54:51.500Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUy1XbEUwRXY5aU9sTENSWTQ0c2JDZnhERjBGWE9TVlAwb2h5TXZ2YWNHZzdsM2Z5QzIwTlNKUkJQcENLOEVZUEsxWGx4QTMtNklFdlRaVkhEUkdZUVJCdnRHYUFKcHZTQ0ZreTFqZlYtLXMtcW5kSi1Dc3R0LXdRRkkxVHRmMXlKU0REckc0YmM?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5441652",
+    "name": "Nolan Chambers",
+    "team": "Alcorn State Braves",
+    "team_short": "Alcorn St",
+    "abbr": "ALCN",
+    "color": "#4b0058",
+    "alt": "#46166a",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+    "pos": "WR",
+    "jersey": "17",
+    "headshot": null,
+    "url": "https://www.espn.com/college-football/player/_/id/5441652/nolan-chambers"
+   }
+  },
+  {
+   "key": "2affbcf60b619973",
+   "type": "news",
+   "player": "Jeremiah Cigar",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Jeremiah's Cigar (@JeremiahsCigar) on X",
+   "url": "https://www.x.com/JeremiahsCigar/photo",
+   "outlet": "x.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T03:54:51.500Z",
+   "sources": [
+    {
+     "outlet": "x.com",
+     "url": "https://www.x.com/JeremiahsCigar/photo",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "8bd331e46141f201",
    "type": "committed",
    "player": null,
@@ -19,6 +79,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDF5QVRNZEt1amZNRnBOZHV5OURDdWlEa2NsQlhNY3paZjFEd1dFMEZSVFltWHVDX0twOUdhNlhDQzJKSndsWlMzUFFWLUdwclZLeGtHbXRmckdvd0c1Y1RQSkR6NkNqNmd6WGp1Slk0bVNHTjlOYm9DVHJKNlUtQ3dsQVZSMWFONF95cTNScVN0UVVBS0VlSm44cjc1VFdhOXFJ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkh6NFh6bGRfWS1GZFVoQnpnQ19kNmItLXZBLXlkR0FGRXo2SWxuVVhYV3dqVERHdmJyTGYxR0w3cGtMVEMwLUk4RE44YmU5QVpzWnFiWFpYSkpTMDV3X0tSZTdFNUpuVG5ELXlZZXJuZEluWXNmQTBoMjRoWjZtc1NHWWhWVWtaM01Jc3QwcUZMNEpWdmw2emNlOTRzV0VX?oc=5",
      "source": "Google News"
     }
    ]
@@ -18322,85 +18387,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "c384ebc441dd588d",
-   "type": "entered",
-   "player": "Rayshawn Reynolds",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WVU CB Rayshawn Reynolds Set to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkdUQTZlcmQxbFVpeEU3YUlFNkVaUlFaTHI0czBDV1Y4XzhTRi0zcTh3RHlYNUhUUWQtcXhscFRadERfRHFHd2ppVWNYNEx5MndjSnRMcWhoSGJleFFHdnd4UUhndkY4VUphZHhTVzNzWXZaU3ZWSGZqZEVISTRlWkMxVVRaRXZ4UzdXWk45aUQxSTNHZ3B4TS0yU2RfQy1PVzNVeWt4VVBoZw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T17:19:39.000Z",
-   "first_seen_at": "2026-12-01T18:31:44.812Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUkdUQTZlcmQxbFVpeEU3YUlFNkVaUlFaTHI0czBDV1Y4XzhTRi0zcTh3RHlYNUhUUWQtcXhscFRadERfRHFHd2ppVWNYNEx5MndjSnRMcWhoSGJleFFHdnd4UUhndkY4VUphZHhTVzNzWXZaU3ZWSGZqZEVISTRlWkMxVVRaRXZ4UzdXWk45aUQxSTNHZ3B4TS0yU2RfQy1PVzNVeWt4VVBoZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEVuTEVhQkpkNkFNZkxPRWR2b3U0UWNnQmF6M1VLbVFRbFp0ZE9XV0lSTE0xQ0Z5Z2RfRng2SGl2VVBpbng2RTExUFdWQWJydUZOSlozcEd2bE9BWHk5dl9XTENhckl5M1dUOF9tSUFxTjJIUWpGRm8tSDM3cW51bE1lMVVFSFNoOUNRNG5iRTFiSzZUa3ZYOGVB?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5384822",
-    "name": "Rayshawn Reynolds Jr.",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "CB",
-    "jersey": "24",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384822.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5384822/rayshawn-reynolds-jr"
-   }
-  },
-  {
-   "key": "bbd2f804e4b520c8",
-   "type": "entered",
-   "player": "Tex Vaughn",
-   "position": "TE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "The First Domino Falls: NC State TE Tex Vaughn Plans to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0VtRTJaV3M2Qnp2TEVFcVJNYi1ZUlNELVp2SlViOU0wX3F3bjVXclcyN1FhQk1jNk9oSHhCLVdlQThVM2N1Q0xtTHdUeVd1dDFTV3JPSmNvRVptSEhXOURvYlpPdFFvcW5oMkl3bEUzeS14N1RHcHFUTXJ3Q0ZSSHIwQzBmbi1kV0lLZWpn?oc=5",
-   "outlet": "PackInsider",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T13:25:48.000Z",
-   "first_seen_at": "2026-12-01T18:31:44.812Z",
-   "sources": [
-    {
-     "outlet": "PackInsider",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0VtRTJaV3M2Qnp2TEVFcVJNYi1ZUlNELVp2SlViOU0wX3F3bjVXclcyN1FhQk1jNk9oSHhCLVdlQThVM2N1Q0xtTHdUeVd1dDFTV3JPSmNvRVptSEhXOURvYlpPdFFvcW5oMkl3bEUzeS14N1RHcHFUTXJ3Q0ZSSHIwQzBmbi1kV0lLZWpn?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5378098",
-    "name": "Tex Vaughn",
-    "team": "NC State Wolfpack",
-    "team_short": "NC State",
-    "abbr": "NCSU",
-    "color": "#cc0000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-    "pos": "TE",
-    "jersey": "45",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5378098.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5378098/tex-vaughn"
-   }
   }
  ]
 }
