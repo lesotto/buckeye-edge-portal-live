@@ -1,6 +1,158 @@
 {
  "events": [
   {
+   "key": "04ca418e0c49502d",
+   "type": "news",
+   "player": null,
+   "position": "S",
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Ohio State has announced that it will not be participating in a bowl game this season, citing player health and safety concerns, potential NFL draft departures and anticipated transfer portal entries ",
+   "url": "https://bsky.app/profile/tsnofficial.bsky.social/post/3n3up5s7vds2s",
+   "outlet": "@tsnofficial.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:08:35.942Z",
+   "first_seen_at": "2026-12-04T21:15:40.447Z",
+   "sources": [
+    {
+     "outlet": "@tsnofficial.bsky.social",
+     "url": "https://bsky.app/profile/tsnofficial.bsky.social/post/3n3up5s7vds2s",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "df44f0239aad3452",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State football hit with second transfer portal decision right after they opted out of bowl game contention",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXVqM011MHc1WUU3SmVsT016N2Nvei1MSWRwTXRtR1I3ZGdEMkg3WVNqa3lMb2xCLVFwc3Qza0h1cDFobVBvRHN6WEtGNGpteVhhTEc4N1E0TUhua3dsTUhIREJuQW1BdEpTakR6TGduOEZHR25VcFF6d3F4YWVPRWwwclpQUjNiQ0tEMmNFMWRhcDF1NERZazlzb0xoNkpSa0wzVmZvZ3F1MWJVeHFpVWZ2cFA5N3R1Z09wWndB?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:07:24.000Z",
+   "first_seen_at": "2026-12-04T21:15:40.447Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXVqM011MHc1WUU3SmVsT016N2Nvei1MSWRwTXRtR1I3ZGdEMkg3WVNqa3lMb2xCLVFwc3Qza0h1cDFobVBvRHN6WEtGNGpteVhhTEc4N1E0TUhua3dsTUhIREJuQW1BdEpTakR6TGduOEZHR25VcFF6d3F4YWVPRWwwclpQUjNiQ0tEMmNFMWRhcDF1NERZazlzb0xoNkpSa0wzVmZvZ3F1MWJVeHFpVWZ2cFA5N3R1Z09wWndB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a692f6648cbebbe7",
+   "type": "entered",
+   "player": "Eli Lee",
+   "position": "LB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State LB Eli Lee entering transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:04:26.000Z",
+   "first_seen_at": "2026-12-04T21:15:40.447Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5179362",
+    "name": "Eli Lee",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "LB",
+    "jersey": "33",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5179362.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5179362/eli-lee"
+   }
+  },
+  {
+   "key": "ee3ce397220a9607",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida football offensive lineman enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUWNFc0NRWFpETWQwcVNPUjh4enRsMGRDOXdxaFg4OVJIQ1NOM01mSWhjaFl3QWRwMm9nVGNjWU1IZWd4SElwcmhncDgzQ0VDOWxKbkhOd2ZTMnhscEowUFN0cTRTNkJTYmd3SGF5eVJWb0NhNXNvbXh6NGNROTF3V3pVcjdFMXRBQmEtNldKajAydlZXVy1vVFVMa2ZRckFGSFg2dW1reV9sODg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:57:12.000Z",
+   "first_seen_at": "2026-12-04T21:15:40.447Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUWNFc0NRWFpETWQwcVNPUjh4enRsMGRDOXdxaFg4OVJIQ1NOM01mSWhjaFl3QWRwMm9nVGNjWU1IZWd4SElwcmhncDgzQ0VDOWxKbkhOd2ZTMnhscEowUFN0cTRTNkJTYmd3SGF5eVJWb0NhNXNvbXh6NGNROTF3V3pVcjdFMXRBQmEtNldKajAydlZXVy1vVFVMa2ZRckFGSFg2dW1reV9sODg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d1e2115a49a57ab4",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State football program makes stunning bowl game decision",
+   "url": "https://scarletandgame.com/ohio-state-football-program-makes-stunning-bowl-game-decision",
+   "outlet": "scarletandgame.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T21:15:40.447Z",
+   "sources": [
+    {
+     "outlet": "scarletandgame.com",
+     "url": "https://scarletandgame.com/ohio-state-football-program-makes-stunning-bowl-game-decision",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "d66d032e619dd700",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Signing day notebook: Illini searching for transfer QB?; Recruiting department spearheads 27 class",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbUF6X3J4aEhvSUpGb2lUM2pTRU11VEU3Y3E2SzAxN3JvSlNDWUdKa2Q1Q3FfYWc3UGxlUWU0T0xhX21qZkpWcExHMjNZMWZJUTRGZnppdFhJc29sLWdROUpLa2pNUm03T0lQNXZaMkFFVHNKaFp2VndYOE5FT3NUU25rNFlUeXZiQW0tdkhGYmhNRGtkOGxQSXFCSHhqa2xZUGxEX1RodjlpWklKbXR3Mnk2QTloUzRjVXNTSGVXcWZoUGR4TGtwZnhna29taWM1N0Y0N3BiTGJjdnpwQ1Z3UFZ2emc?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T10:49:00.000Z",
+   "first_seen_at": "2026-12-04T21:15:40.447Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbUF6X3J4aEhvSUpGb2lUM2pTRU11VEU3Y3E2SzAxN3JvSlNDWUdKa2Q1Q3FfYWc3UGxlUWU0T0xhX21qZkpWcExHMjNZMWZJUTRGZnppdFhJc29sLWdROUpLa2pNUm03T0lQNXZaMkFFVHNKaFp2VndYOE5FT3NUU25rNFlUeXZiQW0tdkhGYmhNRGtkOGxQSXFCSHhqa2xZUGxEX1RodjlpWklKbXR3Mnk2QTloUzRjVXNTSGVXcWZoUGR4TGtwZnhna29taWM1N0Y0N3BiTGJjdnpwQ1Z3UFZ2emc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "de43ba3ef0540fcf",
    "type": "rumor",
    "player": null,
@@ -3855,6 +4007,11 @@
     {
      "outlet": "firstcoastnews.com",
      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNZFI4U3ViMkNQTlpwV2doQm9ITDFDUi11U0ktN3NyR3MwbmNsbnpWVEdad2dDVHdqU2d4OGZFZlNaT0JtS092Tng0c25NbFh3c3M2SHh0d041OU52N0N3Mmg3Yk9rSmlPQVRFa1h5M0NrMVFqcFlsTXh6TXRubkVuUmluS1VCanQ3ZzNZQ3BzanFnZkItT3RDOUNidUo0OGRET3FzLS1pOHRhSGdDRnJxQzBkRFZDUTc5WWtVZm4xSXRabVdjY0p2Wm03YVRLaGMwZ2JxSkx6UldrN09OYlJzREpvbXdxaFVGeWxqT3ZxanN6Slc2WTNyeFBCYXJ5YlZRbFRWLXF4NFVvVFVnOS1XTzdPZ3FoUmJnV0dadlBHZVM0UUxvakFzLXJLLU9PeDFRQ29wem0xcG5kVDVfbmJxNS1OQzRZeEE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "KSDK",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPRDVib05kb2pxTU9MRHduM2F4VmNPWU16Z3NBMXYyOWdObEEyNklVRS1mbVhCNEl1Smp3bV9UZGRST0FUdEE4VFY5dUt6bDJMd2hMWDhTQ3NZR2NzdUpobnBfWmNVV21WWU1LdzJpaUh2dmxDZElreUVUQ0hJLTJzN3YtUFBFYjRqVVR2eU4wQ01PT2J5Tzc5NXNuLWhYeWN5NDRvanZUT0FBTndrOFN3RjY0dWVRWUUzck9rQ3FoLTdjcTZ3Smo3dHJNTXBvN1MzUEZHUGpJbEdNNjh1WS1xMXp6MzRYYzdkUWFodHZiZVkwLWZnSElnWDNnUENQZVkzYmtWYUhud21XTlN2OGgtSl9yWmRpZVZMQWNQQ1A1akpIdHFOMklFbV9JTm01V0xlY0pWU0otbGlvUQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -18209,186 +18366,6 @@
     "jersey": "3",
     "headshot": null,
     "url": "https://www.espn.com/college-football/player/_/id/5404096/zay-williams"
-   }
-  },
-  {
-   "key": "680772f4d4d1ce06",
-   "type": "entered",
-   "player": "Jermaine Tyler Jr.",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Jermaine Tyler Jr. (Southeastern) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Southeastern",
-   "to": null,
-   "published_at": "2026-11-15T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "4228acff09aa0e02",
-   "type": "entered",
-   "player": "Colin Hurley",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Colin Hurley (Michigan) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Michigan",
-   "to": null,
-   "published_at": "2026-11-13T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "4fa156e9f80764e4",
-   "type": "entered",
-   "player": "Nate Marshall",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "EDGE Nate Marshall (Michigan) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Michigan",
-   "to": null,
-   "published_at": "2026-11-11T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141534",
-    "name": "Nate Marshall",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "DE",
-    "jersey": "94",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141534.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141534/nate-marshall"
-   }
-  },
-  {
-   "key": "c9d81a3bdfe9b7dc",
-   "type": "entered",
-   "player": "Kelvion Riggins",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Kelvion Riggins (Texas A&M) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas A&M",
-   "to": null,
-   "published_at": "2026-11-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "7623c72f7e8be8d6",
-   "type": "entered",
-   "player": "Dre Kirkpatrick Jr.",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Dre Kirkpatrick Jr. (Alabama) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Alabama",
-   "to": null,
-   "published_at": "2026-11-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5109274",
-    "name": "Dre Kirkpatrick Jr.",
-    "team": "Alabama Crimson Tide",
-    "team_short": "Alabama",
-    "abbr": "ALA",
-    "color": "#9e1b32",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "pos": "DB",
-    "jersey": "21",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5109274.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5109274/dre-kirkpatrick-jr"
-   }
-  },
-  {
-   "key": "af754e309e0e71a8",
-   "type": "entered",
-   "player": "Xavier Atkins",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Xavier Atkins (Auburn) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Auburn",
-   "to": null,
-   "published_at": "2026-10-20T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079309",
-    "name": "Xavier Atkins",
-    "team": "Auburn Tigers",
-    "team_short": "Auburn",
-    "abbr": "AUB",
-    "color": "#002b5c",
-    "alt": "#f26522",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "pos": "LB",
-    "jersey": "17",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079309.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079309/xavier-atkins"
    }
   }
  ]
