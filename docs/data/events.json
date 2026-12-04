@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "c4ba18e4800e084b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse football transfer portal tracker",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkZGZk1TMUl1bklqdzN0OHhjT3dKZTd6UC04djJYdGd1YVk0UGdfRkZTNWx3SnpPV1JsNC05U3JTaW9wNmJlNjhvbGRkQ3VvdHRvRjBwY3lhN3l2MjVZUnVHWkZpSVVNYldjUUs5QUlxV3ZkWTYwcmc5akNTT05DeXNDNjVSUGpRNzdqaWxuRy1XQ09hM1lKUEsxbUltdml6?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:29:30.000Z",
+   "first_seen_at": "2026-12-04T15:35:22.038Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkZGZk1TMUl1bklqdzN0OHhjT3dKZTd6UC04djJYdGd1YVk0UGdfRkZTNWx3SnpPV1JsNC05U3JTaW9wNmJlNjhvbGRkQ3VvdHRvRjBwY3lhN3l2MjVZUnVHWkZpSVVNYldjUUs5QUlxV3ZkWTYwcmc5akNTT05DeXNDNjVSUGpRNzdqaWxuRy1XQ09hM1lKUEsxbUltdml6?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3c0f2116b5d878b8",
+   "type": "news",
+   "player": "Speedy WVU",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Speedy WVU WR to Hit the Transfer Portal After One Year in Morgantown",
+   "url": "https://www.si.com/college/westvirginia/football/speedy-wvu-wr-to-hit-the-transfer-portal-after-one-year-in-morgantown",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:35:22.038Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/westvirginia/football/speedy-wvu-wr-to-hit-the-transfer-portal-after-one-year-in-morgantown",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "ea2db01500be3e5c",
+   "type": "news",
+   "player": "DI Men Undergrad",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Undergrad Transfer Portal Tracker for 2027",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+   "outlet": "Inside Lacrosse",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T13:45:00.000Z",
+   "first_seen_at": "2026-12-04T15:35:22.038Z",
+   "sources": [
+    {
+     "outlet": "Inside Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3FSa014LUs2QWJYaXl5NGRCVnRGaXRiSUEtU093cE1maTdZODB3bWFYdFVJR1dUVFo2NjNsb3F1cWxOb2c3ZVhsbmZnTjJXMjNPUnhOQ2xnaGFlQktpb0wxSUMtWnUzVlY4YjNWdmlySVZJeFgzU01ySTRodlBvNmtyTlZId1I3dFpmZnJidHdVWlZqMkc3MnBlbHBzdWstTHN1ODh3dXExVjlnYlJWUjRlU3puNjc1VXJnVUc4X0haUjFJ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4e5e895b6b74e5f1",
    "type": "entered",
    "player": null,
@@ -18193,90 +18262,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5119841.png",
     "url": "https://www.espn.com/college-football/player/_/id/5119841/dru-deshields"
    }
-  },
-  {
-   "key": "21957d8f99549318",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan State defensive lineman enters NCAA transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOblAxdEVpdFFadEVFWWFwRmdKVmhxVHdOZTlnWVljdGd5Tk9EMkRidFA2UVBQMUNhNXVMMDFPR3BRekJtaWQtLWJ2RmY0VVF3bzZScW93V1V3ZVFkdzduQkxGcDhBVm1TYk5PdnBZWU12UG9QZ3UtekVxTzRZMlhodzBwTHgwVVZ4dl93?oc=5",
-   "outlet": "AOL.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:12:42.000Z",
-   "first_seen_at": "2026-12-01T21:42:00.929Z",
-   "sources": [
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOblAxdEVpdFFadEVFWWFwRmdKVmhxVHdOZTlnWVljdGd5Tk9EMkRidFA2UVBQMUNhNXVMMDFPR3BRekJtaWQtLWJ2RmY0VVF3bzZScW93V1V3ZVFkdzduQkxGcDhBVm1TYk5PdnBZWU12UG9QZ3UtekVxTzRZMlhodzBwTHgwVVZ4dl93?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNERzS3p4MW5DellsS2pKQzVqZjByajB0Qy1tSGkzWVhuMkt4N0ExSEhBVC10UjVPNU5CNXFGak9ob05haFRNMW12QU1GUG5hWnQyaWdSUjlmYmIzVEJsVlZJTnBEUGF2TGt1QXlPMVBQNjJ5bFQ3UE5XUjhuYk1Ec1QtSU1SRzJIWUxYLTJ1b3ZiM2FPYjdvTXJFYU9VdjVKdW9jS2hULVI?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f0cdf5b7ad9e8ce5",
-   "type": "committed",
-   "player": "Namajay Thompson",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "NC State's NFL coaching experience makes impression on new WR commit Namajay Thompson",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcW1CeTVzWDVlN1BxSXo1ajhrMTBzY0k5M0pGNkFjQTZnWjhWQ2M4Tk5LOFdjMGFBbXVEU3FXTWk1MXJ4eFA5bnFmQ0VlRUd1Vk1seU5wN0tMOE5YWG1VaW1GSVY0YXBkQ0ttZG9qX3JHYTRzbkZmU19SbTJGSzZQaWNvN254eWZHblRNTXFlZFFXUWlyVzZ1YUZSZW9lbTNqX1cwXzBLcXJxZHNDR01ES0E2c3hlRjdEZFlxOU9rSFpYZlhiQUFQN3kxZVVRSlk?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:09:30.000Z",
-   "first_seen_at": "2026-12-01T21:42:00.929Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcW1CeTVzWDVlN1BxSXo1ajhrMTBzY0k5M0pGNkFjQTZnWjhWQ2M4Tk5LOFdjMGFBbXVEU3FXTWk1MXJ4eFA5bnFmQ0VlRUd1Vk1seU5wN0tMOE5YWG1VaW1GSVY0YXBkQ0ttZG9qX3JHYTRzbkZmU19SbTJGSzZQaWNvN254eWZHblRNTXFlZFFXUWlyVzZ1YUZSZW9lbTNqX1cwXzBLcXJxZHNDR01ES0E2c3hlRjdEZFlxOU9rSFpYZlhiQUFQN3kxZVVRSlk?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f0e9d659a6aa750c",
-   "type": "committed",
-   "player": "Majay Thompson",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Majay Thompson commits to NC State",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:04:34.000Z",
-   "first_seen_at": "2026-12-01T21:42:00.929Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3NEcjNPeDdwank4dEt1VUdHQk5IbERnZVJGaFZkWmEzMTJaX2lTdC11dlRsQzR4Z2lQV0dGSzd3allINEdnU2RXLUxxaF9LbDFiU2IxWHE5MzdtRFNtcDVENG5IUXRqdGRVVUFXcHhGeUZja2E0bldQSTZxaDU4OG96dXpxSTJDbEVXbQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/north-carolina-state/article/majay-thompson-wide-receiver-nc-state-commitment--293686061/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/north-carolina-state/article/majay-thompson-commits-nc-state-signing-day-293686061/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
