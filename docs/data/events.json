@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "de43ba3ef0540fcf",
+   "type": "rumor",
+   "player": null,
+   "position": "DL",
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Ohio State makes the cut for 2028 defensive line target",
+   "url": "https://www.landgrantholyland.com/ohio-state-recruiting/127564/ohio-state-makes-the-cut-for-2028-dl-target",
+   "outlet": "landgrantholyland.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T21:05:40.661Z",
+   "sources": [
+    {
+     "outlet": "landgrantholyland.com",
+     "url": "https://www.landgrantholyland.com/ohio-state-recruiting/127564/ohio-state-makes-the-cut-for-2028-dl-target",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "99b7828917579fbd",
+   "type": "entered",
+   "player": "Jacoby Mathews",
+   "position": "S",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "S Jacoby Mathews (Auburn) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Auburn",
+   "to": null,
+   "published_at": "2026-09-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T21:05:40.661Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4685465",
+    "name": "Jacoby Mathews",
+    "team": "Auburn Tigers",
+    "team_short": "Auburn",
+    "abbr": "AUB",
+    "color": "#002b5c",
+    "alt": "#f26522",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "pos": "S",
+    "jersey": "20",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4685465.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4685465/jacoby-mathews"
+   }
+  },
+  {
    "key": "05f5d11c164dbe20",
    "type": "entered",
    "player": null,
@@ -1411,6 +1471,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPblhJbVF6QTVqQktaRmh1NTJweHVSak5GU0pManEteVpoaDV2c04zazEyS1JYRWU2NXB1eVBidUw0YV82NW1vVUFYcWVlTmFvSUx4Y3dMdEdFWWI4NEJ0TnhQdFFpOElnZWdIUUlaNXNNdlFRaFZQV3oxc0g0MUZidVZqMWh0blAtSlhXM2REVmEtOTlSYWVVOHpBWGJLaTVhOXNv?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "gbmwolverine.com",
+     "url": "https://gbmwolverine.com/michigan-s-transfer-portal-exodus-starts-with-wide-receiver-andrew-marsh",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18324,80 +18389,6 @@
     "jersey": "17",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079309.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079309/xavier-atkins"
-   }
-  },
-  {
-   "key": "acc7d66d9008a804",
-   "type": "entered",
-   "player": "Brandon Caesar",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Brandon Caesar (West Virginia) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "West Virginia",
-   "to": null,
-   "published_at": "2026-10-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5149497",
-    "name": "Brandon Caesar",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "DL",
-    "jersey": "98",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5149497.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5149497/brandon-caesar"
-   }
-  },
-  {
-   "key": "1c58317e2bed4c89",
-   "type": "entered",
-   "player": "Chris Booker",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "IOL Chris Booker (Alabama) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Alabama",
-   "to": null,
-   "published_at": "2026-09-22T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5269389",
-    "name": "Chris Booker",
-    "team": "Alabama Crimson Tide",
-    "team_short": "Alabama",
-    "abbr": "ALA",
-    "color": "#9e1b32",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "pos": "OL",
-    "jersey": "73",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5269389.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5269389/chris-booker"
    }
   }
  ]
