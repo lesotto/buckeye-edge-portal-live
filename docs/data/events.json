@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "0fcefc8636429692",
+   "type": "entered",
+   "player": "Marcus Stokes",
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "ICYMI: Memphis football QB Marcus Stokes plans to enter transfer portal, per report - Yahoo Sports || Football News link Courtesy of Club Hot Ash Gentlemen's Club Pearl City Hawaii 2 Different Drink S",
+   "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3pzdz43hg2z",
+   "outlet": "@clubhotashadultbar.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T00:27:43Z",
+   "first_seen_at": "2026-12-04T17:35:22.195Z",
+   "sources": [
+    {
+     "outlet": "@clubhotashadultbar.bsky.social",
+     "url": "https://bsky.app/profile/clubhotashadultbar.bsky.social/post/3n3pzdz43hg2z",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5165807",
+    "name": "Marcus Stokes",
+    "team": "Memphis Tigers",
+    "team_short": "Memphis",
+    "abbr": "MEM",
+    "color": "#004991",
+    "alt": "#8e908f",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
+   }
+  },
+  {
    "key": "658e59e546243580",
    "type": "entered",
    "player": "Noah Vaughn",
@@ -1183,6 +1220,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/georgia-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/wright-state/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
     }
    ]
@@ -18278,29 +18320,6 @@
      "outlet": "columbiatribune.com",
      "url": "https://www.columbiatribune.com/story/sports/college/clemson/football/2026/12/01/clemson-football-tae-harris-transfer-portal-georgia-tech/93037629007/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "eb0268f44945c9cc",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Signing Day: USC's 2027 class ranks No. 1 in the Big Ten by average commit quality",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYm9XekRHWjNaajFDTkxRUWV0aUJfUTlFQ1dhRnVLeXU4S2NaM2V2S0NmMlUydXpxTmZlR2x6dFF0di1jTnM2eWJMUnNYUDVlNlZKeC1oaWNRLVVRRno3NUpDeWo0OHNCR2cyOHdBSWE0ZFRGSTh4NVoyMG5mQjQtVldsN0xKYkZYWFRPZGY3VTFmTzA4QjRCN3laTnl4MlRnNWk2Yng2NXVpX01WaWRjNGxMWXpxd1YxanF5WjllSWs?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:55:34.000Z",
-   "first_seen_at": "2026-12-01T23:42:00.523Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYm9XekRHWjNaajFDTkxRUWV0aUJfUTlFQ1dhRnVLeXU4S2NaM2V2S0NmMlUydXpxTmZlR2x6dFF0di1jTnM2eWJMUnNYUDVlNlZKeC1oaWNRLVVRRno3NUpDeWo0OHNCR2cyOHdBSWE0ZFRGSTh4NVoyMG5mQjQtVldsN0xKYkZYWFRPZGY3VTFmTzA4QjRCN3laTnl4MlRnNWk2Yng2NXVpX01WaWRjNGxMWXpxd1YxanF5WjllSWs?oc=5",
-     "source": "Google News"
     }
    ]
   }
