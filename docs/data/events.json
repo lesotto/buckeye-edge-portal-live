@@ -1,6 +1,98 @@
 {
  "events": [
   {
+   "key": "90bdd013ec3ff03f",
+   "type": "entered",
+   "player": "Another Michigan",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Another Michigan Football player is set to enter the transfer portal: www.maizenbrew.com/football/130...",
+   "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3u36gxd3l2o",
+   "outlet": "@maizenbrewsbn.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:11:00.769777Z",
+   "first_seen_at": "2026-12-04T15:15:22.300Z",
+   "sources": [
+    {
+     "outlet": "@maizenbrewsbn.bsky.social",
+     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3u36gxd3l2o",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "44ce34a393f056e3",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska WR, Son of 6-Time NFL Pro Bowler Set to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzNPTFlvaHJBejhUOE9jWVA1VVJxQksxQmNwZVZmRFliYmNGSXRVR3dFdU84VkxvTUlLbnJIa3VSQ0F5ME1OSmhoV2lVNTlTZzRSUTNhNG1KNW5vM3lELWo2X1lmNm55QzFvNGdGdU5KdlhaTGY3Y0pOdk1qUVNYdGJIRkRJMk5yTDBRVHhFZXRBRW9ONC1qVEc0TVpqRk5QWHdqVHI5WUVwbmw3a3lVLTJ3?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T15:06:21.000Z",
+   "first_seen_at": "2026-12-04T15:15:22.300Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzNPTFlvaHJBejhUOE9jWVA1VVJxQksxQmNwZVZmRFliYmNGSXRVR3dFdU84VkxvTUlLbnJIa3VSQ0F5ME1OSmhoV2lVNTlTZzRSUTNhNG1KNW5vM3lELWo2X1lmNm55QzFvNGdGdU5KdlhaTGY3Y0pOdk1qUVNYdGJIRkRJMk5yTDBRVHhFZXRBRW9ONC1qVEc0TVpqRk5QWHdqVHI5WUVwbmw3a3lVLTJ3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c15284f2e2e477dd",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "BM5: What's next for Buckeyes? | Who stays, goes? | Bowl opt-out?",
+   "url": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-podcast-293866165/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:15:22.300Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-podcast-293866165/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "a81bd8e111a3e432",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "The 2028 cycle is already running: Ohio State's streak, ND's pipeline, QB dominoes & more",
+   "url": "https://www.on3.com/rivals/news/the-2028-cycle-is-already-running-ohio-states-streak-nds-pipeline-qb-dominoes-more/",
+   "outlet": "on3.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:15:22.300Z",
+   "sources": [
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/rivals/news/the-2028-cycle-is-already-running-ohio-states-streak-nds-pipeline-qb-dominoes-more/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "339ff278334d2f4d",
    "type": "entered",
    "player": "Now No",
@@ -18149,118 +18241,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaU9LX1diUlBpV3dPaUk1elJ5cldMQkU4WlhBMklVVXU0UHpIdVFCcVdXVEFLV0Qyb2xiSnlCRDdQZzFrdmt1SHVHWGVlZ3hQWmJiSTVSaTFGZTRwSlNHazBmck9rLWNVREVqN0FsY0FIcHR6N1pRV3poR2RMWjVuUDFOUDMtMjlTMkFvZGNPVzdtUC1WTmdfRnFPT2Y1Zw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a47aa439a6213228",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "2026 Football Transfer Portal Tracker",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnd0V2VwSUNiLVA2U3B0eHZybTU2a2NXdm9TRHhXb3FNclByeG5kSllrWjFTcmZaXzhiQzlWZEg0VUtFaW0tNmRYNFpZZUdZY1hkS2ZvUXhhTzFlUVladnc1QWRUQXEwcXZSRFZYOXV1RGFIQkNaTXJlS2htXzdxN01vNzJmUWpCb0tCWXhVWkhkUnl6SXc4aWNZSE1IU0d0M2pDZXppRnRUYVJ6MldDa0ZXUE84UF9FQVE?oc=5",
-   "outlet": "The Daily Gopher",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:03:14.000Z",
-   "first_seen_at": "2026-12-01T21:22:01.118Z",
-   "sources": [
-    {
-     "outlet": "The Daily Gopher",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnd0V2VwSUNiLVA2U3B0eHZybTU2a2NXdm9TRHhXb3FNclByeG5kSllrWjFTcmZaXzhiQzlWZEg0VUtFaW0tNmRYNFpZZUdZY1hkS2ZvUXhhTzFlUVladnc1QWRUQXEwcXZSRFZYOXV1RGFIQkNaTXJlS2htXzdxN01vNzJmUWpCb0tCWXhVWkhkUnl6SXc4aWNZSE1IU0d0M2pDZXppRnRUYVJ6MldDa0ZXUE84UF9FQVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0J1R1VTWWlaRW5PUFBKSUNDRDFFc3dId0UwZndVVk5ZM1FIVUJlc2dvUjRnZXM5NVlwTzdUci1RYUMxNmlBc1JHamplY0FIazB1Q25jNXU0Z3BiWFU2M1Q0dUdTa19Pbi1yWHlMQWlQNjZPdmZiMHpqQm1pVjBqZlBwcXhqYVBjTGNuNFBBY2g2NFo0N3pSQzBZdDNjelo5YkRaQ19n?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/2026-football-transfer-portal-tracker-205759896.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1682b95f8e6bc386",
-   "type": "committed",
-   "player": "Tristin Hughes",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Blue-chip safety Tristin Hughes flips commitment back to Kentucky",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX0xIeHBfb2ZaVzFEajJFYXo0U1l4OWhidTV3MW4zVkdTY2F4V2lWT1FqNjk0SExSOUVNZ3Fud0RFeG1aT1RiNndFMkZ5Vk1XVlF0Ymh6ZEhVcG9NbVRSYUpvaFJjTWR3d0Z5N3Z2cDR6N29tdUZvNEd5YnhmMjg5M25BMjdFN1lXdFZpWVY0OEcwVzFmQzlTZDN0Mk1NY2JnLXJCRm5SbEV4dDF0Qkt0ZW1qbw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:49:55.000Z",
-   "first_seen_at": "2026-12-01T21:22:01.118Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX0xIeHBfb2ZaVzFEajJFYXo0U1l4OWhidTV3MW4zVkdTY2F4V2lWT1FqNjk0SExSOUVNZ3Fud0RFeG1aT1RiNndFMkZ5Vk1XVlF0Ymh6ZEhVcG9NbVRSYUpvaFJjTWR3d0Z5N3Z2cDR6N29tdUZvNEd5YnhmMjg5M25BMjdFN1lXdFZpWVY0OEcwVzFmQzlTZDN0Mk1NY2JnLXJCRm5SbEV4dDF0Qkt0ZW1qbw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0tFa1FkSzZFelhTc1lBalQ3ODB4clNHcERGVF81dWxnb2VFMk1ZdzlXbjE2M1J5YzNwTXRKUFdXQ25PQmNiZXJVamxpZ1VSbFJ3dXRNdFJkekNGcW9ZU3pKVi1kMmdBZHlkUzl5Rm5YRE1SSFg0ME5PMkx6ZW5hMGhxNXo5d05QU3drb19zMUJhSkpGMFRQWkZGMzNRc1BNWW9INWNpZExrMTBRdmc1X040OTQ4d2FvOHc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e79298f9e4daa646",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "College Football Transfer Portal Tracker · Live",
-   "url": "https://recruitsignal.ai/portal?src=ptk",
-   "outlet": "recruitsignal.ai",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-01T21:12:01.257Z",
-   "sources": [
-    {
-     "outlet": "recruitsignal.ai",
-     "url": "https://recruitsignal.ai/portal?src=ptk",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "recruitsignal.ai",
-     "url": "https://recruitsignal.ai/portal?src=product",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "9e151787b1956aaa",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Penn State Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:49:27.000Z",
-   "first_seen_at": "2026-12-01T21:02:00.471Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1dnQUx2LWtVTFJ2Zmp6TUtScVEycEVXcGE3THdUaUlPNURsdlB0bXowNWtqWHp5Z252Tl9nQUdhZ3lZN0pXUkNGWHAyOUJ1eUNRc1pWb240R3pleXd3ckkzSFdpRHdJU0lMcW1vRVNJcFpmWXV5Rk1wdkJTekZTcg?oc=5",
      "source": "Google News"
     }
    ]
