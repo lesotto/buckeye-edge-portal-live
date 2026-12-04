@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8f376cb71ae7402c",
+   "type": "withdrew",
+   "player": null,
+   "position": "S",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State withdraws from bowl game consideration, citing player health and safety concern",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONV9SemVXYzJSQU1JTUc3T1BXbGlkUERSVXhoVE5uSkxPM0Jnc1U1a2ZvSVVhcmhwTlljQTJmM3h6T01sb3BfZnZIZXV3QzVDSUdaQWFsVXFBTmRZV3huVlF6UWFGeHNxZmV6VzRtQm1SLU53ZndTcHV2LXU5UmpXY0Q5VTN3Qm1rSHpvZ2ZpN2ZZdUtfYWFPZ0E1TnVLUm1NQ2ZYUEVwNVVlTFF6MzRLMkpTbFJVZS1qMXdQcERNMlRLaVpTeHZWejBHR29Mek4ySm9TZEQwNmxnYUl0czcxc2huX0JKT3lPcHhDS1RXQ0hZVkJf?oc=5",
+   "outlet": "10TV",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:19:00.000Z",
+   "first_seen_at": "2026-12-04T20:25:41.080Z",
+   "sources": [
+    {
+     "outlet": "10TV",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONV9SemVXYzJSQU1JTUc3T1BXbGlkUERSVXhoVE5uSkxPM0Jnc1U1a2ZvSVVhcmhwTlljQTJmM3h6T01sb3BfZnZIZXV3QzVDSUdaQWFsVXFBTmRZV3huVlF6UWFGeHNxZmV6VzRtQm1SLU53ZndTcHV2LXU5UmpXY0Q5VTN3Qm1rSHpvZ2ZpN2ZZdUtfYWFPZ0E1TnVLUm1NQ2ZYUEVwNVVlTFF6MzRLMkpTbFJVZS1qMXdQcERNMlRLaVpTeHZWejBHR29Mek4ySm9TZEQwNmxnYUl0czcxc2huX0JKT3lPcHhDS1RXQ0hZVkJf?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "0761811fd89ed162",
    "type": "entered",
    "player": null,
@@ -3898,7 +3921,7 @@
    "player": "Jaire Rawlison",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "WVU Defensive Back Jaire Rawlison Announces Plans to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbl91UzhSd2pIbTFuRWRFdG5Pc2FJTEV3cVNTbzhlVVhLT05sRnM2bnlXMDJZYXhZV3hQbWducC0teWdPRWJhWDk4akVFNGpmLXFfZ1R6dkZuMThoakRTc3BfVGNmSnR4MlFrSW9rV0JMZGJuaDY1a3hQT0ZPM2IwWUFSVm96UWNReGJuaV9rU3Rjc2dwajJyN2haLWQtZDk4RnRMY1hZMkFYejN1QmJycUdDVV9CekdMQzZsS3ZFUzE?oc=5",
    "outlet": "Sports Illustrated",
@@ -3912,6 +3935,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbl91UzhSd2pIbTFuRWRFdG5Pc2FJTEV3cVNTbzhlVVhLT05sRnM2bnlXMDJZYXhZV3hQbWducC0teWdPRWJhWDk4akVFNGpmLXFfZ1R6dkZuMThoakRTc3BfVGNmSnR4MlFrSW9rV0JMZGJuaDY1a3hQT0ZPM2IwWUFSVm96UWNReGJuaV9rU3Rjc2dwajJyN2haLWQtZDk4RnRMY1hZMkFYejN1QmJycUdDVV9CekdMQzZsS3ZFUzE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/players/jaire_rawlison/919016",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18386,29 +18414,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJHWFN3ckdOeFNwQXVVcE1hNGtYVXlUNWVWWEZRXzdoZURBNHVTUnlDNWFUeW90UzNMZGhZamF2RFl6M1BjdmhOeTJOSHhZRTFTemh1MzllTTZVbG5xZUlkd2ZlR2s5bklEWUdQZDIzWEJlcnZfeHZnNjRPNXdwVFRFM19vTG93WnlDOXEtQUFtQVhVZ29SZGRXMDlubC1Ta3JSeUxYZXhFMzQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "709ce60ccb0c0a4b",
-   "type": "committed",
-   "player": "Ace Ace Herman-Dawson",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Huskies Get Late Commitment From Three-Star OL Ace Ace Herman-Dawson",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONlc2Nl9uQ1EtWDUtUjVpUTZydm4xVDJSUVd6S1lfdFRacGtiNlNfYi1ueFFlUWhZLXl3dXRSaW5MbmpFWW1yc21kY0syenNJaHNINjliODZ6TmhvcFBWd2UyS2hESWd4ejNSbFV3ZS0tOGhsU1dLeG8wSTF6QTVvRHZjdFZiQWdHOVdpM0haNmV3ODRmNlRFNkFwdmZOS2k2dGpmU1NZeWJvMm5LTFRZTkdZQjlWd0JqZVZHMk5NT3lwYTdjRXRTbzdVZF9ocWJhTVI1NUNHeUhqdHJUc24wMzlLNTlzR1NFRkl2YQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T02:19:28.000Z",
-   "first_seen_at": "2026-12-02T03:32:14.703Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONlc2Nl9uQ1EtWDUtUjVpUTZydm4xVDJSUVd6S1lfdFRacGtiNlNfYi1ueFFlUWhZLXl3dXRSaW5MbmpFWW1yc21kY0syenNJaHNINjliODZ6TmhvcFBWd2UyS2hESWd4ejNSbFV3ZS0tOGhsU1dLeG8wSTF6QTVvRHZjdFZiQWdHOVdpM0haNmV3ODRmNlRFNkFwdmZOS2k2dGpmU1NZeWJvMm5LTFRZTkdZQjlWd0JqZVZHMk5NT3lwYTdjRXRTbzdVZF9ocWJhTVI1NUNHeUhqdHJUc24wMzlLNTlzR1NFRkl2YQ?oc=5",
      "source": "Google News"
     }
    ]
