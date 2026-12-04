@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "efa8055a22f9c9a6",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1lBZ2JfaHNla0xlS19Nc0czSHg0cy1hWXFnZGRmME84eEZEZmlmMFRvTnl5bFF6MkItUGU1R0NLWnFpY1lQWGQ1RDlLX0xkYlZfYkh2VlFTQ012QktJU1dmSHB1SGJrM3NQZkNhQWdicHJqY0tnNHYzVUs2bUtCTA?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:34:22.000Z",
+   "first_seen_at": "2026-12-04T21:35:40.650Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1lBZ2JfaHNla0xlS19Nc0czSHg0cy1hWXFnZGRmME84eEZEZmlmMFRvTnl5bFF6MkItUGU1R0NLWnFpY1lQWGQ1RDlLX0xkYlZfYkh2VlFTQ012QktJU1dmSHB1SGJrM3NQZkNhQWdicHJqY0tnNHYzVUs2bUtCTA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7117290baeea62c8",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Won't Play in a Bowl Game: Buckeyes Withdraw After 8-4 Season",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Cc1RTV3NuTkkzRUpfc0pUemhxUVVLcm1ybDNNYTV5MHdCOEs3RjMxYUtSR2ZzMFJBQ2tv?oc=5",
+   "outlet": "Howl.Link",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:53:47.000Z",
+   "first_seen_at": "2026-12-04T21:35:40.650Z",
+   "sources": [
+    {
+     "outlet": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Cc1RTV3NuTkkzRUpfc0pUemhxUVVLcm1ybDNNYTV5MHdCOEs3RjMxYUtSR2ZzMFJBQ2tv?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "69b410ccdaefdd66",
    "type": "entered",
    "player": null,
@@ -75,7 +121,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State football hit with second transfer portal decision right after they opted out of bowl game contention",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXVqM011MHc1WUU3SmVsT016N2Nvei1MSWRwTXRtR1I3ZGdEMkg3WVNqa3lMb2xCLVFwc3Qza0h1cDFobVBvRHN6WEtGNGpteVhhTEc4N1E0TUhua3dsTUhIREJuQW1BdEpTakR6TGduOEZHR25VcFF6d3F4YWVPRWwwclpQUjNiQ0tEMmNFMWRhcDF1NERZazlzb0xoNkpSa0wzVmZvZ3F1MWJVeHFpVWZ2cFA5N3R1Z09wWndB?oc=5",
    "outlet": "A to Z Sports",
@@ -89,6 +135,11 @@
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXVqM011MHc1WUU3SmVsT016N2Nvei1MSWRwTXRtR1I3ZGdEMkg3WVNqa3lMb2xCLVFwc3Qza0h1cDFobVBvRHN6WEtGNGpteVhhTEc4N1E0TUhua3dsTUhIREJuQW1BdEpTakR6TGduOEZHR25VcFF6d3F4YWVPRWwwclpQUjNiQ0tEMmNFMWRhcDF1NERZazlzb0xoNkpSa0wzVmZvZ3F1MWJVeHFpVWZ2cFA5N3R1Z09wWndB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-second-transfer-portal-decision-no-bowl-game/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -98,7 +149,7 @@
    "player": "Eli Lee",
    "position": "LB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State LB Eli Lee entering transfer portal",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
    "outlet": "On3",
@@ -112,6 +163,16 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTzUxUnpFTTlPcnRpOFRoYTY0YlF4VmFTLTdHbHAyT0ZyamNRMXJVZGJ4Y2M1NVhVdlBvNHhmM1ZMSGdnV2ZaVVZKRzNoVjAybXlBazV1dlotVUxXRldJUVl6RlVWRFplRXhrZFJLb0V6b2Q1bzRZSE1Mbk1vbmNEUnhtbC1GdTVGSnJYY21ubTRSems1OFRhSjhIbkVnaE0?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Buckeye Sports Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlgtQmJ0QnNld2RWeWVuREY1Tjl1cVJNY0UtUmk0UHU4OEg0SFFtQXdIeWFiZnYxWG54bUxibXA2LUxuWGYzWWVZQnZObjhsakN2SHRoNzNZbkhDcllXMjcwYUVVQ21wUF8zNHNiVXcwNk5iM29fMXo3aVBENlpnZmdSanFqd2dxVmhZVnlfdldwNThGNkRjbg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-lb-eli-lee-entering-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1954,7 +2015,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Auburn Tigers Transfer Portal Tracker: Who's Leaving, Who's Entering Program in 2027",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTJWNUc1bzl6QzU3cGQ1cFlDT0xmWFJSN01IM3ZCYzFmQ3dBMklwWV9rM3NLTlppWHR2SkZ5cFB1d1gySHFuYzBsMnpHLTNXMmdzbnZTMTVydDJWWGRZWVNkUjVSUllyV3poT0cxWVVWU1Z2OWFDNEYzT2p2bnQ5dEc0RmtqUTJuZkQ1MlZB?oc=5",
    "outlet": "Sports Illustrated",
@@ -1968,6 +2029,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQTJWNUc1bzl6QzU3cGQ1cFlDT0xmWFJSN01IM3ZCYzFmQ3dBMklwWV9rM3NLTlppWHR2SkZ5cFB1d1gySHFuYzBsMnpHLTNXMmdzbnZTMTVydDJWWGRZWVNkUjVSUllyV3poT0cxWVVWU1Z2OWFDNEYzT2p2bnQ5dEc0RmtqUTJuZkQ1MlZB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/auburn-tigers-transfer-portal-tracker-163001386.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18293,66 +18359,6 @@
    "outlet": "CollegeFootballData (official list)",
    "source": "CFBD",
    "from": "Lake Erie",
-   "to": null,
-   "published_at": "2026-11-17T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "b235f33a7495b4ce",
-   "type": "committed",
-   "player": "Jerome Myles",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Jerome Myles (Texas A&M) committed to Utah",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas A&M",
-   "to": "Utah",
-   "published_at": "2026-11-17T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T05:02:14.732Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5148650",
-    "name": "Jerome Myles",
-    "team": "Texas A&M Aggies",
-    "team_short": "Texas A&M",
-    "abbr": "TA&M",
-    "color": "#500000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-    "pos": "WR",
-    "jersey": "80",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148650.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5148650/jerome-myles"
-   }
-  },
-  {
-   "key": "411f7dc1b5af2dc1",
-   "type": "entered",
-   "player": "Isaiah Padello",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Isaiah Padello (Missouri Southern State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Missouri Southern State",
    "to": null,
    "published_at": "2026-11-17T00:00:00.000Z",
    "first_seen_at": "2026-12-02T05:02:14.732Z",
