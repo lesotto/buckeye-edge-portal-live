@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "19e57acbc33881be",
+   "type": "news",
+   "player": "Market Works",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "The College Football Transfer Portal in 2027: How the Market Works and What Every Conference Needs | Yardbarker",
+   "url": "https://www.yardbarker.com/college_football/articles/the_college_football_transfer_portal_in_2027_how_the_market_works_and_what_every_conference_needs/s1_17668_44662193",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-04T15:55:21.903Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/the_college_football_transfer_portal_in_2027_how_the_market_works_and_what_every_conference_needs/s1_17668_44662193",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0fc62515e02ef4ec",
    "type": "committed",
    "player": null,
@@ -144,7 +167,7 @@
    "player": "Jamar Browder",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan Football WR Jamar Browder entering the transfer portal",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
    "outlet": "Maize n Brew",
@@ -158,6 +181,16 @@
      "outlet": "Maize n Brew",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Wolverines Wire",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcTM5dHJhQlZ1YnNiVFh3VHhGbnpTSWdpbW9jMG1YdHcyMFJEY0ZKQ09tV1VaSmx0ZW5YUTFUeWtUXzA3ZFJBNGNJNkVLbEVzd2FpcDFyZ1FSY1RQVXU0ZmRqenVxdGc5LXR6bVU2RDVIRlJYMzBDQkJ1Szc0dkNid0ttc1ZDUmRZZFBOYm1QTmJwZlVZNVl1eVJxSGtySVlEa3FvTUwtbTZCZFFpSDFITHFfZ3FtM1ZYTTRtem9CVDdrSzNScEtCYVNyeVZIZXdDRDNsMUNMNmdTZ0QzRXpqTzVpSF94cXR1Zi1qYk1PVHpVYUJ6dGFsQmZWWlE2c0FW?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/michigan/football/michigan-football-wr-jamar-browder-makes-transfer-portal-decision",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -10072,7 +10105,7 @@
    "player": "Gabe Jenkins",
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Colorado football safety commit Gabe Jenkins flips to ACC school",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOEN6STUtN2s0aVgxa2dwMUowU2ZBNExnMUF5QW5JcHF6bTBYaEpXNy1RQmh4X2VGNmNVcXFYYldsalB4anZoWlVvWndMZjJBWGtIQ0UzUldJM1hRaVZOT29hdEdraVFZMTM1b1pNenJaTHZkU2tyNWM2aUtVamxxRHlZVzdQOXluMGlWb0dOSFlBM2V2SE5tSXlmS2s5QkwtbjE5Y3c2R2FhVDdDbkJINzJmR2d0aloyWi05Y0tmQ3ZFTDY0UHowSnk1ZnRJNVVRVkhkUDQxRWpaUXZORzNlNXQ3UzNpU2YwRjM0UTlzTzZ6cHk0ckdOSWpyNTZGNWhHTkRjNUw1ejY5dw?oc=5",
    "outlet": "Buffaloes Wire",
@@ -10085,6 +10118,11 @@
     {
      "outlet": "Buffaloes Wire",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOEN6STUtN2s0aVgxa2dwMUowU2ZBNExnMUF5QW5JcHF6bTBYaEpXNy1RQmh4X2VGNmNVcXFYYldsalB4anZoWlVvWndMZjJBWGtIQ0UzUldJM1hRaVZOT29hdEdraVFZMTM1b1pNenJaTHZkU2tyNWM2aUtVamxxRHlZVzdQOXluMGlWb0dOSFlBM2V2SE5tSXlmS2s5QkwtbjE5Y3c2R2FhVDdDbkJINzJmR2d0aloyWi05Y0tmQ3ZFTDY0UHowSnk1ZnRJNVVRVkhkUDQxRWpaUXZORzNlNXQ3UzNpU2YwRjM0UTlzTzZ6cHk0ckdOSWpyNTZGNWhHTkRjNUw1ejY5dw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "SuperWest Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSzlEclZEc25IVTgyMU96cGFUazVWVl9wTFRkZHVpNV8yVTU4b25WdVk3ZXNvNzl0SlFqT0Y0MUxZamw3anlpWGd0WVMxNXh2VTFidTgzU0J3ZlEwZEJfY2kwbXR2N1RmNThUdzNtUWpYWXNDMk1pLWRZUE9BSWwzSWJaU0ZYZFdueGpCRnJPdlE4M1ZENkhSVw?oc=5",
      "source": "Google News"
     }
    ]
@@ -16348,6 +16386,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd2phMDlZdWVaOVhLdEFZYzFJRUdNRjQyLUR0NGgyeTNXN25NSzc5Y21WcmozNlVPbjA3djJiNjQzZUlLQVNkekNZemRBSFJER01rcVdrYWZzZzJxNXJhZ1g1REVyQmRzQ18wTktndVR4ZllYaE85d0ZMN0JhV1ZMVkNKVDI2eEZra2c3X19DV2t6ODk1Ni1tWTdR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXZ0bnlxb1gyWkF4RkhmMzI3WHdDQS1OZ2NzTENpNGxLOUVYN0lvWnlaTHBoajRfbEc0TVJLRVVURUpKVkxLQmlTdEtuUUtrSThGTHlISHM4Rml6VDB1SmRpbDljRmw4YnllZEVjck9Sai1aWGZYNEllc2lROWV5c0phaHRFTnQ1dU5ZV182MkRGUUlMZDJPd1pYdlZDRGR5elZzVkY1SlVzQ3NmSFZHRVhKYlg3bnM?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18223,29 +18266,6 @@
      "outlet": "essentiallysports.com",
      "url": "https://www.essentiallysports.com/ncaa-college-football-news-former-ohio-state-wr-enters-transfer-portal-after-one-year-under-brian-hartline-bryson-rodgers/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "b5874e28073dcb8b",
-   "type": "news",
-   "player": "Depth Charts",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "CFB Roster Builder 2026: College Football Depth Charts, Transfer Portal & Recruiting",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLUc4ay1xaUJVMlZVWnAtUlFmTzJmbW1wa3N6dnluNXlLNkQ3MXRGVFk0T0VSRkthcTQ1M1NWLWJMRlcxTmk3ZTJkcFBIVW5ka1JvMw?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:50:49.000Z",
-   "first_seen_at": "2026-12-01T21:52:01.098Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLUc4ay1xaUJVMlZVWnAtUlFmTzJmbW1wa3N6dnluNXlLNkQ3MXRGVFk0T0VSRkthcTQ1M1NWLWJMRlcxTmk3ZTJkcFBIVW5ka1JvMw?oc=5",
-     "source": "Google News"
     }
    ]
   }
