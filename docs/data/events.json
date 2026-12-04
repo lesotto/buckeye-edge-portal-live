@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "568ca2ce2218429e",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football QB enters transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXpna21CTC1SRXp2dm90RGJVNGM3c3FodVZoZ1ctT0JGeGhNanFhYUJBTkZsX1ZGMTQwMkhjOENtdXpuZU1IYXZDUTB5MUZiYlN6ZW1iY1FWckthNFkxMThya3p5SmFkNkJqUXdwSE1xV3FVdEpfdmdDYUJYbHZ5UFpKUQ?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:26:00.000Z",
+   "first_seen_at": "2026-12-04T00:54:33.374Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXpna21CTC1SRXp2dm90RGJVNGM3c3FodVZoZ1ctT0JGeGhNanFhYUJBTkZsX1ZGMTQwMkhjOENtdXpuZU1IYXZDUTB5MUZiYlN6ZW1iY1FWckthNFkxMThya3p5SmFkNkJqUXdwSE1xV3FVdEpfdmdDYUJYbHZ5UFpKUQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ce8ecd14b396c678",
    "type": "entered",
    "player": null,
@@ -18472,39 +18495,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159067.png",
     "url": "https://www.espn.com/college-football/player/_/id/5159067/jareylan-mccoy"
    }
-  },
-  {
-   "key": "7b0657f63aba10fa",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas cornerback to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMUt3NFRsOHBpT1hfQ3czdTJtaXE4TVdIdDJBX2xwejFuaHRfU1RLaE9NOFZkdkdPNG5MTXdhbGx3V3I2ZXlET0lZQVdTTHp4U2ZlOVlTaWYtZ0xHUWVwbXFMTGhZeElfdlA3cG5PMk9xTWt0cEJHbzBUaHNDVTBXN1V0ekQtTThpcW9DMUpfcmluYkhpdHVidEx3WUUyOGlxN3NnYVF6dW9DYTA3enFXUnJzWUJ5QlhpWHItVTQ2Tlp3Y2RpQnk4SzV1V1oxUmVYNlZZemFTNEZZZ2dQOURxNG9aMnY4c2FE?oc=5",
-   "outlet": "Longhorns Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T16:33:00.000Z",
-   "first_seen_at": "2026-12-01T17:21:44.471Z",
-   "sources": [
-    {
-     "outlet": "Longhorns Wire",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMUt3NFRsOHBpT1hfQ3czdTJtaXE4TVdIdDJBX2xwejFuaHRfU1RLaE9NOFZkdkdPNG5MTXdhbGx3V3I2ZXlET0lZQVdTTHp4U2ZlOVlTaWYtZ0xHUWVwbXFMTGhZeElfdlA3cG5PMk9xTWt0cEJHbzBUaHNDVTBXN1V0ekQtTThpcW9DMUpfcmluYkhpdHVidEx3WUUyOGlxN3NnYVF6dW9DYTA3enFXUnJzWUJ5QlhpWHItVTQ2Tlp3Y2RpQnk4SzV1V1oxUmVYNlZZemFTNEZZZ2dQOURxNG9aMnY4c2FE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "star-telegram.com",
-     "url": "https://www.star-telegram.com/sports/article318338676.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "longhornswire.usatoday.com",
-     "url": "https://longhornswire.usatoday.com/story/sports/college/longhorns/football/2026/12/01/texas-football-transfer-portal-hayward-howard-jr-enter/93032729007/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
