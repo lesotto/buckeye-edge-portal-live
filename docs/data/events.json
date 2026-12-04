@@ -1,12 +1,81 @@
 {
  "events": [
   {
+   "key": "a7e1c0fe3c637663",
+   "type": "withdrew",
+   "player": "Charmin Soft",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Charmin Soft.",
+   "url": "https://bsky.app/profile/jtwashin.bsky.social/post/3n3unpg4fsk2v",
+   "outlet": "@jtwashin.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:42:39.755Z",
+   "first_seen_at": "2026-12-04T20:45:40.564Z",
+   "sources": [
+    {
+     "outlet": "@jtwashin.bsky.social",
+     "url": "https://bsky.app/profile/jtwashin.bsky.social/post/3n3unpg4fsk2v",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "cd08c3b0d6b475e0",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State football withdraws from bowl consideration",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
+   "outlet": "The Columbus Dispatch",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:24:00.000Z",
+   "first_seen_at": "2026-12-04T20:45:40.564Z",
+   "sources": [
+    {
+     "outlet": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e61150cd0cba45bf",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State withdraws from bowl game consideration",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDFhUXVnRlVlZG9NMkxfUzZ3VWtYNHIySzhwLUgxZnFHZW42czBOcXdOTXVlMkxrZkRmVld5bWtQdy1XNHdnalZacFM4QWFJOHIzWTVqcHB1SXlmX3dObUJEX0VQVG1kUEtTc0MxU2dtVFZvUHlUWk5Ib2VycnpQazlhN3QtTXU5bmVVZF9lX1VVQmpaWEd6SE1LU1NyUi1VeWtldE1PLWY?oc=5",
+   "outlet": "Spectrum News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:11:00.000Z",
+   "first_seen_at": "2026-12-04T20:45:40.564Z",
+   "sources": [
+    {
+     "outlet": "Spectrum News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDFhUXVnRlVlZG9NMkxfUzZ3VWtYNHIySzhwLUgxZnFHZW42czBOcXdOTXVlMkxrZkRmVld5bWtQdy1XNHdnalZacFM4QWFJOHIzWTVqcHB1SXlmX3dObUJEX0VQVG1kUEtTc0MxU2dtVFZvUHlUWk5Ib2VycnpQazlhN3QtTXU5bmVVZF9lX1VVQmpaWEd6SE1LU1NyUi1VeWtldE1PLWY?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "4630177cea6ad8bb",
    "type": "withdrew",
    "player": "NFL Draft",
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State withdraws from bowl consideration, citing injuries, NFL Draft and portal",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
    "outlet": "The New York Times",
@@ -20,6 +89,11 @@
      "outlet": "The New York Times",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "@nytimes-news.bsky.social",
+     "url": "https://bsky.app/profile/nytimes-news.bsky.social/post/33fnj4dly4i6t",
+     "source": "Bluesky"
     }
    ]
   },
@@ -929,6 +1003,11 @@
     {
      "outlet": "usatoday.com",
      "url": "https://www.usatoday.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "courierpress.com",
+     "url": "https://www.courierpress.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18293,104 +18372,6 @@
      "outlet": "WHAS11",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDRXcFlLeVN0SDM5d3pIR3FEUjc2Tm1VX205Z3B4dUllb0R6OWpNOHJ6ME1mRzdmMXRneUdNelRLQ2p0Ynp4MXd6V21oRFYwOW83ZjBvRllUNXE5WHB0VmJWczNGTVlETXhxbjBMVUVFQjNGb25OVmFubkJMcFZfLW1PZVlUbFQtTFVSbGhzbjdzUllrM2xyeWEwVHBuQ2NTVkd4bC1GOFVwdlpYNXB5MDBOVW5VX0RyaTkxVy1PUDJkdUhpTGZtM2lkNWM?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4a8dfe8cec50fcf4",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida Gators 2027 outgoing transfer tracker",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T19:08:31.000Z",
-   "first_seen_at": "2026-12-02T04:22:14.734Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGlDREtKa0hhMXFBdEJaMkU0Y2kwWnd1VWpkYkFFdFdSQ2RaaFQxYXlfZjZqellCY0h2UUZuZnZ5QVpCQUdOcGt0ajIzYkJsZFpsUmtuMGcwc3owcUExVXhEb1BWbnlRbzAzbC1PeVpsZFdWMnEwc09mNndGZTJ3RlFpRE83ZjItZG81eS1fNVJNcHZDVHo3ZmZpZnRxdU81UV9HbnpRYWRZUnRyRWE5MkpVSENMWV9mMzhv?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida/longformarticle/florida-gators-football-2027-outgoing-transfer-tracker-293702530/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/longformarticle/florida-gators-football-2027-outgoing-transfer-tracker-293702530/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "abcccb9a11b26768",
-   "type": "entered",
-   "player": "Layton Starks",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Ball State EDGE Layton Starks will get plenty of attention in the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQzlRem9OYWpKU3NqLUwzakFEemlvUGtMZVk4dEZYWGM3d1BmX3hhNW5MdHJNMHRZM05DcV9teUdpdlNyUjh4V0IxQWRhRk96aWVTUmJmZmR6LVg5YTJKa1JtcVpRbFh3ek5kRlNCQ19rQWpBTkV3cmpVdGgtdENKbzVNRVpGdl8xSmt0VkNtTm0yQXNpZ2V4MU4xeEZJM1c1eWVuN09Nc09vQ2dBOGhtMzd6eHdwVmVkZ3Q4eHlsNUdsVm45ZFNNZkktQ1ItdTVHUkJtVkJ1ckRaNDI4MlhDajdMWlNBZFU?oc=5",
-   "outlet": "Yardbarker",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T04:05:51.000Z",
-   "first_seen_at": "2026-12-02T04:12:15.131Z",
-   "sources": [
-    {
-     "outlet": "Yardbarker",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQzlRem9OYWpKU3NqLUwzakFEemlvUGtMZVk4dEZYWGM3d1BmX3hhNW5MdHJNMHRZM05DcV9teUdpdlNyUjh4V0IxQWRhRk96aWVTUmJmZmR6LVg5YTJKa1JtcVpRbFh3ek5kRlNCQ19rQWpBTkV3cmpVdGgtdENKbzVNRVpGdl8xSmt0VkNtTm0yQXNpZ2V4MU4xeEZJM1c1eWVuN09Nc09vQ2dBOGhtMzd6eHdwVmVkZ3Q4eHlsNUdsVm45ZFNNZkktQ1ItdTVHUkJtVkJ1ckRaNDI4MlhDajdMWlNBZFU?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5194668",
-    "name": "Layton Starks",
-    "team": "Ball State Cardinals",
-    "team_short": "Ball State",
-    "abbr": "BALL",
-    "color": "#ba0c2f",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
-    "pos": "LB",
-    "jersey": "11",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5194668.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5194668/layton-starks"
-   }
-  },
-  {
-   "key": "46033137ee24fea7",
-   "type": "visiting",
-   "player": null,
-   "position": "EDGE",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State visits No. 18 Nebraska after Bynum's 27-point game",
-   "url": "https://apnews.com/article/mens-college-basketball-ohio-state-buckeyes-nebraska-cornhuskers-nebraska-college-basketball-547212caa6724cd3a86d4631ac46c346",
-   "outlet": "apnews.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T04:12:15.131Z",
-   "sources": [
-    {
-     "outlet": "apnews.com",
-     "url": "https://apnews.com/article/mens-college-basketball-ohio-state-buckeyes-nebraska-cornhuskers-nebraska-college-basketball-547212caa6724cd3a86d4631ac46c346",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "myfox28columbus.com",
-     "url": "https://myfox28columbus.com/sports/ohio-state-visits-no-18-nebraska-after-bynums-27-point-game",
-     "source": "Perplexity Search"
     }
    ]
   }
