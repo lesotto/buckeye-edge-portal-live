@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "key": "b7a080f4fed0618b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "Ohio State’s transfer portal shopping list for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTnl4Z3JwQmEtb3F0YlNuazBKcDdpNGw5OEVJSmFLYjV4MTZ4U1gxWW5GamVtQm9qZjRhaXctcXJFTnVSQ0dxMXpvTXc2QTh3azJscS01ZGJrUk5IRXhQR09NVHdkWjg2YkJMOER3dVdiWFFrVlpYOVVRVTc3Qk5uTzUxR0RLRk9Xa2szQ3RwN1p3OENaYTMzWVpzMkhxWGhLSmR3?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:31:00.000Z",
+   "first_seen_at": "2026-12-05T14:46:31.990Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTnl4Z3JwQmEtb3F0YlNuazBKcDdpNGw5OEVJSmFLYjV4MTZ4U1gxWW5GamVtQm9qZjRhaXctcXJFTnVSQ0dxMXpvTXc2QTh3azJscS01ZGJrUk5IRXhQR09NVHdkWjg2YkJMOER3dVdiWFFrVlpYOVVRVTc3Qk5uTzUxR0RLRk9Xa2szQ3RwN1p3OENaYTMzWVpzMkhxWGhLSmR3?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Land-Grant Holy Land",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWR5bTlNNlRnLXJidWpNdEU4UkkyWXFzZHByWVNJRi16NTdUT3o3STZ0dlJrOHNzak9wenh6V1pZY2JBS1RMU0JZSlNKYlY3R2laQXZKeVBCSWtYYXFoX1NkZjRKc3A1dVA2X1NNSlU2blFMRDhjWGRubjhpdTB1SnhDTm5HQVd6QWcxSHhKV2NZM1pyT3JFdlI3U1dQYjRCOEFUYVh3b3BONVl1U1VySw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "landgrantholyland.com",
+     "url": "https://www.landgrantholyland.com/ohio-state-football/127542/ohio-states-transfer-portal-shopping-list-for-2027",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "858487888cac55ed",
+   "type": "news",
+   "player": "TomOrrow Morning",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "BONUS: With No Bowl, What's Next For Ohio State Football? | Buckeyes TomOrrow Morning",
+   "url": "https://podcasts.apple.com/us/podcast/bonus-with-no-bowl-whats-next-for-ohio-state-football/id1635745525?i=1000805874168",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T14:46:31.990Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/bonus-with-no-bowl-whats-next-for-ohio-state-football/id1635745525?i=1000805874168",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "baf49f7f9b3db5b7",
    "type": "committed",
    "player": null,
@@ -18999,52 +19055,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmx5R3FJMUpRMTJLVS1paXA0bURGUjRXMTNHR1QtbmszUk1YZFF3NElNYUxQSERmQW5aVnVhMjNHSUpzZTlLUWpPNlBWcmxxdjFNbWRyMGc3VmpyNENzYUJkWElBSldkUlAtNjNhbEhydUVPVUJoMFhIVUdkT1Y1RjJsX3h6UlZNSGxaX0dIYlN6ZFhOTmV4di1qaC1sLXFmYUlONmloNlpJX3d1V01fRV9QX0d3QQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e5600f6a817bd9e3",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Gators Set to Lose Former 4-Star Recruit to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUlmd055eWNSdVl2UmYyQ21pb0N5cmo1QjZ6aFVBSkM3bVVGdE5SUnBFSEU4cGxrbGZEVGpqOE9zMVh6cUloY0xmRVd0a0FUSVlQQUtyc3ZXQW51ZElqR2dnQWNpSGh2d3lYNWhHWDN5bHB2YUs4cXN3QzdReWZNekJBOWg0Q1B5TVlPVVM1VXZYbFRiZGtzZUNoVGRJd0JLNldrQ0o3RQ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:24:45.000Z",
-   "first_seen_at": "2026-12-03T09:54:01.448Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRUlmd055eWNSdVl2UmYyQ21pb0N5cmo1QjZ6aFVBSkM3bVVGdE5SUnBFSEU4cGxrbGZEVGpqOE9zMVh6cUloY0xmRVd0a0FUSVlQQUtyc3ZXQW51ZElqR2dnQWNpSGh2d3lYNWhHWDN5bHB2YUs4cXN3QzdReWZNekJBOWg0Q1B5TVlPVVM1VXZYbFRiZGtzZUNoVGRJd0JLNldrQ0o3RQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5f9f3c7323c5b58f",
-   "type": "entered",
-   "player": "In One",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kansas State Wildcats Reel In One Of Best Recruiting Classes In Years",
-   "url": "https://sports.yahoo.com/college-football/articles/kansas-state-wildcats-reel-one-000046976.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T08:34:01.275Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-wildcats-reel-one-000046976.html",
-     "source": "Perplexity Search"
     }
    ]
   }
