@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bf56bcd70292299e",
+   "type": "committed",
+   "player": "Jason Eck",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "TCU, Jason Eck win huge recruiting battle over Baylor as Kobe Haynes signs with the Frogs",
+   "url": "https://247sports.com/college/tcu/article/tcu-horned-frogs-kobe-haynes-baylor-bears-signs-293866955/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T15:26:31.934Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/tcu/article/tcu-horned-frogs-kobe-haynes-baylor-bears-signs-293866955/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d1932dfd6e9b7f16",
    "type": "committed",
    "player": "Acely Brown",
@@ -12197,6 +12220,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-state/article/fsu-qb-kevin-sperry-transfer-portal-293872443/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/stanford/article/fsu-qb-kevin-sperry-transfer-portal-293872443/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -19041,39 +19069,6 @@
      "outlet": "espn.com",
      "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "06bfaa903eac97f5",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Purdue football's signing day flip of Georgia commit shows 'night and day' difference in resources",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaG91ZjlyZGtaRElna19iYzU4TXg5bWlnbEIxdy0xYzhjbm90S3BkSWlmbDBJMEFtTXFrTkdPNFpxcEhxNTA5M2loY2xLdE53YXVrWjE4RklsQTRUUDRfa2I0NldSLXVidUhQSmRkSWtlODNJRk5fYURISjNHRjlfWEZFS2RxNFBhUkxOT2RKXzhOUFNFRWk1UXdlTXdNTks5c2hyTV82TkVOc1FPSTNYbktMeFNTWDlqR2t1d1Z1aWR1Y3NZMUwxUXZob0wwcXRjRjRNTUNLM1FQaEJJSlFINnQzYlNvVHNESTJjTDJtREUtU0JWT0JDZkJPcw?oc=5",
-   "outlet": "IndyStar",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T09:47:00.000Z",
-   "first_seen_at": "2026-12-03T10:44:02.007Z",
-   "sources": [
-    {
-     "outlet": "IndyStar",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaG91ZjlyZGtaRElna19iYzU4TXg5bWlnbEIxdy0xYzhjbm90S3BkSWlmbDBJMEFtTXFrTkdPNFpxcEhxNTA5M2loY2xLdE53YXVrWjE4RklsQTRUUDRfa2I0NldSLXVidUhQSmRkSWtlODNJRk5fYURISjNHRjlfWEZFS2RxNFBhUkxOT2RKXzhOUFNFRWk1UXdlTXdNTks5c2hyTV82TkVOc1FPSTNYbktMeFNTWDlqR2t1d1Z1aWR1Y3NZMUwxUXZob0wwcXRjRjRNTUNLM1FQaEJJSlFINnQzYlNvVHNESTJjTDJtREUtU0JWT0JDZkJPcw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "indystar.com",
-     "url": "https://www.indystar.com/story/sports/college/purdue/2026/12/03/purdue-football-recruiting-flip-alius-mayo-georgia-roster-resources-class-coach-barry-odom/93060317007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Courier & Press",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVGJzVnppZENiZHpCSlVMRnBITUQ3Q0MzemhER28xMkRSdjQ3Q0V1aXdCN3dFRk00ZTkxYlYwVFMyMnk2aHlOTHFLaUoxZWI5b3dsTzVtUy00Unl1dzBCeFZKUTdKX2o5SnpZazJVMjA0MW1xVV9fQ3hyNWhwaExma2pxMXlNYjZGQnJKWDRLWllzZGEyN0l2bDlaRThCUVhZV08yb2tlemVqRGV1YVBBLU9Za2JaN0xPS2x0TTAxaXlOaDI2VzJuTF9rZXl5OU9zYm1TV01TTDFDX3VLSTBjbkIyQnpvTG1iSlNJTFlsU3hXcDBBT1hvN0c2bHF3eUFj?oc=5",
-     "source": "Google News"
     }
    ]
   }
