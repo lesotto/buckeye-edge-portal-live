@@ -1,12 +1,58 @@
 {
  "events": [
   {
+   "key": "6f31220d3671854e",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State's first entry into the Transfer Portal is not a surprise",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGFyUXQxeDhZWkdCcjhGUGp0VzR6OE5VbUk4dm4wTXdQelFKZWsydzg3czZJWFBRTGxNUnozdnN0dEtwUHV1RG1QN2RNS1h1QS0xVDB2R3ZWMERqTmk1ZXdIeTJEN1M1akdvdEFQLVF3VEx1U0xPVVQtWVRXUHBtd1MtMy0yQU5DdXdvVFNkNllKc2FBZVJGQi1n?oc=5",
+   "outlet": "Scarlet and Game",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T12:00:03.000Z",
+   "first_seen_at": "2026-12-05T12:16:16.003Z",
+   "sources": [
+    {
+     "outlet": "Scarlet and Game",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGFyUXQxeDhZWkdCcjhGUGp0VzR6OE5VbUk4dm4wTXdQelFKZWsydzg3czZJWFBRTGxNUnozdnN0dEtwUHV1RG1QN2RNS1h1QS0xVDB2R3ZWMERqTmk1ZXdIeTJEN1M1akdvdEFQLVF3VEx1U0xPVVQtWVRXUHBtd1MtMy0yQU5DdXdvVFNkNllKc2FBZVJGQi1n?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4818be6d69f80a3d",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Gators to Lose Veteran OL to NCAA Transfer Portal",
+   "url": "https://www.si.com/college/florida/football/gators-to-lose-veteran-ol-to-ncaa-transfer-portal-01m915gsvnbn",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T12:16:16.003Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/florida/football/gators-to-lose-veteran-ol-to-ncaa-transfer-portal-01m915gsvnbn",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a5cbd13f69b2833a",
    "type": "news",
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kent State football transfer portal tracker",
    "url": "https://www.beaconjournal.com/story/sports/college/kent-state/2026/12/05/kent-state-football-transfer-portal-news/93093772007/",
    "outlet": "beaconjournal.com",
@@ -19,6 +65,11 @@
     {
      "outlet": "beaconjournal.com",
      "url": "https://www.beaconjournal.com/story/sports/college/kent-state/2026/12/05/kent-state-football-transfer-portal-news/93093772007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93093772007?channel=med415",
      "source": "Perplexity Search"
     }
    ]
@@ -18943,62 +18994,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcVo4ay00UlBQVjFBaWtZTVNubTVkVmx6VmFSenYwZXNLLWZnSHF2am9PYUNEVVNxUG0yZTZUaW8yaWk1YldtYW1HNmtrMXdIOVdqd2VQWGVhVk53TjlmY1pEWUxjS1NxSDN3N01EN19ZRXl3TjVteWlsd0tMbU1BYlVSVC1xRnU5anRRNVlSUWRadTN0RTJzZVZ1Q3Q3bGRxM05GVi00cng?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "eaff238071e4e2ed",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "OSU Insider- Massive Super Star Returning To Ohio State?? Signing Day!!",
-   "url": "https://podcasts.apple.com/us/podcast/osu-insider-massive-super-star-returning-to-ohio-state/id6826310600?i=1000805376662",
-   "outlet": "podcasts.apple.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T04:43:47.017Z",
-   "sources": [
-    {
-     "outlet": "podcasts.apple.com",
-     "url": "https://podcasts.apple.com/us/podcast/osu-insider-massive-super-star-returning-to-ohio-state/id6826310600?i=1000805376662",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "51d35539e15eb8b7",
-   "type": "news",
-   "player": "OSU Insider",
-   "position": "QB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ryan Day Media National Signing Day | OSU Insider",
-   "url": "https://podcasts.apple.com/us/podcast/ryan-day-media-national-signing-day/id6826310600?i=1000805376505",
-   "outlet": "podcasts.apple.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T04:43:47.017Z",
-   "sources": [
-    {
-     "outlet": "podcasts.apple.com",
-     "url": "https://podcasts.apple.com/us/podcast/ryan-day-media-national-signing-day/id6826310600?i=1000805376505",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "podcasts.apple.com",
-     "url": "https://podcasts.apple.com/us/podcast/osu-insider-major-portal-targets-early-impact-2027/id6826310600?i=1000805590417",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "podcasts.apple.com",
-     "url": "https://podcasts.apple.com/us/podcast/osu-insider-2-ohio-state-players-to-the-transfer/id6826310600?i=1000805809681",
-     "source": "Perplexity Search"
     }
    ]
   }
