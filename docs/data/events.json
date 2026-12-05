@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a57ba000c95a88a0",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Hawaii football turns attention to upcoming transfer portal after early signing period",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDB1bURRTmI4NTVXRXB5VzhGM0Z2dWNYVmh5SWJMc3BPZWJiR3F6djhRb2dsb1I1bEl4UU9aY19MbzZyaHZzQjQ0Ql9fN1pfMVVoajhTM3ZBVnFYZm40cHFMTnptcll2WFVEb0dSaFVVXzVWRFNvSlA4ekU2cGdZZGZYVlNXc3RuMHBSYm1xQVZSU3M?oc=5",
+   "outlet": "Yahoo",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T04:49:00.000Z",
+   "first_seen_at": "2026-12-05T17:56:32.114Z",
+   "sources": [
+    {
+     "outlet": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDB1bURRTmI4NTVXRXB5VzhGM0Z2dWNYVmh5SWJMc3BPZWJiR3F6djhRb2dsb1I1bEl4UU9aY19MbzZyaHZzQjQ0Ql9fN1pfMVVoajhTM3ZBVnFYZm40cHFMTnptcll2WFVEb0dSaFVVXzVWRFNvSlA4ekU2cGdZZGZYVlNXc3RuMHBSYm1xQVZSU3M?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "701c61f67382156f",
    "type": "entered",
    "player": null,
@@ -19100,29 +19123,6 @@
      "outlet": "espn.co.uk",
      "url": "https://www.espn.co.uk/college-football/story/_/id/50666103/transfer-portal-qb-shoppers",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "66ba0aeb90ef2e10",
-   "type": "entered",
-   "player": "Fresh Start",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Vanderbilt Quarterback Enters Transfer Portal Looking for Fresh Start",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19EdFQ5U3NOWEpNZnlJSHNhdmh5Wi1YbkhQbkZ2WUMxX3J2bVJxcXNZMVlJR19PTUN5TGxJS0FtZG9Sb2VYMS0xZ3A5S1prMUVfLU9WOEhQamtrWGhPdzdTVV9GY243UmRXYjB4UnYxQTE4WTVzNzVUZnBJX0ptdHpQVWk3ZVB0bFVNdUFaUEpNZ1VxTThxQ2pyajdEUnpWNXFTWUhvUmZlUndyclNJXw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T11:00:00.000Z",
-   "first_seen_at": "2026-12-03T12:14:01.534Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19EdFQ5U3NOWEpNZnlJSHNhdmh5Wi1YbkhQbkZ2WUMxX3J2bVJxcXNZMVlJR19PTUN5TGxJS0FtZG9Sb2VYMS0xZ3A5S1prMUVfLU9WOEhQamtrWGhPdzdTVV9GY243UmRXYjB4UnYxQTE4WTVzNzVUZnBJX0ptdHpQVWk3ZVB0bFVNdUFaUEpNZ1VxTThxQ2pyajdEUnpWNXFTWUhvUmZlUndyclNJXw?oc=5",
-     "source": "Google News"
     }
    ]
   }
