@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "9816872245dd68f7",
+   "type": "entered",
+   "player": "Mike Ryan",
+   "position": "K/P",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Merrimack Kicker Mike Ryan to Enter Transfer Portal Jan. 2",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWR0S2pSS3haMFNuV1VoRVVxdUtLLXhIYVVZQUFnaWFEUmZseEZyTkVaMVVrMkJhODZmZU5hMUVKREYxNUdqeGUzR3Mxc0Q5UTlHU0hqU1N4aXRTejFza1NrX2FZOVd5R25zak51eTVXdDJ6OWNQc0JybFFBT0VkdUdRbHhDRURHNTdESTdPM3ctYThzTzBMNTFnSGlaZGN3aFJyQw?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T10:08:22.000Z",
+   "first_seen_at": "2026-12-05T22:06:49.053Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWR0S2pSS3haMFNuV1VoRVVxdUtLLXhIYVVZQUFnaWFEUmZseEZyTkVaMVVrMkJhODZmZU5hMUVKREYxNUdqeGUzR3Mxc0Q5UTlHU0hqU1N4aXRTejFza1NrX2FZOVd5R25zak51eTVXdDJ6OWNQc0JybFFBT0VkdUdRbHhDRURHNTdESTdPM3ctYThzTzBMNTFnSGlaZGN3aFJyQw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5165498",
+    "name": "Mike Ryan",
+    "team": "Merrimack Warriors",
+    "team_short": "Merrimack",
+    "abbr": "MRMK",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+    "pos": "PK",
+    "jersey": "83",
+    "headshot": null,
+    "url": "https://www.espn.com/college-football/player/_/id/5165498/mike-ryan"
+   }
+  },
+  {
+   "key": "dc4d7d19b8c744cc",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "transfer portal — SportsWire Live",
+   "url": "https://sportswirelive.site/en/tag/transfer%20portal",
+   "outlet": "sportswirelive.site",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T22:06:49.053Z",
+   "sources": [
+    {
+     "outlet": "sportswirelive.site",
+     "url": "https://sportswirelive.site/en/tag/transfer%20portal",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e504e79fc1bf1d3f",
    "type": "news",
    "player": "Julian McFadden",
@@ -18984,67 +19044,6 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50670513/south-carolina-gamecocks-national-signing-day-jerry-meyer-iii",
      "source": "ESPN News"
-    }
-   ]
-  },
-  {
-   "key": "57e05e729525b6cb",
-   "type": "news",
-   "player": "Legend Takes Brutal",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan Legend Takes Brutal Dig at Urban Meyer Over Bryce Underwood Transfer Portal Stance",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZGlJZUd6eDNtaklIRXM4MEd5X2ttdGxvNktNNVVBbmpZZHl5NV9tdVBEOHVJbHVENVh5aGVYa3h1OWN1SEN3UmpkeXVac25ENEJJN2phc242UXJ3enN3Z2dLdVpwVmxyZUUybzFtUFFRLW4wblVfU0FKUFVKV1d1NmVLZXl2SjVhYXVVUmkxQjNJN09BR3ZjM0RlanZVZXVwOUkyTm5IaE9HNE4xX19MN0RicXBjaFItajNDRWd2OHQ2MW1ydEtrZFljWUxtQnJtclh5a1hjUS1Jb2pFRnBXSlNzbG1SdXB1Y1hVazdxcC1obXNKbVAyZHZBc00?oc=5",
-   "outlet": "EssentiallySports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T16:33:00.000Z",
-   "first_seen_at": "2026-12-03T16:44:15.551Z",
-   "sources": [
-    {
-     "outlet": "EssentiallySports",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZGlJZUd6eDNtaklIRXM4MEd5X2ttdGxvNktNNVVBbmpZZHl5NV9tdVBEOHVJbHVENVh5aGVYa3h1OWN1SEN3UmpkeXVac25ENEJJN2phc242UXJ3enN3Z2dLdVpwVmxyZUUybzFtUFFRLW4wblVfU0FKUFVKV1d1NmVLZXl2SjVhYXVVUmkxQjNJN09BR3ZjM0RlanZVZXVwOUkyTm5IaE9HNE4xX19MN0RicXBjaFItajNDRWd2OHQ2MW1ydEtrZFljWUxtQnJtclh5a1hjUS1Jb2pFRnBXSlNzbG1SdXB1Y1hVazdxcC1obXNKbVAyZHZBc00?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUEpnTzF4cVdEMGJsRE5sU1RDMXliR3hJUWNvWGZqUnJYLXNoUVhvUS1rclhYMkowcDVRYUd2aTloVUpnNkhGOXhDRGN1V3R2SmpxcngzVnN1bDZlOGJPYjRvd1Q3ZVVqZHVWdkNFQi1uczZTU0ZYTkJ2ZUN1dlpYdGFB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa3VlaFk4bHhUUmdvbXBxb3dVaFMyZ3J6MHUyR2FCM3ozejVSTno5SkZpV05pNTI0a1BzSFZub1JDVG5GVEc3MlBLR2ZRSkdsWlRhX1hyemsxV3llREpjZ0F6cjViXzZIb2hXT1ZzSE9JeFFaai1Ic2hPVDM4b1RVWDRjQ19QRXFBT0U5dWpsUGp0N0gtZ0ozUmxiQkx1MXIzQlhNWkdncm5LWmRsYWRvVm00VlJXdTlzbG0yTzlxaXlxYWU2dnMxSFZXVDVIemZCanl5OVVqdmJlSWpBLVJnRDZLM1hVVHdWXzZwLU5sXzB3dw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTS1CVFItNzBwNmlUbmhFOHZsYjJ5OUdRYWRJNHB5OFh5MTc0MG1vZ3Yxb2xOb1JGeW5lNk5YZjlYck81Ykx3SnU5Y3ZVaElFRmxSOXdnZmloNEVaMDh5VGtPeGxRR0F0MVRBXzNad3RCM3p0RTFWVTQzNjdCN0N1Z1NZLXVlS1BVbk16OFNRM3l2dnhsczA0WExIZENiS2c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3647db1adea65736",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Reports Of Ohio State’s Demise Have Been Greatly Exaggerated",
-   "url": "https://sports.yahoo.com/college-football/articles/reports-ohio-state-demise-greatly-160012615.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T16:44:15.551Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/reports-ohio-state-demise-greatly-160012615.html",
-     "source": "Perplexity Search"
     }
    ]
   }
