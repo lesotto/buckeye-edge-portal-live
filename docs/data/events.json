@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "6b27d4b921d95002",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DefiTuna shutdown: withdraw your funds by December 31",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVpqaVQxaG1XUmNKckdQdVo4ZVViX0RsUC1uTGMwOTMwc0xRN1dHVEs0VHU4RjJqRFdxcmp3ekxERFJBVjdWSk5ZamlQWlpPUXF3Uzg0YUpTNmVTbGI5Rm5rOURnOS0zUC1rTVJsb0htQktObXBpNlJROG5YeHZ0MHo5Ql9tVnNNSEpmU0FRSHI?oc=5",
+   "outlet": "CryptoTicker.io",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T05:34:38.000Z",
+   "first_seen_at": "2026-12-05T06:46:15.939Z",
+   "sources": [
+    {
+     "outlet": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVpqaVQxaG1XUmNKckdQdVo4ZVViX0RsUC1uTGMwOTMwc0xRN1dHVEs0VHU4RjJqRFdxcmp3ekxERFJBVjdWSk5ZamlQWlpPUXF3Uzg0YUpTNmVTbGI5Rm5rOURnOS0zUC1rTVJsb0htQktObXBpNlJROG5YeHZ0MHo5Ql9tVnNNSEpmU0FRSHI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f1c4a1acbf0f6349",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Buckeyes withdraw from bowl consideration",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXE1TnEzcnpidGxjOFFNX0J5MkgwUWE1LUNoSDBzX3htS0xkVUZmOGt2TFExVkp1OURMSnFGdGhnSVJJRldURUxIdU9icVdadjNzZWJPM293VEJfM0FOaUtTXzNCcDhBeDZaUG5zYW9pWnZWNTlpa21HeUpfd09LY3c5NGV5clpxWVZRVGFmZmFwOGUtNVFvQTBqbHJiVmRWS3c?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:25:42.000Z",
+   "first_seen_at": "2026-12-05T06:46:15.939Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXE1TnEzcnpidGxjOFFNX0J5MkgwUWE1LUNoSDBzX3htS0xkVUZmOGt2TFExVkp1OURMSnFGdGhnSVJJRldURUxIdU9icVdadjNzZWJPM293VEJfM0FOaUtTXzNCcDhBeDZaUG5zYW9pWnZWNTlpa21HeUpfd09LY3c5NGV5clpxWVZRVGFmZmFwOGUtNVFvQTBqbHJiVmRWS3c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ce2d96cb74a97c6c",
    "type": "withdrew",
    "player": "Bad Mark",
@@ -546,6 +592,11 @@
     {
      "outlet": "wfaa.com",
      "url": "https://www.wfaa.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "kgw.com",
+     "url": "https://www.kgw.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
      "source": "Perplexity Search"
     }
    ]
@@ -16289,6 +16340,11 @@
      "outlet": "podcasts.apple.com",
      "url": "https://podcasts.apple.com/us/podcast/osu-insider-major-portal-targets-early-impact-2027/id6826310600?i=1000805590417",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/osu-insider-2-ohio-state-players-to-the-transfer/id6826310600?i=1000805809681",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18467,57 +18523,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146824.png",
     "url": "https://www.espn.com/college-football/player/_/id/5146824/tavien-st-clair"
    }
-  },
-  {
-   "key": "c1d1578c98b1abe0",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Big Ten Starting QB Makes Decision to Enter College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmtSd0k2U25VdHFHODl4eFlRU3RzMW10c0JOSWFzaVU2OXZqdWtuYXhqR0VHb2RDLUUzanJpZmZsc1huZk9sdGQwTWZLRVJJak9DWklyVlJONmlkWk5QeDJSTEswWWZWMFZiS19MMWhVcXZLRTJKYThiYktqZTNUb3h0elowX0ptbGgzVVV6U2Q1RVhHTlFkWUtZNWduaGdObW9jcWFxWkFTeVlKaGkzWUI5YjF4YkpXME1qZHhkeUYxeEh5cWFnY25oa1BhN29ER3pRM2E5bllLU3VOMzV6WA?oc=5",
-   "outlet": "Yardbarker",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T21:00:37.000Z",
-   "first_seen_at": "2026-12-02T20:23:32.045Z",
-   "sources": [
-    {
-     "outlet": "Yardbarker",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmtSd0k2U25VdHFHODl4eFlRU3RzMW10c0JOSWFzaVU2OXZqdWtuYXhqR0VHb2RDLUUzanJpZmZsc1huZk9sdGQwTWZLRVJJak9DWklyVlJONmlkWk5QeDJSTEswWWZWMFZiS19MMWhVcXZLRTJKYThiYktqZTNUb3h0elowX0ptbGgzVVV6U2Q1RVhHTlFkWUtZNWduaGdObW9jcWFxWkFTeVlKaGkzWUI5YjF4YkpXME1qZHhkeUYxeEh5cWFnY25oa1BhN29ER3pRM2E5bllLU3VOMzV6WA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a4bddb8ee01ed2ab",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida Gators Football Transfer Portal Tracker",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
-   "outlet": "WRUF 98.1 FM",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T16:25:29.000Z",
-   "first_seen_at": "2026-12-02T20:12:45.880Z",
-   "sources": [
-    {
-     "outlet": "WRUF 98.1 FM",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSU9DdlplcXdwYlFsRzFFakV5TTltXzVYNWxwQWY2RUxfaU9vbGpER21SZVlEVDZEVV9pMmtNeFhfTGQtcHBJWG95TDlubVBVd21lSGxScUZiVjlmclhLSk91VWtJUkYtbWtRVzY0MkdLTzktLWZQVWxCVkN4czFZZnhVd0M1SnRIT2xPMkVpUGhaVmxmSHdHSzdqRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "wruf.com",
-     "url": "https://www.wruf.com/headlines/2026/12/02/2026-florida-gators-football-transfer-portal-tracker/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
