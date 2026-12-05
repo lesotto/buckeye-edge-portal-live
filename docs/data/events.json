@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "a5353d25698112ca",
+   "type": "news",
+   "player": null,
+   "position": "S",
+   "osu": true,
+   "confidence": "rumor",
+   "title": "I'm ok with it ❤️🩶",
+   "url": "https://bsky.app/profile/ssttn.bsky.social/post/3n3vsvo77xc2d",
+   "outlet": "@ssttn.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T07:48:18.005Z",
+   "first_seen_at": "2026-12-05T07:56:15.662Z",
+   "sources": [
+    {
+     "outlet": "@ssttn.bsky.social",
+     "url": "https://bsky.app/profile/ssttn.bsky.social/post/3n3vsvo77xc2d",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "7170c07ba5e48790",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 College Football Transfer Portal",
+   "url": "https://transferportl.com/portal?page=2&per_page=50&sort=date&dir=desc&date=2026-12-04",
+   "outlet": "transferportl.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T07:56:15.662Z",
+   "sources": [
+    {
+     "outlet": "transferportl.com",
+     "url": "https://transferportl.com/portal?page=2&per_page=50&sort=date&dir=desc&date=2026-12-04",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "12893f4d9183d07c",
    "type": "entered",
    "player": "Careers Go",
@@ -18455,67 +18501,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQTJIdnUxU01fUXdLeG9nbk1sS2N2enhYLW5GS1VEZEFhVDl2emlJM3QzVjktYURYVGNFMFRDd3BnNElCWUMtZkVQNU4td0t1QVA2d2JRdjFlNy1HNUZWWXpCWGZ3OHJRamREQ2ZBNDYzVFAwZHU3ZnZPODZqNHVJa1FMUFU3VjJmWG1QdjF6TG1rSDZiUVJwQzlLNHJKOU5hbUhhcUtDLUhhZUJ0ZEdXUEY2TFU3ZGEzalNjM1dFV1VPU2EwcU8ycmkxSjJHeXJOeGkwSktrRjUzeEFpX3c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c1628492d50996d2",
-   "type": "entered",
-   "player": "Four Quarterbacks Across",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Four Quarterbacks Across Big 12 & G6 Enter Transfer Portal in Less Than 24 Hours",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1J2U2Y4ZmZ5dnBFTElqNzh1dmQxYXF6NHhYZTFpUGRnNjFOd0dmbE9Dc1E5YmdfYU44M0pUY1ZveDlBM1puc2xtZ3VWV00ySHpoUWF4cXBkOGpfSWlpX0xmTVE0b3ZqcC03eGl3S3Q0alFWcFlyRnNvVDlNdC1EbDd1YlM0NGdQVGw2RGpOVThhVS14SVNjXzRXdUlvLXlrLVl1OWVxbXhuLUFxSEtJZXNWUXY1dzRNdDlZOGtFU1E5ellhM0JmNnNEcFhkNk56SzEyYXNodDlIWXdMRVhlYQ?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:25:04.000Z",
-   "first_seen_at": "2026-12-02T20:33:32.057Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1J2U2Y4ZmZ5dnBFTElqNzh1dmQxYXF6NHhYZTFpUGRnNjFOd0dmbE9Dc1E5YmdfYU44M0pUY1ZveDlBM1puc2xtZ3VWV00ySHpoUWF4cXBkOGpfSWlpX0xmTVE0b3ZqcC03eGl3S3Q0alFWcFlyRnNvVDlNdC1EbDd1YlM0NGdQVGw2RGpOVThhVS14SVNjXzRXdUlvLXlrLVl1OWVxbXhuLUFxSEtJZXNWUXY1dzRNdDlZOGtFU1E5ellhM0JmNnNEcFhkNk56SzEyYXNodDlIWXdMRVhlYQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "essentiallysports.com",
-     "url": "https://www.essentiallysports.com/ncaa-college-football-news-four-quarterbacks-across-big-twelve-g-six-enter-transfer-portal-in-less-than-twenty-four-hours-david-mccomb-baylor-hayes-isaac-wilson-marcus-stokes/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "EssentiallySports",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOLU5Ycjk4OFIzRXU1eFhveTh4UTlsVDNOUkNVb1NfVGpCWjU0d3Q5WHFpTXNjb2lOQmtPdWd0dkRnUWs1MnZVTjhTdjQzS1VzZUJUaEJudlJzbW81MzU0MkdDYnM0NWtxNkRTM1VNOGhMNldieUlZZDEzLXA2ZElSNDRMMGsta05SQTFUMTd4OS01MUxJRWdMUUNuazMzUnNrYnI2bGRmbmNZcTZ4c2VDVDdqSFI4OVlpRkdId0E5T1A0NDdvSXZIczBUU2NKQWYxNVRFZDRaX0ZtY0N3N1pGVEREaUVieDJlOUNCM1lXamZrWF9nTmladU5QZ2R0cWNxVEhKSlBlS0NzV2x1anBJclpnSkhMdzBXRWhwVzBpX1VFT3hac21pbW1TLTlSX3k4Qklz?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "56b27489940820bd",
-   "type": "news",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Purdue WR Leaving for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaFY4V0pSdFRQc3ktZmVVMjRZVU84VU41UlhzY3RjN2c0eHZlSl96Z0hDWTV6MDYyRnJ0Q3RpSFVLMWhkWFZZcll0LUFTRV9iSmVxenYxdENDMVFyaHJQV3A2dVdzblljc2s3YS1OSHFJeDliZzBEQzN4aUZXM0k5WmFOaTNEZTY5WmJ4UDNtUnR5MG9HMGEteTN5TDJsQzg2UVlGY3JyY19RZjA?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T20:14:24.000Z",
-   "first_seen_at": "2026-12-02T20:23:32.045Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaFY4V0pSdFRQc3ktZmVVMjRZVU84VU41UlhzY3RjN2c0eHZlSl96Z0hDWTV6MDYyRnJ0Q3RpSFVLMWhkWFZZcll0LUFTRV9iSmVxenYxdENDMVFyaHJQV3A2dVdzblljc2s3YS1OSHFJeDliZzBEQzN4aUZXM0k5WmFOaTNEZTY5WmJ4UDNtUnR5MG9HMGEteTN5TDJsQzg2UVlGY3JyY19RZjA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObWotR29PYm1TS2xvWnFvUkQwRlg3N2VIeGhKcmgtY09STnpGMEVUQXFSNkg1QkxUa1o3Si1sVlZlYVNCZjNrNDIyOXhPaFNNcXdGNlZfNFVOQ09Yb2dHUF9TVTROYlhFV1hPTGFFaDJrR0JWemhMOE5hbXVsb19TbDZ4WGtfMnpLclNHS0dXNnNMZFQ5TlVUWWg2M3ljUWFj?oc=5",
      "source": "Google News"
     }
    ]
