@@ -1,6 +1,112 @@
 {
  "events": [
   {
+   "key": "703bf5104aab790f",
+   "type": "entered",
+   "player": "Antione Jackson",
+   "position": "CB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "#UCF cornerback Antione Jackson becomes the first Knight to enter the transfer portal per several online reports. ",
+   "url": "https://bsky.app/profile/mmurschel.bsky.social/post/3n3xhwqtsv22w",
+   "outlet": "@mmurschel.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T23:37:22.651Z",
+   "first_seen_at": "2026-12-05T23:46:48.985Z",
+   "sources": [
+    {
+     "outlet": "@mmurschel.bsky.social",
+     "url": "https://bsky.app/profile/mmurschel.bsky.social/post/3n3xhwqtsv22w",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5160072",
+    "name": "Antione Jackson",
+    "team": "UCF Knights",
+    "team_short": "UCF",
+    "abbr": "UCF",
+    "color": "#000000",
+    "alt": "#b4a169",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
+    "pos": "DB",
+    "jersey": "7",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5160072.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5160072/antione-jackson"
+   }
+  },
+  {
+   "key": "180b7551ddeeddfe",
+   "type": "entered",
+   "player": "Knights Antione Jackson",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UCF football transfer tracker: Knights’ Antione Jackson enters portal",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWhjczhldncyemw1S29QbDBta0UybjVzRjE2dHpKTm5XSm43bW1CeENmUEVETlhiT2d3YV84TWoyTEFIWVA4YXdfREROMEZHdWpwTHpla1pDS29saC1tTnVzb01ISmhrZTBXbXlub3FKSVYzX0U3MXF6cWExWlJXQ000d2J1TV85aFpzbGxfYmxzSEpxcDZ0dVpySGlDTGh0eWc?oc=5",
+   "outlet": "Orlando Sentinel",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T23:23:35.000Z",
+   "first_seen_at": "2026-12-05T23:46:48.985Z",
+   "sources": [
+    {
+     "outlet": "Orlando Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWhjczhldncyemw1S29QbDBta0UybjVzRjE2dHpKTm5XSm43bW1CeENmUEVETlhiT2d3YV84TWoyTEFIWVA4YXdfREROMEZHdWpwTHpla1pDS29saC1tTnVzb01ISmhrZTBXbXlub3FKSVYzX0U3MXF6cWExWlJXQ000d2J1TV85aFpzbGxfYmxzSEpxcDZ0dVpySGlDTGh0eWc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "871ca9b663ba965f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 West Virginia football transfer portal tracker",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnp6QmNIS09BbEw5ZkJ0X3dXNmd5ZUdNQWVJOWVQVnRRbThSUW9SN2F1a3pOR0tlSThTVnNLUGdzcUdnWk5seXRRQVpXQVFISmtSN3lxS3FFWEpIMDZYOGtBWXZNSHA3UmdsSkdpakdadG5xMVBGMm9yVWFFM19lQWsyT3l0ZVdrcFdVOWR6OVZxbUYyOXV3ZQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T22:16:00.000Z",
+   "first_seen_at": "2026-12-05T23:46:48.985Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnp6QmNIS09BbEw5ZkJ0X3dXNmd5ZUdNQWVJOWVQVnRRbThSUW9SN2F1a3pOR0tlSThTVnNLUGdzcUdnWk5seXRRQVpXQVFISmtSN3lxS3FFWEpIMDZYOGtBWXZNSHA3UmdsSkdpakdadG5xMVBGMm9yVWFFM19lQWsyT3l0ZVdrcFdVOWR6OVZxbUYyOXV3ZQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "3af9dfd2c95221d0",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boston College Football 2027 Transfer Portal Tracker: Departures, Additions and Returning Players",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNEJVR285OUV2bDMzckxTME9jcVBWTVpNc05GbFRieGZBOEJNMl9zLVQ3ZDB4ZldVanpYb3dXUG83N0lVNV9RM0tSZHd0YjJzQV9OY2JIS25RNGVUTm1mUkptU1lyVWtQZ2Eya3U3NnNaT2E5Q2ZsaTJ4UzF5RXNWTkc4c19kNFZQSml1SEdfMHB5c2dqTDNIZnJaLU9STjNHT3dfdWhGNXJYRTlfa29CbDlCcnRUeEdMMC1MVVZaZkFmSkpPaGdlZ3pfc2Z1dGVrLVpYTW5la0s?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T17:41:37.000Z",
+   "first_seen_at": "2026-12-05T23:46:48.985Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNEJVR285OUV2bDMzckxTME9jcVBWTVpNc05GbFRieGZBOEJNMl9zLVQ3ZDB4ZldVanpYb3dXUG83N0lVNV9RM0tSZHd0YjJzQV9OY2JIS25RNGVUTm1mUkptU1lyVWtQZ2Eya3U3NnNaT2E5Q2ZsaTJ4UzF5RXNWTkc4c19kNFZQSml1SEdfMHB5c2dqTDNIZnJaLU9STjNHT3dfdWhGNXJYRTlfa29CbDlCcnRUeEdMMC1MVVZaZkFmSkpPaGdlZ3pfc2Z1dGVrLVpYTW5la0s?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9c02633213142866",
    "type": "entered",
    "player": null,
@@ -334,6 +440,11 @@
      "outlet": "essentiallysports.com",
      "url": "https://www.essentiallysports.com/ncaa-college-football-news-legend-bey-sets-records-straight-on-ohio-state-future-amid-transfer-portal-rumors/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "EssentiallySports",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcG12RXZnNW9qekN5Y1ZyWTNoOVk3bnB2RjN5Y09pd2xwMmgxLTZqT1A1c2dZeUlFWjRSX1R6eEtVSzZFbFdHc2d0SnNydE1xd2o4VTdSeGh5dnlRSkNIMkZicW0tX1k1ZXVHSTIxXzlBak95b1ZTMlBSQ0lqQUZzSkFLemZ3ZVo5c3pUY0FMd2c3MFczbGJuMHhsMkd3YWZaUjBPTk1QNkFfejhoZHZNSkVzb2pMT2hIMlBpRTFNNUljdUN0YVNDU01Nbm0tT1kybkNuSm84S05fajA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -910,6 +1021,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHJlcjFMbE5TTXlsOUdMcHBDUjM3OUVXSlNKQWlHc0YzWTZoaFZWdF9mVEtVb1dacFduUDI3eEl2TlVvd01XUG0wVlVXVW9zc3lWVzJDMVhMUzhOVm5DTXZTdkJOd2R2eU94OXJxRU1veHFkVXBLR1cwaEt3Y1B3RTRvTmxMbE1mOUNVZXdEMWxSc0labEpTaE5iNTI1YkNYQWdxRll2eERLNmw0ZkRKeHQ1TXJFYmxTcGJGWnZnQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVdpb0ZFNG5pRFNZWG4tT3NSbGVSVXZKT0Mzem5wZFoyekNfRVhPZl9RNkNLbW1BYlMxaEl6ODBueWo3U2tvOHBwLVd2OHNla1ZtVW5Vc01qWW9aT2pQc1RZU3phYm9SajRSSnhKaHhyWkFYV0YxR3lDeWlPNEgweThGOGdhdFU4NmMybzRpOWtHc1JxMDFyVDlxc1M0TlhSTHc?oc=5",
      "source": "Google News"
     }
    ]
@@ -18707,196 +18823,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "6e4f6e9b03f20220",
-   "type": "entered",
-   "player": "Trey Holly",
-   "position": "RB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Southern football star RB Trey Holly plans to enter the transfer portal after two seasons bit.ly/4AbqcMo",
-   "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3rwdb4rpq2y",
-   "outlet": "@theadvocatebr.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:38:56Z",
-   "first_seen_at": "2026-12-03T18:44:15.972Z",
-   "sources": [
-    {
-     "outlet": "@theadvocatebr.bsky.social",
-     "url": "https://bsky.app/profile/theadvocatebr.bsky.social/post/3n3rwdb4rpq2y",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "The Advocate",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc0ZNSU03YXA5dDBVYmxHQmxYMU56TmZjVHNER1hBbnFiWlFaRC14cExzNkxyM0ZKRFFHcm9yMDdRVWtfSEtudzFwWmYtVVVDT2FIdVhDQW1meGI0MWZVSnJQeVU3RDMzUzBvM01qTWJ0Y0dWTHp3QXFYN3g4TUFlZDFaaFZCM05hUmVjM2pMTjBfem5WbGpaZFFXYzYzbnlGVGdsclNJa0tnR0VSVFl6Y2ZvenMyMzFZSnNkQUMteGdtdTI1MFdTbnVyZDdpYTZ0S0FRVklWSWd1aVBtZlZYbXItWU1sSng0bFBZRWxQQ1ItVTlGZ2MwUm91cWJEUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NOLA.com",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMkd6MW03MzlhVzVtNjE5ZUNzQlA4emNRM0xSQVpwcVdlY1I4OUFPLXJfTmd4dUVXZWpSVGNBZjZJZEU3WmJ5Nk5SMndPTkF2TThTaUlMdnFIbjVqYUU4My16NnFERUFleEtBWVNucXNhUEdocEhWNEVHRnRmblRkM0kxZGk2MURMaXhNMGkwS3ZxZm1yMlpBNGVkLWNFclhsdkVrckNOMG1tOGdtQTlpV3pNVDVoRGxBb1d1MVA2bWo3YkFsUDJ2VklYcDJPenRCY2NNUTV2X3hGWVU4QUpF0gHkAUFVX3lxTFBiNzJrYU1aQjNsR2dIQjJ4Szc3cmxrVFN3bUg0bFFfNk1yRUNTZXQ4a2R6ZnF5Y3prM2toMWZCM3NtY2xwa25WV1dFaFRNZGdzaTJBVUJwMk1NU1ZfRmtsbGhXRWxpSk9oU1FjeHJLOFlybzM3TmlzWlUtTHVyNlZ0M2Q5cU1HRFkxWS1mX2thMXZIOUcxZFBsZGdza3lmR3BCRlJjRVJiUlNxbWJBNE5DM1ZYWTBvM0phakZHei0wY2YtVlBfb0NxczA5YkxvV1IxTUExRmtaNGlfMF9iOC1YRXp0dg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NOLA.com",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYjcya2FNWkIzbEdnSEIyeEs3N3Jsa1RTd21INGxRXzZNckVDU2V0OGtkemZxeWN6azNraDFmQjNzbWNscGtuVldXRWhUTWRnc2kyQVVCcDJNTVNWX0ZrbGxoV0VsaUpPaFNRY3hySzhZcm8zN05pc1pVLUx1cjZWdDNkOXFNR0RZMVktZl9rYTF2SDlHMWRQbGRnc2t5ZkdwQkZSY0VSYlJTcW1iQTROQzNWWFkwbzNKYWpGR3otMGNmLVZQX29DcXMwOWJMb1dSMU1BMUZrWjRpXzBfYjgtWEV6dHbSAeQBQVVfeXFMUGI3MmthTVpCM2xHZ0hCMnhLNzdybGtUU3dtSDRsUV82TXJFQ1NldDhrZHpmcXljemsza2gxZkIzc21jbHBrblZXV0VoVE1kZ3NpMkFVQnAyTU1TVl9Ga2xsaFdFbGlKT2hTUWN4cks4WXJvMzdOaXNaVS1MdXI2VnQzZDlxTUdEWTFZLWZfa2Exdkg5RzFkUGxkZ3NreWZHcEJGUmNFUmJSU3FtYkE0TkMzVlhZMG8zSmFqRkd6LTBjZi1WUF9vQ3FzMDliTG9XUjFNQTFGa1o0aV8wX2I4LVhFenR2?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@nolanews.bsky.social",
-     "url": "https://bsky.app/profile/nolanews.bsky.social/post/3n3sbmewufl2r",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "louisianafirstnews.com",
-     "url": "https://www.louisianafirstnews.com/sports/trey-holly-enters-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbHNVNjYtOGljTzBobnJEcFQ5U3JzcUNpLTNlWm1jTGlZQVJIems2VDBsRkd1UklvR2pHblpuRnUzOUZNMmhoQjR4NFRPSWI1Wk9hLWt3X2R2U2lPWWV5OTN6SklYM3diRnJ6TG10dDVwc2Nma2RaTFRYX0JMVGtzU0JXSFpBNUZIcFd0OWpVSjVUMXhNV09uMkRXT2JVQkk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Advocate",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORVowRFRFdjVleXJuWDluX2ZvbDE2SU9ONm1XeHp5Z1dNckdxd1dnRFhRTFhRbEFPV3A1UXZWdk5hZmx3MVFsd1BaVmdKMFNlcnVEcUpkQ3lQdXdLVzliUGtGdXhQRUp6dTIySm5xSE95MEU4NTFiblVnUEJQc2xpbnBEQzhyRmFiVGtSZmY1STVzSlJjaEp1WV9CQlZGbkU5SG5UVG5RVXRTNnVSZEtpc1plemEwME04Uk9mdlRlQ296d0NSbFE3OFFnUVVwRUgtMHJDNUl1Z0toNUNiOXlzeTMza1c4R0NkZ0g0RTUzc2ltSHZXelh2dg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HTnUzUzExd1A4Ynl1TFNWQW5Xem0tS1ZMaDREb0ZlU05uWXhuRW9lNEU1R1A2UFlKakZpT0lBalRLZnFjTzJMXzJKeXdKUmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "HBCU Gameday",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORlMyVG85ekQxRFhpdGlWYWJkd09rSDgtVFZKaTNRajdFaWZBcm9iWW0tLU0wR29MdC1LenNIbS1qM3BEVXMxTmtpTXRhckcxSE9hbzZqcnRTNktqOHZBSHRyTFpCUW9tVVBLR0hBWjdXd01VRnVKNU9IYzVLR2Y0dUxB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15RHNGa00zdXRXQV9qbUgwU2x5SGl3bEJpRUdaWTBiOENxaUI0bFpCSTBnVzhiNVlYR0cwUkJRVS11NXpxM0FaRXc5VUdzRUk?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870784",
-    "name": "Trey Holly",
-    "team": "Southern Jaguars",
-    "team_short": "Southern",
-    "abbr": "SOU",
-    "color": "#004B97",
-    "alt": "#ffc82d",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
-    "pos": "RB",
-    "jersey": "6",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870784.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870784/trey-holly"
-   }
-  },
-  {
-   "key": "49969877ee6a95ad",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Former Spartan reportedly heading back to transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazJwNjh0SEsxMjBZLUllQVo4TVlPSzlJODlIX3ktLVZBaHVTQWxCY2lnUFZ4M2NvTFNjQXp6S2E1VWZzbHJOSWlveUJiWHo3SjRGUzBVWXNmRzRrRXNweVMzblRmS0JsUjl2UFlPZ09lcnMtcFNEaDl0dXJPNWg1NU8weXg0T3IzZENQcGJtalhDOUlWU1dFTEp4d0lxX05kbGdOLXh6WQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:03:53.000Z",
-   "first_seen_at": "2026-12-03T18:34:16.018Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazJwNjh0SEsxMjBZLUllQVo4TVlPSzlJODlIX3ktLVZBaHVTQWxCY2lnUFZ4M2NvTFNjQXp6S2E1VWZzbHJOSWlveUJiWHo3SjRGUzBVWXNmRzRrRXNweVMzblRmS0JsUjl2UFlPZ09lcnMtcFNEaDl0dXJPNWg1NU8weXg0T3IzZENQcGJtalhDOUlWU1dFTEp4d0lxX05kbGdOLXh6WQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9c32fd194360248e",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "College Football RB Enters Transfer Portal After 1,100-Yard Season",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeC0wUzIwc1BqeWFQQVFURmdEbHl3UHNHSVZFU1hUZ1ZJWXNHSU83clJuNW5aQ19Hb2phdmFyNmRaYmJodU1PeXNjNUFBdTNDaDV6ZjhWWktrRjg1MjZCakhnTjZZOWI5U3ExdVNnQVBxS21pWlZ4Qks4R2JmSHlWSEVaN3dJTzJiakRNZjlDNGVSS3ozTHFZWFJjbWxfTTYzR3JMVDZpTzU?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:08:21.000Z",
-   "first_seen_at": "2026-12-03T18:24:15.918Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeC0wUzIwc1BqeWFQQVFURmdEbHl3UHNHSVZFU1hUZ1ZJWXNHSU83clJuNW5aQ19Hb2phdmFyNmRaYmJodU1PeXNjNUFBdTNDaDV6ZjhWWktrRjg1MjZCakhnTjZZOWI5U3ExdVNnQVBxS21pWlZ4Qks4R2JmSHlWSEVaN3dJTzJiakRNZjlDNGVSS3ozTHFZWFJjbWxfTTYzR3JMVDZpTzU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/fannation/college/cfb-hq/transfer-portal/college-football-rb-transfer-portal-tj-horton",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTTdVZ215QjNHUXJYdXFlQTk5MkVCMGgtaGlDN2NtQ3Z2X0dQel9ETWtWZjF3OUl2UnUydGhYRzBYSlJlYUJuM3FiTlJlbTVmTUJKYVFvZXVRNjN1YV9NdTA0Y19wOU1KX0FJRFlxaDZBd2h2WF9wckFmWnZNbUZjZjBEVUN1Sl9ZbVlpUzZ1UU1zTlVUVHdCb1c5a3JmOG1PLWJF?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/college-football-rb-enters-transfer-180821197.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "dbebba3ddd6c6fa1",
-   "type": "entered",
-   "player": "Jeremiah Johnson",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WVU Edge Rusher Jeremiah Johnson Set to Enter the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T16:44:16.000Z",
-   "first_seen_at": "2026-12-03T18:24:15.918Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0R4TVVodXBVVEpSbk45RFNGcENfbjFnNENfTGlZZUpTeXFUeVQwLVBYXzFMVEh6RHIxanlBSU1FbkNNVFhEUFFicWdXekFXWmdIbXFST1VVSnlZMm1QZzRseVVmZ3p3bklpMFpsOUJXU1NkQVk0aUFPaUk5elpKZnRDdndFOW5oQ0FkUFh5Zi1iTHZBMnBmWWl6NDNlXzk3amZ4dnRpTnR4U2VxblJsR3ZkZmk?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/westvirginia/football/wvu-edge-rusher-jeremiah-johnson-set-to-enter-the-transfer-portal",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5384818",
-    "name": "Jeremiah Johnson",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "LB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384818.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5384818/jeremiah-johnson"
-   }
   }
  ]
 }
