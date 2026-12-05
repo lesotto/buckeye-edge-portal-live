@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "7d04194b266e87a5",
+   "type": "news",
+   "player": "Great Person",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona State Losing ‘Great Person and Player’ to Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:55:57.594Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "1d467d0ad410f1fd",
    "type": "rumor",
    "player": null,
@@ -25,6 +48,11 @@
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-transfer-portal-rumors-end-two-defensive-starters-returning/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQS0ctUl9pWEtiSE9mX0hCblJzMWY0NXRLUmhjemlmbVozTUJHUlVhRW1oV1BmNC1GM2VlUEsyNFd3Zk9heklPX29BeWFyNXdIZGVlNXVRY0dHUXluaGdxcjBySjlWSXhEQU5Rc1ZKbFIteHFsRXpXb0xSOWxGNjJRbVBwbEs5TVhNMjE1ZFZtMGlkMjIxSVQ0VF9vVFlRTEYxbGxia0E1R0ZCdmJtM00zRGlmOFJETl9IZTl3cTctWWxZbzBES1hkTEh2Y3cxbi0teHgtSFU0c241RWVLVWpRRjlKUHJDZTNOTVkybE5yUC02ZVpxWmt3aVBNWUVzc1pPMHp2QUJ1ZlU3enpKN28tNWtaeDIyS1BNTnoyNjNZNnc2SGdFT1E?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -10055,6 +10083,11 @@
      "outlet": "weareiowa.com",
      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPc3dqNjV5MmZwR0dJX3h0VjR2Y1BOODlORWItMWQyRHVod0tZYXpkcUFGdVk0N3E1LW5CRVlzT2x5cnRNa056RWo1Zy1rSWM1ZDVtSDlLZHJXZGotLTdPRFVKMFNzQnhhR3FsNVdiNTNnZlN0Q2FqM3NxdVYtUHFqWjFjVUtNRzFZUE9zUXNFcm9WbmwzQjA4Zjl3SVBRZUM3TE5pU1Rwd2taZHdQeGc4YlVaQ2dneDFaMGZRM0w3NjZReHl6UzZ1Q2xHdkNtai1GRm14WTNjMjQzYjUzZ1dEOHViWnB1RnlJRWpxMUUzV3BOTFZNMWFIeEFiaWU5Qkp1Z1ZITE5CT3pIN1BHY190TzQ3QjZ2ejd0dXViSlBsSzVTUllDVl9Cck9HY29ocFlNNXBtM2J4bEZpTC1WNnN0bQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "10TV",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNeHJJdkxCdWMwN09BOVlUUGstaXRIZldFejRIN3RiWDN1ajE1NVlocE5KMzNSVVNlNThrcHh4N2pZS3ZTUG15ZlFXcE5LS3RCTHY4Ql9KNXNvZlVTWlRnbGFKTG9aUUlOY3dpY0UxOHBvdlhWWVBRbW9DaXhvY2VwdVdXdW80c2dMZUhjUVJXYlFXZ3ZJbHJDMzRXWWptWkZQRThHYmExUUtzVlBkb0FYcGxPbThsQnlLMFRRQk0zOHB3RTBrYWZiUWlBXy1yT3BzLXBXSFdCNHVtR2ctX2VBbnhCMFFFQXlQdU5fMGhRbWk0N3ZWakJoSnBhVG1JZnFaSm9Cb2lkeXhEQWZKUHpOTWRBNGVpeXFlT2g2US1EU0k3M3B4RzRKUWFEWGdZNDFydS1ZTXluRERyZw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18473,49 +18506,6 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzNkOFJhaWdGMG5oc3dmMUJvMEI2NlJackh2TDVOU2hXbkJVcE1Td2VERk1VdnpRcHd0VllSY0MyYlR5a1M4UVJsSEJaOF8ybHoxOEs5ZlpCSXFkZ09MNVJOUTZNTGRXNHdTcVdSczYyXzlaSHh2UUFlWUlqVmJYOUhoMFFJVU9JUE4tZjhvaE9xVVhE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "270eefaeb8823c79",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ryan Day yet to commit to Ohio State playing in a bowl game",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX0xDTnJMTGhnWjVBaVJhWXY1VUQ1ZkhaVGdIcGdIZ3ZxNDlRVGdLaGFhYXJfYUdzUnhQR3B2UHVoVm5GOGROeEdUTFpVT3FydkhwWENWZlNMMWM3WWxwcmZ5X0NDejN3Qm4wLTBJUmtTdlljclk1WkVpdVh4ZDhsSTVOUjNGVWZvYnZRbUhLLU1aYTd4d3lzQVd2S1BjZUgxZXQyZE8tODlnM084YXhFQjM5dW9Fb3JCUEpaOVc4WTljbnFXWXVtQnNaY1pRUGt3R1BQVTd0a0hHX3BHeUk4WV9fdlQ3ZnZzV0ZoeA?oc=5",
-   "outlet": "Buckeyes Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T18:38:00.000Z",
-   "first_seen_at": "2026-12-02T19:22:45.605Z",
-   "sources": [
-    {
-     "outlet": "Buckeyes Wire",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX0xDTnJMTGhnWjVBaVJhWXY1VUQ1ZkhaVGdIcGdIZ3ZxNDlRVGdLaGFhYXJfYUdzUnhQR3B2UHVoVm5GOGROeEdUTFpVT3FydkhwWENWZlNMMWM3WWxwcmZ5X0NDejN3Qm4wLTBJUmtTdlljclk1WkVpdVh4ZDhsSTVOUjNGVWZvYnZRbUhLLU1aYTd4d3lzQVd2S1BjZUgxZXQyZE8tODlnM084YXhFQjM5dW9Fb3JCUEpaOVc4WTljbnFXWXVtQnNaY1pRUGt3R1BQVTd0a0hHX3BHeUk4WV9fdlQ3ZnZzV0ZoeA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93054127007?channel=med415",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "buckeyeswire.usatoday.com",
-     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/02/ohio-state-football-ryan-day-bowl-game-decision-noncommital/93054127007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "newsbreak.com",
-     "url": "https://www.newsbreak.com/usa-today-sports-media-group-561432/5043638518727-ryan-day-yet-to-commit-to-ohio-state-playing-in-a-bowl-game",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1ljcWIzaFFqVkV5MWFzUGhnTmw4U3RlRDdrQi1YalVybmljVm9Zd1lsLWlHYUhiQlQ5RmtXUDNLekpHLVUzNjJhSmh6WUhqTlAya0JWejVzbXFTSURYNWllRUVSWFJxc3lJZTFma3h6YmVMWkJxNV9YUHNPdTBSUGJRaW9TWTB6UnFRbktTMTFCaEhM?oc=5",
      "source": "Google News"
     }
    ]
