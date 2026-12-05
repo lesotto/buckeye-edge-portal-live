@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "3fc77215cc6cfc91",
+   "type": "committed",
+   "player": null,
+   "position": "DL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former FSU DL commit to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYXBMSVpuZV9jVG9reDlPdVZkZlZVV1B6YUZPTHNsdEplX19Ba3V1M0QxT0RNUFJ3emhMcWoyYnNvOWctZktZZ2g4OUlGNm01VVV0U25nWUNhME51YXlDZEFsMGd0eXdjc2dNdlZfeDFiem93RXNLSktkbmZVNEdHMHN2RElQTlR2ajlGb0d4NkotSlBfdnJHS09TbDk2aEMybkJvMWRRc0N4YzBLcWZCT0l4VDRkYUNCSDN1MDBLM1p0b1UwVW9sSmR0VmJrSERRampQYmRzRQ?oc=5",
+   "outlet": "FSU Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T15:23:00.000Z",
+   "first_seen_at": "2026-12-05T15:36:31.722Z",
+   "sources": [
+    {
+     "outlet": "FSU Wire",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYXBMSVpuZV9jVG9reDlPdVZkZlZVV1B6YUZPTHNsdEplX19Ba3V1M0QxT0RNUFJ3emhMcWoyYnNvOWctZktZZ2g4OUlGNm01VVV0U25nWUNhME51YXlDZEFsMGd0eXdjc2dNdlZfeDFiem93RXNLSktkbmZVNEdHMHN2RElQTlR2ajlGb0d4NkotSlBfdnJHS09TbDk2aEMybkJvMWRRc0N4YzBLcWZCT0l4VDRkYUNCSDN1MDBLM1p0b1UwVW9sSmR0VmJrSERRampQYmRzRQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "30b0d8eaa0b2586b",
+   "type": "entered",
+   "player": "Tripp Woody",
+   "position": "K/P",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Syracuse kicker Tripp Woody reportedly to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXh0NDJqYVZtT2Y1QkNRY0FrVjhmT1BSMUVLdWNhdE1MNzRDY0ZnSVNzUnlTb0pQTnFlRXoyXy1LcEZMNjIwOWpfa2FSVFJXUVZWeFpuUU4yYUg0WjFjU0Y4dDRpM0dsVVB3ZVVuZ0c2VWczOXZfdmFXZ01fNFMxejdxTFFiSkxRZUo1NQ?oc=5",
+   "outlet": "The Daily Orange",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:53:34.000Z",
+   "first_seen_at": "2026-12-05T15:36:31.722Z",
+   "sources": [
+    {
+     "outlet": "The Daily Orange",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXh0NDJqYVZtT2Y1QkNRY0FrVjhmT1BSMUVLdWNhdE1MNzRDY0ZnSVNzUnlTb0pQTnFlRXoyXy1LcEZMNjIwOWpfa2FSVFJXUVZWeFpuUU4yYUg0WjFjU0Y4dDRpM0dsVVB3ZVVuZ0c2VWczOXZfdmFXZ01fNFMxejdxTFFiSkxRZUo1NQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5218933",
+    "name": "Tripp Woody",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "PK",
+    "jersey": "47",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5218933.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5218933/tripp-woody"
+   }
+  },
+  {
    "key": "bf56bcd70292299e",
    "type": "committed",
    "player": "Jason Eck",
@@ -11450,6 +11510,11 @@
      "outlet": "Fort Worth Star-Telegram",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTWI1SXhXaHN6LS1ScEdPS3NNVjkzcFQ1NmxILWFINkc3WUgtUG13c0JyS3NUNjBZV3UwVU1lb3QwVjI2bnZuV0ZvbkRmWWFtM2pYdlU3dEdHVm5lclVLQmk4cWJoZS05UVE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Merced Sun-Star",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XNXFSYWxqTGFwR2JGcjNnUzh6bFo3c21uNm1UOXFmdWNuTnU2clZKX3hvTWk3MnpTRFZXdkZGZDFIWk9UaWR3bkY3VjcyUkN3eG1ITnhScXZtS2cxMUVZVWhwQUFCYlFGYnc?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -19012,62 +19077,6 @@
     {
      "outlet": "sportsgrid.com",
      "url": "https://www.sportsgrid.com/motor-racing/article/top-15-players-expected-to-enter-the-college-football-transfer-portal-2",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1255811205e4d8a6",
-   "type": "entered",
-   "player": null,
-   "position": "S",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Texas A&M junior safety will reportedly enter the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T10:13:12.000Z",
-   "first_seen_at": "2026-12-03T11:04:01.608Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM3NUbVJJSjVuR1FZdlJkQmNjYWRsZUdRTHlwdlRCcUtteHZMX281b1RRZG9RTG13YjgzaXRqU2RVU2FDTjdfMzZicXFKTWExeXdjOGZKenlaaXVXcm8zLUFJWVhrSEg3YkRvVlNRVXFBRnk3a1RCd0c3OXdTU2pTdUJUZmt6RVRJRHdieS1YakI4R0kyQzVDdThaaWRVdUU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "football-techs.com",
-     "url": "https://football-techs.com/story/texas-a-m-junior-safety-will-reportedly-enter-the-transfer-portal-2c9e5e3e0b/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Aggies Wire",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLUR0OTA2cEh6SlFnYW4tVm81SWJZazMyY0Z2YXVTeGk2aUtPQXc0WjM5NDVtLXg3bTM3dTU0TUIzZFpKRHJjTHBSTFYtb094cmJPOXU1cFN1eFRrTlhOblpZV3VmUEdhSGR4V2RwVjctR0lmVVhJT0dXNDN4MUltRDJQZDNrR3NGSDUteklLN2JNMVg1cldhWk1lUnpFWm9yUS1tb2hRTVVKUXNyYnIweWxmSEJieHM1STBrZnJNMTZpYU5lOHd6TUV2cFFEaEhxQ1lndk8yQnVaWktMYk1vS1ZoajAxSjZGZ1dJYlJxTlNGOEUybHBFYVl2NV8?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8dada08e60903c00",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Signing day's strong finishers, overachievers, impact QBs - ESPN",
-   "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
-   "outlet": "espn.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T11:04:01.608Z",
-   "sources": [
-    {
-     "outlet": "espn.com",
-     "url": "https://www.espn.com/college-football/recruiting/story/_/id/50658011/2027-signing-day-notre-dame-miami-alabama",
      "source": "Perplexity Search"
     }
    ]
