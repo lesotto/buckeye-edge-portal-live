@@ -1,6 +1,769 @@
 {
  "events": [
   {
+   "key": "e59f80d2d679ae36",
+   "type": "news",
+   "player": "Dylan Raiola",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Oregon Linked to 23-TD Transfer Portal QB After After Dylan Raiola Decision",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjl2UW5sZ1luMlREc2p5MldMdTJzTUY3VThEY09YSHFWUlJwMG0zT2xTaGI4TGsxbFhGRDF5QUdCZ3NOSW9wcTNScnQ5MXhZT0ZCM3VrdzVQVzd3QlRsbHMzcXRXSko4eXRMbktMNkFiN0lHN244dEU2NmNXSE0xVlczUk9kb25yWHhuazBwUjNlSGpZMWlUb3NB?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:24:27.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjl2UW5sZ1luMlREc2p5MldMdTJzTUY3VThEY09YSHFWUlJwMG0zT2xTaGI4TGsxbFhGRDF5QUdCZ3NOSW9wcTNScnQ5MXhZT0ZCM3VrdzVQVzd3QlRsbHMzcXRXSko4eXRMbktMNkFiN0lHN244dEU2NmNXSE0xVlczUk9kb25yWHhuazBwUjNlSGpZMWlUb3NB?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079572",
+    "name": "Dylan Raiola",
+    "team": "Oregon Ducks",
+    "team_short": "Oregon",
+    "abbr": "ORE",
+    "color": "#00934b",
+    "alt": "#fff41b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "pos": "QB",
+    "jersey": "8",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079572.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079572/dylan-raiola"
+   }
+  },
+  {
+   "key": "7ae446beb2e8aa13",
+   "type": "entered",
+   "player": "Rodney Gallagher III",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Rodney Gallagher III (Arizona) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Arizona",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870754",
+    "name": "Rodney Gallagher III",
+    "team": "Arizona Wildcats",
+    "team_short": "Arizona",
+    "abbr": "ARIZ",
+    "color": "#cc0033",
+    "alt": "#003366",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+    "pos": "WR",
+    "jersey": "84",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870754.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870754/rodney-gallagher-iii"
+   }
+  },
+  {
+   "key": "178a0575f4db1014",
+   "type": "entered",
+   "player": "Andrew Brinson IV",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Andrew Brinson IV (Michigan State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Michigan State",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5147374",
+    "name": "Andrew Brinson IV",
+    "team": "Michigan State Spartans",
+    "team_short": "Michigan St",
+    "abbr": "MSU",
+    "color": "#173f35",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+    "pos": "CB",
+    "jersey": "14",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5147374.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5147374/andrew-brinson-iv"
+   }
+  },
+  {
+   "key": "ac65f51628f0d4f4",
+   "type": "entered",
+   "player": "TJ Peyton",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB TJ Peyton (East Tennessee State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "East Tennessee State",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5216698",
+    "name": "TJ Peyton",
+    "team": "East Tennessee State Buccaneers",
+    "team_short": "ETSU",
+    "abbr": "ETSU",
+    "color": "#002d61",
+    "alt": "#ffc423",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+    "pos": "RB",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5216698.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5216698/tj-peyton"
+   }
+  },
+  {
+   "key": "ecdc94d2ee9e7636",
+   "type": "entered",
+   "player": "Gensley Auguste",
+   "position": "DL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "DL Gensley Auguste (Delaware State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Delaware State",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4923034",
+    "name": "Gensley Auguste",
+    "team": "Delaware State Hornets",
+    "team_short": "Delaware St",
+    "abbr": "DSU",
+    "color": "#009cdb",
+    "alt": "#d51c28",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+    "pos": "DL",
+    "jersey": "94",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4923034.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4923034/gensley-auguste"
+   }
+  },
+  {
+   "key": "cfd0a7a214cfd7f3",
+   "type": "entered",
+   "player": "Davian Groce",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Davian Groce (Florida) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Florida",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5182334",
+    "name": "Davian Groce",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "WR",
+    "jersey": "18",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182334.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5182334/davian-groce"
+   }
+  },
+  {
+   "key": "442ef4fd1ddd0ccd",
+   "type": "entered",
+   "player": "Tae Harris",
+   "position": "S",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "S Tae Harris (Georgia Tech) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Georgia Tech",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ]
+  },
+  {
+   "key": "aba355854203bffd",
+   "type": "entered",
+   "player": "Cameron Dyer",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Cameron Dyer (Arizona State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Arizona State",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5215045",
+    "name": "Cameron Dyer",
+    "team": "Arizona State Sun Devils",
+    "team_short": "Arizona St",
+    "abbr": "ASU",
+    "color": "#ffc627",
+    "alt": "#8c1d40",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+    "pos": "QB",
+    "jersey": "13",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215045.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5215045/cameron-dyer"
+   }
+  },
+  {
+   "key": "7beed9e56f62c870",
+   "type": "entered",
+   "player": "Dijon Johnson",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Dijon Johnson (Florida) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Florida",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4899671",
+    "name": "Dijon Johnson",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "CB",
+    "jersey": "27",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4899671.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4899671/dijon-johnson"
+   }
+  },
+  {
+   "key": "d0783f7627c7314e",
+   "type": "entered",
+   "player": "Hayward Howard Jr.",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Hayward Howard Jr. (Texas) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Texas",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5274303",
+    "name": "Hayward Howard Jr.",
+    "team": "Texas Longhorns",
+    "team_short": "Texas",
+    "abbr": "TEX",
+    "color": "#af5c37",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "pos": "DB",
+    "jersey": "21",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274303.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5274303/hayward-howard-jr"
+   }
+  },
+  {
+   "key": "5145a55cf2418047",
+   "type": "entered",
+   "player": "Wardell Mack",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Wardell Mack (Texas) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Texas",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079567",
+    "name": "Wardell Mack",
+    "team": "Texas Longhorns",
+    "team_short": "Texas",
+    "abbr": "TEX",
+    "color": "#af5c37",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "pos": "DB",
+    "jersey": "27",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079567.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079567/wardell-mack"
+   }
+  },
+  {
+   "key": "0c60779710105b00",
+   "type": "entered",
+   "player": "Bryson Rodgers",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Bryson Rodgers (South Florida) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "South Florida",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870927",
+    "name": "Bryson Rodgers",
+    "team": "South Florida Bulls",
+    "team_short": "South Florida",
+    "abbr": "USF",
+    "color": "#006747",
+    "alt": "#cfc493",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
+    "pos": "WR",
+    "jersey": "1",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870927.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870927/bryson-rodgers"
+   }
+  },
+  {
+   "key": "d7d637a3a454db8a",
+   "type": "entered",
+   "player": "Isaac Wilson",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Isaac Wilson (Colorado) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Colorado",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079771",
+    "name": "Isaac Wilson",
+    "team": "Colorado Buffaloes",
+    "team_short": "Colorado",
+    "abbr": "COLO",
+    "color": "#cfb87c",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+    "pos": "QB",
+    "jersey": "16",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079771.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079771/isaac-wilson"
+   }
+  },
+  {
+   "key": "b1e13aefa758b99d",
+   "type": "entered",
+   "player": "Marcus Stokes",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Marcus Stokes (Memphis) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Memphis",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5165807",
+    "name": "Marcus Stokes",
+    "team": "Memphis Tigers",
+    "team_short": "Memphis",
+    "abbr": "MEM",
+    "color": "#004991",
+    "alt": "#8e908f",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
+   }
+  },
+  {
+   "key": "8880217630e23720",
+   "type": "entered",
+   "player": "Terrance Love",
+   "position": "S",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "S Terrance Love (Mississippi State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Mississippi State",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870902",
+    "name": "Terrance Love",
+    "team": "Mississippi State Bulldogs",
+    "team_short": "Mississippi St",
+    "abbr": "MSST",
+    "color": "#5d1725",
+    "alt": "#c1c6c8",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+    "pos": "S",
+    "jersey": "31",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870902.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870902/terrance-love"
+   }
+  },
+  {
+   "key": "8f315ff14870ddee",
+   "type": "entered",
+   "player": "JaReylan McCoy",
+   "position": "DL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "DL JaReylan McCoy (Florida) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Florida",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5159067",
+    "name": "JaReylan McCoy",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "DL",
+    "jersey": "96",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159067.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5159067/jareylan-mccoy"
+   }
+  },
+  {
+   "key": "2bd8407290ab7709",
+   "type": "entered",
+   "player": "Kenzy West",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Kenzy West (Houston) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Houston",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5248205",
+    "name": "Kenzy West",
+    "team": "Houston Cougars",
+    "team_short": "Houston",
+    "abbr": "HOU",
+    "color": "#c8102e",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "pos": "DB",
+    "jersey": "28",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5248205.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5248205/kenzy-west"
+   }
+  },
+  {
+   "key": "251ffc2b49f76a7e",
+   "type": "entered",
+   "player": "Amontrae Bradford",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "EDGE Amontrae Bradford (Georgia Tech) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Georgia Tech",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146880",
+    "name": "Amontrae Bradford",
+    "team": "Georgia Tech Yellow Jackets",
+    "team_short": "Georgia Tech",
+    "abbr": "GT",
+    "color": "#b3a369",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "pos": "DE",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146880.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146880/amontrae-bradford"
+   }
+  },
+  {
+   "key": "a33fb9f5c504be26",
+   "type": "entered",
+   "player": "Darius Afalava",
+   "position": "OL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "IOL Darius Afalava (Oklahoma) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Oklahoma",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141353",
+    "name": "Darius Afalava",
+    "team": "Oklahoma Sooners",
+    "team_short": "Oklahoma",
+    "abbr": "OU",
+    "color": "#990000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+    "pos": "OL",
+    "jersey": "74",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141353.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141353/darius-afalava"
+   }
+  },
+  {
+   "key": "4cd6726fd68b4f77",
+   "type": "entered",
+   "player": "David McComb",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB David McComb (Miami (OH)) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Miami (OH)",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141549",
+    "name": "David McComb",
+    "team": "Miami (OH) RedHawks",
+    "team_short": "Miami OH",
+    "abbr": "M-OH",
+    "color": "#c41230",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+    "pos": "QB",
+    "jersey": "16",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141549.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141549/david-mccomb"
+   }
+  },
+  {
+   "key": "2e636bddadf1aff1",
+   "type": "entered",
+   "player": "Gracen Harris",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Gracen Harris (Mississippi State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Mississippi State",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T01:05:57.602Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141501",
+    "name": "Gracen Harris",
+    "team": "Mississippi State Bulldogs",
+    "team_short": "Mississippi St",
+    "abbr": "MSST",
+    "color": "#5d1725",
+    "alt": "#c1c6c8",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+    "pos": "WR",
+    "jersey": "0",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141501.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141501/gracen-harris"
+   }
+  },
+  {
    "key": "a413ec218771aee8",
    "type": "news",
    "player": "Seeks Gasparilla",
@@ -17844,563 +18607,6 @@
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDNBS2tIN0FKOGtycVdYT0kydWFYQS1RS0Q0aWt1V1pJRm5reTZpM21CWGtzZFdfYmx4aW5Cemp1dmV2VGhfVjBPaGY1S0J2d0tKRjhXQVFQNUVTVzZ5UVR1R25tdWRjVVJjYTlWWTNuUU94OUE2X2pUdmdzbnJaRUJGNVg?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "88f22871f1ab9391",
-   "type": "news",
-   "player": "Wyatt Crosher",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Wyatt Crosher – Page 12 – Buckeye Sports Bulletin",
-   "url": "https://buckeyesports.com/author/160439/page/12/",
-   "outlet": "buckeyesports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T18:02:45.442Z",
-   "sources": [
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/author/160439/page/12/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ec18d2a5789abedf",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Former Ohio State football player is entering the transfer portal for a second time in his college career | Yardbarker",
-   "url": "https://www.yardbarker.com/nfl/articles/former_ohio_state_football_player_is_entering_the_transfer_portal_for_a_second_time_in_his_college_career/s1_17313_44647805",
-   "outlet": "yardbarker.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T18:02:45.442Z",
-   "sources": [
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/nfl/articles/former_ohio_state_football_player_is_entering_the_transfer_portal_for_a_second_time_in_his_college_career/s1_17313_44647805",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "042782b2190b764e",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan State football 2027 transfer portal tracker: Who's coming, who's going?",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejBJVUQ1eFV2aFFfQ0dqSkVOeVlWX0dTd3lCeTZqUkloaHJCVi1faFFfRFRUUlBGVFNLRUdTdkt3N1FCWWl1YXhMNWpaWWVVUnMyMDJRcHZxNnZFUGNDcHppM0VkZUR1cVhXVW9qTGtLbG1yaFllbGtMSFpNVGs5UUJYMXVZdnFha2VYeHQ2blJEaHZnS2FRQTBfQ0ZCbno2ZXB2ZGlB?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T17:42:23.000Z",
-   "first_seen_at": "2026-12-02T17:52:45.430Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejBJVUQ1eFV2aFFfQ0dqSkVOeVlWX0dTd3lCeTZqUkloaHJCVi1faFFfRFRUUlBGVFNLRUdTdkt3N1FCWWl1YXhMNWpaWWVVUnMyMDJRcHZxNnZFUGNDcHppM0VkZUR1cVhXVW9qTGtLbG1yaFllbGtMSFpNVGs5UUJYMXVZdnFha2VYeHQ2blJEaHZnS2FRQTBfQ0ZCbno2ZXB2ZGlB?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9f411ccb8cb8906d",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Gallagher to enter the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblJLd3k2bjl4RVl6M3hrN0RQek9jeVpRTHl0RmtjTXRseE5Ga3ZJbDFCSUFvWUdWTHVwOVprdk92UU9fcDFLd1l5UWYtb1VpenZKNjBzUjF5MFFWSVZyaERrdnBfMzl5bXhPb240Rll6dkI5Wl9IQnFmMDN1eWFKMFU2cktZdElwQmlSaEU3b0EtdDBsNVcxNWJaVGtnd1V3cldVWA?oc=5",
-   "outlet": "Herald-Standard",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T17:15:51.000Z",
-   "first_seen_at": "2026-12-02T17:32:45.507Z",
-   "sources": [
-    {
-     "outlet": "Herald-Standard",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblJLd3k2bjl4RVl6M3hrN0RQek9jeVpRTHl0RmtjTXRseE5Ga3ZJbDFCSUFvWUdWTHVwOVprdk92UU9fcDFLd1l5UWYtb1VpenZKNjBzUjF5MFFWSVZyaERrdnBfMzl5bXhPb240Rll6dkI5Wl9IQnFmMDN1eWFKMFU2cktZdElwQmlSaEU3b0EtdDBsNVcxNWJaVGtnd1V3cldVWA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "204bf4cf4cdb9f8b",
-   "type": "news",
-   "player": "National Signing",
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "WATCH LIVE: Ohio State set to announce 2027 signings on National Signing Day",
-   "url": "https://myfox28columbus.com/sports/watch-live-ohio-state-set-to-announce-2027-signings-on-national-signing-day-big-ten-conference-commits-recruits-osu-college-football-ryan-day-jeremiah-smith-ncaa-class",
-   "outlet": "myfox28columbus.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T17:22:45.618Z",
-   "sources": [
-    {
-     "outlet": "myfox28columbus.com",
-     "url": "https://myfox28columbus.com/sports/watch-live-ohio-state-set-to-announce-2027-signings-on-national-signing-day-big-ten-conference-commits-recruits-osu-college-football-ryan-day-jeremiah-smith-ncaa-class",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "us.headtopics.com",
-     "url": "https://us.headtopics.com/news/watch-live-ohio-state-set-to-announce-2027-signings-on-90389083",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "OnlyGators.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3djTEE2dmEzWmo0bVpUaGMtVjJrQTJnbTgzX0RXemY5NFhTNVVyc1c3OGY5Tm1kbHNScUp1aVJwS2lFSUdOT3g5eWRpSG8zRXV5MnNRUzVqc1gweGxBTmVoQUN3VGZtQWdjQ3p1UTJUV3VEUlBCcFRIYUFXb19nb3pWeldpeWoxMHpPWXJXXzJNSUZiT2VUeVZfTEN6eFRjdVFBR3J4eG5NNmxIa0hnREFHN2wwc18wdlE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/Article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/article/national-signing-day-show-2026-commitments-announcements-flips--293757722/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/longformarticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "a886304e7240bd39",
-   "type": "committed",
-   "player": "Max Brown",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Georgia flips Clemson LB commit Max Brown, younger brother of Sammy Brown",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEVuNUJHVWVfQW92WW9vWDQ4TzZvcHhEVDZBU2NqdU5XQ2lNMTkxVVVpNGIyOGVZU2ttM0ItOE5FbEd5M2l4WnZyV2FLWFNuUU9HMXlMZTFfMV8tRVlVRHdlLWFtM2NTOXV6WHFOaG0tSTh0VFV6Z0FDbURHdDFQQU84NjVqRGpYRUxUQ2EwU01OcUZCTnBKREJmSlh3dVNMSjk3RDl4MFhqeFk2VnFibUdfS21WZU83LXFNTURNenlmN3Q3WVJCcA?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T15:02:34.000Z",
-   "first_seen_at": "2026-12-02T17:12:45.502Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOEVuNUJHVWVfQW92WW9vWDQ4TzZvcHhEVDZBU2NqdU5XQ2lNMTkxVVVpNGIyOGVZU2ttM0ItOE5FbEd5M2l4WnZyV2FLWFNuUU9HMXlMZTFfMV8tRVlVRHdlLWFtM2NTOXV6WHFOaG0tSTh0VFV6Z0FDbURHdDFQQU84NjVqRGpYRUxUQ2EwU01OcUZCTnBKREJmSlh3dVNMSjk3RDl4MFhqeFk2VnFibUdfS21WZU83LXFNTURNenlmN3Q3WVJCcA?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4875125",
-    "name": "Max Brown",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "QB",
-    "jersey": "6",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4875125.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4875125/max-brown"
-   }
-  },
-  {
-   "key": "226bcbccb875ad6a",
-   "type": "committed",
-   "player": "Son Officially",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State HC Ryan Day’s Son Officially Signs With Big Ten Program",
-   "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-hc-ryan-days-son-officially-signs-with-big-ten-program/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T17:12:45.502Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-hc-ryan-days-son-officially-signs-with-big-ten-program/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ef91d1c0a404ee6c",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Elite ATH Jai Jones set to commit live on 247Sports National Signing Day Show",
-   "url": "https://247sports.com/college/louisiana-monroe/article/jai-jones-announcement-time-commitment-stream-live-link-293745504/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T17:12:45.502Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/louisiana-monroe/article/jai-jones-announcement-time-commitment-stream-live-link-293745504/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "6495ed469f3a8fdf",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Big Ten starting QB, SEC legacy, announces plans to transfer",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlE1NDByVmNkNk9rellOOEJvRkU3cjhsMTBBZDliYkVCS1RfWTVFUnNURUhnei0xa19SRWNWbTM4VzBjNGlyclh0VUdJOVJGNkJZU1RURXZ4Q1FxSkNqRGFWY3FWOU4zY04zSmIySjdfT1dVM3UtM3hqT1pGcl9uaTFfTTd2NTRNd0RWTjBObVdEOVQwWFFwOG1ZMjROWmlvd09TOFlHNEVBUFJUSi1vRw?oc=5",
-   "outlet": "Saturday Tradition",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T19:29:00.000Z",
-   "first_seen_at": "2026-12-02T17:12:45.502Z",
-   "sources": [
-    {
-     "outlet": "Saturday Tradition",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlE1NDByVmNkNk9rellOOEJvRkU3cjhsMTBBZDliYkVCS1RfWTVFUnNURUhnei0xa19SRWNWbTM4VzBjNGlyclh0VUdJOVJGNkJZU1RURXZ4Q1FxSkNqRGFWY3FWOU4zY04zSmIySjdfT1dVM3UtM3hqT1pGcl9uaTFfTTd2NTRNd0RWTjBObVdEOVQwWFFwOG1ZMjROWmlvd09TOFlHNEVBUFJUSi1vRw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e0cf7dfc3e5b1aba",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Minnesota Football 2026 Transfer Portal Tracker",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnd0V2VwSUNiLVA2U3B0eHZybTU2a2NXdm9TRHhXb3FNclByeG5kSllrWjFTcmZaXzhiQzlWZEg0VUtFaW0tNmRYNFpZZUdZY1hkS2ZvUXhhTzFlUVladnc1QWRUQXEwcXZSRFZYOXV1RGFIQkNaTXJlS2htXzdxN01vNzJmUWpCb0tCWXhVWkhkUnl6SXc4aWNZSE1IU0d0M2pDZXppRnRUYVJ6MldDa0ZXUE84UF9FQVE?oc=5",
-   "outlet": "The Daily Gopher",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T21:03:14.000Z",
-   "first_seen_at": "2026-12-02T16:52:45.905Z",
-   "sources": [
-    {
-     "outlet": "The Daily Gopher",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdnd0V2VwSUNiLVA2U3B0eHZybTU2a2NXdm9TRHhXb3FNclByeG5kSllrWjFTcmZaXzhiQzlWZEg0VUtFaW0tNmRYNFpZZUdZY1hkS2ZvUXhhTzFlUVladnc1QWRUQXEwcXZSRFZYOXV1RGFIQkNaTXJlS2htXzdxN01vNzJmUWpCb0tCWXhVWkhkUnl6SXc4aWNZSE1IU0d0M2pDZXppRnRUYVJ6MldDa0ZXUE84UF9FQVE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "546a81d13571011b",
-   "type": "committed",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "One local standout leaving Lafayette College football as another commits",
-   "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
-   "outlet": "lehighvalleylive.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T16:42:45.971Z",
-   "sources": [
-    {
-     "outlet": "lehighvalleylive.com",
-     "url": "https://www.lehighvalleylive.com/sports/2026/12/one-local-standout-leaving-lafayette-college-football-as-another-commits.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "90574ce8d2bf63f0",
-   "type": "committed",
-   "player": "Preston Torrence Colorado",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Inside former JUCO WR Preston Torrence's Colorado commitment",
-   "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T16:42:45.971Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/colorado/article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/colorado/Article/inside-juco-preston-torrence-colorado-commitment-recruiting-wide-receiver-293743276/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f3a789d98f7f6945",
-   "type": "visiting",
-   "player": "Deontay Malone",
-   "position": "CB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Signed: Deontay Malone next up in Massillon to Ohio State pipeline",
-   "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-signed-deontay-malone-cornerback-tim-walton-ryan-day/",
-   "outlet": "on3.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T16:32:45.656Z",
-   "sources": [
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-football-recruiting-buckeyes-signed-deontay-malone-cornerback-tim-walton-ryan-day/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "7fcc1abe9ee34941",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "35-TD College Football Quarterback Makes Decision to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkxVRHNmSFh4akpKMFgxUFRLNVRGYVQ5bzZkTGtHUnNYRVhISDgwbmNMMjRxMEFnZWdBV2Z3ZllUWG9obVR5SlpjZVpsd0x5NVpXNEt1N0I1d216MnVxSDJYSzJ3b0dpZTJIUWV2SGdkaWpVVzZEVU45dVdfOE1hXzhTVzMxSmVGN09fUEJzVlFOWURYVG1rb0x4QXdKWXhuOGRJZGgzUS1FZVVVM1M3M0owWDBrWnNSNGhCdE92X1gwaFBBcUV5d05XTVlpZUNmYl9kVXN4NEI2Q05CMzRPdy0waWM5dFJC?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T15:57:00.000Z",
-   "first_seen_at": "2026-12-02T16:22:45.750Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkxVRHNmSFh4akpKMFgxUFRLNVRGYVQ5bzZkTGtHUnNYRVhISDgwbmNMMjRxMEFnZWdBV2Z3ZllUWG9obVR5SlpjZVpsd0x5NVpXNEt1N0I1d216MnVxSDJYSzJ3b0dpZTJIUWV2SGdkaWpVVzZEVU45dVdfOE1hXzhTVzMxSmVGN09fUEJzVlFOWURYVG1rb0x4QXdKWXhuOGRJZGgzUS1FZVVVM1M3M0owWDBrWnNSNGhCdE92X1gwaFBBcUV5d05XTVlpZUNmYl9kVXN4NEI2Q05CMzRPdy0waWM5dFJC?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkl4VnVwRGMxMWkzU3I0bENtMGxRanA5LU84SHVCN19CNTRUR3RWSTN5SWpyVExjcWdNVjBuWlNndmMwT2QxaFVxeEF3YXhvbG40S0Yzd1VEaVFEWl9qbTYxcFFXcVJEdEN6enVGbEhZQTNpWHFoM2RDMW9GaDBubVhMc2p5QVJFSmdtN1BPak9aZFdMaVdjdlhDRTZyaDJGTXc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ae3b4415c55a34b0",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Buckeyes Wire (@BuckeyesWire) on X",
-   "url": "https://x.com/BuckeyesWire/status/2127915697493680599",
-   "outlet": "x.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T15:42:45.350Z",
-   "sources": [
-    {
-     "outlet": "x.com",
-     "url": "https://x.com/BuckeyesWire/status/2127915697493680599",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "951cd6f4ccb5dcc6",
-   "type": "committed",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Bill Belichick, North Carolina Land New QB on Tuesday",
-   "url": "https://sports.yahoo.com/college-football/articles/bill-belichick-north-carolina-land-231706090.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T15:32:45.566Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/bill-belichick-north-carolina-land-231706090.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ecaaff1ba878fa6a",
-   "type": "news",
-   "player": "Each Power Four",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Transfer portal wish list: Each Power Four team's QB situation for 2027",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZlVfV1dyVEVlamM0YzRFVV9ZWVVTUkFtaGdDVEs1dnlITEE5R0dUSDhDV3ZIS3pMOV9vU25SQU9OMV9OUjJBYmU3c3JYYk5PckRtb2NwUDhGUGY4RFdpXzFNRWFyVFRXVmloZ19OWU5pMEdncmtYbVZHRmlDUWtWYkkwbE9Sd3c2NUxSUGhHblRQVTdueHlnV2U2SWpWU2tXcDJoQnBMYnFodjdtUXJfaXBHejNMMk5lWG53YjN0UmtoMms5dGRlQUNJdDdHZW9C?oc=5",
-   "outlet": "USA Today",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T11:31:00.000Z",
-   "first_seen_at": "2026-12-02T15:12:46.221Z",
-   "sources": [
-    {
-     "outlet": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZlVfV1dyVEVlamM0YzRFVV9ZWVVTUkFtaGdDVEs1dnlITEE5R0dUSDhDV3ZIS3pMOV9vU25SQU9OMV9OUjJBYmU3c3JYYk5PckRtb2NwUDhGUGY4RFdpXzFNRWFyVFRXVmloZ19OWU5pMEdncmtYbVZHRmlDUWtWYkkwbE9Sd3c2NUxSUGhHblRQVTdueHlnV2U2SWpWU2tXcDJoQnBMYnFodjdtUXJfaXBHejNMMk5lWG53YjN0UmtoMms5dGRlQUNJdDdHZW9C?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c5ccdb8f5530c51d",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Duke signing preview: The 2027 class and the transfer portal plan",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUy1NclplY0pvMGRXX0RYUEcybWFXa29SaUUweGNCZTc0eGJiUVNlaXdxTndHdlZKWS1SYnlRc1dxcWZNdkZyc21sZVNXQk9IVWdqWXlwUEh1dUg4M3FIQlpsX1JpMzVqNmVJa3k4NEZCWXFmeXZ3Z3JORzczbHpBakFnZzlEcG5TM1QySnVzeXdnYlJ5bXo2LXBiRzlVeUYxTnk3R21yRkJILW1WaDg3aFo4MkY2YlBNQlE?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:03:08.000Z",
-   "first_seen_at": "2026-12-02T15:12:46.221Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUy1NclplY0pvMGRXX0RYUEcybWFXa29SaUUweGNCZTc0eGJiUVNlaXdxTndHdlZKWS1SYnlRc1dxcWZNdkZyc21sZVNXQk9IVWdqWXlwUEh1dUg4M3FIQlpsX1JpMzVqNmVJa3k4NEZCWXFmeXZ3Z3JORzczbHpBakFnZzlEcG5TM1QySnVzeXdnYlJ5bXo2LXBiRzlVeUYxTnk3R21yRkJILW1WaDg3aFo4MkY2YlBNQlE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ed68b2b323e42f8e",
-   "type": "committed",
-   "player": "Jason Crenshaw Jr.",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Commitment Analysis: What Auburn is getting in LB Jason Crenshaw Jr.",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2dnRXNqMktvMG9ybEpDQ3NUdFF6N2RiTnIybkRDZWd2RXVqSkpFUWVZQzV0MWZOeEtXOFJxT0xUc1l0Uk14S0stb3QzcXVqNjlJRHlOM1VMRHk1VzJvdjRWRThucXAycUhYOWthWmF5cjdYWWVnX2N4QkVTYjJvdWNXcDMxNlJLWGVtY002WXFJNnk0U3FsTG1Qdi1NMy04Nkx0czIzTWNyV0VraTd6enhrWXk2a1JFNm0wem5BQzI3U2tpWnc?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T13:13:06.000Z",
-   "first_seen_at": "2026-12-02T14:52:45.808Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2dnRXNqMktvMG9ybEpDQ3NUdFF6N2RiTnIybkRDZWd2RXVqSkpFUWVZQzV0MWZOeEtXOFJxT0xUc1l0Uk14S0stb3QzcXVqNjlJRHlOM1VMRHk1VzJvdjRWRThucXAycUhYOWthWmF5cjdYWWVnX2N4QkVTYjJvdWNXcDMxNlJLWGVtY002WXFJNnk0U3FsTG1Qdi1NMy04Nkx0czIzTWNyV0VraTd6enhrWXk2a1JFNm0wem5BQzI3U2tpWnc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWWJQZVA0TWZjakxVYTBVUF9ib0dvLW9pS0JfdDhTdFRjMkI2UVlCS2pIMWNVeHZYbTN0NUdobGlGTEVXdkp5aVhnZ3B6RXlMNTB3UkNWd0ZqSERoTnZRQjd4VGpvOEZiaFMxbzVqT0stY1dxTEN5STVHOXRZOFRhUjBrc3RMX1JKbmw3X0VTUC0zUFpMOG1kVVpzaTJvU2o4RFQxWUlXbEVDZnFhZGxWWjhZb19LUko1X2I5X2hnRC1ESUZBSmhxY2lvZ2NDN0xBdXFpOTVn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "513eeb48a1488826",
-   "type": "visiting",
-   "player": "Sports Bulletin",
-   "position": "RB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Recruiting – Page 23 – Buckeye Sports Bulletin",
-   "url": "https://buckeyesports.com/category/recruiting/page/23/",
-   "outlet": "buckeyesports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T14:52:45.808Z",
-   "sources": [
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/category/recruiting/page/23/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/category/recruiting/page/15/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ffba0373cb6ceedf",
-   "type": "committed",
-   "player": "Sports Bulletin",
-   "position": "EDGE",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Recruiting – Page 18 – Buckeye Sports Bulletin",
-   "url": "https://buckeyesports.com/category/recruiting/page/18/",
-   "outlet": "buckeyesports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T14:32:45.342Z",
-   "sources": [
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/category/recruiting/page/18/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/category/recruiting/page/22/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/category/recruiting/page/17/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/category/recruiting/page/14/",
-     "source": "Perplexity Search"
     }
    ]
   }
