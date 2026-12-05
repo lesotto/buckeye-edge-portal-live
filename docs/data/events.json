@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "df6c05a480bfb821",
+   "type": "entered",
+   "player": "Chip Kelly",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "5 Northwestern stars Oregon should hope to reunite with Chip Kelly in the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFUxU2owYmlXQmNSdmJFZkxOWkMwdTk3ekdZdC1BdDBfVkpDVkx4WFE3ak9WV3VOTDZUTmtsZHE3TVloZHhZWE81NlU5RTJRSDVvelBNNHFuYzBYSkhoN3VIZGpUaVpMbkNGMTB2UUctZUU4N0pHTUR2MDNEMENGS3Qxem1hX3BHMjNUOXhTMHFLR3VKWG9IYWlyam5iQ3RIN21ra0s3dVNYZkJnT1puUA?oc=5",
+   "outlet": "Autzen Zoo",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:14:00.000Z",
+   "first_seen_at": "2026-12-05T04:25:57.826Z",
+   "sources": [
+    {
+     "outlet": "Autzen Zoo",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFUxU2owYmlXQmNSdmJFZkxOWkMwdTk3ekdZdC1BdDBfVkpDVkx4WFE3ak9WV3VOTDZUTmtsZHE3TVloZHhZWE81NlU5RTJRSDVvelBNNHFuYzBYSkhoN3VIZGpUaVpMbkNGMTB2UUctZUU4N0pHTUR2MDNEMENGS3Qxem1hX3BHMjNUOXhTMHFLR3VKWG9IYWlyam5iQ3RIN21ra0s3dVNYZkJnT1puUA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a2edddb2e041f321",
+   "type": "entered",
+   "player": "EJ Smith",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Reno linebacker EJ Smith to enter transfer portal on Jan. 4",
+   "url": "https://nevada-express.com/sports/reno-linebacker-ej-smith-to-enter-transfer-portal-on-jan-4",
+   "outlet": "nevada-express.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T04:25:57.826Z",
+   "sources": [
+    {
+     "outlet": "nevada-express.com",
+     "url": "https://nevada-express.com/sports/reno-linebacker-ej-smith-to-enter-transfer-portal-on-jan-4",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5296359",
+    "name": "EJ Smith",
+    "team": "Nevada Wolf Pack",
+    "team_short": "Nevada",
+    "abbr": "NEV",
+    "color": "#041e42",
+    "alt": "#8a8d8f",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+    "pos": "LB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296359.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5296359/ej-smith"
+   }
+  },
+  {
    "key": "e6d99c7a1c21daa2",
    "type": "entered",
    "player": "Xavier Atkins",
@@ -9703,6 +9763,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-international/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/new-hampshire/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18426,62 +18491,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkh3VFVpMjM2YlNtdTFGYTRMclRyWnVDLW1oaHZkYURRWS1xWDJTMUlqdTNWSTFXdXZHQzVXeUUtQ2lmMkx0dnlmaGVqTm9lblZ0d0ZkMHM5aW5zdkwzWk5zSi1wZ0pZbGpmem5kUXJBX1dtM1d5ZDdCYkRlV0ZHa2JndGpQdjF6VG1qeE56dVpaeWVOejZscWQyc18xQ2M?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "ae2eec4a8ca1cbe4",
-   "type": "committed",
-   "player": "Red River Rivalry",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Texas lost Red River Rivalry, but they just stole an Oklahoma commit",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T20:02:45.609Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "yahoo.com",
-     "url": "https://www.yahoo.com/college-football/articles/texas-lost-red-river-rivalry-190038347.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWDN6enhYeW9IUVlSMDBZWUNtZGVVY0hlODlYbmpjdlNKNW9yeld2bTlJeFZvbUFFLWd6eU1HUjRTMmdjckVEeVpNMkljQjJtdFZ5a1ZDRDZLaVFnclJtV2xPY3pxQ2FWTDNtOTdjaW5zaDFZLUI4ZHFnV3U5QVc2WWJ1Q2t6LVZ6NVhaMlVLRHg0eXo5Tk9TN19R?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7da7c25762c53c39",
-   "type": "committed",
-   "player": null,
-   "position": "CB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State moves up to No. 20 in College Football Playoff rankings | Iowa a lock for CFP?",
-   "url": "https://247sports.com/college/ohio-state/Article/ohio-state-buckeyes-move-up-to-20-in-college-football-playoff-rankings-293695821/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T20:02:45.609Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/Article/ohio-state-buckeyes-move-up-to-20-in-college-football-playoff-rankings-293695821/",
-     "source": "Perplexity Search"
     }
    ]
   }
