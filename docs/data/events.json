@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "1c8f9a7bb427711c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer portal tracker: Florida Gators football roster updates",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEdwN0ZkUEVsUGJLM19xOWdwQTdyT00xczRDaUt2MjFNc1lJMFoyTWpFRVBqZGZRbUNiWjdxblZCRVMtWDFnOF9SaEk0dVR1V1VJVkVDRzByb1VPZUhVSF9WVXVSZWhieFdSQkNhNUQ2RU5ENzNZVThSc0liM1k2ZVpsUERjYlhEb0lDYlVMWmx2eTh6c0drTkN2Nk95cUxGQ3hNWGp4ckdPd3hTQkk3ag?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T18:05:56.000Z",
+   "first_seen_at": "2026-12-05T18:46:49.035Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcEdwN0ZkUEVsUGJLM19xOWdwQTdyT00xczRDaUt2MjFNc1lJMFoyTWpFRVBqZGZRbUNiWjdxblZCRVMtWDFnOF9SaEk0dVR1V1VJVkVDRzByb1VPZUhVSF9WVXVSZWhieFdSQkNhNUQ2RU5ENzNZVThSc0liM1k2ZVpsUERjYlhEb0lDYlVMWmx2eTh6c0drTkN2Nk95cUxGQ3hNWGp4ckdPd3hTQkk3ag?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "05f7da1670af2b3e",
+   "type": "entered",
+   "player": null,
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Louisville's 6-Foot-2 Safety Leaving for Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/louisville-micah-rice-safety-transfer-portal-decision/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T18:46:49.035Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/louisville-micah-rice-safety-transfer-portal-decision/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "65b77b64b97894ba",
+   "type": "committed",
+   "player": "Don Spillers III",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "'The sky is the absolute limit': Pat Fitzgerald praises Michigan State commit Don Spillers III",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYURHWGpHcE1aZlpwd3A4RkRWSHNsd1BVNXh5M3ZCSFlmUWZROXUzY1FwLXRaV21DTE1tVHJTbk1iRC1ERGwxV3l4bldhR0FsNDR1WUIydlFFT3hmZ3AyVmYtMGptblVWbFNSaDliVlBWbFlHemxMNURPOWNQT0c1TE1TLVhXMmQ2X1RwT080aktDYl82c0NGS1V1a3hYbm5LcElpTGJGdG5CTW1SWUxaZnN5SFZrMDc2OXFmWk00YkF4M2hzTW1SeGN3?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-03T22:08:41.000Z",
+   "first_seen_at": "2026-12-05T18:46:49.035Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYURHWGpHcE1aZlpwd3A4RkRWSHNsd1BVNXh5M3ZCSFlmUWZROXUzY1FwLXRaV21DTE1tVHJTbk1iRC1ERGwxV3l4bldhR0FsNDR1WUIydlFFT3hmZ3AyVmYtMGptblVWbFNSaDliVlBWbFlHemxMNURPOWNQT0c1TE1TLVhXMmQ2X1RwT080aktDYl82c0NGS1V1a3hYbm5LcElpTGJGdG5CTW1SWUxaZnN5SFZrMDc2OXFmWk00YkF4M2hzTW1SeGN3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "32a37d6eb272ecc6",
    "type": "committed",
    "player": "Leslie Woodson",
@@ -933,6 +1002,11 @@
      "outlet": "tallahassee.com",
      "url": "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/05/florida-state-seminoles-football-ncaa-transfer-portal-glenn-schumann/93013791007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Tallahassee Democrat",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVlBSRjhqcmxRcXozRmptcGZ0VklGNy1JQ1VNSDJZWVhmOWFYeG5zSFBjLUZoNUJxSUhneThTUmR4MHFpWThGVDF5d0kxSnBMbjhOdXRhbkhXaUVXQUY0ODYwSzNWQUVacjREYXpETktuX2NHTlo0dEFMQlNpZTlqOUpTSFY2azVVemlTMWtLR3hRNWhtcGJYMEZOQTIwdXdtRFJ6aF9KV2Q1Skp5blBENjRhbE5VM2NaUndYSF9fZzlFS0lKLWRrQTJEOS1haVp0NzRHc01tZUthM0QtWHc4VEJnVnZ4dXVLekE?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18992,123 +19066,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "984b7f27df0d1967",
-   "type": "visiting",
-   "player": "Cole Kelly",
-   "position": "TE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Four-star forward Cole Kelly breaks down recruitment, visits and decision timeline",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWHB3ZmJzcnR2Uzhkd29wZU5BQXNPQkp0TmZWTUhqQ1paQmwtOXVrSjZxMWo2NTVLc09LRGxsSnNvX0h6Vnphdm5tY0JGdTlZNGRGRnFHZFZlSng1OE5qNlNpTmJpVmVIVnRwMXI5UG1LajNnX1RuUkVQX0c0NjhPa0hBRkMtX096c1BfX042RkNsYktodXptVWlrb0ZGemdKZ0w0Tng3dkhiTVVOMEJTSmZsRDdVY1MzWmFqNjE4T0U0dEtpVHBoRFc1a2czaHhoMG5oYUFPM0dhMzdkRVE?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T13:05:56.000Z",
-   "first_seen_at": "2026-12-03T13:44:01.866Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWHB3ZmJzcnR2Uzhkd29wZU5BQXNPQkp0TmZWTUhqQ1paQmwtOXVrSjZxMWo2NTVLc09LRGxsSnNvX0h6Vnphdm5tY0JGdTlZNGRGRnFHZFZlSng1OE5qNlNpTmJpVmVIVnRwMXI5UG1LajNnX1RuUkVQX0c0NjhPa0hBRkMtX096c1BfX042RkNsYktodXptVWlrb0ZGemdKZ0w0Tng3dkhiTVVOMEJTSmZsRDdVY1MzWmFqNjE4T0U0dEtpVHBoRFc1a2czaHhoMG5oYUFPM0dhMzdkRVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMk9QNWxQLXBDWVBucEdiNjJ0aWFJaUFpdF80X1didk4wLUpFOXlONXBiZS1BQ05GVTRZT2JRSGNMRDE4c3JDYUhMZ2RadlN2VjVReFB1dnFCTU11MHloVUk3MkV1SFB3S1BmT3pzY0hkTUFVZ1RhYWJpbjlXaGlSTE44d05pbU94YnFPZUVTV2lfS3Fka0FPZTlXOFV6dm55SHFQbW9pX2o2clVtTGRoNUhNT1E1clNzbjhIdHdYQTQ4cU1JNFpyVHlpb09CQm5x?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQlBpM0hiazNCTkdyZjNULXJSbDJZUk81SEVFRFVSVjBFU3FOODlWU3dmZHB3WlFOUWJBZVBaRmt1dmJ3NW4zVGJ5bzhSSGE4MmV5X0VfYk1Vc3pBSzNuUzRtNHZGTi1ETTg5VzJRTE5Wd1VHMGlReWtla2VDMjdJVmJsY3NQYldpWTN3aUhZWmJGdXJVUHFvd3QzcDk5SHp3ZXRkRnZuSEFXV0NtN3g1d0wzRzN0SGM2NTJCZWsyY1BDMmRXMDNsYWZPOU85TnkyTUViSTdpaGhXUjA0RVByVU5nUXJhSHM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUlJvOFdsUUUtZmdqRkdBS3JHSUxVMUJoSThyaGdNcnYyTGc2N0ZueFRraTNOSVVCNnI1UGp6bFRHLUVaU19KNUtSTlNGdC03QXBxWUdocXBvZWlBbklHTW5ReEUyZVFQNXlTTkJ6NnVJX3lmQ0RuUmF2MEtwZGQ3b1NxV19aTTFzWmVNb1RLNzdUT2ZQQkladFhwSDVlRWoyOE84R1pYb3ZreFZHbVFmRFhla1d4cVZ4ejVRWC05Qzl5SDUtbjJhb2pZY2laQ19zZkJJcFYwM2o?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSkFSdFRpcklUVVNpWjN0RjdQMURESmc1RmlKWHlTQmZod2Q5ZTBQZ1pVVDZNaVU1ZElFUU5wWXhkN0JwVmxkcnhTQjF4eS01Ykx0MkhfOTVfSDR5OTdSZW5adWNTWW9KZUdVX1A0eUVaczFQdldiWFBuNVdod3BUanY4eHQwZ1pjUkVib2lsblhZaGl5eG9oZXl3dHAwS2laTG5ud0pLN05HSVFod2tDblZZcC1yd21HUTJyclA1Z0NVWkpCTXB1SC03OHROam0xd2xTWndqSlA?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5305842",
-    "name": "Cole Kelly",
-    "team": "Truman State Bulldogs",
-    "team_short": "Truman St",
-    "abbr": "TRST",
-    "color": "#000000",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2654.png",
-    "pos": "TE",
-    "jersey": null,
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/5305842/cole-kelly"
-   }
-  },
-  {
-   "key": "81323e3c912e5ad5",
-   "type": "entered",
-   "player": null,
-   "position": "CB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "In-State Native, WVU Football CB to Hit Transfer Portal",
-   "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-   "outlet": "@mountaineersfandom.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T23:17:40+00:00",
-   "first_seen_at": "2026-12-03T13:14:01.791Z",
-   "sources": [
-    {
-     "outlet": "@mountaineersfandom.bsky.social",
-     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3kuiwtpp22m",
-     "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "4ee0dc3a238af18d",
-   "type": "entered",
-   "player": "Hayden Benoit",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Grambling State Quarterback Hayden Benoit Plans to Enter Transfer Portal",
-   "url": "https://sneakershoptalk.com/grambling-state-quarterback-hayden-benoit-plans-to-enter-transfer-portal/",
-   "outlet": "sneakershoptalk.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T13:04:01.732Z",
-   "sources": [
-    {
-     "outlet": "sneakershoptalk.com",
-     "url": "https://sneakershoptalk.com/grambling-state-quarterback-hayden-benoit-plans-to-enter-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5306457",
-    "name": "Hayden Benoit",
-    "team": "Grambling Tigers",
-    "team_short": "Grambling",
-    "abbr": "GRAM",
-    "color": "#ee8601",
-    "alt": "#ffd10a",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-    "pos": "QB",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5306457.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5306457/hayden-benoit"
-   }
   }
  ]
 }
