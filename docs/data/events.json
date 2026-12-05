@@ -1,6 +1,80 @@
 {
  "events": [
   {
+   "key": "e6d99c7a1c21daa2",
+   "type": "entered",
+   "player": "Xavier Atkins",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Xavier Atkins entering transfer portal, NFL 'not an option' after ugly Auburn exit",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlhqanA1SUpxYXRObmowanZjSm9vNVJiZ21HczNndGM0TWVyZWJTUWluWW91VG5wcXU0cGpHUWNISFVxMDFQSU9OYUoxTno5NFNhb2F0LTVrMGVZRThnUnJZRjRwYkJYS29FaWdTVldxeDQ2SmRYSnJiNlJOcGpYRzJmN2lSTGtQYjVlc3prTVdTV3dZczZVbHY1OXE3QW53UlRJWUdR?oc=5",
+   "outlet": "Fly War Eagle",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T03:14:00.000Z",
+   "first_seen_at": "2026-12-05T04:15:57.453Z",
+   "sources": [
+    {
+     "outlet": "Fly War Eagle",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONlhqanA1SUpxYXRObmowanZjSm9vNVJiZ21HczNndGM0TWVyZWJTUWluWW91VG5wcXU0cGpHUWNISFVxMDFQSU9OYUoxTno5NFNhb2F0LTVrMGVZRThnUnJZRjRwYkJYS29FaWdTVldxeDQ2SmRYSnJiNlJOcGpYRzJmN2lSTGtQYjVlc3prTVdTV3dZczZVbHY1OXE3QW53UlRJWUdR?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079309",
+    "name": "Xavier Atkins",
+    "team": "Auburn Tigers",
+    "team_short": "Auburn",
+    "abbr": "AUB",
+    "color": "#002b5c",
+    "alt": "#f26522",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "pos": "LB",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079309.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079309/xavier-atkins"
+   }
+  },
+  {
+   "key": "5d76956099c1c61a",
+   "type": "entered",
+   "player": "Isaiah Rubin",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC safety Isaiah Rubin enters transfer portal as Trojans' first departure",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VSXR6c0thLWdwWk9oYlYxTW54eWRHU3ZMaG9vTkhaUGctVUdHTVhORHdtWFN2NVM2U0tLREdZelB6dUdnbnhUM2ZXWEdhNjg?oc=5",
+   "outlet": "懂球帝",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T01:02:00.000Z",
+   "first_seen_at": "2026-12-05T04:15:57.453Z",
+   "sources": [
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VSXR6c0thLWdwWk9oYlYxTW54eWRHU3ZMaG9vTkhaUGctVUdHTVhORHdtWFN2NVM2U0tLREdZelB6dUdnbnhUM2ZXWEdhNjg?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079706",
+    "name": "Isaiah Rubin",
+    "team": "USC Trojans",
+    "team_short": "USC",
+    "abbr": "USC",
+    "color": "#9d2235",
+    "alt": "#ffc72c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "pos": "S",
+    "jersey": "38",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079706.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079706/isaiah-rubin"
+   }
+  },
+  {
    "key": "ed65fcd3edcc10ce",
    "type": "entered",
    "player": "Market Works",
@@ -1706,7 +1780,7 @@
    "player": "Joshua Wood",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Idaho quarterback Joshua Wood to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
    "outlet": "The Spokesman-Review",
@@ -1719,6 +1793,11 @@
     {
      "outlet": "The Spokesman-Review",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The Lewiston Tribune",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEtRVXlYeW1iaUxwQ3psNnlNYmFKMjdFTjc0dElDZV9xaUNpZVJFSGdFS3JsNldDczhZNzFDOC1zeWlhYTVaUV9tZ1RiYkMzRjVUUHJtb2dKTDdNOEJ1UGExVlFlYnpHTFhaOXBJR2RIalNWeUhGbDNZdXU2cFpuQ19MY3pUMWh1ejY3SXJ0Z0YzRVZGclFNamRHUUc?oc=5",
      "source": "Google News"
     }
    ],
@@ -18403,106 +18482,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/Article/ohio-state-buckeyes-move-up-to-20-in-college-football-playoff-rankings-293695821/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "a89f220132dfca3f",
-   "type": "entered",
-   "player": "Drake Lindsey",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Minnesota quarterback Drake Lindsey enters the transfer portal after disappointing season",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjBxanZiN0dVajQzYTRoUEY5ZnkzMGUxelVoMGVWSWVWVUZQeThUQlpOa3NlMkljT1I1RFdrMDQ3bGV3LVM3VzRmcEVtYkRidWhGa2VMTUl0NlFQTXBnQzgwY2dyb0xYWlhoYzZIZGxDSlVIeFRIT284NV9wRFlJVGNpUEdQcHhnX3BHem93ejhFWFp5dEpwUElNWHZUNW82YVNXMXBIY3E2M0NyMnpXM2lDZ1JScjVpQUxmWlRhNHNfSnJiTmkwdzFn?oc=5",
-   "outlet": "MPR News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T15:35:19.000Z",
-   "first_seen_at": "2026-12-02T20:02:45.609Z",
-   "sources": [
-    {
-     "outlet": "MPR News",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjBxanZiN0dVajQzYTRoUEY5ZnkzMGUxelVoMGVWSWVWVUZQeThUQlpOa3NlMkljT1I1RFdrMDQ3bGV3LVM3VzRmcEVtYkRidWhGa2VMTUl0NlFQTXBnQzgwY2dyb0xYWlhoYzZIZGxDSlVIeFRIT284NV9wRFlJVGNpUEdQcHhnX3BHem93ejhFWFp5dEpwUElNWHZUNW82YVNXMXBIY3E2M0NyMnpXM2lDZ1JScjVpQUxmWlRhNHNfSnJiTmkwdzFn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Scarlet and Game",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTGVodm1hT2JwWVZWMzhGSzhBLVA1U1pKNm9jWUZXclJjaTQ2bTE4c052dzJxckJTSWdSdlVqUlE1VU1UUFRhenRNWFI0emxvT0Y1R0JMSTAtdVVfNFY2MW0zdHdBNnJPTHVJNndZWXRvcjZtdTltcDdzcW8wUU52dGh3UTcwR2J0OTJKYmFvbTJIOURjczhTbWpqc1VLaUY5bnQxX1otNA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@grimaldi.tv",
-     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3kdxeqbrt2p",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3ROLTdIQno3LXZOVG1OckhFcXh0czE3eUN2MFhGWUFna3ZncWdhX2VWcnVCa3JyRlhkVFBMazBpb3ZkOVVuakRkc0k2eGNDX2lSTEthdEpKanJxLWh3akxTSGNzTC1qdnJRdExTS1lZaFI3QmdKZ0xuZmJIRnB3WURxS1JOUVFGZ3ZwMnhNTXhoUTRrbXN5V1FOYWtKM21YSVhSMXVDakd0Mzg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "St. Cloud Live",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGRodFFYYWtoT00xUTViZ1dWX3VyN2k3Q0xZeWZuVTU3bW1EZXR5ZDVJWFZVeHlJZ3J2OTNVcEVmWkZEZ04zbTVobmE2N3NrSkFrTHNWcnhXdGdyaF9nTzhVQlZpM3FreXRNaENsV1ZxSDlWOC1qM0kwb3o3NnhwTlI1R0VlSFVCc3phZXFGdE5DNVBVQjV2WEtLVTd4anlQVEw0aFRB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHNDYU9vNzNxcGR1QTdCeVlSRDhGVDY2MW5nZmNxVkItQXBqMHpTbFozMGMxSktfVkxEeUZoUUhva3NtM3dDVDdzdERBN3E3Uk5pU2I3WnZ1UXVTOUcwQ1Q3dmNsaTJTM1prSFFkWUdyaE9ONHZic1RBdjE4ekRIdXdYdEZ3MGVfX1IycndURGtNTlFreEk4c3djclotSDJYcjRRcjRn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "CollegeNetWorth.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3pKT19xMWVfTWg3VVRGRlVfdVA5T01yMzY5N0dzQmJicTZTbjdtN3QzZTRQYmtxdlBVR2t5RUhUWVYxdzRwVXJmWTNSNGZvVFJDS19WV1FUbVJMWWN2Yk5ReEpSUVF2VEc1TVVjU2lwMUdWLXJhcXNBQ0R2dXBfRU5tU04wSjExTkxCQ3NUZ29kT1JpaS1vd1Z0ZEg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "FOX Sports",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW1ONk5vVkJXeTJNZlp4ZnFrZG5KdGQ1VmNsM2dEZkFYRXFWOXpDLW9ybVpCRnBnQmZaRHRMVVB6aXE4NmRURW9kbGItQ2RjRXNjUmlwY1VrazN1d2EtRzNWMlQzTURkNzF0TElxc2F1Njd0NDVwSE81aUtoVy1aZ0hObGlDRVhJYkJ6UVlSUm1fTW8tOFZzNnh2cHdwSzVrczRtMEdLVV9CY01Tak80RFBfcnlsU3l2TFlvRFdxQWJ3T0l5bFRr?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Pioneer Press",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOXNramluNWt1ZUpkdWpxRThnLTcxNjVjNF9VckNxb3c0aGVUWlIzZk02VTc3UXNYZGZtcTgyQ3J2R0lIR0hZNkV0V0JCUHRPMGhqLXpyMnBicDZQd2dEM180QTh6NUtEZzhrQzdOVjJGbk9EY1UtM0Jrb1Fwb1VTNmdHdFJMa3NrTWdIaTlhNnNvZ0xDUm9IUktsRFBtRXpNMmlmNnliZkc1YlhjbElBZ0dhWHJwbkZPUTNZbTA0V1ZYMlpsdU1iNWgwS2s0Z1FyMXc?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5144959",
-    "name": "Drake Lindsey",
-    "team": "Minnesota Golden Gophers",
-    "team_short": "Minnesota",
-    "abbr": "MINN",
-    "color": "#5e0a2f",
-    "alt": "#fab41c",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-    "pos": "QB",
-    "jersey": "5",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
-   }
-  },
-  {
-   "key": "e9bbcdb299ee822d",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Vanderbilt QB Leaving for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NJWVhpV0pjZlpNamVZSTRSRUxidGhlMVdpZjZfZkhmUWl1MTBGUnlaRWFZTnVIVzhNWHg0OEs5NzU5WGhWdFlFTTZYVG1yOUk2SVp5bXBSekVkTlNyU21ZLWpPQmplLWR6Um9LREhXaERUN0tYUzNtNkNkZ2hoQldlekNLTXc?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:38:03.000Z",
-   "first_seen_at": "2026-12-02T19:52:46.381Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc3NJWVhpV0pjZlpNamVZSTRSRUxidGhlMVdpZjZfZkhmUWl1MTBGUnlaRWFZTnVIVzhNWHg0OEs5NzU5WGhWdFlFTTZYVG1yOUk2SVp5bXBSekVkTlNyU21ZLWpPQmplLWR6Um9LREhXaERUN0tYUzNtNkNkZ2hoQldlekNLTXc?oc=5",
-     "source": "Google News"
     }
    ]
   }
