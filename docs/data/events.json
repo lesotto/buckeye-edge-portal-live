@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "aeecccd162dc3fb0",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Potential 2027 Rutgers Football Transfer Portal Targets: Interior Offensive Linemen",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclF4cnZ1ZW9nd3A4aWhCaHJ3c2ZzQ1ZfMEdlbUhRZ1pjUHFUblhaN3VUb2tuazZIOGJhSllsQkZIaHpKRWEzcnIxR0JXb255ekhwNzh1QWNIeVhPNHNhMXA1N2tZLWs2djNFeXFOUVhPSVU4YWFFUF9LaFlWd3pLbnZGbnZIM3RJLXRHZnRTY2hvOEh4c2xiTkNFUW1Sd3I4cE01cEgxWVRkeGRNSVBPTHJuQ0F1ZnU1alE?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:30:30.000Z",
+   "first_seen_at": "2026-12-05T20:46:48.450Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclF4cnZ1ZW9nd3A4aWhCaHJ3c2ZzQ1ZfMEdlbUhRZ1pjUHFUblhaN3VUb2tuazZIOGJhSllsQkZIaHpKRWEzcnIxR0JXb255ekhwNzh1QWNIeVhPNHNhMXA1N2tZLWs2djNFeXFOUVhPSVU4YWFFUF9LaFlWd3pLbnZGbnZIM3RJLXRHZnRTY2hvOEh4c2xiTkNFUW1Sd3I4cE01cEgxWVRkeGRNSVBPTHJuQ0F1ZnU1alE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "912c4d35156fce02",
+   "type": "committed",
+   "player": "Marcus Jones",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Top247 safety Marcus Jones does not sign with Tennessee during signing period but remains committed to Vols",
+   "url": "http://247sports.com/college/syracuse/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T20:46:48.450Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/syracuse/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "8b9a4c0ced8c8701",
+   "type": "committed",
+   "player": "Dane Weber",
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "UCLA plays long game, lands commitment from top QB target Dane Weber",
+   "url": "http://247sports.com/college/syracuse/article/ucla-commitment-top-qb-target-dane-weber-293890000/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T20:46:48.450Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "http://247sports.com/college/syracuse/article/ucla-commitment-top-qb-target-dane-weber-293890000/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "c423040542d07856",
    "type": "visiting",
    "player": "Quinton Wilson",
@@ -18998,80 +19067,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5124584.png",
     "url": "https://www.espn.com/college-football/player/_/id/5124584/blake-barnett"
    }
-  },
-  {
-   "key": "1563b86c4390b70a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State Football News: Buckeyes News and Transfer Portal Rumors",
-   "url": "https://www.chatsports.com/ohio-state-buckeyes/a/ohio-state-football-news-buckeyes-news-and-transfer-portal-rumors-56481",
-   "outlet": "chatsports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T15:34:16.065Z",
-   "sources": [
-    {
-     "outlet": "chatsports.com",
-     "url": "https://www.chatsports.com/ohio-state-buckeyes/a/ohio-state-football-news-buckeyes-news-and-transfer-portal-rumors-56481",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "df47b3a3039d2203",
-   "type": "visiting",
-   "player": "Sign No",
-   "position": "WR",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Buckeyes Sign No. 4 Wide Receiver in 2027 Class",
-   "url": "https://www.si.com/college/ohiostate/recruiting/buckeyes-sign-no-4-wide-receiver-in-2027-class-01m8vsxsj87g",
-   "outlet": "si.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T15:34:16.065Z",
-   "sources": [
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/ohiostate/recruiting/buckeyes-sign-no-4-wide-receiver-in-2027-class-01m8vsxsj87g",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "ca.sports.yahoo.com",
-     "url": "https://ca.sports.yahoo.com/news/buckeyes-sign-no-4-wide-194344433.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "05b83f41c767fb10",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Mississippi State football transfer tracker",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRldqdjQ4MVhpSE53Mm1nby1TX1V6T2V4LU9FQjR6YUNNS3NhUUtxNDE3cUpIX1ltYWpDTUFEdkxZc25ZaGtvX09lUTNsVVI1TnE2R2tNMjZhUUtsNlRRdHIzbmtieWppdExuVmNHaVRmT1AxUmk0UHVJQXhpNFpRWEFmNmUyX2dXN3JxalJEUlE3SE5vSUE2MG53UHROVkd1b29halJyb3V5TTd5bHcw?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:22:48.000Z",
-   "first_seen_at": "2026-12-03T15:24:15.645Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRldqdjQ4MVhpSE53Mm1nby1TX1V6T2V4LU9FQjR6YUNNS3NhUUtxNDE3cUpIX1ltYWpDTUFEdkxZc25ZaGtvX09lUTNsVVI1TnE2R2tNMjZhUUtsNlRRdHIzbmtieWppdExuVmNHaVRmT1AxUmk0UHVJQXhpNFpRWEFmNmUyX2dXN3JxalJEUlE3SE5vSUE2MG53UHROVkd1b29halJyb3V5TTd5bHcw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
