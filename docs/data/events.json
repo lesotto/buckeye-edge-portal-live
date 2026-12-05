@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "f78080727739fefb",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "CAA Football Transfer Portal 2026 · Live Tracker",
+   "url": "https://recruitsignal.ai/portal/c/caa-football",
+   "outlet": "recruitsignal.ai",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T23:06:49.071Z",
+   "sources": [
+    {
+     "outlet": "recruitsignal.ai",
+     "url": "https://recruitsignal.ai/portal/c/caa-football",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "7362e91feb001551",
+   "type": "news",
+   "player": "Tripp Woody",
+   "position": "K/P",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse's Tripp Woody Makes Transfer Decision",
+   "url": "https://heavy.com/sports/college-football/syracuse-tripp-woody-makes-transfer-decision/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T23:06:49.071Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/syracuse-tripp-woody-makes-transfer-decision/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5218933",
+    "name": "Tripp Woody",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "PK",
+    "jersey": "47",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5218933.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5218933/tripp-woody"
+   }
+  },
+  {
    "key": "9fc434a6611ffbe4",
    "type": "news",
    "player": null,
@@ -18820,52 +18880,6 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/syracuse-616-yard-rb-leaving-transfer-portal/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e06c46c55362e991",
-   "type": "news",
-   "player": "Just Became Available",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "The Perfect Georgia Tech Transfer Portal Quarterback Just Became Available",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3doYkp5T3g1VzVfcnVwQ1NpMWpNa1JuRUI1RTVyS1UyLXgydTF2Ym5oeWgzLWRvUVg0UzZxOEZzZkxHNTRIQy12dzNTaE1GaVJ3UUg3b1hOenRlWDAtVTk3STJydVprYWw1U3dEZExvQTFYaDUyVHZvcFpBejhlRTJiTGs4Qmx0NGx1d21DSndJNDVuMGhKREYwbVYwWmtlM0JhM0x1RHlJaGhNeXdKN1ZSdVpuV040LWFveVlUeEVzUnRYRmxWMEh6cWNaYksw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:23:01.000Z",
-   "first_seen_at": "2026-12-03T18:24:15.918Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3doYkp5T3g1VzVfcnVwQ1NpMWpNa1JuRUI1RTVyS1UyLXgydTF2Ym5oeWgzLWRvUVg0UzZxOEZzZkxHNTRIQy12dzNTaE1GaVJ3UUg3b1hOenRlWDAtVTk3STJydVprYWw1U3dEZExvQTFYaDUyVHZvcFpBejhlRTJiTGs4Qmx0NGx1d21DSndJNDVuMGhKREYwbVYwWmtlM0JhM0x1RHlJaGhNeXdKN1ZSdVpuV040LWFveVlUeEVzUnRYRmxWMEh6cWNaYksw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "49fd3e03888231dd",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "PODCAST: What did we learn about Penn State's transfer portal class this season? (LIVE at 2 pm)",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:11:21.000Z",
-   "first_seen_at": "2026-12-03T18:14:16.160Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2F3YXc4M1J4R1EwcGRIVUVPUlV3YVRBWVF4VkZtVGlkNEUzX3RoNk85d2FJQWliM08ycmlMbzZLV3U2QU4zakdXMXlMNWluWEh0eEtpOC12bEhiUGQ0TUVINmV0UE14a1FQRVVkUzVkMzdzdnpNRWN3eEhEcGpGZlZyRTNRZ1ZfenRSeVhJenpBTW5Ec0lpUXhxWWtvUzVyc1VvbGhEUFc3OWFacmNMOVZ1Q25VQ1ppYnc?oc=5",
-     "source": "Google News"
     }
    ]
   }
