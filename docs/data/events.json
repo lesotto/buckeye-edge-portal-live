@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e1ec635019bdd0b5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "What Comes Next for Ohio State After Opting out of Its Bowl Game",
+   "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166101/what-comes-next-for-ohio-state-after-opting-out-of-its-bowl-game",
+   "outlet": "elevenwarriors.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T21:06:48.529Z",
+   "sources": [
+    {
+     "outlet": "elevenwarriors.com",
+     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166101/what-comes-next-for-ohio-state-after-opting-out-of-its-bowl-game",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "aeecccd162dc3fb0",
    "type": "rumor",
    "player": null,
@@ -98,7 +121,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "With Ohio State bailing on a bowl game, this better be one hell of an off-season",
    "url": "https://www.landgrantholyland.com/ohio-state-football/127600/with-ohio-state-bailing-on-a-bowl-game-this-better-be-one-hell-of-an-off-season",
    "outlet": "landgrantholyland.com",
@@ -111,6 +134,11 @@
     {
      "outlet": "landgrantholyland.com",
      "url": "https://www.landgrantholyland.com/ohio-state-football/127600/with-ohio-state-bailing-on-a-bowl-game-this-better-be-one-hell-of-an-off-season",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-bailing-bowl-game-200100257.html",
      "source": "Perplexity Search"
     }
    ]
@@ -3693,7 +3721,7 @@
    "player": "Careers Go",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "“Michigan Is Where WR Careers Go to Die”: CFB World Reacts as Andrew Marsh Plans to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSC1oLXJ6QTlXMnQ3bnFSSHB1UXR6TFdLd3pnZFNSSlpEMzNpRDZmT1poMl9vX3NscTNNNmJhZkgtVm4xWUpIYlEwNHJrT19EdnRTV3U1RFNJbWg0eDBOVU91djZMYmIzOTl4dDYxc2cxMndzcmZ2a0hIV3QwOUpMNTBCeWNqa2d1TXRiTk1TLU16QkR4ZVhGak5obw?oc=5",
    "outlet": "Yahoo Sports",
@@ -3707,6 +3735,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSC1oLXJ6QTlXMnQ3bnFSSHB1UXR6TFdLd3pnZFNSSlpEMzNpRDZmT1poMl9vX3NscTNNNmJhZkgtVm4xWUpIYlEwNHJrT19EdnRTV3U1RFNJbWg0eDBOVU91djZMYmIzOTl4dDYxc2cxMndzcmZ2a0hIV3QwOUpMNTBCeWNqa2d1TXRiTk1TLU16QkR4ZVhGak5obw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "collegefootballnetwork.com",
+     "url": "https://collegefootballnetwork.com/michigan-is-where-wr-careers-go-to-die-cfb-world-reacts-as-andrew-marsh-plans-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18980,98 +19013,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "1dc06e323578690c",
-   "type": "entered",
-   "player": "Blake Barnett",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kansas State QB Blake Barnett plans to enter NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVFONmItYUp0YzVfbjVycjRjQXBURnVLNEpsaFhsUWR4NHc5aU1na28zSFVud0VheFZvejYwa2JxVEd2MHgyQm4xYzVQdnpsMG5UbUFFclRfTzFoZi1RTU5Kek9jQ1U4Ml8zdl9qZjZEcjNIQkpEbl9uYkphVnhrUERfdjVRSzBYTGdtaDRRUDFOVzlPWmc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:26:37.000Z",
-   "first_seen_at": "2026-12-03T15:44:15.317Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdVFONmItYUp0YzVfbjVycjRjQXBURnVLNEpsaFhsUWR4NHc5aU1na28zSFVud0VheFZvejYwa2JxVEd2MHgyQm4xYzVQdnpsMG5UbUFFclRfTzFoZi1RTU5Kek9jQ1U4Ml8zdl9qZjZEcjNIQkpEbl9uYkphVnhrUERfdjVRSzBYTGdtaDRRUDFOVzlPWmc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSVFMemhuMEVsc2ZoMkh3aU1VZzU4MVVkaTdWUF92WXp0a2dBUWRMOTB6RkdMdGNhdnRQd014c0R1VFhWWlRkeHFnc3Z4VTdTdjZ2X2VuV2VYc3lPMXgyZVFNOUs0VmV1b2I2Q2w3MmNoY2pVM3pBdHBTejRMREozS25lOFBPNkdqam9fd0gtdDJjM0tJemJ2MThtNjh4aE53cng1V3JUTlVpODc2VVhUd3lIMThydG5LN2dF?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHVZM05ic1B4QTJVdDJyd2FRV0pCbXhJVWdqZ3pVOHVQX3E4MmdXbkhmUmR2clhHZ1UxdHN4Z2hidkljTWVOQmVOSzZuVU1KbEJESlQ4UFdIWHZxcTlOVkppTC1qbmxTWlIyTUZ5V3UwanQzWlNENTIzUmZYSlZYRTZaaS0wUVQzbHRVRjN4MkZZaHBfcmU4alNxdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "RotoWire",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT3U1YUZfZUFlMGYxVXF3VUI4dUVuX01lZ1lHNzE2aGdTa0g5TmpoUWFYa1g1bXhBMlNLZWhpMkU2N2JYTEFLSzVKcldZODI1MHNYVEd1VU1kLWZFTHNad0wzV2FZRmRUQjVLVlVaZk9ZVElfNGhKZ3lobC1HRGYxWnhaVTF5VHl4UnNLRFpyel92TUNxTl9oLS10S241dw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXB3RXpqUUlxczhUZ0QzV3owbWEwWnd3ZmFGS1RieERxeTF3Q2ZFc2oxN0ZSYWdSOTBQeVpfNlUxNHlyY1R0b3dNZ2FRVGZGS1RmRGRvWFFkSnQ0R0ZnbG5NYllXdW01eXhwUjNaRlE3S0dhRXBseERkOXhLeThOczlSa1RWV1RGckNQNnE2Snp3Y1huSENOaWJrWQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Topeka Capital-Journal",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2phZE12NnMyVDY3NXpFMVRUS3NRYTZjTnVMT0xMZGo3N0I1em8wd3FaSkVfdmdCRllXZU1TNnA4NklsNjh0Tm5Gcl85MHB5SGZtRV9YSk9GaEUtNE55VGItaGdEcnFfTzRySDlqdEdKY0Z2VnRDWWw4V2t6dkg1NDN1Ym5pc1ZHNGdIRkhZMG4xTERhWWF6T09TYW9YM0lQaFVJdFhMU3hHOGhBdGhZVUl4dnB3Ujhqa2tqM3hRMjMwVnVReFgyNXln?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1B3MmkzZ0ZUb0k1bkt5ZVdvSVBCNHVvNHllNlNjeDRKaFRtbGh3NHV1TnYzV3RqcG1qZFF1ZHFqNDJzaXFGOHotWDF6VGtJclI4dHV1WlJUSVRGZy1HRUR1UDRoVW9LQ0E4eVZNVGpmU2ptMXhaUVYzRmh4bHZBX1A4UFhBY0VuME9fV3hIVFdVYUZQZWU5UE9Db0lrYndRa2lZY3ZnMG55YUU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-qb-blake-barnett-154409959.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmNWRERPOGVjemFFLU1xOG5JWUhqS1dPX1QtVUxSWFlRbGxmTlFDelViOUJFclRtdWhVN1ljODl1dHlGSEw5MEJkVXBoQ1o4d0pEb0s5N1FtV1JfcWE2eDRYUE4ydEFsVDgyTHB3S1IzUzAxOEJwQ3AzOURIVWwwVWhlU25iZGhNWnJCOHE5Vzk1dld6M3RQOHJtd21Jc3V0LWVTYVFpeEgzMFZXOTFvT0FpQjhFTnlzSWFiQmxsQ20?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-blake-barnett-293827355/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "themercury.com",
-     "url": "https://themercury.com/k_state_sports/k-state-qb-blake-barnett-announces-transfer/article_4855b492-5647-4c07-9b03-0b7fb9c2d823.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-qb-blake-barnett-152500049.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5124584",
-    "name": "Blake Barnett",
-    "team": "Kansas State Wildcats",
-    "team_short": "Kansas St",
-    "abbr": "KSU",
-    "color": "#330a57",
-    "alt": "#e2e3e4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "pos": "QB",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5124584.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5124584/blake-barnett"
-   }
   }
  ]
 }
