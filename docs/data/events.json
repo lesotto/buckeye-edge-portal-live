@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "72268da496b0247c",
+   "type": "rumor",
+   "player": "Pass On",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Wisconsin Football Transfer Portal Targets: Who to Chase, Who to Pass On",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0VxM1l2dXpTeXlKUWJEa2hMVFNIVGRVU2R6S29aTktwQnEyZEhNVWc0QmotWFNzcHBGWVdWMVdkMFN0cUtoa25pUExjUnFtVnRKem1ONFYtM0Zsc3QtTWluSDdMMzNDeExKU193VGVOTXZXd0RZb3pacmNodFJXb2tGMW8xamdqeVl2dlZ1YXhYTWhlV3NHd0pWaDJQRmNra0dUT0ZocUhjdlVSMGZzd1NfNTFNVzg?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T12:00:03.000Z",
+   "first_seen_at": "2026-12-05T13:46:31.609Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0VxM1l2dXpTeXlKUWJEa2hMVFNIVGRVU2R6S29aTktwQnEyZEhNVWc0QmotWFNzcHBGWVdWMVdkMFN0cUtoa25pUExjUnFtVnRKem1ONFYtM0Zsc3QtTWluSDdMMzNDeExKU193VGVOTXZXd0RZb3pacmNodFJXb2tGMW8xamdqeVl2dlZ1YXhYTWhlV3NHd0pWaDJQRmNra0dUT0ZocUhjdlVSMGZzd1NfNTFNVzg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d935370f03cbba4a",
    "type": "withdrew",
    "player": null,
@@ -10045,7 +10068,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Where do transfer portal players end up? 7 takeaways from new NCAA data",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
    "outlet": "The New York Times",
@@ -10059,6 +10082,11 @@
      "outlet": "The New York Times",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/athletic/7837040/2026/12/04/ncaa-transfer-portal-data-dashboard-fbs-fcs-outcomes/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -17479,6 +17507,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/rutgers/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/boston-college/LongFormArticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -19029,39 +19062,6 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXFhWklyc0VwbTFFdzNycU9zTDFnSHpQZTJVcmV0eGNnMzc4Qi1iMEZWN0VtckQ1QmQ3Z3pRWlFzczlKR3RuZnp0SGxGdGhVMDEwZkMtelMyUy1rcUVTbldLVm5KREdQWXZPSEY3WmpTbElfRkdNbEtEdU9RbkNaaUtXd1JONGRpRXo3aFd1cnhxaGVBUzFmRUxQYlVUTmlQeXl2cWdCcklXNm9CNnZ5QWNSeW1yaWtsTGc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2f3ae79af77e42fc",
-   "type": "committed",
-   "player": "Elijajuan Houston",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Elijajuan Houston commits to Indiana: Hoosiers flip versatile defensive back from SMU",
-   "url": "https://www.247sports.com/college/minnesota/article/elijajuan-houston-commits-indiana-hoosiers-flip-smu-293700402/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T06:03:47.180Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://www.247sports.com/college/minnesota/article/elijajuan-houston-commits-indiana-hoosiers-flip-smu-293700402/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1U3QWNRZWJ4QnMwdUFsS0hVekV1N3RLZW9uTDlRMnY4TGhqYmIyN3gxdk1NRTh6MjRlYmZjY1ZLd0dsVWdnX3NZUjEtazBqQWZnUzYxbXRMTmRhN2U3RW5WY0M5cXpLMVM5UWxGeElKVlBrWGotekZfbmk5aEdpLUdVenFUa1ZY?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUnRFSVZZb2FWQkpSRjNOWDNWdldQN0dMV2ZnNkNqbjhzSmN0UGNKRTdKaGdtTHIwWkt1YXpUSXRHQnZjWDR5R0NZdE5YV1dCZE81V0xzSkh2RGZvcGIway1hc0ctTUh4dFl3REhwQjcyWHNOMHk0VXlsUmZjOU16b0FfQ1Q5N2RHUGllMGp6V3hxdGdfX0Z4ZEpMR3FLMTRLSFZiVzFfQzhzQnNyTThzU0gyZ0ljWTZMMnVOenJ3UmRmS3pmeVR4QVpickJMdTVtbTZDcDVTcThPNWdrT05F?oc=5",
      "source": "Google News"
     }
    ]
