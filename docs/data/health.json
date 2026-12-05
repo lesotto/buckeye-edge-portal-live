@@ -1,28 +1,28 @@
 {
- "last_sweep": "2026-12-05T10:16:16.087Z",
+ "last_sweep": "2026-12-05T10:26:15.999Z",
  "every_minutes": 10,
  "topic_prefix": "buckeye-edge-live",
  "ntfy": "https://ntfy.sh",
  "sources": {
   "Google News": {
    "status": "ok",
-   "items": 206,
-   "ms": 7240
+   "items": 185,
+   "ms": 7110
   },
   "Perplexity Search": {
    "status": "ok",
    "items": 40,
-   "ms": 7236
+   "ms": 6678
   },
   "ESPN News": {
    "status": "ok",
    "items": 5,
-   "ms": 976
+   "ms": 164
   },
   "Bluesky": {
    "status": "ok",
    "items": 24,
-   "ms": 1388
+   "ms": 1320
   },
   "CollegeFootballData": {
    "status": "ok",
@@ -32,12 +32,18 @@
   }
  },
  "run": {
-  "at": "2026-12-05T10:16:16.087Z",
-  "new_items": 1,
-  "alerts_sent": 3,
-  "ms": 17734
+  "at": "2026-12-05T10:26:15.999Z",
+  "new_items": 0,
+  "alerts_sent": 0,
+  "ms": 15305
  },
  "history": [
+  {
+   "at": "2026-12-05T10:26:15.999Z",
+   "new_items": 0,
+   "alerts_sent": 0,
+   "ms": 15305
+  },
   {
    "at": "2026-12-05T10:16:16.087Z",
    "new_items": 1,
@@ -895,12 +901,6 @@
    "new_items": 1,
    "alerts_sent": 2,
    "ms": 15141
-  },
-  {
-   "at": "2026-12-04T10:25:07.274Z",
-   "new_items": 0,
-   "alerts_sent": 0,
-   "ms": 15644
   }
  ]
 }
