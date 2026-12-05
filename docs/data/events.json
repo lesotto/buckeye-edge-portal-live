@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "baf49f7f9b3db5b7",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "https://luxxbuzz.pp.ua/p/5282cdbf-f16f-32b3-8c93-41548fb28773",
+   "url": "https://bsky.app/profile/luxxbuzz.bsky.social/post/3n3wipvxsax2b",
+   "outlet": "@luxxbuzz.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:18:45.872Z",
+   "first_seen_at": "2026-12-05T14:26:32.290Z",
+   "sources": [
+    {
+     "outlet": "@luxxbuzz.bsky.social",
+     "url": "https://bsky.app/profile/luxxbuzz.bsky.social/post/3n3wipvxsax2b",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "6c3615c93408f3dd",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "https://forte-mag.blogspot.com/2026/12/former-georgia-football-commitment.html",
+   "url": "https://bsky.app/profile/memo-forte.bsky.social/post/3n3wioibfry2z",
+   "outlet": "@memo-forte.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:17:58.185Z",
+   "first_seen_at": "2026-12-05T14:26:32.290Z",
+   "sources": [
+    {
+     "outlet": "@memo-forte.bsky.social",
+     "url": "https://bsky.app/profile/memo-forte.bsky.social/post/3n3wioibfry2z",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "4c82e6e032530876",
    "type": "committed",
    "player": null,
@@ -10621,6 +10667,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida/article/florida-gators-football-caden-jones-plans-to-enter-ncaa-transfer-portal-293880712/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KRWF2NUNmUldsb1JablVJVlc1UVp5b0Zic0F0XzVIOTlVc01jeFBSbTJDTjNZdTZidEhqeDRpcW1GRzlNZ0lWcjhjMW1JdFk?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18993,81 +19044,6 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/kansas-state-wildcats-reel-one-000046976.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "f6761ae667002535",
-   "type": "entered",
-   "player": "Julian Sayin",
-   "position": "QB",
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Julian Sayin has a decision to make, but does Ohio State want him back?",
-   "url": "https://www.cleveland.com/osu/2026/12/julian-sayin-has-a-decision-to-make-but-does-ohio-state-want-him-back.html",
-   "outlet": "cleveland.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T08:04:01.881Z",
-   "sources": [
-    {
-     "outlet": "cleveland.com",
-     "url": "https://www.cleveland.com/osu/2026/12/julian-sayin-has-a-decision-to-make-but-does-ohio-state-want-him-back.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "newsbreak.com",
-     "url": "https://www.newsbreak.com/a-to-z-sports-1666355/5043468422317-ryan-day-drops-important-update-on-ohio-state-qb-julian-sayin-as-his-big-decision-approaches",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "newsbreak.com",
-     "url": "https://www.newsbreak.com/scarlet-and-game-317636479/5043626640967-ryan-day-gives-revealing-answer-when-asked-about-julian-sayin-returning-to-ohio-state",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "scarletandgame.com",
-     "url": "https://scarletandgame.com/ryan-day-gives-revealing-answer-when-asked-about-julian-sayin-returning-to-ohio-state",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079712",
-    "name": "Julian Sayin",
-    "team": "Ohio State Buckeyes",
-    "team_short": "Ohio State",
-    "abbr": "OSU",
-    "color": "#ba0c2f",
-    "alt": "#a8adb4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-    "pos": "QB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079712.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079712/julian-sayin"
-   }
-  },
-  {
-   "key": "e6739819c9c43dd4",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Can Texas Tech football keep top recruit? 5 questions around national signing day",
-   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETTX92980691007?channel=fpe664",
-   "outlet": "rmb.reuters.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T06:53:46.593Z",
-   "sources": [
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETTX92980691007?channel=fpe664",
      "source": "Perplexity Search"
     }
    ]
