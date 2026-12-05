@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bc58140a61af0b63",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Arkansas commit back on board, signs with Razorbacks",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXJwWEJ0X1ZFeU9wMXBCV1ZlZGlJSHlCeEt5XzBJRWJwU0VINThzUVhTRHR0TlNwSXY0UllCOFladklQYXdwT2hlYXdqNURmdHNaYzRLSTZaZmtjcFZRdjJ4UGRGbXFHRGc2dG5nVVM1LTdnZjFhTkd6TTBFc2VlejFNcm4zTjBkd0dpWVBnTHR1S3p5blc1eFk4NExkakwwbnc?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T02:06:51.000Z",
+   "first_seen_at": "2026-12-05T02:25:58.154Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXJwWEJ0X1ZFeU9wMXBCV1ZlZGlJSHlCeEt5XzBJRWJwU0VINThzUVhTRHR0TlNwSXY0UllCOFladklQYXdwT2hlYXdqNURmdHNaYzRLSTZaZmtjcFZRdjJ4UGRGbXFHRGc2dG5nVVM1LTdnZjFhTkd6TTBFc2VlejFNcm4zTjBkd0dpWVBnTHR1S3p5blc1eFk4NExkakwwbnc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6142517b98ff5858",
    "type": "withdrew",
    "player": null,
@@ -4878,6 +4901,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/bgsu-losing-star-massillon-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkJZZWh2dDlnSFhjSUxjVE0tZERtZjdrZEtvNXJhTXhLU0ZNa3ZEWVZYRVFIYlptTUZGRkVOdnpRV2h1Tko3V3BrX1lWaEU1TWltWHNaTzh1N3o5VjVOS1VhU0NuTDZwQXJDdVpIOEtNbzlwV0RSZlRTM2w0RFhod1RrQk56UWNmQnFpbWRJb3lKRUJmSmkwblBpdXdaVkdIckI0?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -5932,7 +5960,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Reacts: Transfer Portal Help",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
    "outlet": "Yahoo Sports",
@@ -5945,6 +5973,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXh4dm5IN2VjYjNhUHNLeDRyUzhXOHhKa0g5ZG1vX2xXNFJLc29tcGdRdjVtbnRNTDNJWTBta1RYN0dJOWZzdkpzQlJTY05fUUx4QlpMV3BoeHplWi00QnkzUHpydWktWmJFRG9FdXlvSjNtUUhOekpHaUliQ1ZTM1E1bGJ4WUh1TDVLRXZ2SE52ZHA5RVpWVA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Addicted To Quack",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlREdETVVrTFYtMnlnR1ZiMUtYeUlRTFB4TzBuSUdYSTBaNk1HY0RSY0pHRDBGWDVRZmRrNXRBTmZYWUgxcU5LcmRsdFN3ZEgwTHliUVFXWFdSNFpzeVBUbm1jQW9OQ3R3MkJiLTFZWTFQckp2RXFCX2RoRE8?oc=5",
      "source": "Google News"
     }
    ]
@@ -17022,7 +17055,7 @@
    "player": "Jon Sumrall",
    "position": "LB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida, Jon Sumrall Set to Lose Young Defender to Transfer Portal",
    "url": "https://sports.yahoo.com/college-football/articles/florida-jon-sumrall-set-lose-220144283.html",
    "outlet": "sports.yahoo.com",
@@ -17035,6 +17068,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/florida-jon-sumrall-set-lose-220144283.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "trending.thespun.com",
+     "url": "https://trending.thespun.com/college-football/jon-sumrall-florida-transfer-portal-news-college-football-playoff",
      "source": "Perplexity Search"
     }
    ],
@@ -18455,34 +18493,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYk8walNzZFdTZ3ExSmF3em9ucnBpZTFzS3J4dU5LZUVPWC1iLW5kdWxFdEZXMlhTa3VqRGpDMkJab0Z1SmpseVYzQnNNN1JVaHVmcWV2Yi1zRXBvb1U1ZVE4MWRYcEw4QlhmMGREekJpSHlqQXVxOXFoeGhfUS1CUUdhOGZVNWZMYjJaVTdMenBha3JDSDlwb3d4RFQ?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3a8b7db5b86874b4",
-   "type": "news",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Clemson makes a massive splash, landing a top transfer portal guard",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQm5OMnFqV1U0X0VvOF9rcFpWSUNOd0pVWTh0N3ktemVDbE10Y2JneU5ySUZhNGhycmVha213NGk5dUxfN05HZFVSYnF6dmo5dHhpUTdPOWhhSnlteGluUFU5MVgxem42UElsNzBiQjE3RDVna0tHaEpEQ3JhbTgyVURSTTVzQnNNSE9wbFpVWlhmUnFsbHJDcDl6V3pFZXEwQzZGSTRjaGU2dlZTc3hyYVhYMnBMeGpEcmU1aHdGM0ozcE9vekIzbWplbFB5R1FPaGtHNHFMbGhkUXcwazVNUzhWMVFVazRnaUY3dTJhaHF6RlBu?oc=5",
-   "outlet": "Clemson Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T17:34:00.000Z",
-   "first_seen_at": "2026-12-02T19:32:45.903Z",
-   "sources": [
-    {
-     "outlet": "Clemson Wire",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQm5OMnFqV1U0X0VvOF9rcFpWSUNOd0pVWTh0N3ktemVDbE10Y2JneU5ySUZhNGhycmVha213NGk5dUxfN05HZFVSYnF6dmo5dHhpUTdPOWhhSnlteGluUFU5MVgxem42UElsNzBiQjE3RDVna0tHaEpEQ3JhbTgyVURSTTVzQnNNSE9wbFpVWlhmUnFsbHJDcDl6V3pFZXEwQzZGSTRjaGU2dlZTc3hyYVhYMnBMeGpEcmU1aHdGM0ozcE9vekIzbWplbFB5R1FPaGtHNHFMbGhkUXcwazVNUzhWMVFVazRnaUY3dTJhaHF6RlBu?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "clemsonwire.usatoday.com",
-     "url": "https://clemsonwire.usatoday.com/story/sports/college/clemson/football/2026/12/02/clemson-basketball-commitment-transfer-portal-l-former-big-12-guard/93052774007/",
-     "source": "Perplexity Search"
     }
    ]
   }
