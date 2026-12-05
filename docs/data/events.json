@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "cc0a4451e1a93f0f",
+   "type": "withdrew",
+   "player": "Justin Thomas",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Justin Thomas withdraws from Hero World Challenge after accompanying Tiger Woods on golf return",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMHdXMkFVa3Z2UHFFeVFUMGhiYmVLbzIxSlNEQ3NLV1doT2dyQ3p4aFpJQnZWOWt0NVhkTUcxNnJZbkgwbkpGLWF5U2xTYTI0bGNQazdBdno3R1dJdklHbnJzRW1DTVdGWEhvN2hLTjdqZlktWVJqRVNwLUh0dTJtSHkzY1g3VjNwek9RSHBpSDNXeTllNmlqUUg3cTRrdHNsN2d0YTVJcE85bWlfcms0ZVlrU0RKWTh1d0xuLVl0dlVzWVVZUF83ZTMtMjhEc2hSX3ZLVE42aE1sZldNVEduVDlZVFJzZ0ZuT0VDQUJ3?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T03:54:29.000Z",
+   "first_seen_at": "2026-12-05T09:06:16.015Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMHdXMkFVa3Z2UHFFeVFUMGhiYmVLbzIxSlNEQ3NLV1doT2dyQ3p4aFpJQnZWOWt0NVhkTUcxNnJZbkgwbkpGLWF5U2xTYTI0bGNQazdBdno3R1dJdklHbnJzRW1DTVdGWEhvN2hLTjdqZlktWVJqRVNwLUh0dTJtSHkzY1g3VjNwek9RSHBpSDNXeTllNmlqUUg3cTRrdHNsN2d0YTVJcE85bWlfcms0ZVlrU0RKWTh1d0xuLVl0dlVzWVVZUF83ZTMtMjhEc2hSX3ZLVE42aE1sZldNVEduVDlZVFJzZ0ZuT0VDQUJ3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c0b3ef9e21225993",
    "type": "news",
    "player": null,
@@ -7158,6 +7181,11 @@
      "outlet": "NBC4 WCMH-TV",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQk9oeVo4RkpHS004aWNSeDQySi1OVkRoZ3hTQVdzUWFXaEh5UXdEdk10MW9PZjJwNld6NnJCalZpNGJDeXlXM3dhc1F4STRwWHgtRENIVVpFTHc4UEV1cHh0MkhJRnE3WlJIVl9scU5pTVFJelFNZUUwR2p4VUtoUFFLSGg2dzlOdU1jWEFWTGt5dzZCWG9BUmtR0gGaAUFVX3lxTE9CT2h5WjhGSkdLTThpY1J4NDJKLU5WRGhneFNBV3NRYVdoSHlRd0R2TXQxb09mMnA2V3o2ckJqVmk0YkN5eVczd2FzUXhJNHBYeC1EQ0hVWkVMdzhQRXVweHQySElGcTdaUkhWX2xxTmlNUUl6UU1lRTBHanhVS2hQUUtIaDZ3OU51TWNYQVZMa3l3NkJYb0FSa1E?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Spectrum News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbl9Eeks3Snp4bnZUUXhXWTRoNS16TzZlcUNvNUlpR002eU9sWmJvMHNWS3pqVGNISXpEUUpNX3R4ZVhQOVYtMlBWejdUWlVCOEkyQkxTUnpVOEVrdXM1bjJ5b2R0RHpVN3MzS2pMSkZMQ2lCZUtTUHMwbzZxek4zWHRMQWtKOEtXVGc5LVlqSnlocHBOZjdPZGJOemtMS1o1WHU3RTlR?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -8562,6 +8590,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmZOcWVqcGV3TVdxX2V2SExIRVhMcWpBR1o3T2JlY2NKLUJIczNVd004cDBESW1OdW05ZXdKdG5RQ3YySHdTTlpzMEhhaVJnQWFrN2xRazAwd05KdXBsak5BRXZJaDJFWVgxdkhaQXZyaWNQSVJTcXFCc1haR3VwVFpOYXl1ZUctU1VJUk01dVB4WWtIR0ln?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/2-ohio-state-starters-lead-173700688.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18478,29 +18511,6 @@
     {
      "outlet": "BroBible",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3UzZy1OYWxCWGE0Z3NXYjNWNEJxOVFkaUUwbFdwTHJOT0hldkdhejR0cVVIZ2hNXzFpMzUxaEVaek1FUi1jRlJBZjkwUlE4UnNSdWZLbjV2b0N4UmFzWUw0OVpMVXBENGM3a2J2Um5xc2xjSGxTLUFGN0FnejVyOWZCVHZUdzhFMW9GSVgydjNSTk1oV3Nr?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d0546227ee3a74ac",
-   "type": "committed",
-   "player": "Lo'Kavion Jackson",
-   "position": "S",
-   "osu": false,
-   "confidence": "reported",
-   "title": "COMMITMENT: Junior college safety Lo'Kavion Jackson commits to Alabama",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNF9xOFktVWdKRUt3T0dTYTBGQm44RTkwRlRBVmU4MGdndnNOajgwdGYtaFY3UjNkMFFFMFdhVW1KT0JhZ3BZMXRDdmhNOFpoVm5nQTJsQ3dpWVlydHBpZ1FQNHU0c2NJSHM2MGR1d1lZN2hRRUROQXpvdmFYeXdKWVJscVBUSFpIcmVJS2o1UE90ZUtYM1p0cl9TMEd6cHp0dHQ1ZXZTQzdPd3JjVzBUOEN5aG9Jc25NcFBDSnQ1T2ZOZElWWUE3VHlFVnJDUQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T17:58:30.000Z",
-   "first_seen_at": "2026-12-02T20:43:32.260Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNF9xOFktVWdKRUt3T0dTYTBGQm44RTkwRlRBVmU4MGdndnNOajgwdGYtaFY3UjNkMFFFMFdhVW1KT0JhZ3BZMXRDdmhNOFpoVm5nQTJsQ3dpWVlydHBpZ1FQNHU0c2NJSHM2MGR1d1lZN2hRRUROQXpvdmFYeXdKWVJscVBUSFpIcmVJS2o1UE90ZUtYM1p0cl9TMEd6cHp0dHQ1ZXZTQzdPd3JjVzBUOEN5aG9Jc25NcFBDSnQ1T2ZOZElWWUE3VHlFVnJDUQ?oc=5",
      "source": "Google News"
     }
    ]
