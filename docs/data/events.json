@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "32a37d6eb272ecc6",
+   "type": "committed",
+   "player": "Leslie Woodson",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Four star EDGE rusher Leslie Woodson flips from Iowa State to Boston College",
+   "url": "https://247sports.com/college/boston-college/Article/four-star-edge-rusher-leslie-woodson-flips-from-iowa-state-to-boston-college-293759959/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T18:26:48.871Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/boston-college/Article/four-star-edge-rusher-leslie-woodson-flips-from-iowa-state-to-boston-college-293759959/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "3eed007836e13a79",
    "type": "news",
    "player": "Dismissed All-American Gives",
@@ -11085,7 +11108,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State football transfer portal tracker: 2027 offseason",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVFma2lhclBhSW9ZSVd1WXNHc1lLd3VKQ09UNlBCNG9WUHktWnFPQWlINzZmajJweEpRQ0NlYlVjOXdZOHk4ajdrT2JZVjFiUnZoX1VtaDBmbmxNYzhMX29NdWpSbnpwZzVvdE5WUWZnbTFYbEZ4YkJaLURVa1Q0bmRianJOZmU0Zk9WUExQbVlrMldjN1ROR3BrZEhieVdtb2NHaWZNZzNiZTNRb09sOUFyOXFuT0FvX3NWNFpqdy1BN0ZveVE?oc=5",
    "outlet": "247Sports",
@@ -11099,6 +11122,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVFma2lhclBhSW9ZSVd1WXNHc1lLd3VKQ09UNlBCNG9WUHktWnFPQWlINzZmajJweEpRQ0NlYlVjOXdZOHk4ajdrT2JZVjFiUnZoX1VtaDBmbmxNYzhMX29NdWpSbnpwZzVvdE5WUWZnbTFYbEZ4YkJaLURVa1Q0bmRianJOZmU0Zk9WUExQbVlrMldjN1ROR3BrZEhieVdtb2NHaWZNZzNiZTNRb09sOUFyOXFuT0FvX3NWNFpqdy1BN0ZveVE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/michigan-state/LongFormArticle/michigan-state-football-transfer-portal-tracker-2027-offseason-293877758/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -19076,29 +19104,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5306457.png",
     "url": "https://www.espn.com/college-football/player/_/id/5306457/hayden-benoit"
    }
-  },
-  {
-   "key": "38b65332b0453c66",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - Four new additions, one more out",
-   "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T13:04:01.732Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
