@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "2116919e5c4cb681",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "NCAA creates new dashboard to help athletes make more informed transfer portal choices",
+   "url": "https://www.whas11.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+   "outlet": "whas11.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T02:05:57.603Z",
+   "sources": [
+    {
+     "outlet": "whas11.com",
+     "url": "https://www.whas11.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7d04194b266e87a5",
    "type": "news",
    "player": "Great Person",
@@ -7316,6 +7339,11 @@
     {
      "outlet": "shelbystar.com",
      "url": "https://www.shelbystar.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "naplesnews.com",
+     "url": "https://www.naplesnews.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18486,29 +18514,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141353.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141353/darius-afalava"
    }
-  },
-  {
-   "key": "aa6573915948d7c2",
-   "type": "visiting",
-   "player": "Recruiting Rewind",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Recruiting Rewind: The Visit That Led to Danny Lang Choosing USC",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzNkOFJhaWdGMG5oc3dmMUJvMEI2NlJackh2TDVOU2hXbkJVcE1Td2VERk1VdnpRcHd0VllSY0MyYlR5a1M4UVJsSEJaOF8ybHoxOEs5ZlpCSXFkZ09MNVJOUTZNTGRXNHdTcVdSczYyXzlaSHh2UUFlWUlqVmJYOUhoMFFJVU9JUE4tZjhvaE9xVVhE?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T19:02:18.000Z",
-   "first_seen_at": "2026-12-02T19:22:45.605Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzNkOFJhaWdGMG5oc3dmMUJvMEI2NlJackh2TDVOU2hXbkJVcE1Td2VERk1VdnpRcHd0VllSY0MyYlR5a1M4UVJsSEJaOF8ybHoxOEs5ZlpCSXFkZ09MNVJOUTZNTGRXNHdTcVdSczYyXzlaSHh2UUFlWUlqVmJYOUhoMFFJVU9JUE4tZjhvaE9xVVhE?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
