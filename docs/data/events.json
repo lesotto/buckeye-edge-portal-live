@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "78523854fd265424",
+   "type": "rumor",
+   "player": "Mason Posa Stays",
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Mason Posa Stays at Wisconsin as Badgers Eye Transfer Portal Targets",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFV0k5R05kUnplRkdVZmI1cEpWRkxJYXVJTHEyTVhpamhYMENHQXo0LWYxNktQMXIycGozMlJxbGZWY1RKbjE5c0RHWi1ORmM?oc=5",
+   "outlet": "懂球帝",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T13:51:00.000Z",
+   "first_seen_at": "2026-12-05T15:46:32.299Z",
+   "sources": [
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFV0k5R05kUnplRkdVZmI1cEpWRkxJYXVJTHEyTVhpamhYMENHQXo0LWYxNktQMXIycGozMlJxbGZWY1RKbjE5c0RHWi1ORmM?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "3fc77215cc6cfc91",
    "type": "committed",
    "player": null,
@@ -19052,34 +19075,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870971.png",
     "url": "https://www.espn.com/college-football/player/_/id/4870971/marcel-reed"
    }
-  },
-  {
-   "key": "1db61474e8676195",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Top 15 Players Expected to Enter the College Football Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXh0eUpUVmU3eXZfX296bm5aWVlKTjBsMWoyVnpsMjA1Y1NWVXJJLXNyalRIcndQUTBxUi00RUNsRzdXVHNGTU5xNWt3N0wyUVM2dHN6bjFPNjhNSk5aS1FyRkFUOWNXS0JxVVlnOW9FYVBSYVhtVFc2X0J1X3VSM042NWl0NGx0ZDJGTDNPVG8zRmlqeVc2RjBjVHE3X3RyVFFteUpuYjIwZzR3RXdPbm91YUx2dDVHQ21j?oc=5",
-   "outlet": "SportsGrid",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T11:08:39.000Z",
-   "first_seen_at": "2026-12-03T11:24:02.054Z",
-   "sources": [
-    {
-     "outlet": "SportsGrid",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXh0eUpUVmU3eXZfX296bm5aWVlKTjBsMWoyVnpsMjA1Y1NWVXJJLXNyalRIcndQUTBxUi00RUNsRzdXVHNGTU5xNWt3N0wyUVM2dHN6bjFPNjhNSk5aS1FyRkFUOWNXS0JxVVlnOW9FYVBSYVhtVFc2X0J1X3VSM042NWl0NGx0ZDJGTDNPVG8zRmlqeVc2RjBjVHE3X3RyVFFteUpuYjIwZzR3RXdPbm91YUx2dDVHQ21j?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sportsgrid.com",
-     "url": "https://www.sportsgrid.com/motor-racing/article/top-15-players-expected-to-enter-the-college-football-transfer-portal-2",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
