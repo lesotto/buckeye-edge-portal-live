@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bb539792357988b7",
+   "type": "news",
+   "player": "Never Play",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Will Likely Never Play in A Non-Playoff Bowl Game Again",
+   "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166087/ohio-state-will-likely-never-play-in-a-non-playoff-bowl-game-again",
+   "outlet": "elevenwarriors.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T22:16:48.648Z",
+   "sources": [
+    {
+     "outlet": "elevenwarriors.com",
+     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166087/ohio-state-will-likely-never-play-in-a-non-playoff-bowl-game-again",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9816872245dd68f7",
    "type": "entered",
    "player": "Mike Ryan",
@@ -578,7 +601,7 @@
    "player": null,
    "position": "S",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Louisville's 6-Foot-2 Safety Leaving for Transfer Portal",
    "url": "https://heavy.com/sports/college-football/louisville-micah-rice-safety-transfer-portal-decision/",
    "outlet": "heavy.com",
@@ -592,6 +615,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/louisville-micah-rice-safety-transfer-portal-decision/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2lmejZhMy1QLTlXWENqRFpIeUpRaHloeWsxRFU1U0JFeHpna3JOQ0s2c25TZzhSMy1reTFxX2ZiRE1IZUNjOHBPQThaTTVRNWRHN2JHdUhvdEdLREJFRFR1WDVmazNPeW10bWtndEQ4aWV1aEJqWE0zLXdhT09xdHdhcl9sTG5yb2xyWFMtOE5hMThmNkxGZlFYeEQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -19021,29 +19049,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjc4cnVSYmNHUGxJLU9wSm5pRHZpNjJ4cmIwYzZYS0dXdzUydXRScktLZlBMcDVELXdCRWhYNW9ENXRnZ21DSnFrcGtHeGpIYXlxS0VBcUJWT1lhSkRSSjJvd2tJNWlRNHdoZWRLRk1DTUVXOC1kZkFJeTdrUW5ZbV9RWmdRd2FpckMzbjI3UGdEamdoWGZFdU1BREVkSkVYRjNpcWRPT2E4VHM4SFhaX2hQaHJDM0szUkhrTw?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "31a7e373cc2f123d",
-   "type": "committed",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Why one South Carolina commit's signing day included a live rooster",
-   "url": "https://www.espn.com/college-football/story/_/id/50670513/south-carolina-gamecocks-national-signing-day-jerry-meyer-iii",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T16:37:34.000Z",
-   "first_seen_at": "2026-12-03T16:44:15.551Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50670513/south-carolina-gamecocks-national-signing-day-jerry-meyer-iii",
-     "source": "ESPN News"
     }
    ]
   }
