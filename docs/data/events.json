@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5c6d23266842919f",
+   "type": "entered",
+   "player": "Sneaker Shop Talk",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "December 4, 2026 - Sneaker Shop Talk",
+   "url": "https://sneakershoptalk.com/2026/12/04/",
+   "outlet": "sneakershoptalk.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T23:56:48.836Z",
+   "sources": [
+    {
+     "outlet": "sneakershoptalk.com",
+     "url": "https://sneakershoptalk.com/2026/12/04/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "703bf5104aab790f",
    "type": "entered",
    "player": "Antione Jackson",
@@ -18798,29 +18821,6 @@
      "outlet": "on3.com",
      "url": "https://www.on3.com/sites/aggie-yell/news/texas-am-aggies-reserve-defensive-lineman-kendall-jackson-expected-to-enter-transfer-portal/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e2f6c25721183d81",
-   "type": "committed",
-   "player": "Walden Jr. Signing",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Conflicting Reports Emerge on Oregon Ducks Commit Tae Walden Jr.’s Signing",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0o5Y3hDTERSVjlraVVxY1JuUGdjczdxeGhJT3JrZDZWelo0UVVaekhTeUJ6VzVBclczRnp1eUlSQVl2dHhtdkhFZTIxMGRRX0VqVEJ0ZkpuenFibDNOdWh3RWxGY3FyelhZRDJ5SHBFX1VhbENhckFEb0dhaHAtbDNBU2NUOGVlWWhhSDJXOTJneE1FS2ZXeHVuUFA2ZGl0Qy1KUkR3YzRvNkMzQWhjTw?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:43:00.000Z",
-   "first_seen_at": "2026-12-03T18:54:15.245Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0o5Y3hDTERSVjlraVVxY1JuUGdjczdxeGhJT3JrZDZWelo0UVVaekhTeUJ6VzVBclczRnp1eUlSQVl2dHhtdkhFZTIxMGRRX0VqVEJ0ZkpuenFibDNOdWh3RWxGY3FyelhZRDJ5SHBFX1VhbENhckFEb0dhaHAtbDNBU2NUOGVlWWhhSDJXOTJneE1FS2ZXeHVuUFA2ZGl0Qy1KUkR3YzRvNkMzQWhjTw?oc=5",
-     "source": "Google News"
     }
    ]
   }
