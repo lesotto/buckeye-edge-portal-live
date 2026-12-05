@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6dce97197dbe59a7",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Withdraws From Bowl Consideration, Ending 8-4 Season",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHBxTnpsVm1uMzh3OHhQcFUtMzItUnhLTEFZM0VjMTBpdmE0WXFCdEVVUHBwdFZiVlEzWXlxMkZhTWZ3NGpTRWFQNlBCTmdfdXlZZVJNRG50NkJuOFBPdk00QnN5UFV4emJwUmRrcmNqY0F5Sm1Ma3VKbmRWRWZCZXVJdzhyZV9hd2JDQXB1Yw?oc=5",
+   "outlet": "The Eastern Herald",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T10:37:24.000Z",
+   "first_seen_at": "2026-12-05T10:46:16.010Z",
+   "sources": [
+    {
+     "outlet": "The Eastern Herald",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONHBxTnpsVm1uMzh3OHhQcFUtMzItUnhLTEFZM0VjMTBpdmE0WXFCdEVVUHBwdFZiVlEzWXlxMkZhTWZ3NGpTRWFQNlBCTmdfdXlZZVJNRG50NkJuOFBPdk00QnN5UFV4emJwUmRrcmNqY0F5Sm1Ma3VKbmRWRWZCZXVJdzhyZV9hd2JDQXB1Yw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8efe4d359aa20afd",
    "type": "news",
    "player": null,
@@ -2423,7 +2446,7 @@
    "player": "Bad Mark",
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "“This is a Mistake and a Bad Mark on College Football”: Ohio State Fans are Furious as Buckeyes Withdraw from Bowl Games",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVk1JQk1OX01INVM5VElqWjZfNW1JVmJGOWE4cUI3aW1sYXdoNEFPdV9Tc2ZYeDRPX0tiZ1FkX3JVd3I0OWlIM0xSLW5zQ3M2NURFQ0ptRVRFZ1NITFVSQTh0QzEzNFI4a3JsYkl6MTNmQy1ybjA1WlNqOHNUUWZpODNUeUxTc3JZbE1OSVV2V3NUZmNWM2tKcFJoQUI5U0xUZjgtbGU3MWNWbHR6YXc?oc=5",
    "outlet": "College Sports Network",
@@ -2436,6 +2459,11 @@
     {
      "outlet": "College Sports Network",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVk1JQk1OX01INVM5VElqWjZfNW1JVmJGOWE4cUI3aW1sYXdoNEFPdV9Tc2ZYeDRPX0tiZ1FkX3JVd3I0OWlIM0xSLW5zQ3M2NURFQ0ptRVRFZ1NITFVSQTh0QzEzNFI4a3JsYkl6MTNmQy1ybjA1WlNqOHNUUWZpODNUeUxTc3JZbE1OSVV2V3NUZmNWM2tKcFJoQUI5U0xUZjgtbGU3MWNWbHR6YXc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzZNZHJMNFFiel9nUDZhWWJRSGtPM1A0QUp4VThZR2lHTlBBYlhEZVl1M1dTNXktYkVnQ0lFQTg1elNJM3hWcV84ZXZpOFYwS01RQlRiOXNROG5zbXdvUmRGWk5SUFgwLXptbnI5MHdZTHppd3Znb2FWeWNHemVKVEFPV3dsMXdxSWtUQzI2WFJZb0g1d0czTW1JZ2NLZk1D?oc=5",
      "source": "Google News"
     }
    ]
@@ -2978,6 +3006,11 @@
     {
      "outlet": "kens5.com",
      "url": "https://www.kens5.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "king5.com",
+     "url": "https://www.king5.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
      "source": "Perplexity Search"
     }
    ]
@@ -13225,6 +13258,11 @@
      "outlet": "10TV",
      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNeHJJdkxCdWMwN09BOVlUUGstaXRIZldFejRIN3RiWDN1ajE1NVlocE5KMzNSVVNlNThrcHh4N2pZS3ZTUG15ZlFXcE5LS3RCTHY4Ql9KNXNvZlVTWlRnbGFKTG9aUUlOY3dpY0UxOHBvdlhWWVBRbW9DaXhvY2VwdVdXdW80c2dMZUhjUVJXYlFXZ3ZJbHJDMzRXWWptWkZQRThHYmExUUtzVlBkb0FYcGxPbThsQnlLMFRRQk0zOHB3RTBrYWZiUWlBXy1yT3BzLXBXSFdCNHVtR2ctX2VBbnhCMFFFQXlQdU5fMGhRbWk0N3ZWakJoSnBhVG1JZnFaSm9Cb2lkeXhEQWZKUHpOTWRBNGVpeXFlT2g2US1EU0k3M3B4RzRKUWFEWGdZNDFydS1ZTXluRERyZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "myfoxzone.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPYTBDS3BKekpMVzQxZVJuS29qdGxicVd3NnIyOHRUNkp2N2JHWkpYcGgyOTFKcm4wRkN5OHp3SWw2dUZIeUU4OFJnMTJXN3hvcVNSME5MdllNa2FHaWlnNTF6N3RLS2tsd3VBX1p3V1hjTGpzdG1vVDVtVWdMMU1HTHV1UGNlTWxUSXRjWkNoUEJFc1dhUW5EQmk4Nmx1TnNkWHozd3poZXg4VXFVU0VpM0FsUTN6am50ZkUyOERzbDFKeFNmS1JlYUp2bzFkSm5yMUt5VVZqYi12LVQ1OHdya2drcnFZN2g0UXpncGotMTJIRk8wUWR0VFdnYTFUeWR5OVE4ZUhSNHlQVW4zbi1RUGdrMV9WdnNCOEVySWg2VERuSC1LRk1vck90Wk5tLWo2eElYSVNoT29DNnhGa2xqbg?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18931,34 +18969,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182122.png",
     "url": "https://www.espn.com/college-football/player/_/id/5182122/legend-bey"
    }
-  },
-  {
-   "key": "c15703eb2b2a3d78",
-   "type": "news",
-   "player": "Osani Yates",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Alabama Football Suffers Recruiting Blow With Loss of Osani Yates",
-   "url": "https://ca.sports.yahoo.com/news/alabama-football-suffers-recruiting-blow-004410955.html",
-   "outlet": "ca.sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T03:23:46.591Z",
-   "sources": [
-    {
-     "outlet": "ca.sports.yahoo.com",
-     "url": "https://ca.sports.yahoo.com/news/alabama-football-suffers-recruiting-blow-004410955.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/alabama-football-suffers-recruiting-blow-004410955.html",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
