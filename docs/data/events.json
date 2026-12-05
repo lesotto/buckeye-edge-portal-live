@@ -1,12 +1,58 @@
 {
  "events": [
   {
+   "key": "6142517b98ff5858",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Withdraws From Bowl Consideration, Ends 2026 Season After Michigan Win",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkZqNmpELXpZYXJrVHlDVmFJRnN4Y3gxOGZqNkZMTXdYbEphd0t2TjIzX2tWR0k3aU1ZeHZ4dnpGdjdSTWpEUGtmZ3pCNXFhRW1FS0FhU2hzQWt1ZzVFWWJDMU9zQ0ZLY2VCT3lKdWhCdTlYVTFnM3pJOUJsLTJBMEQ2Wk5vTHVvR21qQ3VUV0lhWU9aMHhuQXBGY2ZoUXhE0gGmAUFVX3lxTE92NEZSQnc1QjRZd25KSTZZN2NHekhNTVI0UkZVOTloRXJITjdHOTc3S0g4VWJQb2tfVnlQd09oUVJHbjl6c2RpTEp5V180LUI2NGI2VGxnSGNQM0piUzJDNzVuYVNKZzNXTWhDRVl5MDdWZk9iX2VVekk2QkotMkxFd3VDUmQzd0lOY3k0aVdCVHJHOTE1bnpycXdEZVZQWHpDQVFvbXc?oc=5",
+   "outlet": "The-Ozone",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:17:11.000Z",
+   "first_seen_at": "2026-12-05T02:15:57.627Z",
+   "sources": [
+    {
+     "outlet": "The-Ozone",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkZqNmpELXpZYXJrVHlDVmFJRnN4Y3gxOGZqNkZMTXdYbEphd0t2TjIzX2tWR0k3aU1ZeHZ4dnpGdjdSTWpEUGtmZ3pCNXFhRW1FS0FhU2hzQWt1ZzVFWWJDMU9zQ0ZLY2VCT3lKdWhCdTlYVTFnM3pJOUJsLTJBMEQ2Wk5vTHVvR21qQ3VUV0lhWU9aMHhuQXBGY2ZoUXhE0gGmAUFVX3lxTE92NEZSQnc1QjRZd25KSTZZN2NHekhNTVI0UkZVOTloRXJITjdHOTc3S0g4VWJQb2tfVnlQd09oUVJHbjl6c2RpTEp5V180LUI2NGI2VGxnSGNQM0piUzJDNzVuYVNKZzNXTWhDRVl5MDdWZk9iX2VVekk2QkotMkxFd3VDUmQzd0lOY3k0aVdCVHJHOTE1bnpycXdEZVZQWHpDQVFvbXc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "bf8b95c8d16a9cc4",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ryan Day Suffers Transfer Portal Loss After Ohio State Season",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWM3R1Y0TjRkYUpxRkxiTUI2SkN5NGhmb1ZZamhfTHU1UzJtOVJZdU9MMHFPanNOeVdwY2NWdUpyc1lwQTVYak9HcnBqZlBGSVZXZmhlZF9tYXJDWEdkOGpqNDRsVTUwT25KckNYSmZteko4NjlFdnNHbWNhX0VJUUwybEdQSm96UXBVWm5LOWpjaldlNjU5MlBWM3JqQms?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T22:55:17.000Z",
+   "first_seen_at": "2026-12-05T02:15:57.627Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWM3R1Y0TjRkYUpxRkxiTUI2SkN5NGhmb1ZZamhfTHU1UzJtOVJZdU9MMHFPanNOeVdwY2NWdUpyc1lwQTVYak9HcnBqZlBGSVZXZmhlZF9tYXJDWEdkOGpqNDRsVTUwT25KckNYSmZteko4NjlFdnNHbWNhX0VJUUwybEdQSm96UXBVWm5LOWpjaldlNjU5MlBWM3JqQms?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "2116919e5c4cb681",
    "type": "news",
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "NCAA creates new dashboard to help athletes make more informed transfer portal choices",
    "url": "https://www.whas11.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
    "outlet": "whas11.com",
@@ -19,6 +65,11 @@
     {
      "outlet": "whas11.com",
      "url": "https://www.whas11.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "wcnc.com",
+     "url": "https://www.wcnc.com/article/news/nation-world/ncaa-transfer-portal-dashboard/507-d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
      "source": "Perplexity Search"
     }
    ]
@@ -4929,6 +4980,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHZvNHF3U2J4cmc3dGhWYzFudU0tcUw4LVU0ZHRCeHBzRGQtYVZ3UkRVWGRjYnhiaTY4U0k5ZVhhQVdaSnh5YnFXLUh3c2ZoWDh5VldNU0xmOXJsemdUOVhPRFVzYWppb3VLLUw4aXgwSEQ3RHdfQTU4UmxIVkZrSGYxWG1YUGJTUnBGcURlSlp5dmpQdTg1azJXX1BYXzdqZkRFazE3Mlp6LXQtLXc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/michigan-state-quarterback-leaving-transfer-010613123.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18429,91 +18485,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "81fff2643ba30702",
-   "type": "entered",
-   "player": "Tracking Florida",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Tracking Florida's transfer portal activity as Jon Sumrall overhauls 2027 roster",
-   "url": "https://hailfloridahail.com/tracking-florida-s-transfer-portal-activity-as-jon-sumrall-overhauls-2027-roster-01m8sqbkgf73",
-   "outlet": "hailfloridahail.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T19:32:45.903Z",
-   "sources": [
-    {
-     "outlet": "hailfloridahail.com",
-     "url": "https://hailfloridahail.com/tracking-florida-s-transfer-portal-activity-as-jon-sumrall-overhauls-2027-roster-01m8sqbkgf73",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "818503d7985c0fb4",
-   "type": "entered",
-   "player": "Darius Afalava",
-   "position": "OL",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Oklahoma football players Darius Afalava and Jett Niu have announced plans to enter the transfer…",
-   "url": "https://bsky.app/profile/kitepost.bsky.social/post/3n3klbxgmpl2p",
-   "outlet": "@kitepost.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-11-30T20:32:42.497Z",
-   "first_seen_at": "2026-12-02T19:32:45.903Z",
-   "sources": [
-    {
-     "outlet": "@kitepost.bsky.social",
-     "url": "https://bsky.app/profile/kitepost.bsky.social/post/3n3klbxgmpl2p",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "@nextstamina.com",
-     "url": "https://bsky.app/profile/nextstamina.com/post/3n3klbxhlvy27",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "@vexbrief.bsky.social",
-     "url": "https://bsky.app/profile/vexbrief.bsky.social/post/3n3klbxk3zy2c",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "@news-wire.bsky.social",
-     "url": "https://bsky.app/profile/news-wire.bsky.social/post/3n3klbxjmnd2e",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "@truebeat.bsky.social",
-     "url": "https://bsky.app/profile/truebeat.bsky.social/post/3n3klbxjgh72k",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "@readgrid.bsky.social",
-     "url": "https://bsky.app/profile/readgrid.bsky.social/post/3n3klbxj4ou2o",
-     "source": "Bluesky"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141353",
-    "name": "Darius Afalava",
-    "team": "Oklahoma Sooners",
-    "team_short": "Oklahoma",
-    "abbr": "OU",
-    "color": "#990000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
-    "pos": "OL",
-    "jersey": "74",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141353.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141353/darius-afalava"
-   }
   }
  ]
 }
