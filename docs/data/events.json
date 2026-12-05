@@ -1,6 +1,149 @@
 {
  "events": [
   {
+   "key": "d05bccc660462d03",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Rutgers football sees 1st transfer portal departure of offseason",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
+   "outlet": "NJ.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:47:00.000Z",
+   "first_seen_at": "2026-12-05T00:25:41.341Z",
+   "sources": [
+    {
+     "outlet": "NJ.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5e5b6b9d46c7fbea",
+   "type": "entered",
+   "player": "Joshua Wood",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Idaho quarterback Joshua Wood to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
+   "outlet": "The Spokesman-Review",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:04:00.000Z",
+   "first_seen_at": "2026-12-05T00:25:41.341Z",
+   "sources": [
+    {
+     "outlet": "The Spokesman-Review",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4832830",
+    "name": "Joshua Wood",
+    "team": "Idaho Vandals",
+    "team_short": "Idaho",
+    "abbr": "IDHO",
+    "color": "#000000",
+    "alt": "#8c6e4a",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+    "pos": "QB",
+    "jersey": "3",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4832830.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4832830/joshua-wood"
+   }
+  },
+  {
+   "key": "29eb0aa6926ee26e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal, Bowl Opt-Outs Tracker: Ohio State Opts Out",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5",
+   "outlet": "FOX Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:01:00.000Z",
+   "first_seen_at": "2026-12-05T00:25:41.341Z",
+   "sources": [
+    {
+     "outlet": "FOX Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmNfSWowYjRkRjRuQzFiRExwVDhYQVNXalBDOXdReWk5aGw0c1FaZVlaajBHcW5uSUt6SkNfQ3BMa1cyX3lRWERweGdOc3pCUTN4d1E3R093bzBQa2hMVjg1TEM2dGFwXzV0RmlHZExCSU1Nd0xETjFMSERYaFppd0Zka2Y2dVZQNzh5Q0FEdGZ4TWZLbmQ1R3EtVUsxcEVWR3pYc0JvblRVd9IBqgFBVV95cUxNY0RkNU84ZC1rNjdPYnNYenUwZUlyaXhad1B2VFVOMFh6ZDdseHBBUEw5R1dJTGxudVNkaUctb0R6ZG1PMjN4bW51R3h3NjVuaVVjRHBiZFE2bnRWbzBWOGwxVy12VUZQX05PbHhrU1EtNmNFNDZIV2JQWVN1UDdQRC1sdzRtWGlZSVl5MXdSeVZmU3I1QlhaT0ZUUXF1V1RWQzhtUnlaMG1jZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b434dbac5a6e5fda",
+   "type": "entered",
+   "player": "Isaac Smith",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Mississippi State S Isaac Smith entering the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1JXVHJ2aUVLMkZQTHc1dXhiZWh6SjZVTzRSYzRkX2RZTzBCLVVKdXdhOVRDZ3FuLWRxeTZBdGJqWlJtQ0JsdjJlZ09veExJdnJLZndQcldXOTZXOThnVm9IOHAzaTM2bWN1UWhQdWI3UlVCRTIxT0l1R3ZqaTdjYnNXelRPeXBnSnNScXpVNXo1T3BZem03UnpsTmNfYmNGNWhlZTlfemNGM2hDTlRMQVd4azlPZWkzVXMw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T19:07:54.000Z",
+   "first_seen_at": "2026-12-05T00:25:41.341Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb1JXVHJ2aUVLMkZQTHc1dXhiZWh6SjZVTzRSYzRkX2RZTzBCLVVKdXdhOVRDZ3FuLWRxeTZBdGJqWlJtQ0JsdjJlZ09veExJdnJLZndQcldXOTZXOThnVm9IOHAzaTM2bWN1UWhQdWI3UlVCRTIxT0l1R3ZqaTdjYnNXelRPeXBnSnNScXpVNXo1T3BZem03UnpsTmNfYmNGNWhlZTlfemNGM2hDTlRMQVd4azlPZWkzVXMw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870972",
+    "name": "Isaac Smith",
+    "team": "Mississippi State Bulldogs",
+    "team_short": "Mississippi St",
+    "abbr": "MSST",
+    "color": "#5d1725",
+    "alt": "#c1c6c8",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+    "pos": "S",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870972.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870972/isaac-smith"
+   }
+  },
+  {
+   "key": "bfd01b2ee5de00bd",
+   "type": "news",
+   "player": "Game Amid Latest",
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Opts Out of Bowl Game Amid Latest Buckeyes News",
+   "url": "https://www.chatsports.com/ohio-state-buckeyes/a/ohio-state-opts-out-of-bowl-game-amid-latest-buckeyes-news-56680",
+   "outlet": "chatsports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T00:25:41.341Z",
+   "sources": [
+    {
+     "outlet": "chatsports.com",
+     "url": "https://www.chatsports.com/ohio-state-buckeyes/a/ohio-state-opts-out-of-bowl-game-amid-latest-buckeyes-news-56680",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7c488dd28a92c962",
    "type": "entered",
    "player": "De’Myrion Johnson",
@@ -18262,121 +18405,6 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/pittsburgh/article/pitt-football-signing-day-class-of-2027-recruiting-ryker-reynolds-laporte-tight-end-brent-davis-293642094/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "9813d10dbc057bac",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma Commit Seneca Driver Makes Signing Day Decision",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJzSk83YXh5aFM3V0JoMTE3dGgxMkFqZVduYkhRYTNLLUlwTnlGbkdNcWdhTW5RVlRMYW5jVGlDbW9rYlVNVHIzVFB5S203QmlEbFFVeTNtUF8yNVF6QXlVcklFUkxHOUlMemtYRnF4b2Rhb0RWdUpSSjNDRHNYbjhHWTViVzB3RFNxQ05MT0pLV3pLNHluNU9Lemh6clNaNFQxTjV1dTZFX19yYWJ3TnRNM294MTg?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T13:28:58.000Z",
-   "first_seen_at": "2026-12-02T13:42:30.681Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzJzSk83YXh5aFM3V0JoMTE3dGgxMkFqZVduYkhRYTNLLUlwTnlGbkdNcWdhTW5RVlRMYW5jVGlDbW9rYlVNVHIzVFB5S203QmlEbFFVeTNtUF8yNVF6QXlVcklFUkxHOUlMemtYRnF4b2Rhb0RWdUpSSjNDRHNYbjhHWTViVzB3RFNxQ05MT0pLV3pLNHluNU9Lemh6clNaNFQxTjV1dTZFX19yYWJ3TnRNM294MTg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a34ac0b86ddf11eb",
-   "type": "committed",
-   "player": "James Branch",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Iron Bowl flip as LB James Branch shifts commitment from Auburn to Alabama",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDcwT1dGSmdSYUdsRndmaVQ2Si1kUHNPQ1VRekRoMEZyN09naEs2LWRfZS1tdlQyY3A5X3J5TTBmT2xRNFJ1MThBOTNvWmlmc0lDblVkZ2lUcTY1LTM5RWRiVjVWVnhtS3I1UWk4NUlieWZoMV80V3hDZGtQLWNCYlNCWko3YU9IX3dOMDdJSjlJYjJFMURUV19aQVBqTlRiUlFLMHEzZVNRNXY5MzJn?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T09:21:46.000Z",
-   "first_seen_at": "2026-12-02T13:42:30.681Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDcwT1dGSmdSYUdsRndmaVQ2Si1kUHNPQ1VRekRoMEZyN09naEs2LWRfZS1tdlQyY3A5X3J5TTBmT2xRNFJ1MThBOTNvWmlmc0lDblVkZ2lUcTY1LTM5RWRiVjVWVnhtS3I1UWk4NUlieWZoMV80V3hDZGtQLWNCYlNCWko3YU9IX3dOMDdJSjlJYjJFMURUV19aQVBqTlRiUlFLMHEzZVNRNXY5MzJn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b154121bd510af33",
-   "type": "entered",
-   "player": "Pro Wrestling",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Mark Henry’s Son Jacob Plans to Enter Transfer Portal, Says Pro Wrestling Is His Future",
-   "url": "https://bsky.app/profile/wrestlingheadlines.com/post/3n3otyqcxoa2g",
-   "outlet": "@wrestlingheadlines.com",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T13:19:16Z",
-   "first_seen_at": "2026-12-02T13:22:30.802Z",
-   "sources": [
-    {
-     "outlet": "@wrestlingheadlines.com",
-     "url": "https://bsky.app/profile/wrestlingheadlines.com/post/3n3otyqcxoa2g",
-     "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "93d95398bc76fe74",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State inches up in penultimate College Football Playoff rankings",
-   "url": "https://www.heraldsun.com/sports/article318348296.html",
-   "outlet": "heraldsun.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T13:22:30.802Z",
-   "sources": [
-    {
-     "outlet": "heraldsun.com",
-     "url": "https://www.heraldsun.com/sports/article318348296.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d8d16ee1d6af97fe",
-   "type": "news",
-   "player": null,
-   "position": "WR",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Signing Day 2026: Live updates, news and notes about the Ohio State Buckeyes and national college football teams",
-   "url": "https://www.cleveland.com/osu/2026/12/signing-day-2026-live-updates-news-and-notes-about-the-ohio-state-buckeyes-and-national-college-football-teams.html",
-   "outlet": "cleveland.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T13:22:30.802Z",
-   "sources": [
-    {
-     "outlet": "cleveland.com",
-     "url": "https://www.cleveland.com/osu/2026/12/signing-day-2026-live-updates-news-and-notes-about-the-ohio-state-buckeyes-and-national-college-football-teams.html",
      "source": "Perplexity Search"
     }
    ]
