@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "662bec360730c5b0",
+   "type": "entered",
+   "player": "Nick Oliveira",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Rutgers Football OL Nick Oliveira set to enter the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkFGNWh5TS1sOXFQTldxelhtbmI4WENoOGtYOUJyOGFhSWZ1alVLRXlvRlJHMHZmQkE1VUdnVUVVSzUwa3F0ZmdwR3FCQzAwWTMtbnVBdGNKVUo4VThoZ2dXUXAtWE5SV3FMQnVGTkE4NkZwZDBscE9nWWE0TmJjQy0zdG5yOXpKeGN4T0lsdkY0RnFQdUp5Z0dsSXNzTW9YVUVvdmU5Y3hHUlhKRzZUTzVyaWFYVjQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:34:49.000Z",
+   "first_seen_at": "2026-12-05T00:45:41.152Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkFGNWh5TS1sOXFQTldxelhtbmI4WENoOGtYOUJyOGFhSWZ1alVLRXlvRlJHMHZmQkE1VUdnVUVVSzUwa3F0ZmdwR3FCQzAwWTMtbnVBdGNKVUo4VThoZ2dXUXAtWE5SV3FMQnVGTkE4NkZwZDBscE9nWWE0TmJjQy0zdG5yOXpKeGN4T0lsdkY0RnFQdUp5Z0dsSXNzTW9YVUVvdmU5Y3hHUlhKRzZUTzVyaWFYVjQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5075539",
+    "name": "Nick Oliveira",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "OL",
+    "jersey": "55",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5075539.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5075539/nick-oliveira"
+   }
+  },
+  {
    "key": "639136c9b7d22510",
    "type": "withdrew",
    "player": null,
@@ -5142,6 +5179,11 @@
      "outlet": "abc6onyourside.com",
      "url": "https://abc6onyourside.com/sports/the-football-fever/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "myfox28columbus.com",
+     "url": "https://myfox28columbus.com/sports/ohio-state-sports/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -6364,6 +6406,11 @@
     {
      "outlet": "gadget.qoo10.co.id",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbG1ROFJxcWxpUTRTellqaFF0TWdncTNXbWxKZ0xaa3huVm5Ya3RJRlU3UkRTeXgzRVNnbHJLZmxUNnFLNlNVNHo5OC0wUUNmQkluR2RiejZnTzJ2VWpUdDJrRFZqWHl1cnV2SEhWam00TFRRT0J4dkxOZi1HV18zS3pRX0lkRVU?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc3FNSzFvTDFBSkRQTmpsSnBUa29mWDl0NlJ6RGFvNVlsU2RLX1hsZXV4aVJFdlVkLTZyT3BadVQtX2g4NFhUa21adE9EelpwSk5YWWhEWU51OFd6Q2pjeWE5ZFB4QjBxaE9JZTN3WGlFekl5dURMeHg3eHBlc05MUFA1Z3B3VmoxN01OWWtLY1Z2TXBoQ1FmNlVKcFVielhXblYwMjQwT2lzSi1zdzk1S3ZBUjRsdDBsWEJBM2lYSjkxc3AwbGdoNmFEVjhpSkNxOXl6Rg?oc=5",
      "source": "Google News"
     }
    ],
@@ -18375,44 +18422,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5127739.png",
     "url": "https://www.espn.com/college-football/player/_/id/5127739/zahir-rainer"
    }
-  },
-  {
-   "key": "1784c72d846402d7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State recruiting: Early signing period tracker, live updates",
-   "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/02/ohio-state-signing-day-tracker-2027-live-updates-signees/93045168007/",
-   "outlet": "buckeyeswire.usatoday.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-02T14:12:30.861Z",
-   "sources": [
-    {
-     "outlet": "buckeyeswire.usatoday.com",
-     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/02/ohio-state-signing-day-tracker-2027-live-updates-signees/93045168007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93045168007?channel=med415",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "star-telegram.com",
-     "url": "https://www.star-telegram.com/sports/article318356104.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "charlotteobserver.com",
-     "url": "https://www.charlotteobserver.com/sports/article318356104.html",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
