@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "3eed007836e13a79",
+   "type": "news",
+   "player": "Dismissed All-American Gives",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn’s Dismissed All-American Gives Transfer Update",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFBwcDhkVnpoNmdleHhmZzc0STgzN0Z2YjlTUkxwamtVWl9RbkZibGd3LVNQRU1VXy1KbzB2dUZ6bnJmLXJEdERZU0RtbTBLZ0RRWHBibnNMNjVtN1ZhYmdaanc0ZE9sNnd3UU9icmNQNWs3cW5RTTlDOGhSbzdTSVdFeXJwZEdLMG03RmEzRW9GdFNJQUVqNjdsLXQyRmEtR21vZ2JRcGszQQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T14:50:24.000Z",
+   "first_seen_at": "2026-12-05T18:16:31.725Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFBwcDhkVnpoNmdleHhmZzc0STgzN0Z2YjlTUkxwamtVWl9RbkZibGd3LVNQRU1VXy1KbzB2dUZ6bnJmLXJEdERZU0RtbTBLZ0RRWHBibnNMNjVtN1ZhYmdaanc0ZE9sNnd3UU9icmNQNWs3cW5RTTlDOGhSbzdTSVdFeXJwZEdLMG03RmEzRW9GdFNJQUVqNjdsLXQyRmEtR21vZ2JRcGszQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1f9f30ece430dc9c",
+   "type": "entered",
+   "player": "Tavien St. Clair",
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State QB Tavien St. Clair Latest Transfer Update Involves Big Ten Rival",
+   "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-qb-tavien-st-clair-transfer-update-big-ten-rival/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-05T18:16:31.725Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-qb-tavien-st-clair-transfer-update-big-ten-rival/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146824",
+    "name": "Tavien St. Clair",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "QB",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146824.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146824/tavien-st-clair"
+   }
+  },
+  {
    "key": "c4aca5a0a7c19c9b",
    "type": "news",
    "player": "Tavien St. Clair",
@@ -19036,57 +19096,6 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/west-virginia/longformarticle/wvu-football-transfer-and-roster-tracker-fourth-cornerback-enters-the-portal-293615444/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5494f70b03463b6a",
-   "type": "entered",
-   "player": "National Signing",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "National Signing Day top 25 recruiting rankings: Which college football programs landed the best classes?",
-   "url": "https://247sports.com/college/transfer-portal/LongFormArticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T13:04:01.732Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/LongFormArticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/longformarticle/national-signing-day-top-25-recruiting-rankings-classes-293697165/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "efc5208a51e8e3fe",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Gators Lose Heralded Freshman DL to Transfer Portal",
-   "url": "https://www.si.com/college/florida/football/gators-lose-heralded-freshman-dl-to-transfer-portal",
-   "outlet": "si.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T13:04:01.732Z",
-   "sources": [
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/florida/football/gators-lose-heralded-freshman-dl-to-transfer-portal",
      "source": "Perplexity Search"
     }
    ]
