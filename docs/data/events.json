@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "11bd73adba248f93",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kent State football transfer portal tracker | Updates on who's in and out",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQmNuNW5xWlRSX2p1T0hpR2F3VEhzdnhSdk1sWDUxVlpIbTVOUkFZRTRVNGVGZmxFS0pDRDZ3N3ZJd1F4RWE3TFpVeUtQcFJXWkVzbVFKWVp3M1NJYlJjOHFWWXlmUmpTT0ZtbDBSMHdjVWFvRnkzNDZTWjdGUjVrQmtDQUo1UzltS2dQOFJ6Y2Z4ZU9jTUFLOVNZUHFmOFRhejlaU3RjbEhmRWNSc1RWbEFwaWI3YTEyVjVyejdNZ2xUak5L?oc=5",
+   "outlet": "Akron Beacon Journal",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T10:59:00.000Z",
+   "first_seen_at": "2026-12-05T11:16:15.627Z",
+   "sources": [
+    {
+     "outlet": "Akron Beacon Journal",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQmNuNW5xWlRSX2p1T0hpR2F3VEhzdnhSdk1sWDUxVlpIbTVOUkFZRTRVNGVGZmxFS0pDRDZ3N3ZJd1F4RWE3TFpVeUtQcFJXWkVzbVFKWVp3M1NJYlJjOHFWWXlmUmpTT0ZtbDBSMHdjVWFvRnkzNDZTWjdGUjVrQmtDQUo1UzltS2dQOFJ6Y2Z4ZU9jTUFLOVNZUHFmOFRhejlaU3RjbEhmRWNSc1RWbEFwaWI3YTEyVjVyejdNZ2xUak5L?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6dce97197dbe59a7",
    "type": "withdrew",
    "player": null,
@@ -10758,6 +10781,11 @@
      "outlet": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByS2xsYjltaVRadWxRQldnUE42bW9Tdm5wZ1c5bERpUlRWWlBpTlNTX29YMUs1UEE0c3hKQS15M0t1SnVRRl9zTlVTWHdFOXM?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Columbus Ledger-Enquirer",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VVnVMVnRXVXBKOGZ2OGZlU3k1aHdfeF8tUlVTOXZqbU14UmpXU0FTRXhXTlhXOXM5TnJrV01NMmc3N3RfcDd4eW1RNTM0aTZSTTFpemtSOEIyNkpmVklQbXYtX04wanYtY0E1bw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18931,43 +18959,6 @@
     "jersey": "10",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079712.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079712/julian-sayin"
-   }
-  },
-  {
-   "key": "b39c8d65a3539535",
-   "type": "news",
-   "player": "Legend Bey",
-   "position": "RB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ryan Day's Hidden Message to Legend Bey & DJ Jacobs... | khou.com",
-   "url": "https://www.khou.com/video/sports/locked-on/lo-columbus/locked-on-buckeyes-hit/ryan-days-hidden-message-to-legend-bey-dj-jacobs/535-b53c844b-d452-4f1d-ba5c-d914872f479d",
-   "outlet": "khou.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T03:33:46.690Z",
-   "sources": [
-    {
-     "outlet": "khou.com",
-     "url": "https://www.khou.com/video/sports/locked-on/lo-columbus/locked-on-buckeyes-hit/ryan-days-hidden-message-to-legend-bey-dj-jacobs/535-b53c844b-d452-4f1d-ba5c-d914872f479d",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5182122",
-    "name": "Legend Bey",
-    "team": "Ohio State Buckeyes",
-    "team_short": "Ohio State",
-    "abbr": "OSU",
-    "color": "#ba0c2f",
-    "alt": "#a8adb4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-    "pos": "RB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182122.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5182122/legend-bey"
    }
   }
  ]
