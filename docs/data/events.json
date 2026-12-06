@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "897e59fbe641c1b7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Projecting the final College Football Playoff field",
+   "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T04:33:17.000Z",
+   "first_seen_at": "2026-12-06T04:37:02.694Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
    "key": "0c88b0859a14a14d",
    "type": "committed",
    "player": null,
@@ -18737,84 +18760,6 @@
     {
      "outlet": "buckeyesports.com",
      "url": "https://buckeyesports.com/general-manager-mark-pantoni-says-ohio-states-offseason-focus-is-on-retention-bringing-in-a-smaller-portal-class/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d7774af235ad4b07",
-   "type": "committed",
-   "player": "Tranard Roberts",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Alabama commit Tranard Roberts goes viral for hat toss video",
-   "url": "https://www.montgomeryadvertiser.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
-   "outlet": "montgomeryadvertiser.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:54:33.021Z",
-   "sources": [
-    {
-     "outlet": "montgomeryadvertiser.com",
-     "url": "https://www.montgomeryadvertiser.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "The Tuscaloosa News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM3ZzZkRXTFJ4ejFBME9SSmNBLVNzTm9BMGpuRWsyXzgtbHJDWEhwTnNhU1FTVVUxa2lfOGN4aWhkSzFvdHcyeXh5R2JoOTNHUFZUMDR0NE9vTnNyUTU3T1poQTQ0MXc0QXJZaU8zUEZzcXlyeGlvbks2R3hwbmxXaUQzN1o5cmdzSE1EaHZKTmRueWFSZ2VzZUNaa1ZDRHdaQnVQMUp0R1IwOVdYeG1CQWR3LVJOWGV6dTZiZXNFSQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "miamiherald.com",
-     "url": "https://www.miamiherald.com/sports/article318382020.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "miamiherald.com",
-     "url": "https://www.miamiherald.com/news/nation-world/national/article318382020.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Sun Herald",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QWUE3Yk1oVV9KU3BER1RQUVVTTUJYRzQ2TnpreFZtNjdmOEJqT1c5WDNxTE9DNFRmTXhCWGs0Ti1sT1RabmxDa2NWenFPSDRudk5Zc2lfek9TR3o0a2dzSm9ZeVItVkwyUXJwM21RdDBlVlFZOVdpU0VUcjdwOTQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sunherald.com",
-     "url": "https://www.sunherald.com/sports/article318382020.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Montgomery Advertiser",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMWptWkl1QjZjdjhWR3RMUHZHXzMwZkJYMC15aU0ycTBTb1FSZDBZV29kM3BWejNhdVh5bkZPSS1GRmdHeFNpLW5KUUhFYmwwSVNGdEVTc3RNVUMyeFM5YU5NcWdMUEhOVWNjR2htWXRRb0J2NWoyQ2hSdmNOc2cwamV4UEUtemVzcDdGbEFJSGZVcHd4MHZkRmJFWHBnMWZJUzNLdUtuUVo1TWxHakluM2ZkZFUtX2NfWDFSM3pKOHNmb1hNd2ln?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Miami Herald",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTUxYc0Jfd2xDclB6MlI5ZHBMQ1QwTS1oQ3ROREoySnhiS2JlS1ltSVNQTTFSLXowLS1meUFTN2FfOU5iNEhKUlNoRGVtdHVBUmphWTJ3eG42YXkyejR6MUVTVDdjOHNXZ3ZfZTlsekM5eG5iUEJkRTM1OTYxcElHTDBB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTJZajdfQkR1S0gwNnBpdnNQSWxNTHEyMGZaOF9DcEtBV1dQY2hMUmhISldCWnpQejhhV3lxOTgxYXBtcHpxb095ZENFVnBvZTVmNHVFeW5pQjdoQ2Z3Qkk1cHNrZjVaVW1YNFFPN2tOSVhMZy1aYlY0YjBqTHAzbmR5b3ZObHJucDFDY3JtVEFtUVdTQmRYU3B6ME1KeHltQ3FV?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "clarionledger.com",
-     "url": "https://www.clarionledger.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "tuscaloosanews.com",
-     "url": "https://www.tuscaloosanews.com/story/news/2026/12/03/why-alabama-commit-tranard-roberts-is-going-viral-online/93069700007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAL93069700007?channel=kgv383",
      "source": "Perplexity Search"
     }
    ]
