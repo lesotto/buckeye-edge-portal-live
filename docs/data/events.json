@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "5b711dfef559f951",
+   "type": "visiting",
+   "player": "OSU Insider",
+   "position": "QB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Media National Signing Day-Saturday | OSU Insider",
+   "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000805938605",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T07:37:16.109Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000805938605",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a0313f2370f9acfd",
    "type": "entered",
    "player": null,
@@ -6355,7 +6378,7 @@
    "player": null,
    "position": "LB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State football is losing an in-state linebacker to the transfer portal",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN01zX296RmU3Z3pMUEtaaGFmNGpWd1ZOaHRYODVBRE54UldOUHE0dlMwcm9uUHByN1FPV0hRNXl3ZHEtMXFhbkJ3QXdaNDQzaDhZcU0yTlN1SkIwMjdhRzl4WTNlWC1ZV0NBbThrSU00UWVaS2RlNXRBZE51bElWWjZ0MVJYeTlZdGFkV2RBVGdWSm5fUWVDNTB5M1lMYWtDU2I1U05DTnVkSnBWb1E?oc=5",
    "outlet": "Cleveland.com",
@@ -6369,6 +6392,11 @@
      "outlet": "Cleveland.com",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN01zX296RmU3Z3pMUEtaaGFmNGpWd1ZOaHRYODVBRE54UldOUHE0dlMwcm9uUHByN1FPV0hRNXl3ZHEtMXFhbkJ3QXdaNDQzaDhZcU0yTlN1SkIwMjdhRzl4WTNlWC1ZV0NBbThrSU00UWVaS2RlNXRBZE51bElWWjZ0MVJYeTlZdGFkV2RBVGdWSm5fUWVDNTB5M1lMYWtDU2I1U05DTnVkSnBWb1E?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "bucksinsider.com",
+     "url": "https://www.bucksinsider.com/2026/12/05/ohio-state-football-is-losing-an-in-state-linebacker-to-the-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18785,29 +18813,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384819.png",
     "url": "https://www.espn.com/college-football/player/_/id/5384819/kedrick-triplett"
    }
-  },
-  {
-   "key": "a43a52dc6bcac206",
-   "type": "committed",
-   "player": "Spartan Tailgate Signing",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Spartan Tailgate Signing Day War Room: Michigan State enters signing day with 16 commits",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXo3X2RmSGxfRkxvZnlpN21KNGFXVDdSWnJJUHZ4X3lhVmppdjdiQkY2QzhJSUhKM0RxMW1iTDJxMFVDOF80Zy1sTXdzM1M2OFJxRFExWTRtRERRbWFYNTRwTG1vd1pKU1lsbWtuX1RMOE1sXzJTandTNXVQYXJXd0hjQ1VWQnF6OC1BS2lhMFpkUGo2aWZZcU96UTRaT3drOXdqNmduSFhZRFR3dmZVbQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T10:04:00.000Z",
-   "first_seen_at": "2026-12-03T20:24:32.579Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXo3X2RmSGxfRkxvZnlpN21KNGFXVDdSWnJJUHZ4X3lhVmppdjdiQkY2QzhJSUhKM0RxMW1iTDJxMFVDOF80Zy1sTXdzM1M2OFJxRFExWTRtRERRbWFYNTRwTG1vd1pKU1lsbWtuX1RMOE1sXzJTandTNXVQYXJXd0hjQ1VWQnF6OC1BS2lhMFpkUGo2aWZZcU96UTRaT3drOXdqNmduSFhZRFR3dmZVbQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
