@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "6e1c99e5f79f5e6c",
+   "type": "news",
+   "player": "Just Turned",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Bowl Decision Just Turned Into A Bigger Problem",
+   "url": "https://fanrecap.com/ohio-state-buckeyes/ohio-state-bowl-decision-just-turned-into-a-bigger-problem--37IEd",
+   "outlet": "fanrecap.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T19:27:45.154Z",
+   "sources": [
+    {
+     "outlet": "fanrecap.com",
+     "url": "https://fanrecap.com/ohio-state-buckeyes/ohio-state-bowl-decision-just-turned-into-a-bigger-problem--37IEd",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "01f3ed947631cb54",
    "type": "news",
    "player": null,
@@ -18826,34 +18849,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079689.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079689/colin-simmons"
    }
-  },
-  {
-   "key": "e3b18051f87982cc",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Mississippi State Freshman Offensive Lineman Plans to Enter the Transfer Portal",
-   "url": "https://www.secrant.com/mississippi-st-sports/mississippi-state-freshman-offensive-lineman-plans-to-enter-the-transfer-portal/125988704/",
-   "outlet": "secrant.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T03:44:51.588Z",
-   "sources": [
-    {
-     "outlet": "secrant.com",
-     "url": "https://www.secrant.com/mississippi-st-sports/mississippi-state-freshman-offensive-lineman-plans-to-enter-the-transfer-portal/125988704/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "tigerdroppings.com",
-     "url": "https://www.tigerdroppings.com/mississippi-st-sports/mississippi-state-freshman-offensive-lineman-plans-to-enter-the-transfer-portal/125988704/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
