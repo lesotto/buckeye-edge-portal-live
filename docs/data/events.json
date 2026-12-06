@@ -1,12 +1,35 @@
 {
  "events": [
   {
-   "key": "d4ab85dac277890e",
+   "key": "510d7501a1b837a2",
    "type": "news",
    "player": null,
    "position": null,
    "osu": false,
    "confidence": "reported",
+   "title": "Recruiting notebook: Visitor notes from Missouri's 34-31 loss to Oklahoma",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGw4eE1mUmxpbGpGbWN1Ry14UEtIM3hrOUtGSzRmcXVJZnZQNXgtSWc5YTlvWWhTSlNydEo1MFgxQmx6b0N3dXVXdFdIdlZyZWQ0dGdqSXlVNVo1ZGNhS0pZU3pKMzNaVU9sRFNPWnZlZnNUb2pYbmxTbUhVZkZ6U3l1dTFkVUNfcVdraEpsWXg2WGZMS1VvMkVSdkFaNHFyWVE2NmMxVXBoMVVDcVdWSU5HT1ZxZVNoTG5yNDNET0xkMjlBUVZqbA?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T23:49:46.000Z",
+   "first_seen_at": "2026-12-06T01:37:02.870Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGw4eE1mUmxpbGpGbWN1Ry14UEtIM3hrOUtGSzRmcXVJZnZQNXgtSWc5YTlvWWhTSlNydEo1MFgxQmx6b0N3dXVXdFdIdlZyZWQ0dGdqSXlVNVo1ZGNhS0pZU3pKMzNaVU9sRFNPWnZlZnNUb2pYbmxTbUhVZkZ6U3l1dTFkVUNfcVdraEpsWXg2WGZMS1VvMkVSdkFaNHFyWVE2NmMxVXBoMVVDcVdWSU5HT1ZxZVNoTG5yNDNET0xkMjlBUVZqbA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d4ab85dac277890e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
    "title": "Rutgers football sees 1st pair of transfer portal departures of offseason",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
    "outlet": "NJ.com",
@@ -20,6 +43,11 @@
      "outlet": "NJ.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2xsN0RQZzV0cjBPUl9MWW1sR2tRbUVvRDBRUkhSUEpWakFLZ0FyRzktSGp6d0xhQmFLdFFmcmhnNHBsUldkYjc1YzVmT09WcF83c0NmNURlWlNUMnZja1lkellhTXplR010RzJNc0xYT3Z6Q2ZrbVNwREgzdUV1VkV4YmsyQ2tQRXZsdHpvbXZDRUM3alJnMlU0YUY1YnE3M3c?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -29,7 +57,7 @@
    "player": "Desmond Howard",
    "position": "S",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Desmond Howard calls Ohio State bowl opt-out 'a bad look'",
    "url": "https://www.kansas.com/sports/article318416948.html",
    "outlet": "kansas.com",
@@ -42,6 +70,11 @@
     {
      "outlet": "kansas.com",
      "url": "https://www.kansas.com/sports/article318416948.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "buckeyeswire.usatoday.com",
+     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/05/ohio-state-football-desmond-howard-bowl-opt-out/93107821007/",
      "source": "Perplexity Search"
     }
    ]
@@ -1491,6 +1524,11 @@
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSzJocHBRNWpaaHBhdlNxRVNkREJxUEh3eG1yUTQ2eHl1MVV4WlNpQXhQTW15VmM0dVRKRXRNMV9nMW9rMnVCRUdDNFJjTEdUZjdzVDIzN1RHUXdJZ0NWZldVX1dLR1A1RTZOeUpaZ2swODRNU0J0ZkpENWE5QTNPeC1Rdk9oZHgxVVhmUHBmcjhZYlBZVzZKVkUwVXBiWk1taEg2N0YzVUQxWTYtem81Z0VsaWsyWU9zRVg3Qg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-tavien-st-205756814.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18846,29 +18884,6 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWHN3elJIMXNpTW0yY1lWYjJUN3RxYnk5SmUxbHRrMS1RMVJrckUyM1c5eDk2SE1UeDFHZWxoSFpwSXdnWXRWQ0xQdS04clpyZzNYbjJ1Nk12NXZEWU1IVTBCdUdLWXNHbTZZQlZQc204TUREaGU4UE8wUHFseVV1QlBvVU9LNGx4ODZoQmV1YWVnSmho?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a032e44684ebaa14",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kansas State’s Record-Setting QB Leaves for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlB6ZmE2dEp6SERrRngyVjBUNm8wWlZLQko2Skl6TVpXSkY0U0o0YlZyUVdYM2lHNlQyLUZ6cTBlbWNrdEZSOWRYVHQ1cFZlZ1NUZl9aZHY3Rkw0LS1sWGhLa1VnUkVOdDE2RmtpNHVGeWg1SkhwRGdtWGFGenNGZmoxTlpZRXJCdE50WFZXSFpaNlZnUWNLcU5ScHN5UQ?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T15:39:02.000Z",
-   "first_seen_at": "2026-12-03T19:14:15.531Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlB6ZmE2dEp6SERrRngyVjBUNm8wWlZLQko2Skl6TVpXSkY0U0o0YlZyUVdYM2lHNlQyLUZ6cTBlbWNrdEZSOWRYVHQ1cFZlZ1NUZl9aZHY3Rkw0LS1sWGhLa1VnUkVOdDE2RmtpNHVGeWg1SkhwRGdtWGFGenNGZmoxTlpZRXJCdE50WFZXSFpaNlZnUWNLcU5ScHN5UQ?oc=5",
      "source": "Google News"
     }
    ]
