@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "c4977d59e20cde34",
+   "type": "news",
+   "player": "Four Arizona",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Four Arizona State freshman football players say they're staying",
+   "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
+   "outlet": "azcentral.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T21:57:45.786Z",
+   "sources": [
+    {
+     "outlet": "azcentral.com",
+     "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "65fbfaac6cb1646b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Washington Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktlMUs3YzZiZHRScDVYTzBQeUlkcFRFMDgxU1l5U21ZcVktdU1sXzdFenFBOFhtZnBJeVYyQktGVDQyLUdxRi1USWthcVFPSlRwVWMyVkw2b1RDSWxNNGRWMnlPUGk2M3Rtc1J2aHp3VjJtSGpTNDduRWpsREVhTg?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T08:33:50.000Z",
+   "first_seen_at": "2026-12-06T21:57:45.786Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktlMUs3YzZiZHRScDVYTzBQeUlkcFRFMDgxU1l5U21ZcVktdU1sXzdFenFBOFhtZnBJeVYyQktGVDQyLUdxRi1USWthcVFPSlRwVWMyVkw2b1RDSWxNNGRWMnlPUGk2M3Rtc1J2aHp3VjJtSGpTNDduRWpsREVhTg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "26113fcec2baee28",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Texas A&M signees, commits reacted to offensive coaching changes",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWVqVTh3MlRfRHNqYzNOMlZjaDhiZDU4MWs1aVZfV0ZGdjRWZ2VmX252c1VlbHhfSkowOHQ2TTBHT09IV0I5ZEE5YTV0Vl9wVHR1bXBMQlJGZ0tsQ3VKQ0ZpNklUeEFndGdhQW5wSl96VlZTUXBnRXNNaVluQWQxOGVZTzlBMEZCaExWNXIyT2dGUUt2dENxVEYzcW9QUVBZUWUzdFlXVU1QTTJWUnc?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:31:23.000Z",
+   "first_seen_at": "2026-12-06T21:57:45.786Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWVqVTh3MlRfRHNqYzNOMlZjaDhiZDU4MWs1aVZfV0ZGdjRWZ2VmX252c1VlbHhfSkowOHQ2TTBHT09IV0I5ZEE5YTV0Vl9wVHR1bXBMQlJGZ0tsQ3VKQ0ZpNklUeEFndGdhQW5wSl96VlZTUXBnRXNNaVluQWQxOGVZTzlBMEZCaExWNXIyT2dGUUt2dENxVEYzcW9QUVBZUWUzdFlXVU1QTTJWUnc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ff2ea101add24e9e",
    "type": "news",
    "player": null,
@@ -234,6 +303,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/michigan-football-wr-jaime-ffrench-210239200.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGkzSEtsQWRsUmhlX21LUVJhT1ZuVHB4b3NTbjdBYkZZdDVaQjZCTlpvMVlHNUFuNmx5UW90WE9WVXZjOHRMcXY2UnFOODdwRFEtUkE1WDBRZlNfdldMNS1yM1NIbkRSRWFUVmdOMV82VEFFNnJ6YkNrUTRFRDVpLUktaW8?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18700,75 +18774,6 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXpEODdVenhKVnVzNVNvUlJFWkFfY19qeTNXa091NVhFNXc2a1F4Zkw1R3gyRHJVZ2xOTWNMckdQVzlYQk9PbEN4SEljMkJ6aDRjZEhRTjVMTlREcG5NdlRtNkNhN2d6cXBlZ0xKVThwdWoxRFF6RnZZeGJtX2MtVjF2QlQyRHdJRFAyUVh1aTdtQU40aEhrY0x4RWlHZ21jay1kRHdtbTRYQll0cWNnNmN5THhhdGlaVnc?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "3d79652920dd93ba",
-   "type": "visiting",
-   "player": "Early Signing Period",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "The 2027 Early Signing Period: The Dates, What a Signature Means Now and Where the Classes Stand | Yardbarker",
-   "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
-   "outlet": "yardbarker.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T07:35:08.022Z",
-   "sources": [
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "2158495914da3595",
-   "type": "entered",
-   "player": "Early Signing Period",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "The 2027 Early Signing Period: The Dates, What a Signature Means Now and Where the Classes Stand | Yardbarker",
-   "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
-   "outlet": "yardbarker.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T07:25:07.384Z",
-   "sources": [
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/nfl/articles/the_2027_early_signing_period_the_dates_what_a_signature_means_now_and_where_the_classes_stand/s1_17668_44660005",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "24b005af54a5779a",
-   "type": "news",
-   "player": "Mom Addresses Rumors",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State Football Star’s Mom Addresses Rumors Of Secret Meetup With Texas Boosters",
-   "url": "https://brobible.com/sports/article/devin-sanchez-mom-response-transfer-rumors-texas/",
-   "outlet": "brobible.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T07:04:51.788Z",
-   "sources": [
-    {
-     "outlet": "brobible.com",
-     "url": "https://brobible.com/sports/article/devin-sanchez-mom-response-transfer-rumors-texas/",
-     "source": "Perplexity Search"
     }
    ]
   }
