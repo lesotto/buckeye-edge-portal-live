@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "ee1f2b10f1ae17aa",
+   "type": "news",
+   "player": "Jake Fette",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Jake Fette to stay at ASU",
+   "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/jake-fette-stay-transfer-portal",
+   "outlet": "arizonasports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T19:47:44.780Z",
+   "sources": [
+    {
+     "outlet": "arizonasports.com",
+     "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/jake-fette-stay-transfer-portal",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5209295",
+    "name": "Jake Fette",
+    "team": "Arizona State Sun Devils",
+    "team_short": "Arizona St",
+    "abbr": "ASU",
+    "color": "#ffc627",
+    "alt": "#8c1d40",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209295.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5209295/jake-fette"
+   }
+  },
+  {
    "key": "07c75bcec1899541",
    "type": "entered",
    "player": "Grady Brosterhous",
@@ -18718,103 +18755,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "e422a0b3c138d778",
-   "type": "entered",
-   "player": "Nolan Chambers",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Veteran Alcorn State WR Nolan Chambers entering transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUy1XbEUwRXY5aU9sTENSWTQ0c2JDZnhERjBGWE9TVlAwb2h5TXZ2YWNHZzdsM2Z5QzIwTlNKUkJQcENLOEVZUEsxWGx4QTMtNklFdlRaVkhEUkdZUVJCdnRHYUFKcHZTQ0ZreTFqZlYtLXMtcW5kSi1Dc3R0LXdRRkkxVHRmMXlKU0REckc0YmM?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T03:45:37.000Z",
-   "first_seen_at": "2026-12-04T03:54:51.500Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUy1XbEUwRXY5aU9sTENSWTQ0c2JDZnhERjBGWE9TVlAwb2h5TXZ2YWNHZzdsM2Z5QzIwTlNKUkJQcENLOEVZUEsxWGx4QTMtNklFdlRaVkhEUkdZUVJCdnRHYUFKcHZTQ0ZreTFqZlYtLXMtcW5kSi1Dc3R0LXdRRkkxVHRmMXlKU0REckc0YmM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/nfl/chicago-bears/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/wichita-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/drexel/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/mississippi-state/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/baylor/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "http://247sports.com/college/missouri/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/virginia/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/missouri/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/west-virginia/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/kansas/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/usc/article/alcorn-state-wr-nolan-chambers-transfer-portal-293844044/",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5441652",
-    "name": "Nolan Chambers",
-    "team": "Alcorn State Braves",
-    "team_short": "Alcorn St",
-    "abbr": "ALCN",
-    "color": "#4b0058",
-    "alt": "#46166a",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
-    "pos": "WR",
-    "jersey": "17",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/5441652/nolan-chambers"
-   }
   }
  ]
 }
