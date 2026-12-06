@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "3906d9dadc65faca",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "E-edition: 12/05/2026 Page B2",
+   "url": "https://roanoke.com/eedition/page_283a1cc5-91d9-5932-9147-aa94b35ce8b7.html",
+   "outlet": "roanoke.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T01:47:02.986Z",
+   "sources": [
+    {
+     "outlet": "roanoke.com",
+     "url": "https://roanoke.com/eedition/page_283a1cc5-91d9-5932-9147-aa94b35ce8b7.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "86596a666d8845a4",
+   "type": "entered",
+   "player": "Marcus Stokes POWERFUL",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "GUNSLINGER: Transfer Quarterback Marcus Stokes' POWERFUL Arm Intrigues Elite CFB Programs",
+   "url": "https://www.khou.com/video/sports/locked-on/lo-national/the-portal/gunslinger-transfer-quarterback-marcus-stokes-powerful-arm-intrigues-elite-cfb-programs/535-93ec7d92-e7ba-47e3-ad03-900724f07179",
+   "outlet": "khou.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T01:47:02.986Z",
+   "sources": [
+    {
+     "outlet": "khou.com",
+     "url": "https://www.khou.com/video/sports/locked-on/lo-national/the-portal/gunslinger-transfer-quarterback-marcus-stokes-powerful-arm-intrigues-elite-cfb-programs/535-93ec7d92-e7ba-47e3-ad03-900724f07179",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "67e07159f8a74cc0",
+   "type": "withdrew",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State withdraws from bowl consideration after 8-4 season",
+   "url": "https://verilumia.com/article/ohio-state-withdraws-from-bowl-consideration-after-8-4-season-992350",
+   "outlet": "verilumia.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T01:47:02.986Z",
+   "sources": [
+    {
+     "outlet": "verilumia.com",
+     "url": "https://verilumia.com/article/ohio-state-withdraws-from-bowl-consideration-after-8-4-season-992350",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "510d7501a1b837a2",
    "type": "news",
    "player": null,
@@ -1385,6 +1454,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ2lmejZhMy1QLTlXWENqRFpIeUpRaHloeWsxRFU1U0JFeHpna3JOQ0s2c25TZzhSMy1reTFxX2ZiRE1IZUNjOHBPQThaTTVRNWRHN2JHdUhvdEdLREJFRFR1WDVmazNPeW10bWtndEQ4aWV1aEJqWE0zLXdhT09xdHdhcl9sTG5yb2xyWFMtOE5hMThmNkxGZlFYeEQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/louisville-6-foot-2-safety-195502668.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -5036,6 +5110,11 @@
      "outlet": "Auburn Wire",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYmdzUk1KZXl3SVNjSnVMeTBsbzNQZi00Tm1OZU5FdjdYQkZKNGhzZWtlRnBCMXhCSWp2WGdtYV9LM0dDODdFQnRWWmw1LS1kMnU4Tld0LTlkMkJoczBTeUZIOXYxeUJid1FoVHloS2Q5OVlNX2NfMXJTT196bm1vYjB0anczUVZkeUQ3OTNXbG1QQ2plY1BZcG5oVERsYzIzbjZ5dnN5bjJES0syVkoyZG9penJCMTlNNThLZmhKUk1hYlFnVl9ITFluRFp6T2RCbGt4dXVqa242ZlY4ZnVwTFd5TXF0dw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/former-auburn-lb-xavier-atkins-200109792.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18770,123 +18849,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4954455.png",
     "url": "https://www.espn.com/college-football/player/_/id/4954455/bryson-washington"
    }
-  },
-  {
-   "key": "e23b1c016f0caf1a",
-   "type": "entered",
-   "player": "Devin Farrell",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "All-CAA Football QB Devin Farrell Plans To Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUJfVl9GMThxRU9tZ1RXaVM1QnI0UlBpNTRIVGprSFo3b01xYWM1Qk41b2Q1eHBPZXhJNXJrLVJ0QU9QdHlUWHdDVnJoSlR4Mi1zVjBQaW9udmJYNlRaNzVwd1g1bzAxMGd2SUNCeHg3cE1SZll0enlWMVFjMC1nZnMyelFTUjZhLUE4WndoalhfZTN0cm5UMnh1bWwwNVpmeFcxVk9QZDllSl8wamk4?oc=5",
-   "outlet": "FloFootball",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:59:00.000Z",
-   "first_seen_at": "2026-12-03T19:14:15.531Z",
-   "sources": [
-    {
-     "outlet": "FloFootball",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUJfVl9GMThxRU9tZ1RXaVM1QnI0UlBpNTRIVGprSFo3b01xYWM1Qk41b2Q1eHBPZXhJNXJrLVJ0QU9QdHlUWHdDVnJoSlR4Mi1zVjBQaW9udmJYNlRaNzVwd1g1bzAxMGd2SUNCeHg3cE1SZll0enlWMVFjMC1nZnMyelFTUjZhLUE4WndoalhfZTN0cm5UMnh1bWwwNVpmeFcxVk9QZDllSl8wamk4?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4715345",
-    "name": "Devin Farrell",
-    "team": "Rhode Island Rams",
-    "team_short": "Rhode Island",
-    "abbr": "URI",
-    "color": "#091f3f",
-    "alt": "#5ab3e8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
-    "pos": "QB",
-    "jersey": "7",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4715345.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4715345/devin-farrell"
-   }
-  },
-  {
-   "key": "1b47b13b507535c9",
-   "type": "entered",
-   "player": "Corbin Laisure",
-   "position": "TE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Colorado football TE Corbin Laisure plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbHRHUHY2ckF5Q0xiaTE4VlF6bVo1dW50eE9Hd2tZdk9IWV9TV1VTaTZOTDZOUjE0bGg3X1dsOS14XzYybVNZbHFndnJSOWp6NWtEajBCLU9McUh3NjNSdUdWUmQ5U2lDRTZaXzBTS0p4WC1BRkphVFJJNGhoSExUcVdIMFhPYjNoSlhqcDEyVTZqRjZFb1lGMEdLazhuSVVFUWZzdVpFbFpuMjlGQVZTSnRiVUZfTi1HZ0ZvZjg2dFFURVFzaWVnU3B2VmhzcDc2MWc2UXZrV0ZoeGh6SXpQblVJbDBLMG5RUjhZSHpTX29mS0E?oc=5",
-   "outlet": "Buffaloes Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:50:00.000Z",
-   "first_seen_at": "2026-12-03T19:14:15.531Z",
-   "sources": [
-    {
-     "outlet": "Buffaloes Wire",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbHRHUHY2ckF5Q0xiaTE4VlF6bVo1dW50eE9Hd2tZdk9IWV9TV1VTaTZOTDZOUjE0bGg3X1dsOS14XzYybVNZbHFndnJSOWp6NWtEajBCLU9McUh3NjNSdUdWUmQ5U2lDRTZaXzBTS0p4WC1BRkphVFJJNGhoSExUcVdIMFhPYjNoSlhqcDEyVTZqRjZFb1lGMEdLazhuSVVFUWZzdVpFbFpuMjlGQVZTSnRiVUZfTi1HZ0ZvZjg2dFFURVFzaWVnU3B2VmhzcDc2MWc2UXZrV0ZoeGh6SXpQblVJbDBLMG5RUjhZSHpTX29mS0E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbExoc1UyckJoOU9sbFZRWnhBMnp1VS1nQk9JYWZYV1pqS1JnSUN6Rkljb0ZqTVBoU2FuQlhmR0Q0NlZfNnEwb1A4aTN2NUNIWHk4bWJtUTF3NmtkNFBZMVVxbEZsRURKazZBdm1JLVhoN1Y2VDZiVTJ5YmtraW43T1pyUEdUemtmUk9IdFdBTjZ0WDBydHZ4Smptc3ZjSGZfR1gw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/colorado-football-te-corbin-laisure-185014986.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNckZlTmphV2Utd2NsX3FUX0otX2pfdDRjMS1BQnRqeHVucHkzS211Z3RQZFdFQk1EZFJYbTB0TTJxR3A4cEtHUU5velp4STJNeVJkWDZhQ0FTb0xsNTh5MFFzZUxSbUtSdnRBcmUtQTIxbExRRHBMT1lBV0xXbjZLTkNfR2xhQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lZUtEb0pPOXF6SENWNTgxeUNqSXBIQXhKQUNMVFZYNjc2eVlsTm05WktGTGJFVGdfVEZNZktwWWZ4VEp4bS13ZU04aGVKbTQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5210723",
-    "name": "Corbin Laisure",
-    "team": "Colorado Buffaloes",
-    "team_short": "Colorado",
-    "abbr": "COLO",
-    "color": "#cfb87c",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
-    "pos": "TE",
-    "jersey": "88",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5210723.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5210723/corbin-laisure"
-   }
-  },
-  {
-   "key": "43bcbd56ffeef158",
-   "type": "entered",
-   "player": null,
-   "position": "K/P",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arkansas kicker intends to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWHN3elJIMXNpTW0yY1lWYjJUN3RxYnk5SmUxbHRrMS1RMVJrckUyM1c5eDk2SE1UeDFHZWxoSFpwSXdnWXRWQ0xQdS04clpyZzNYbjJ1Nk12NXZEWU1IVTBCdUdLWXNHbTZZQlZQc204TUREaGU4UE8wUHFseVV1QlBvVU9LNGx4ODZoQmV1YWVnSmho?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:48:37.000Z",
-   "first_seen_at": "2026-12-03T19:14:15.531Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWHN3elJIMXNpTW0yY1lWYjJUN3RxYnk5SmUxbHRrMS1RMVJrckUyM1c5eDk2SE1UeDFHZWxoSFpwSXdnWXRWQ0xQdS04clpyZzNYbjJ1Nk12NXZEWU1IVTBCdUdLWXNHbTZZQlZQc204TUREaGU4UE8wUHFseVV1QlBvVU9LNGx4ODZoQmV1YWVnSmho?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
