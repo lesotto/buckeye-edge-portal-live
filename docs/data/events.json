@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "6bd7a0e1f7114b12",
+   "type": "entered",
+   "player": "Jakob Weatherspoon",
+   "position": "S",
+   "osu": false,
+   "confidence": "reported",
+   "title": "UNC Freshman Safety Jakob Weatherspoon Plans Portal Entry",
+   "url": "https://wisevoter.com/world/us/nc/chapel-hill/2026/12/06/unc-jakob-weatherspoon-transfer-portal-intent",
+   "outlet": "wisevoter.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T13:07:29.420Z",
+   "sources": [
+    {
+     "outlet": "wisevoter.com",
+     "url": "https://wisevoter.com/world/us/nc/chapel-hill/2026/12/06/unc-jakob-weatherspoon-transfer-portal-intent",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5209393",
+    "name": "Jakob Weatherspoon",
+    "team": "North Carolina Tar Heels",
+    "team_short": "North Carolina",
+    "abbr": "UNC",
+    "color": "#7bafd4",
+    "alt": "#13294b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+    "pos": "DB",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209393.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5209393/jakob-weatherspoon"
+   }
+  },
+  {
    "key": "578a57fe9f957fc2",
    "type": "committed",
    "player": null,
@@ -18760,29 +18797,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5257270.png",
     "url": "https://www.espn.com/college-football/player/_/id/5257270/larry-porter-iv"
    }
-  },
-  {
-   "key": "0c0f0254077d57c4",
-   "type": "news",
-   "player": "TFSA Contribution Limit",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "TFSA Contribution Limit and Withdrawal Rules for 2027",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXc4R0tHOE1yZXRPcHZYak45UUlYLUlqcDJRUFF2SC00TEZIRVN4TDFSZklwdW1SR3BIWTh4TVJwWXBGaUZqVGlFQWRtbEpNRW9qbHRWTlcyVWdxYWZkdWxjU1RZd3ZKOGtDX3pJd1dKMF8ydG80eXdvWUVyaU5qOFNmYXBpbnBidWFfSnNlTE95QQ?oc=5",
-   "outlet": "NerdWallet",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T08:00:00.000Z",
-   "first_seen_at": "2026-12-03T22:04:33.831Z",
-   "sources": [
-    {
-     "outlet": "NerdWallet",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXc4R0tHOE1yZXRPcHZYak45UUlYLUlqcDJRUFF2SC00TEZIRVN4TDFSZklwdW1SR3BIWTh4TVJwWXBGaUZqVGlFQWRtbEpNRW9qbHRWTlcyVWdxYWZkdWxjU1RZd3ZKOGtDX3pJd1dKMF8ydG80eXdvWUVyaU5qOFNmYXBpbnBidWFfSnNlTE95QQ?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
