@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0c88b0859a14a14d",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "4-star defender suddenly flips commitment to Georgia football in big move",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGRKdmNReTVtTXBJU1lVQjk4VU50bW4zTHVMUXhEQ0lROEdITVBocy04aFhXM00zNW5NOTN1UHhOVThDUGhkVUtGVHVZS3NjYnFHdEhWa25IWWJ4TmVmZ1VEOEFkQVlNdjlLM1Q4TmNNWkk2cHozZGdIaWl6WU5CYkJZaWprWkVTY2I2ZlBRYTU0SVd5cllUS25CMFRjX2xXUVNucHdOQ3k?oc=5",
+   "outlet": "ClutchPoints",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T21:42:10.000Z",
+   "first_seen_at": "2026-12-06T04:27:02.945Z",
+   "sources": [
+    {
+     "outlet": "ClutchPoints",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGRKdmNReTVtTXBJU1lVQjk4VU50bW4zTHVMUXhEQ0lROEdITVBocy04aFhXM00zNW5NOTN1UHhOVThDUGhkVUtGVHVZS3NjYnFHdEhWa25IWWJ4TmVmZ1VEOEFkQVlNdjlLM1Q4TmNNWkk2cHozZGdIaWl6WU5CYkJZaWprWkVTY2I2ZlBRYTU0SVd5cllUS25CMFRjX2xXUVNucHdOQ3k?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f57a2f43ee39e008",
    "type": "committed",
    "player": null,
@@ -1821,6 +1844,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-qb-tavien-st-205756814.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.newsbreak.com",
+     "url": "https://sports.newsbreak.com/news/5050302144130-ohio-state-qb-tavien-st-clair-latest-transfer-update-involves-big-ten-rival",
      "source": "Perplexity Search"
     }
    ],
@@ -18787,29 +18815,6 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAL93069700007?channel=kgv383",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ba7e9b21f17efc56",
-   "type": "news",
-   "player": "Josh Heupel Discusses",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Josh Heupel Discusses Transfer Portal Timing With College Football Playoffs Imminent",
-   "url": "https://www.rockytopinsider.com/2026/12/03/josh-heupel-discusses-transfer-portal-timing-with-college-football-playoffs-imminent/",
-   "outlet": "rockytopinsider.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:54:33.021Z",
-   "sources": [
-    {
-     "outlet": "rockytopinsider.com",
-     "url": "https://www.rockytopinsider.com/2026/12/03/josh-heupel-discusses-transfer-portal-timing-with-college-football-playoffs-imminent/",
      "source": "Perplexity Search"
     }
    ]
