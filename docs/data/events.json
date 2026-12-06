@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "30a2c4c42e62e1d7",
+   "type": "news",
+   "player": "Desmond Howard",
+   "position": "S",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Desmond Howard calls Ohio State bowl opt-out 'a bad look'",
+   "url": "https://www.kansas.com/sports/article318416948.html",
+   "outlet": "kansas.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:47:02.490Z",
+   "sources": [
+    {
+     "outlet": "kansas.com",
+     "url": "https://www.kansas.com/sports/article318416948.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "6e9bb1e9dac2c633",
    "type": "entered",
    "player": "Dave Portnoy",
@@ -1017,6 +1040,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/tennessee/Article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/transfer-portal/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
      "source": "Perplexity Search"
     }
    ]
@@ -18831,29 +18859,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJqRFl3cTNwTHdXT0NNQmlxWjVteFNPd2RmSnExUWl6a2dyMlJXUXRQTjg4bTdlb1M4X0I5WVlXeXZTQXlOV0R1Y0pQWDZRRGpCcWpNQ3FpU181Q1ZFRDJCWm1oVmFCTlUxMGNtbUVpYVBFTnpUYjVIdEFqUG5tWXRDdEhEdjduUGZ5QjdqTnh4R3Z2ZFRqN1NjQWxYYThwOTVKSGxWRkVsY1U?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "42d1137deae1fb92",
-   "type": "committed",
-   "player": "DeBoer Alabama",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Backlash Mounts Against Kalen DeBoer’s Alabama RB Commit After Disrespectful Act Toward Georgia, Miami Draw Attention",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPN1lXYXkzZ1JnSVNXSVhKb3YyOUdlRVUwem5QTkg4enRXOUJWU1BpblRNSjExVW5xUWxlZ0dhUk5Tbmd1RWpTZEdqTUVjcjVDNFdzNkJaT3RhZkV4TEZ2Ylk1aHBwaFhsaVphNjdFdFlMMnVMR3RveTE2V1BpYXpEWm1hMWNKS0QxdU5nQ1V2Y2JZR3Z4OHlaRXZxVXJ5NmNpc1pBNnRYN2R1YVZQQkVzX0FRUFhwc190RkJtYWlQWnc5eFFqYmpmMjZUNHREUm5rYXI0TExwSDZIeUdHQ0RCQ3lNSzlPczB5UDFNYjJGakh5c2pRZVZiM1RscmF4eGQ0TGVud1lya0pJMTRXUnYyZGJKbw?oc=5",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-01T20:44:32.000Z",
-   "first_seen_at": "2026-12-03T19:14:15.531Z",
-   "sources": [
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPN1lXYXkzZ1JnSVNXSVhKb3YyOUdlRVUwem5QTkg4enRXOUJWU1BpblRNSjExVW5xUWxlZ0dhUk5Tbmd1RWpTZEdqTUVjcjVDNFdzNkJaT3RhZkV4TEZ2Ylk1aHBwaFhsaVphNjdFdFlMMnVMR3RveTE2V1BpYXpEWm1hMWNKS0QxdU5nQ1V2Y2JZR3Z4OHlaRXZxVXJ5NmNpc1pBNnRYN2R1YVZQQkVzX0FRUFhwc190RkJtYWlQWnc5eFFqYmpmMjZUNHREUm5rYXI0TExwSDZIeUdHQ0RCQ3lNSzlPczB5UDFNYjJGakh5c2pRZVZiM1RscmF4eGQ0TGVud1lya0pJMTRXUnYyZGJKbw?oc=5",
      "source": "Google News"
     }
    ]
