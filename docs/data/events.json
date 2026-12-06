@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d4ab85dac277890e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Rutgers football sees 1st pair of transfer portal departures of offseason",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
+   "outlet": "NJ.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T13:05:00.000Z",
+   "first_seen_at": "2026-12-06T00:57:02.961Z",
+   "sources": [
+    {
+     "outlet": "NJ.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "30a2c4c42e62e1d7",
    "type": "news",
    "player": "Desmond Howard",
@@ -5530,6 +5553,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzRIU01ORzBYM05pZGM5NktTdDJVc29FVnpVZkRfUnZzVGxfcWZIeGRsbTNzSVlBRE1DT21FQW1vWm5QLU52b2xjUS1MSklXUHBDLXhOS1dhYS1wdnJMR3ZCMDNVSmR1ZHZpRkVaUmRGMVhlYlBJQ3oyemxlNXhFbXFSX3UyQmc3UDNkMmhSdTVNRjRWcmJzanJoREZKT0xBNHo5OENpb204UQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-football-reportedly-returning-013330117.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18836,29 +18864,6 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlB6ZmE2dEp6SERrRngyVjBUNm8wWlZLQko2Skl6TVpXSkY0U0o0YlZyUVdYM2lHNlQyLUZ6cTBlbWNrdEZSOWRYVHQ1cFZlZ1NUZl9aZHY3Rkw0LS1sWGhLa1VnUkVOdDE2RmtpNHVGeWg1SkhwRGdtWGFGenNGZmoxTlpZRXJCdE50WFZXSFpaNlZnUWNLcU5ScHN5UQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "dcd8e49558c491ef",
-   "type": "entered",
-   "player": "Retaining These",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Mizzou Football Must Prioritize Retaining These 3 Players in the Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJqRFl3cTNwTHdXT0NNQmlxWjVteFNPd2RmSnExUWl6a2dyMlJXUXRQTjg4bTdlb1M4X0I5WVlXeXZTQXlOV0R1Y0pQWDZRRGpCcWpNQ3FpU181Q1ZFRDJCWm1oVmFCTlUxMGNtbUVpYVBFTnpUYjVIdEFqUG5tWXRDdEhEdjduUGZ5QjdqTnh4R3Z2ZFRqN1NjQWxYYThwOTVKSGxWRkVsY1U?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T12:00:07.000Z",
-   "first_seen_at": "2026-12-03T19:14:15.531Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJqRFl3cTNwTHdXT0NNQmlxWjVteFNPd2RmSnExUWl6a2dyMlJXUXRQTjg4bTdlb1M4X0I5WVlXeXZTQXlOV0R1Y0pQWDZRRGpCcWpNQ3FpU181Q1ZFRDJCWm1oVmFCTlUxMGNtbUVpYVBFTnpUYjVIdEFqUG5tWXRDdEhEdjduUGZ5QjdqTnh4R3Z2ZFRqN1NjQWxYYThwOTVKSGxWRkVsY1U?oc=5",
      "source": "Google News"
     }
    ]
