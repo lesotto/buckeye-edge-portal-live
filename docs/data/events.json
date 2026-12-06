@@ -1,6 +1,94 @@
 {
  "events": [
   {
+   "key": "2dabee240f570f8a",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Diagnosing Pat Fitzgerald’s Game Plan Heading Into Year Two",
+   "url": "https://sports.yahoo.com/college-football/articles/diagnosing-pat-fitzgerald-game-plan-035334578.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:06:48.937Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/diagnosing-pat-fitzgerald-game-plan-035334578.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "ad1096569d7c7a7c",
+   "type": "withdrew",
+   "player": "Signing Day-Friday",
+   "position": "DL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ryan Day Media National Signing Day-Friday | OSU Insider",
+   "url": "https://podcasts.apple.com/us/podcast/ryan-day-media-national-signing-day-friday/id6826310600?i=1000805809545",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T00:06:48.937Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/us/podcast/ryan-day-media-national-signing-day-friday/id6826310600?i=1000805809545",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "6e4f6e9b03f20220",
+   "type": "entered",
+   "player": "Trey Holly",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Southern Star Running Back Trey Holly Enters Transfer Portal After Record-Breaking Season",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORlMyVG85ekQxRFhpdGlWYWJkd09rSDgtVFZKaTNRajdFaWZBcm9iWW0tLU0wR29MdC1LenNIbS1qM3BEVXMxTmtpTXRhckcxSE9hbzZqcnRTNktqOHZBSHRyTFpCUW9tVVBLR0hBWjdXd01VRnVKNU9IYzVLR2Y0dUxB?oc=5",
+   "outlet": "HBCU Gameday",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T22:30:22.000Z",
+   "first_seen_at": "2026-12-06T00:06:48.937Z",
+   "sources": [
+    {
+     "outlet": "HBCU Gameday",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORlMyVG85ekQxRFhpdGlWYWJkd09rSDgtVFZKaTNRajdFaWZBcm9iWW0tLU0wR29MdC1LenNIbS1qM3BEVXMxTmtpTXRhckcxSE9hbzZqcnRTNktqOHZBSHRyTFpCUW9tVVBLR0hBWjdXd01VRnVKNU9IYzVLR2Y0dUxB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15RHNGa00zdXRXQV9qbUgwU2x5SGl3bEJpRUdaWTBiOENxaUI0bFpCSTBnVzhiNVlYR0cwUkJRVS11NXpxM0FaRXc5VUdzRUk?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870784",
+    "name": "Trey Holly",
+    "team": "Southern Jaguars",
+    "team_short": "Southern",
+    "abbr": "SOU",
+    "color": "#004B97",
+    "alt": "#ffc82d",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+    "pos": "RB",
+    "jersey": "6",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870784.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870784/trey-holly"
+   }
+  },
+  {
    "key": "5c6d23266842919f",
    "type": "entered",
    "player": "Sneaker Shop Talk",
@@ -477,7 +565,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida Gators Football Transfer Portal Tracker",
    "url": "https://www.wruf.com/headlines/2026/12/05/2026-florida-gators-football-transfer-portal-tracker/",
    "outlet": "wruf.com",
@@ -491,6 +579,11 @@
      "outlet": "wruf.com",
      "url": "https://www.wruf.com/headlines/2026/12/05/2026-florida-gators-football-transfer-portal-tracker/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "WRUF 98.1 FM",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUdaS2tkSm91emNNVm1aNmFCdklsQWVyZUY1SVlCclBSeC1tLXgxQ3h5ZWRYSFV4Y1dwLXlnWDdsUU9QMzBfcktnUW5RcHlKU1o2VnQ0aE8yd3RqbGVhdmlvS1UyUHRSSFIteDgtdUdLRjJyQ2tPZHp1ak9DVEM5SlpnZW1tZ3UtUndHRllyc1lJaWVNODA0Z2xQUQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -892,6 +985,11 @@
      "outlet": "247sports.com",
      "url": "http://247sports.com/college/syracuse/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/tennessee/Article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1008,7 +1106,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Cornell Star QB Leaving for Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWJPXy16RlA2TFYzTmpMUFR5M3h2SzZ4R3ZJQV9ZSGswMGZhRTFwVzM0WUlSSmU1ckZXa0Y0U0VLalFBOHFobWlaeDVnS2trM3NKeXN0Rmo5MzR3SGxmX2JETUhla1N3MGpTTVM0M2o5M1VlbDU3RDJ5eC1oWUxSNkhYV3VVQ3FuUUE?oc=5",
    "outlet": "Heavy.com",
@@ -1022,6 +1120,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMWJPXy16RlA2TFYzTmpMUFR5M3h2SzZ4R3ZJQV9ZSGswMGZhRTFwVzM0WUlSSmU1ckZXa0Y0U0VLalFBOHFobWlaeDVnS2trM3NKeXN0Rmo5MzR3SGxmX2JETUhla1N3MGpTTVM0M2o5M1VlbDU3RDJ5eC1oWUxSNkhYV3VVQ3FuUUE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/cornell-star-qb-leaving-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18742,85 +18845,6 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUW4xMm5iT3NQalJGNS1QT1B6M2FRVEZIVDZld01fNVNSYmFQMUJYQy1paUlWYzJVc1F3ZXlQZmpMdlZoT19EYXRTand6X196V05JS2o1OU5uMnVyQ01PUzVPdVV1QnNZNXVCR3dNSTU5MnNQa21nR2pHQ0FkVTV3dm9qS0RiOUZadUdqU05OTkpwdVJyR2FiYVczUW8tLVY5T2c?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "a9b65b4908c48628",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Son of 7-Time NFL Pro Bowler Enters Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/case-mankins-logan-son-transfer-portal-rhode-island/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:04:15.792Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/case-mankins-logan-son-transfer-portal-rhode-island/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVndreXBLRGNhQjlSeDM2Q2tja2cweExVQU5QbWo2R2lnNDZ1V3REWlV1MWFDXzRneW01OU11QV85cXY2end0ZUkxSHZrcWptd1p5dU1PYVVhby0tb2xjVW5rRTV0SEFEZ29CaFQyeUZkU3V4LVFEMTBEVU1wZU5oajRLdXdlb204V1B2Y2VOVGVyTURqLUtleklR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "b42318c65cb6b3f1",
-   "type": "news",
-   "player": "Telling Legend",
-   "position": "RB",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Zach Smith Claims Ohio State Is Telling Legend Bey to Transfer",
-   "url": "https://www.theundrafted.org/articles/zach-smith-claims-ohio-state-telling-legend-bey-to-transfer",
-   "outlet": "theundrafted.org",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:04:15.792Z",
-   "sources": [
-    {
-     "outlet": "theundrafted.org",
-     "url": "https://www.theundrafted.org/articles/zach-smith-claims-ohio-state-telling-legend-bey-to-transfer",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "cd375088ebd96036",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Texas A&M reserve defensive lineman expected to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzYyZWd6emE3T2NuMkNrSFZMWnJfMktISHlhcVFCYk1TdXFMS0dPNUtXcEx4NnZtakZKdV9IVDByN2YzUzd2MGdWSktIM3RNbkpOSTAtRnJmNEhHRlpyU2dZR21IR25aSnE2dWF2aEFMcG5VbHRTZ012Y29PRXJJcVZ1SjNKOGVoUUI1amIwelA3aGo0emVhalBVNHdGTi1YdXdRUGM5YlhlOF9jTGI0LVNDSURLZUZnMURSdFNsRlBqcDdWQ2YxVHJzWDB5ZWc?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:42:16.000Z",
-   "first_seen_at": "2026-12-03T18:54:15.245Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNzYyZWd6emE3T2NuMkNrSFZMWnJfMktISHlhcVFCYk1TdXFMS0dPNUtXcEx4NnZtakZKdV9IVDByN2YzUzd2MGdWSktIM3RNbkpOSTAtRnJmNEhHRlpyU2dZR21IR25aSnE2dWF2aEFMcG5VbHRTZ012Y29PRXJJcVZ1SjNKOGVoUUI1amIwelA3aGo0emVhalBVNHdGTi1YdXdRUGM5YlhlOF9jTGI0LVNDSURLZUZnMURSdFNsRlBqcDdWQ2YxVHJzWDB5ZWc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/sites/aggie-yell/news/texas-am-aggies-reserve-defensive-lineman-kendall-jackson-expected-to-enter-transfer-portal/",
-     "source": "Perplexity Search"
     }
    ]
   }
