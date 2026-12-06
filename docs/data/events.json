@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8d2228dc24de6813",
+   "type": "withdrew",
+   "player": "It Means",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Why Ohio State Skipped Its Bowl Game, and What It Means for 2027",
+   "url": "https://ballexclusives.com/why-ohio-state-skipped-its-bowl-game-and-what-it-means-for-2027/",
+   "outlet": "ballexclusives.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T03:47:02.710Z",
+   "sources": [
+    {
+     "outlet": "ballexclusives.com",
+     "url": "https://ballexclusives.com/why-ohio-state-skipped-its-bowl-game-and-what-it-means-for-2027/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2a92b20e6cdf6c05",
    "type": "withdrew",
    "player": "Devin Sanchez",
@@ -18777,34 +18800,6 @@
     {
      "outlet": "Inside the Loud House",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEt0dkFYZEFyWnUzb3Q0bGVMdFlqaDEwUUdsRTdpTUU3aVhWeGVqeTdaekIyRDUzVklyOGhPRGZRWUNpTEl3SFVIdDJJTTg2TU9LWXVyaEo1cTFiTGp1d3p6elpVSDVGWGZMcldUb3k2dVl1QndxNEEya2dGWk00LUtHVlhqa1VBLWExT3JmRjRoamZRRUpSVElkaFU0NTZ0cXNDQmYzaHZsNDBqM1ItWkR5a3VaLXkzUXRnRlhNMGstaDRqWjN2ag?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "f8d1389f7603ab19",
-   "type": "news",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Auburn 2305-Yard RB Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:34:15.527Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/auburn-2305-yard-rb-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxiOFRyckFzT1lQbXdrNnpkZUZ5R0Y5VXdURFUtS3dWNkhITnU3UFBMVW1JVVIwM1dsM2l6UWFRclV2eVRVNVNRS19hZEtBQlU0Q1BLd1Yydm52NnFyZmRpWlRlRnRmbWFZLVR5MUIzVWplVDRycXYyakZWMjRfZjVnVW9aTW42dnY2LTRVRQ?oc=5",
      "source": "Google News"
     }
    ]
