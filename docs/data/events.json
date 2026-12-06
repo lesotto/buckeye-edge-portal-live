@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a5cb57dc507e80c2",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Indiana QB Recruit Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWGtrU2NRX0V4SXpSZloyRlVhUTZjVXE1S0g0a0ZpNHdXUGRiWFFuZmNUcm9QeUdhcTU4a2FIQVF2cmRCNUIxQ3I0M1Ywc1F3MllXN2VYb2JQUXpOd3ZuUzhNSGx4QlFYM000cjl6d0pfY2JyVnZPMDd5MzVLUVEwQWY1Z21hYURmRVBNeXFLc1luM1ZSODdQZWNDMzJJMGlkemZNSmliSlBrbHl0?oc=5",
+   "outlet": "heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T13:24:57.000Z",
+   "first_seen_at": "2026-12-06T13:27:29.962Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWGtrU2NRX0V4SXpSZloyRlVhUTZjVXE1S0g0a0ZpNHdXUGRiWFFuZmNUcm9QeUdhcTU4a2FIQVF2cmRCNUIxQ3I0M1Ywc1F3MllXN2VYb2JQUXpOd3ZuUzhNSGx4QlFYM000cjl6d0pfY2JyVnZPMDd5MzVLUVEwQWY1Z21hYURmRVBNeXFLc1luM1ZSODdQZWNDMzJJMGlkemZNSmliSlBrbHl0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6bd7a0e1f7114b12",
    "type": "entered",
    "player": "Jakob Weatherspoon",
@@ -131,7 +154,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "UNC Football Transfer Portal Tracker: Who's In, Who's Out",
    "url": "https://www.si.com/college/unc/tar-heels-football-transfer-portal-tracker",
    "outlet": "si.com",
@@ -145,6 +168,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/unc/tar-heels-football-transfer-portal-tracker",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BajVxVmNZOEF0cVYxMm4yTU1rQ3M0YlhpSExnQlpueXFkbjQ1ZkdCX05zdHdxVUVrc0pWUTg2cTN1VnNHV0dUazVrUVhkVV9SdzdxYlpyMlVBMmJLd1ZxS1VYbEs0Qlc3NEhFVmJEVU5tOHBDbHcteFJlNkJQUQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1507,6 +1535,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-serious-stinyard-293947976/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTRfSVBBbHFjaUtWYW5NSEZhS3ByZFRSZnRiRkNqUGdXUXUxaHM2NWxwbHhNaGhZeXUxaVlpME9OOG5zX3YyMmxwODkwcTBlNUF1MlZmRHRUck9xQTNNYzE3UzBjZmlvYnJ4dDNNUFFpNTNpWVhud2lSa3NJbmZmc1FpVUZrMWttYjBVSThHUl9WMUpaVVNBMUZiN1ZPTXBPRTNsUXNxUE8?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -6097,6 +6130,11 @@
      "outlet": "auburnwire.usatoday.com",
      "url": "https://auburnwire.usatoday.com/story/sports/college/auburn/football/2026/12/05/auburn-football-xavier-atkins-to-enter-the-transfer-portal/93104205007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ReGtwV0szcHRHeUozazE2YkctbzlJdUlCcm1MdHlGMzRMSTRpQm0wT2dEZXcyM1VVSVVVQ0JNWWxscTdlTDNHc0taaEd3OTYtVzJWQ29iX0tBWXNHR2pScklnY0FVVnhNclkxb3VmQ2NsVkJDMDJtUXo4MEFIWkk?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18755,48 +18793,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "da7fb6af063dd320",
-   "type": "entered",
-   "player": "Larry Porter IV",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kansas State WR Larry Porter IV to enter transfer portal",
-   "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-larry-porter-iv-293845786/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T22:14:34.126Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-larry-porter-iv-293845786/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX2tQaUpCVFc1Q2dhOUJkZVhodTNWeEhEQjBoU295QUJ1dlRmMHZKWEJDdFU3dEJHeTE5UmdDX2p2SUw4RzEzcExoT3loODBzSDBTbDR4a3pXRVp4QllJYU84c3o4WjVXNmFPZXV6WDhOZS1SanJja0NqSTF6WVRycUVHUk5YRm9aRE9HZ1RyU3RqZEtObHpxWHV4OE9NLTlFemU3cFhPa3g3RkdqNUxYMkpSOWRvQS1RNkQyOXA2NjZMRlE?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5257270",
-    "name": "Larry Porter IV",
-    "team": "Kansas State Wildcats",
-    "team_short": "Kansas St",
-    "abbr": "KSU",
-    "color": "#330a57",
-    "alt": "#e2e3e4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "pos": "WR",
-    "jersey": "18",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5257270.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5257270/larry-porter-iv"
-   }
   }
  ]
 }
