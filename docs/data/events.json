@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "45385442bce15bf9",
+   "type": "committed",
+   "player": "New Wisconsin",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Coach: New Wisconsin 4-star QB commit ‘very willing to adapt,’ learn",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbE9vSGQxN3N5b2FCZlRZbTJoZlVEcDFIWFN2amlaYmZZS1BDeWRzYks5V1R2dHAwNTFsUGFDcTkyNks3SmZXSzR4SC1PeXFBQ0w1M09uemZxdDBOaUw3NzlSS0tySTMxSUNrQXBoVG1Vb1Q1eFJnTHVxeXVhSTBudmh6MVQ0QWVIYllURW5FNFR6UV9KYkpucDRrNEh2dHpJVjhyYjN4U2xDYWJNblpj?oc=5",
+   "outlet": "Badger Observer",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T17:23:03.000Z",
+   "first_seen_at": "2026-12-06T18:07:44.957Z",
+   "sources": [
+    {
+     "outlet": "Badger Observer",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbE9vSGQxN3N5b2FCZlRZbTJoZlVEcDFIWFN2amlaYmZZS1BDeWRzYks5V1R2dHAwNTFsUGFDcTkyNks3SmZXSzR4SC1PeXFBQ0w1M09uemZxdDBOaUw3NzlSS0tySTMxSUNrQXBoVG1Vb1Q1eFJnTHVxeXVhSTBudmh6MVQ0QWVIYllURW5FNFR6UV9KYkpucDRrNEh2dHpJVjhyYjN4U2xDYWJNblpj?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "614d68a92ec219a9",
+   "type": "withdrew",
+   "player": "Desmond Howard",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Desmond Howard calls Ohio State bowl opt-out 'a bad look'",
+   "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93107821007?channel=med415",
+   "outlet": "rmb.reuters.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T18:07:44.957Z",
+   "sources": [
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93107821007?channel=med415",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "00f0e7b01b68865e",
    "type": "committed",
    "player": "Chris Vargas",
@@ -48,6 +94,11 @@
      "outlet": "@grimaldi.tv",
      "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4xgltub2d",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQlpCZGFpQ1ZNczJoaThFM21hWERITzdHdG51U2lfNFZtUllob3NSNHRBanFkYWdkMVZ0UHRCZTN1d1doV3FVbWhVc0ZSNmVnck03N0wxWXFNTE43NmZxX0pTbjhzZWttckdXY182MU9NYTVCRXY1enlRb3JRTWVnV2gxY3huQnlsbjJuMFZGc3NmdGdiUUJBM0JKT0lvN2M4?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -4164,6 +4215,11 @@
     {
      "outlet": "scarletandgame.com",
      "url": "https://scarletandgame.com/ohio-state-s-first-entry-into-the-transfer-portal-is-not-a-surprise",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "chatsports.com",
+     "url": "https://www.chatsports.com/ohio-state-buckeyes/a/source/ohio-states-first-entry-into-the-transfer-portal-is-not-a-surprise-18651316",
      "source": "Perplexity Search"
     }
    ]
@@ -14415,6 +14471,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/promising-recruitment-arizona-state-tight-180938150.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY2FKWU5ZT0NJeXdlb0JHNWlvQjlvY3ZxaTFvWUVoUThDWDY4YmN2NVJ6RWo4UFAxalJlcldIeGZTVUtCLW04VC1WRE1uMHR6NWtBcGhzSkstMVZiNEFwZjlLRmNEOGtMVjJtMEh5TUdrTXFwQ0lVRTBDNFZ3Y2l5eVFTMWVlMHBfWXRDdnJEbnFoMkFTMTctcG03SDBhN1VQLVdmdjRpcXBUVVE?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18790,52 +18851,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/auburn-running-back-hits-transfer-010120758.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d817b31a4cfa2392",
-   "type": "visiting",
-   "player": "Nehemiah Ramsey",
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Defensive lineman Nehemiah Ramsey, who won multiple awards as a sophomore, recaps his Indiana visit",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPVnJwX1F2RWw4SnVvNDRCa1VPX3hVOV9VN2oxMzZHa1JNLVFMU3NIMkhlSUNnTTE2Nk03ZEJITDN5eUpFdlNGTGZPSUwzQ2F2dEdCLWg0YlIzMW1zWHNUZ3BQR0pNbmlLSFZtSDZTXzdMSzc0SjR6S3hHUGY0dkJlTVl0MUJuNl9ZbU5mNWtCaWp1THAtQWVDU1kzOGxhekpCQmc4Qm9YNUNOamNmUkh3NlFGdTZHNFhaWVExUklWVWpjZmVRTmhvWl9zN0F2eGpvRUs3VHBlelFaYnhKTmJvZ0Vab1VJakV5V2JXY1lJUjNocVY3OW1tbDAtT05SN05mUzNrS243Tm9QRlJob1JMTkpMcXlqc2toc0I0RWp3?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T21:09:05.000Z",
-   "first_seen_at": "2026-12-04T01:24:34.080Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPVnJwX1F2RWw4SnVvNDRCa1VPX3hVOV9VN2oxMzZHa1JNLVFMU3NIMkhlSUNnTTE2Nk03ZEJITDN5eUpFdlNGTGZPSUwzQ2F2dEdCLWg0YlIzMW1zWHNUZ3BQR0pNbmlLSFZtSDZTXzdMSzc0SjR6S3hHUGY0dkJlTVl0MUJuNl9ZbU5mNWtCaWp1THAtQWVDU1kzOGxhekpCQmc4Qm9YNUNOamNmUkh3NlFGdTZHNFhaWVExUklWVWpjZmVRTmhvWl9zN0F2eGpvRUs3VHBlelFaYnhKTmJvZ0Vab1VJakV5V2JXY1lJUjNocVY3OW1tbDAtT05SN05mUzNrS243Tm9QRlJob1JMTkpMcXlqc2toc0I0RWp3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7664d87318b5876b",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Vanderbilt’s All-SEC Starter Leaves for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXNSakZWTDU5UGU3SUhPRDJoWGNzdDJlZU5teGlON2dyWmpEdTNJSnVKYktvRnk2RUdqM2NOYU9pRWx2NkZiWXBiM2hHV1hoUUVsbloyTUhBVHFqeXo0aE1VeVpkcFQ2Yi1BOXQza1d5QkZUdF9WX1ZxRGExZlV2WGlpWS1NU0M5OUlPelVpYndUcG04RWF6RlV6VmtBQXFTajBPX2pUUQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T23:36:25.000Z",
-   "first_seen_at": "2026-12-04T01:04:33.797Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXNSakZWTDU5UGU3SUhPRDJoWGNzdDJlZU5teGlON2dyWmpEdTNJSnVKYktvRnk2RUdqM2NOYU9pRWx2NkZiWXBiM2hHV1hoUUVsbloyTUhBVHFqeXo0aE1VeVpkcFQ2Yi1BOXQza1d5QkZUdF9WX1ZxRGExZlV2WGlpWS1NU0M5OUlPelVpYndUcG04RWF6RlV6VmtBQXFTajBPX2pUUQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
