@@ -1,6 +1,80 @@
 {
  "events": [
   {
+   "key": "abbe4f4b270c7db6",
+   "type": "news",
+   "player": "Mikey Munn",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Cornerback Mikey Munn to Depart Rutgers via the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHdMSEFfS09vRTRtdkxvR2o5d0FTSnJXU3ZDZzJEV1p2UkNmTjNELVdTektDSnBtOTVKYUR1Tng5YmllVDlYSkY4WUU4ZWtid25jOHJaN0t4VXNnWVRiem9wZ0tsdWVrV053bnhvc1kyWEpQNVViQV9MMFhSSGxMYm9TelVCTTN2Mk9XX1JzeDF3aVhNSTVxam15ekMybnpxX0IzTg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T22:28:25.000Z",
+   "first_seen_at": "2026-12-06T23:07:45.602Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHdMSEFfS09vRTRtdkxvR2o5d0FTSnJXU3ZDZzJEV1p2UkNmTjNELVdTektDSnBtOTVKYUR1Tng5YmllVDlYSkY4WUU4ZWtid25jOHJaN0t4VXNnWVRiem9wZ0tsdWVrV053bnhvc1kyWEpQNVViQV9MMFhSSGxMYm9TelVCTTN2Mk9XX1JzeDF3aVhNSTVxam15ekMybnpxX0IzTg?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5227946",
+    "name": "Mikey Munn",
+    "team": "Rutgers Scarlet Knights",
+    "team_short": "Rutgers",
+    "abbr": "RUTG",
+    "color": "#ce0e2d",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+    "pos": "DB",
+    "jersey": "35",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5227946.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5227946/mikey-munn"
+   }
+  },
+  {
+   "key": "eee025b45296f1d0",
+   "type": "entered",
+   "player": "Rodney Gallagher III",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona receiver Rodney Gallagher III to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZyU2pabzBfOXRKSWc0aUVUdEdrQ01VQjFFRGFQU0E1LXRiV3FlYS1mS0xkQk03YUpQQkhadG5xN1V0eGV5djlxd3RSaWpaSHBCUHhOMzFmS1Q2Vjg5ekVqUnhNWnZBOG91T1ZwOS1hRC1XSVdURDJPRHNrYnkxS0ZBaEJzY3F1Wl90QUJnSTlndTlNalBPc0MwZTJrVVEzNkE?oc=5",
+   "outlet": "Arizona Daily Star",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T22:21:56.000Z",
+   "first_seen_at": "2026-12-06T23:07:45.602Z",
+   "sources": [
+    {
+     "outlet": "Arizona Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTZyU2pabzBfOXRKSWc0aUVUdEdrQ01VQjFFRGFQU0E1LXRiV3FlYS1mS0xkQk03YUpQQkhadG5xN1V0eGV5djlxd3RSaWpaSHBCUHhOMzFmS1Q2Vjg5ekVqUnhNWnZBOG91T1ZwOS1hRC1XSVdURDJPRHNrYnkxS0ZBaEJzY3F1Wl90QUJnSTlndTlNalBPc0MwZTJrVVEzNkE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870754",
+    "name": "Rodney Gallagher III",
+    "team": "Arizona Wildcats",
+    "team_short": "Arizona",
+    "abbr": "ARIZ",
+    "color": "#cc0033",
+    "alt": "#003366",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
+    "pos": "WR",
+    "jersey": "84",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870754.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870754/rodney-gallagher-iii"
+   }
+  },
+  {
    "key": "2137f64a421de5b5",
    "type": "news",
    "player": "Decommits Ended Up",
@@ -52,7 +126,7 @@
    "player": "Ongoing Discussion Thread",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "2027 FSU Transfer Portal Tracker and Ongoing Discussion Thread #1",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzczbC1Uc3ZCNFRobno2cFpidnlKTHMxTk90NHdHNkFIVnJjUXJSb1ZtMFBaZnhScEtIU0tZS29icG9VWjBEcEprRXMydDNBalpNNlNRNXd1UldFVXIwMUdtclFJcmE5QkRUTVpBajVoYzUzYkl2OGxacW9adlpYcnlVOUpMdjBtUGhEMzBlNzlwV0JuVlVzTU9kNzBKVWFkRENTRGgzdFBsM29vNTB3TDZMdXdIX0xVZlE?oc=5",
    "outlet": "Tomahawk Nation",
@@ -65,6 +139,11 @@
     {
      "outlet": "Tomahawk Nation",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzczbC1Uc3ZCNFRobno2cFpidnlKTHMxTk90NHdHNkFIVnJjUXJSb1ZtMFBaZnhScEtIU0tZS29icG9VWjBEcEprRXMydDNBalpNNlNRNXd1UldFVXIwMUdtclFJcmE5QkRUTVpBajVoYzUzYkl2OGxacW9adlpYcnlVOUpMdjBtUGhEMzBlNzlwV0JuVlVzTU9kNzBKVWFkRENTRGgzdFBsM29vNTB3TDZMdXdIX0xVZlE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTY3T1hfLTZKeVFSbEt6ME9pbzgyVVNMLXROQ01hdndyU0FaUDU2RWFNTXhBbVZBNUdza3ZDSERuWTY3NmtDUXlkc0drMWJnNG5aN2hMWVVjM2lVOE1TeEktZ0M5VW8tU2JYa2VnSHY2ZmwxUThWazh2LVNnUm1yb0dWbC1uRko4T25xNVNnakI0endsWU5scmd6V1JDcGs?oc=5",
      "source": "Google News"
     }
    ]
@@ -343,7 +422,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan football transfer portal tracker: Who's coming, going at U-M",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3VadmhqTzF3UGthV3V4eUZqUG9TR2JMOUpCSFQxY016dWhlUXB1NHhIZU83UXlvY3J5cHp0eF94NW1QdjQ5T1JoN3M4N1RyUlhrdUdSX2R4WjRZSDVtRG5kMklybHFYZ0Y0SkJublhCRGlSVnlJVFowS0R5eHVhOWNCMVRzWFp0VGl6M2xoYTRWc1ZmbzQ4QkphYlNUUkd6WXZMVEdwTHI1STc1QnluTWdOYnFVSHkwVDZyNGFiUjMxeURna0swaUxiem51M1BMSWtybVE5YTRWRFFE?oc=5",
    "outlet": "Detroit Free Press",
@@ -356,6 +435,11 @@
     {
      "outlet": "Detroit Free Press",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3VadmhqTzF3UGthV3V4eUZqUG9TR2JMOUpCSFQxY016dWhlUXB1NHhIZU83UXlvY3J5cHp0eF94NW1QdjQ5T1JoN3M4N1RyUlhrdUdSX2R4WjRZSDVtRG5kMklybHFYZ0Y0SkJublhCRGlSVnlJVFowS0R5eHVhOWNCMVRzWFp0VGl6M2xoYTRWc1ZmbzQ4QkphYlNUUkd6WXZMVEdwTHI1STc1QnluTWdOYnFVSHkwVDZyNGFiUjMxeURna0swaUxiem51M1BMSWtybVE5YTRWRFFE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFBYRU1lR0pqSkRmYVRXX0p3VllJOXI2TWhSekhQdFVsUWtxc2pLVVZPdWRMOGhVLVl6MU5NR2RaU0FpQ2N6SENqSTRiSEZBdzg0WkRlWlJGY1VtN3hpQktBdHNpcnkwQTkwZFdfeVFQUUpPdTFzVHlScHhJYVVaVTR5ZHdILXpNMnZ2WEM2SzU5M21oYlc5N2JPb0paNWRKYkRLWk93SE9mMVE?oc=5",
      "source": "Google News"
     }
    ]
@@ -415,6 +499,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/michigan-football-wr-jaime-ffrench-213926611.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Columbus Ledger-Enquirer",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yN1YzWlhjWHkzemNDa2JxejczZVI3WkEybHB4TU5CamxnT2dJNmc5YWlmS3pmc2hsTGF4THBaMlNrMzVvTDZlYzlnTTd3cnIyb1VTOWo2R3BKeUZPaE1kSWFDTjdMaDVnS3lwMw?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -540,6 +629,11 @@
      "outlet": "on3.com",
      "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-wr-jamie-ffrench-to-enter-ncaa-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "The Michigan Daily",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd054N1pKTDBuWU9JTjlpMHNILXZVRnFGQWR4M1BONUo5VjRJU1JjVjVXSEU2bWYxQ1NleUZjSHlVT3lLWGtuVGdHcmFrOXhWaXg0ZENBZE1XYjJTdVNQdWk0ci1zV1RhRU5JVEZCZWdjUVMwcGU3VnRlelB4d196NnhnajNRSEdwSDQzY0FB?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1624,7 +1718,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Gators Linked to Former 4-Star Recruit in Transfer Portal",
    "url": "https://heavy.com/sports/college-football/florida-gators/gators-linked-to-antione-jackson/",
    "outlet": "heavy.com",
@@ -1638,6 +1732,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/florida-gators/gators-linked-to-antione-jackson/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTZXUndrNVY5R19DRWtQRWNQc3hzQzYzbFFJMmxUcDNna2JpZlBRX2UxekM4amZaSFpCWnRMRTc4cWt0Z0YxMWVSaU84QjRCQ3AtQ29JTV9iT0t2ZkVJWERKQ1R2bFdudDFRakw1M01vLU5MZnM3Y25NeHo3a2RPdDN3M081ejNwemlhNkNEdUpYSmhmM3c4Yg?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18738,66 +18837,6 @@
     {
      "outlet": "The Vidette",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcEo5ZkZGNlo5ZkdIQ05oUS05cWJNN2V2aDZnQVV5QUpPZGxROElzNUlWRHRybllUQ0R3c0ZXbkNaMWNLWThueENGeGVRazVld0diOWo2enBkSy1DSFcyRmJTSV9EZWZaaXIwQ0xxbzFwc05TcFZrNERqSk5uUFZmaFpxYkp0ZmtHaHY0TEs2a3VmbFNfdmx3QVhFRGMtVXdMOU1aUkZrcW9tMjUwWG9XOGF0VVlBbFhjc1UxNG1zRTY5TThIR0VqRGUwSWdpRzJTb0duWGU4NjlCUEdaelBkeXVvT01ocmNSZ2txdWFFT3NFTjZsZmlDc25yWW9RY192TFE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "14ae5cd228fbca37",
-   "type": "entered",
-   "player": "Byron Washington",
-   "position": "OL",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Syracuse OL Byron Washington reportedly plans to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkZ1NTNnWEFFS1JkQlFiME9lREhCaF9nQVBEYUZGZ2Z2cmdIaW5oRTBpZ2txOW5MdkYtQXdJWjVNMFcweUM2RHlzMG5WYlZzQlJhZ0ZIYmhTRTQ1dFhKY1dhUVhfUDRmY0dKQzNqTTRYa1BWekd2dnVrWXRPcEVHdjRQbURhY3FGbjYw?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T20:20:47.000Z",
-   "first_seen_at": "2026-12-04T09:15:07.268Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSkZ1NTNnWEFFS1JkQlFiME9lREhCaF9nQVBEYUZGZ2Z2cmdIaW5oRTBpZ2txOW5MdkYtQXdJWjVNMFcweUM2RHlzMG5WYlZzQlJhZ0ZIYmhTRTQ1dFhKY1dhUVhfUDRmY0dKQzNqTTRYa1BWekd2dnVrWXRPcEVHdjRQbURhY3FGbjYw?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5195707",
-    "name": "Byron Washington",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "OL",
-    "jersey": "76",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/5195707/byron-washington"
-   }
-  },
-  {
-   "key": "ee08943153ef4283",
-   "type": "rumor",
-   "player": "Freshman Kendall Guervil",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Florida Freshman Kendall Guervil Eyes Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLW9GNmVmMGE3SkFHUHBvUjB3MmFIN1RObzdqNXJoZW04TDVXVi05RjJ3eUlDM0ZLSHppLWNKaE1MbDI0ZXZwbzVKX2k5cVhzTGZsZnpDRWxvMnNMb3pmbWVKUjIwQ2RRREI4Q3VCOFR1UlVyTm1ObWZUZ2ladHhqaUpGT2V3c0J6R0pGeA?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T23:10:42.000Z",
-   "first_seen_at": "2026-12-04T09:15:07.268Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLW9GNmVmMGE3SkFHUHBvUjB3MmFIN1RObzdqNXJoZW04TDVXVi05RjJ3eUlDM0ZLSHppLWNKaE1MbDI0ZXZwbzVKX2k5cVhzTGZsZnpDRWxvMnNMb3pmbWVKUjIwQ2RRREI4Q3VCOFR1UlVyTm1ObWZUZ2ladHhqaUpGT2V3c0J6R0pGeA?oc=5",
      "source": "Google News"
     }
    ]
