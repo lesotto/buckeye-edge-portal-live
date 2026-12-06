@@ -1,6 +1,57 @@
 {
  "events": [
   {
+   "key": "7c85c193eb5e5d43",
+   "type": "entered",
+   "player": null,
+   "position": "S",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Michigan State football safety to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUFJzVzBGLWlrQ3kyQTI4OWptNlRuYUl1YXB3MFZvT25Ma1dlM2MtUmlHLVVKRmIwTy1EZlRoUnJHUzNxQ1VDWTBiSzlpZHNETm5hOGl6OF9obndPc3dCUE9HSU8teF94RWkyTlBZX21LMDlpdnd4dUlEZW5NLWUwaG9zZnVkUW9tNDB1OGdfejBaV04zaWtmY2JjSGhwbDhCeGtZUVdoblhWUVNjbXRQdWlpemQ2ZmZ0TXI3VVZuLXpwa0o5MWFZWVFQYnZvcUJ6UHVPZjhCbVVla3FtMXFXVW9VYUhJbGZPdDRV?oc=5",
+   "outlet": "Spartans Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T16:05:00.000Z",
+   "first_seen_at": "2026-12-06T16:27:30.826Z",
+   "sources": [
+    {
+     "outlet": "Spartans Wire",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUFJzVzBGLWlrQ3kyQTI4OWptNlRuYUl1YXB3MFZvT25Ma1dlM2MtUmlHLVVKRmIwTy1EZlRoUnJHUzNxQ1VDWTBiSzlpZHNETm5hOGl6OF9obndPc3dCUE9HSU8teF94RWkyTlBZX21LMDlpdnd4dUlEZW5NLWUwaG9zZnVkUW9tNDB1OGdfejBaV04zaWtmY2JjSGhwbDhCeGtZUVdoblhWUVNjbXRQdWlpemQ2ZmZ0TXI3VVZuLXpwa0o5MWFZWVFQYnZvcUJ6UHVPZjhCbVVla3FtMXFXVW9VYUhJbGZPdDRV?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "spartanswire.usatoday.com",
+     "url": "https://spartanswire.usatoday.com/story/sports/college/spartans/football/2026/12/06/michigan-state-football-trevaughn-martinez-transfer-portal/93114065007/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "de54fb2b46787b27",
+   "type": "news",
+   "player": "Where LSU",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Transfer Portal Priorities: Where LSU stands after Signing Day — and what the Tigers need most",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzZGRHpnV2JqcXhHdjhINWg1dU43NnZoeDRTZE1xMElGa3RwdVB5NmVoM0JqNE5rVml2Qmp4dFpUYXgtdm1uYW1FcXk1TFVrRTl1SjBEWDdkTjJacDZvOGtLdG1HbHdTVThoWG9YXzJFSHJmRnJIaWRCcFA5alFWR1JWZnZ5S1VWYXU4VXA4bWdrdFFyNVpUSV82SG50eTRsaGNHLXV4Z1dLWEM5cVotdDdLTUVMX3BURE1JM085cXVhTDVLbm42M2RGa2c?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T15:33:33.000Z",
+   "first_seen_at": "2026-12-06T16:27:30.826Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzZGRHpnV2JqcXhHdjhINWg1dU43NnZoeDRTZE1xMElGa3RwdVB5NmVoM0JqNE5rVml2Qmp4dFpUYXgtdm1uYW1FcXk1TFVrRTl1SjBEWDdkTjJacDZvOGtLdG1HbHdTVThoWG9YXzJFSHJmRnJIaWRCcFA5alFWR1JWZnZ5S1VWYXU4VXA4bWdrdFFyNVpUSV82SG50eTRsaGNHLXV4Z1dLWEM5cVotdDdLTUVMX3BURE1JM085cXVhTDVLbm42M2RGa2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "bbfeb8afbc4c36e4",
    "type": "news",
    "player": "Nainoa Lopes Becomes",
@@ -324,7 +375,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Boston College Losing QB to Transfer Portal",
    "url": "https://heavy.com/sports/college-football/boston-college-losing-qb-transfer-portal/",
    "outlet": "heavy.com",
@@ -338,6 +389,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/boston-college-losing-qb-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMDJ1NkJJYmF4a2JpRVY2Z3ljcWlHZlNtcVpORmFxVXY5a0hvVmQ5X2prWTUtVnI0VDFXdk4zYUMwRllyTFlEQWpoYmN5SEpsYjZkclVVYUhsWjhsTE1LNk11XzlWYWlxN01pdnBRa2Vxb3hFb3RWWUdSdTRkQUhmN05JbWVXUFQ5bUk0?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18774,62 +18830,6 @@
     {
      "outlet": "New York Post",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSkR2ZmYwNzVrUm1rWjRJcFVlNVA2cmdtQmxMTldyQ3QzbGxnaWZ0TWViU21hS3dpakRSNThwMUZ4UnAwRW14VUxYeGNkZTd2WmtmM3BoSmc0S1h1eU0wUDc2VE51MS1Cd3ZhT2lyYUJ1VmdzU1B1QmFxQTZ3SXZpUF9MNXR6TFRkdTh4T0g2bmhzSFJTQWlUbTZHeVNKaVNIeVEzMVdUdFpsVXZiSWJuUlRrbHVCbWgzenRKYUNETDVrTzAt?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d3bc10a6151ae5b0",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "WVU Football Transfer and Roster Tracker - Two players, two commits also gone",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekw3dGNVaXVuT1NpM3ZjaW5MdzdubF91MlhIQmFsc1hqXzZIWGVRNks2aF9rQlc4SGgwQS1mTGoyVlZVY1pVeEZjbktObkRPTzB0T1FjS2ctUEFVZXh5dEJLVHFBMHlsSGdveVk1bm9xMEpQWnI2OGZtYXQtMmhuOUpjSG56WGpvQ1VlUG83anVkcnpOUjRCeUVjbHpkb2xOMktMMV9QUTEtVHoxTVRJc0hKLWdLMGZLMjRyakJKZ01FTzhhcVZvVUdBaHpYdGg5bldmSnN4c3VYSEdoR2c?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T01:30:00.000Z",
-   "first_seen_at": "2026-12-03T23:54:34.149Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOekw3dGNVaXVuT1NpM3ZjaW5MdzdubF91MlhIQmFsc1hqXzZIWGVRNks2aF9rQlc4SGgwQS1mTGoyVlZVY1pVeEZjbktObkRPTzB0T1FjS2ctUEFVZXh5dEJLVHFBMHlsSGdveVk1bm9xMEpQWnI2OGZtYXQtMmhuOUpjSG56WGpvQ1VlUG83anVkcnpOUjRCeUVjbHpkb2xOMktMMV9QUTEtVHoxTVRJc0hKLWdLMGZLMjRyakJKZ01FTzhhcVZvVUdBaHpYdGg5bldmSnN4c3VYSEdoR2c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8b6e9394087609f2",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State enters a critical retention window before the transfer portal opens",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T23:31:56.000Z",
-   "first_seen_at": "2026-12-03T23:44:33.868Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR2gzcTVMNHBGUmpiMnBhbzc4VnY3UnprcXFmYnRQNTU0UXpSR0RIZzdORFZFd0JMcVViVUNZbWlpZzVPdlRYN29MTnVuV2x6QkpLeG96ZE9takRUX05vdFJnOE1vLUNMU2dORjVPakpxcUJ2Ynd2UnkzbHNxZWs2bHJGZzQ1NlQtMkEwUlYzRk1sd0l2X2tQdDdlYlNXN2RvbVhqRXNqZERUY2hTbmgzc1ZiU0F0dGNmakdPZGhnNHB6X0RETEVQY3MxRVc0bzRneUptQmx6WEdzRFkyMTlhcQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-enters-a-critical-retention-window-before-the-transfer-portal-opens-293850311/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUg4VDlSa1VPUlpfVzlwejhBdXpHelNvUHlDc2hwWktKTG1ZajRSaG9UcWhVaDdvTV9LX2ZwQzBxcml6MFo0VFBwckwwZUs1cEFNanlPR3FHZHBlNEp5bS12U2VzMzJsZUNnTlFvUW9BY1NKcnpSX2F4dmFMVUJ5UERaU2VUZkg5dUV1Tk1UTkRubU82UkFFdEJxeTNULV9CTURxVVNUSGF3MUFJZnFoNXpuSFJVUlcyUDY2b2llQ1EtMVJYaW1QVE5UUEYyTVZJUkFkUkxtRDh6VzF6R1VTMU5qaw?oc=5",
      "source": "Google News"
     }
    ]
