@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "cf97b924da63fdae",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR Set to Enter Transfer Portal.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0FJdGk0U0E4ZzRqLXBJTzRQaWg1empsN0J5WklnSHRNcTF3blJHS3ZLdGdNVWJzcnBzYjcycldWQzRnMXpPYmZzR0IyaF9lZms2OXNBZGxPTXZCRWxvRlUxc05CTWtCN3EzN3hreDRTWUpZV0ZYb09SLUhqR3JDeGVKdlNrTUo0TGYwM1U5UUVvVEJDd3FQRUpR?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T21:21:53.000Z",
+   "first_seen_at": "2026-12-06T21:27:45.623Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd0FJdGk0U0E4ZzRqLXBJTzRQaWg1empsN0J5WklnSHRNcTF3blJHS3ZLdGdNVWJzcnBzYjcycldWQzRnMXpPYmZzR0IyaF9lZms2OXNBZGxPTXZCRWxvRlUxc05CTWtCN3EzN3hreDRTWUpZV0ZYb09SLUhqR3JDeGVKdlNrTUo0TGYwM1U5UUVvVEJDd3FQRUpR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a9010a77ddea8dac",
+   "type": "news",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Loses Another Wide Receiver to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd25lYW54SzRnOTVlSm96SDNJa2ZCSE9XRGJYRTE1RVZEanJmSmZ4Vk92d3NZMzQxTllQeVhhU1NyZE9NdHNYNThzUUNOV0VOcmpBSEVSRDFhck16U2pMeG4xQk1xdmNPZ0M2UW9fWVd6M1FVZlF6TlBMREZsT29yLXVxZlBNNFd4b0haU2JnSTBHTVlUTU5pY3A5YW1VaG9fc0NaOEpBazVwZ0lJNTFYNWZ0MjBBRUc5N3d6b0pCLTJDTUluZnZqM1cxVm8wSXFrWWVGaTdR?oc=5",
+   "outlet": "Detroit Sports Nation",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T21:16:47.000Z",
+   "first_seen_at": "2026-12-06T21:27:45.623Z",
+   "sources": [
+    {
+     "outlet": "Detroit Sports Nation",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd25lYW54SzRnOTVlSm96SDNJa2ZCSE9XRGJYRTE1RVZEanJmSmZ4Vk92d3NZMzQxTllQeVhhU1NyZE9NdHNYNThzUUNOV0VOcmpBSEVSRDFhck16U2pMeG4xQk1xdmNPZ0M2UW9fWVd6M1FVZlF6TlBMREZsT29yLXVxZlBNNFd4b0haU2JnSTBHTVlUTU5pY3A5YW1VaG9fc0NaOEpBazVwZ0lJNTFYNWZ0MjBBRUc5N3d6b0pCLTJDTUluZnZqM1cxVm8wSXFrWWVGaTdR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "bea5988eff0faecf",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "West Virginia Losing Speedy WR to Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/west-virginia-mountaineers/west-virginia-losing-speedy-wr-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T21:27:45.623Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/west-virginia-mountaineers/west-virginia-losing-speedy-wr-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f8a0755809b67566",
    "type": "news",
    "player": "Which Illini",
@@ -65,6 +134,11 @@
     {
      "outlet": "@maizenbrewsbn.bsky.social",
      "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3zptipsvg2e",
+     "source": "Bluesky"
+    },
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3zqv7od2r2m",
      "source": "Bluesky"
     }
    ],
@@ -18681,115 +18755,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296624.png",
     "url": "https://www.espn.com/college-football/player/_/id/5296624/esaia-bogar"
    }
-  },
-  {
-   "key": "30dcd6c8aa141765",
-   "type": "news",
-   "player": "Obsess Over",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ryan Day Faces One Ohio State Bowl Decision Fans Will Obsess Over",
-   "url": "https://fanrecap.com/ohio-state-buckeyes/ryan-day-faces-one-ohio-state-bowl-decision-fans-will-obsess-over--oGknP",
-   "outlet": "fanrecap.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T05:34:51.427Z",
-   "sources": [
-    {
-     "outlet": "fanrecap.com",
-     "url": "https://fanrecap.com/ohio-state-buckeyes/ryan-day-faces-one-ohio-state-bowl-decision-fans-will-obsess-over--oGknP",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1ebc6b3ae74fee9c",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Who's next for Maryland basketball in the transfer portal, how many spots remain and who's the wildcard?",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR3ZwWll2WWxnNFVhaUxtaUZlWktmM3AtMTNZWU10SVN0aHI1Vy15eXNxbGltU1QzQmVmTFVDNUFrNzVGZ0dGLWZneVNOZWQ4MG1HdTgxVU1lbm13STJ4bnRhNlQzWnFBYmtOMVM3N2syRHltZS1jd0VZakZnUUNpX3Rxa1ZxZjRacnY3VXdVemdwa1JKRHYtU24wVlNZeTlnWG91UldlMUpvZzVqYnNHWXZ6X0wtSmx3Tkxhd2l1cF9LOTBIMEVBMGdnT1VVRkdDQlhNQ2NKTWo1cW9naVpuc0xYRkhtd2p3SzBVTnNXZ0dTUQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T02:30:05.000Z",
-   "first_seen_at": "2026-12-04T05:24:52.077Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR3ZwWll2WWxnNFVhaUxtaUZlWktmM3AtMTNZWU10SVN0aHI1Vy15eXNxbGltU1QzQmVmTFVDNUFrNzVGZ0dGLWZneVNOZWQ4MG1HdTgxVU1lbm13STJ4bnRhNlQzWnFBYmtOMVM3N2syRHltZS1jd0VZakZnUUNpX3Rxa1ZxZjRacnY3VXdVemdwa1JKRHYtU24wVlNZeTlnWG91UldlMUpvZzVqYnNHWXZ6X0wtSmx3Tkxhd2l1cF9LOTBIMEVBMGdnT1VVRkdDQlhNQ2NKTWo1cW9naVpuc0xYRkhtd2p3SzBVTnNXZ0dTUQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7fd15f1641ccb324",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "BUCKEYE UNCERTAINTY: Ohio State Stars DEBATE the Future—Ryan Day, Bowl Game, NIL & Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQZTRPYlhPWHBCbUp6a0xTcS1hckJsSHlqMmk3Qnl2bHltSW02RlZvMW5CYzZsdVhLdEhHVUlxbGx6ekx0OWJZbTROOUhrMmgxdGFBMHRkbHBCempmMWtKUkU1Vm80dlRmRFNyaEx2QlpfTXM0cDlCVWJHdTZHdUdSU0t0T29uX3RUcmpkcEQzbmRKaXo2cXY5ZmFDSExaaWEzWnVDMEtPUGJZQURNd2c4YmxVYjZ5Y0NiTm1aMzVUdmxldmFiZEJsUzJnR0hLWG1FUmRJYkRXdHhyc3pYQlh6N1ZNS0dpVWpiUUF3cjdRVVVXdTVhSGNCbTFFQW9yWmxTczlIZm91UDdwU0FGc0lQenFlMXljSkYzT3doWTFkMzA4aHlVdXFzcnJJdmRVdDVsa2tJOGZnSTZRSG90?oc=5",
-   "outlet": "kagstv.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T05:03:06.000Z",
-   "first_seen_at": "2026-12-04T05:04:51.829Z",
-   "sources": [
-    {
-     "outlet": "kagstv.com",
-     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQZTRPYlhPWHBCbUp6a0xTcS1hckJsSHlqMmk3Qnl2bHltSW02RlZvMW5CYzZsdVhLdEhHVUlxbGx6ekx0OWJZbTROOUhrMmgxdGFBMHRkbHBCempmMWtKUkU1Vm80dlRmRFNyaEx2QlpfTXM0cDlCVWJHdTZHdUdSU0t0T29uX3RUcmpkcEQzbmRKaXo2cXY5ZmFDSExaaWEzWnVDMEtPUGJZQURNd2c4YmxVYjZ5Y0NiTm1aMzVUdmxldmFiZEJsUzJnR0hLWG1FUmRJYkRXdHhyc3pYQlh6N1ZNS0dpVWpiUUF3cjdRVVVXdTVhSGNCbTFFQW9yWmxTczlIZm91UDdwU0FGc0lQenFlMXljSkYzT3doWTFkMzA4aHlVdXFzcnJJdmRVdDVsa2tJOGZnSTZRSG90?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "KREM",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQOWVxY3gtLXk4WUpxblg1elJrMUZLNGZERGxtT0hJa2piZHdkaEZzQmZ1a3A3dlNiOC1vVDViTkg5ek56WDNfTkIzRl8yVTgtVmExNzBZelVKZ2tpNTFpYWdPTXFjakdhV1o5VGtaYzRzQlI1UE1TYTNyV196Sm1DY1NTcFlNZHI4TWV1VFA3d2s1NFJzQU85QWFuM1p2TXdPbTNPcW5wa0NOWkp6SEVxN2xOZDNMcDdXc0VJOVhVWV9FQ1RLVE14ZnlDanVWWTNZWmhROUFxa0tUQ1RuS2tFbjZMZjBpNGk4UmFnNkItUkhtdGVKcktDOV9HUGs4Y3dkQnloa1BDbzRZb2lQV3E5X1N3UEZZcE03bks3LTdzZ1FHUVRlT240eVBTRVZlSlh3TzNkX0w1Q0VCdw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "kcentv.com",
-     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOTzBsNGRvZGZZTkllbmg0WXN1TTU5WHdWTmtPWlRZTWtNaE9KWkRiTDM1ZTNaN3lubWt6Mk5zN3U2LVNVZGxKQnBLbjNrVnZjQVp0Q0w0dnpWVEZWRFZkZ3lLOUpERnRQSERrRUhGVjUxeTNyN0V3dkYtMTBuM3dFRl9haFpJVzhXazR5dE5TUXc3LUcyeWZqRko4QkIyYmJSV01aYlR2QlhYNjhmcXFHZUpjTUlHZFpwWm4ybEtaaVVRMEJQQ3dwTUFQVFNZWU5sZmtfVEtyYVBBcnRjTFdsYmRPd2F2OXBucmpCTVF5NWpNYWloZ2plT0RJWXVwZy1wallDY0lTVHVlai11Z2drcjZnNUZvSDEtVGNXaWJIakZVSXBvdkZPYk1RblNZS2FKU1BELVpId2k2SDdh?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "firstcoastnews.com",
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNZFI4U3ViMkNQTlpwV2doQm9ITDFDUi11U0ktN3NyR3MwbmNsbnpWVEdad2dDVHdqU2d4OGZFZlNaT0JtS092Tng0c25NbFh3c3M2SHh0d041OU52N0N3Mmg3Yk9rSmlPQVRFa1h5M0NrMVFqcFlsTXh6TXRubkVuUmluS1VCanQ3ZzNZQ3BzanFnZkItT3RDOUNidUo0OGRET3FzLS1pOHRhSGdDRnJxQzBkRFZDUTc5WWtVZm4xSXRabVdjY0p2Wm03YVRLaGMwZ2JxSkx6UldrN09OYlJzREpvbXdxaFVGeWxqT3ZxanN6Slc2WTNyeFBCYXJ5YlZRbFRWLXF4NFVvVFVnOS1XTzdPZ3FoUmJnV0dadlBHZVM0UUxvakFzLXJLLU9PeDFRQ29wem0xcG5kVDVfbmJxNS1OQzRZeEE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "KSDK",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPRDVib05kb2pxTU9MRHduM2F4VmNPWU16Z3NBMXYyOWdObEEyNklVRS1mbVhCNEl1Smp3bV9UZGRST0FUdEE4VFY5dUt6bDJMd2hMWDhTQ3NZR2NzdUpobnBfWmNVV21WWU1LdzJpaUh2dmxDZElreUVUQ0hJLTJzN3YtUFBFYjRqVVR2eU4wQ01PT2J5Tzc5NXNuLWhYeWN5NDRvanZUT0FBTndrOFN3RjY0dWVRWUUzck9rQ3FoLTdjcTZ3Smo3dHJNTXBvN1MzUEZHUGpJbEdNNjh1WS1xMXp6MzRYYzdkUWFodHZiZVkwLWZnSElnWDNnUENQZVkzYmtWYUhud21XTlN2OGgtSl9yWmRpZVZMQWNQQ1A1akpIdHFOMklFbV9JTm01V0xlY0pWU0otbGlvUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WGRZ",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOUWJKZVZpdjBwZTZSQkIzV3AyQUVRdnd1RzJvM0U3aG5tUlgyYlBTYy14UXNJRkRqbHhDTEtmZlF1TmpuQk1CMFNLUEZGemk2MThNUm5NSmlLdWNzOG4wS0xlcHNDNVpaOEF5RXZ5eHNYTW1BRi1KS2p3UVZNZTFxLTA2aEZxQ3dGMVFNb3hBY3ljdXpjZnpvaExQd182ZEc2VzM5NXVqMDNXM19XSERwRUVyNW80Tkx2VmFBQ3hwdTV2U0Q3cWVpaDh5XzNXTjQ1TFpwM2NTOW43Q2xZQlVnN3JieG9NVlNwbzZxZVhSZk91RGd0cy12RU94amE0WVo0Zm1rOG9JSnNWWFd5SFZGM1l0MnJoVzFSODRMb0VwYjNVUXpuUkszMDgwYUMwQ0RVSmtkVVhVOFFLZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "weareiowa.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPc3dqNjV5MmZwR0dJX3h0VjR2Y1BOODlORWItMWQyRHVod0tZYXpkcUFGdVk0N3E1LW5CRVlzT2x5cnRNa056RWo1Zy1rSWM1ZDVtSDlLZHJXZGotLTdPRFVKMFNzQnhhR3FsNVdiNTNnZlN0Q2FqM3NxdVYtUHFqWjFjVUtNRzFZUE9zUXNFcm9WbmwzQjA4Zjl3SVBRZUM3TE5pU1Rwd2taZHdQeGc4YlVaQ2dneDFaMGZRM0w3NjZReHl6UzZ1Q2xHdkNtai1GRm14WTNjMjQzYjUzZ1dEOHViWnB1RnlJRWpxMUUzV3BOTFZNMWFIeEFiaWU5Qkp1Z1ZITE5CT3pIN1BHY190TzQ3QjZ2ejd0dXViSlBsSzVTUllDVl9Cck9HY29ocFlNNXBtM2J4bEZpTC1WNnN0bQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "10TV",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNeHJJdkxCdWMwN09BOVlUUGstaXRIZldFejRIN3RiWDN1ajE1NVlocE5KMzNSVVNlNThrcHh4N2pZS3ZTUG15ZlFXcE5LS3RCTHY4Ql9KNXNvZlVTWlRnbGFKTG9aUUlOY3dpY0UxOHBvdlhWWVBRbW9DaXhvY2VwdVdXdW80c2dMZUhjUVJXYlFXZ3ZJbHJDMzRXWWptWkZQRThHYmExUUtzVlBkb0FYcGxPbThsQnlLMFRRQk0zOHB3RTBrYWZiUWlBXy1yT3BzLXBXSFdCNHVtR2ctX2VBbnhCMFFFQXlQdU5fMGhRbWk0N3ZWakJoSnBhVG1JZnFaSm9Cb2lkeXhEQWZKUHpOTWRBNGVpeXFlT2g2US1EU0k3M3B4RzRKUWFEWGdZNDFydS1ZTXluRERyZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "myfoxzone.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPYTBDS3BKekpMVzQxZVJuS29qdGxicVd3NnIyOHRUNkp2N2JHWkpYcGgyOTFKcm4wRkN5OHp3SWw2dUZIeUU4OFJnMTJXN3hvcVNSME5MdllNa2FHaWlnNTF6N3RLS2tsd3VBX1p3V1hjTGpzdG1vVDVtVWdMMU1HTHV1UGNlTWxUSXRjWkNoUEJFc1dhUW5EQmk4Nmx1TnNkWHozd3poZXg4VXFVU0VpM0FsUTN6am50ZkUyOERzbDFKeFNmS1JlYUp2bzFkSm5yMUt5VVZqYi12LVQ1OHdya2drcnFZN2g0UXpncGotMTJIRk8wUWR0VFdnYTFUeWR5OVE4ZUhSNHlQVW4zbi1RUGdrMV9WdnNCOEVySWg2VERuSC1LRk1vck90Wk5tLWo2eElYSVNoT29DNnhGa2xqbg?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
