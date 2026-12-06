@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "ba8f343b7b7627b2",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Do the Big Ten's biggest programs love ball? Teams should make better effort to play in bowls",
+   "url": "https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/",
+   "outlet": "nytimes.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T23:17:45.383Z",
+   "sources": [
+    {
+     "outlet": "nytimes.com",
+     "url": "https://www.nytimes.com/athletic/7842440/2026/12/06/bowl-game-opt-outs-ohio-state-michigan-alabama/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "abbe4f4b270c7db6",
    "type": "news",
    "player": "Mikey Munn",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Cornerback Mikey Munn to Depart Rutgers via the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHdMSEFfS09vRTRtdkxvR2o5d0FTSnJXU3ZDZzJEV1p2UkNmTjNELVdTektDSnBtOTVKYUR1Tng5YmllVDlYSkY4WUU4ZWtid25jOHJaN0t4VXNnWVRiem9wZ0tsdWVrV053bnhvc1kyWEpQNVViQV9MMFhSSGxMYm9TelVCTTN2Mk9XX1JzeDF3aVhNSTVxam15ekMybnpxX0IzTg?oc=5",
    "outlet": "Yahoo Sports",
@@ -20,6 +43,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHdMSEFfS09vRTRtdkxvR2o5d0FTSnJXU3ZDZzJEV1p2UkNmTjNELVdTektDSnBtOTVKYUR1Tng5YmllVDlYSkY4WUU4ZWtid25jOHJaN0t4VXNnWVRiem9wZ0tsdWVrV053bnhvc1kyWEpQNVViQV9MMFhSSGxMYm9TelVCTTN2Mk9XX1JzeDF3aVhNSTVxam15ekMybnpxX0IzTg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/cornerback-mikey-munn-depart-rutgers-222825361.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -504,6 +532,11 @@
      "outlet": "Columbus Ledger-Enquirer",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yN1YzWlhjWHkzemNDa2JxejczZVI3WkEybHB4TU5CamxnT2dJNmc5YWlmS3pmc2hsTGF4THBaMlNrMzVvTDZlYzlnTTd3cnIyb1VTOWo2R3BKeUZPaE1kSWFDTjdMaDVnS3lwMw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "wolverineswire.usatoday.com",
+     "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/12/06/michigan-football-transfer-portal-jaime-ffrench-to-leave-wolverines/93119713007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -1017,6 +1050,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETFL93043554007?channel=htt810",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ucf-football-2027-transfer-portal-181733108.html",
      "source": "Perplexity Search"
     }
    ]
@@ -2554,7 +2592,7 @@
    "player": "OSU Insider",
    "position": "QB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Media National Signing Day-Saturday | OSU Insider",
    "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000805938605",
    "outlet": "podcasts.apple.com",
@@ -2567,6 +2605,11 @@
     {
      "outlet": "podcasts.apple.com",
      "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000805938605",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "podscan.fm",
+     "url": "https://podscan.fm/podcasts/osu-insider-1/episodes/media-national-signing-day-saturday",
      "source": "Perplexity Search"
     }
    ]
@@ -18814,29 +18857,6 @@
     {
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obGZONWptQ0YxMUsyaTlRVG9OT1RCTDhBSG9YRW9ZUWFwaUg5a1AyWUVsWU9DVUlibjZUemhRSnJITF8wNlkxaUNIQ0pQdW5WV0NGQWVsM05xYnFaR0c5NEg4TDBIWGRId2w2T1R0OHMxUXhORjdN?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bf57c03de6569f4f",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Illinois State football offseason updates: Corona returns, Dubose and Lord enter portal",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcEo5ZkZGNlo5ZkdIQ05oUS05cWJNN2V2aDZnQVV5QUpPZGxROElzNUlWRHRybllUQ0R3c0ZXbkNaMWNLWThueENGeGVRazVld0diOWo2enBkSy1DSFcyRmJTSV9EZWZaaXIwQ0xxbzFwc05TcFZrNERqSk5uUFZmaFpxYkp0ZmtHaHY0TEs2a3VmbFNfdmx3QVhFRGMtVXdMOU1aUkZrcW9tMjUwWG9XOGF0VVlBbFhjc1UxNG1zRTY5TThIR0VqRGUwSWdpRzJTb0duWGU4NjlCUEdaelBkeXVvT01ocmNSZ2txdWFFT3NFTjZsZmlDc25yWW9RY192TFE?oc=5",
-   "outlet": "The Vidette",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T04:19:12.000Z",
-   "first_seen_at": "2026-12-04T09:15:07.268Z",
-   "sources": [
-    {
-     "outlet": "The Vidette",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcEo5ZkZGNlo5ZkdIQ05oUS05cWJNN2V2aDZnQVV5QUpPZGxROElzNUlWRHRybllUQ0R3c0ZXbkNaMWNLWThueENGeGVRazVld0diOWo2enBkSy1DSFcyRmJTSV9EZWZaaXIwQ0xxbzFwc05TcFZrNERqSk5uUFZmaFpxYkp0ZmtHaHY0TEs2a3VmbFNfdmx3QVhFRGMtVXdMOU1aUkZrcW9tMjUwWG9XOGF0VVlBbFhjc1UxNG1zRTY5TThIR0VqRGUwSWdpRzJTb0duWGU4NjlCUEdaelBkeXVvT01ocmNSZ2txdWFFT3NFTjZsZmlDc25yWW9RY192TFE?oc=5",
      "source": "Google News"
     }
    ]
