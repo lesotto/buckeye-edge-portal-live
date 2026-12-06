@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "f8fd6dfef8ac3038",
+   "type": "entered",
+   "player": "Bucket Wanted",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "The Bucket Wanted to go Bowling (and then went missing)",
+   "url": "https://247sports.com/college/ohio-state/board/120/contents/the-bucket-wanted-to-go-bowling-and-then-went-missing-294023791/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T23:27:45.977Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/board/120/contents/the-bucket-wanted-to-go-bowling-and-then-went-missing-294023791/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "5b1f8fe6b551131c",
+   "type": "committed",
+   "player": "Decommits Ended Up",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Where Baylor Football's Six 2027 Decommits Ended Up After Signing Day",
+   "url": "https://www.si.com/college/baylor/football/where-baylor-football-s-six-2027-decommits-ended-up-after-signing-day",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T23:27:45.977Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/baylor/football/where-baylor-football-s-six-2027-decommits-ended-up-after-signing-day",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "ba8f343b7b7627b2",
    "type": "news",
    "player": null,
@@ -18807,57 +18853,6 @@
      "outlet": "tsilverbulletin.com",
      "url": "https://tsilverbulletin.com/2026/12/mark-pantoni-ohio-state-transfer-portal-roster-retention/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ce4f5f1a7e4ea32e",
-   "type": "visiting",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "A look at where the top Midwest recruits are visiting in Week 9",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc0IwT2V0anpwaVlQSU5uQWxjVTNXVm5IZmQ3VnNDQlJPR05WNlhqTDRhOFd2dWdxMkQ4M19nU0ZHUTZBbldfVjhvWlNlVVYzcnR6U0FTSjNERFpfbjdObEp2YlNaVnUwM01neENmVHB0TTdDLURERFJvYTJmWTk5S3ByWXJnNXlTSWxtS1pMX2QyTndqZ0JoRnhlQ2dQWFduSVJydk4zZlAyLU1BN3BpVVFUaHpRdXRqUUFPVzN1ZGs5dkZ2RENPRA?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T22:30:17.000Z",
-   "first_seen_at": "2026-12-04T09:35:07.469Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc0IwT2V0anpwaVlQSU5uQWxjVTNXVm5IZmQ3VnNDQlJPR05WNlhqTDRhOFd2dWdxMkQ4M19nU0ZHUTZBbldfVjhvWlNlVVYzcnR6U0FTSjNERFpfbjdObEp2YlNaVnUwM01neENmVHB0TTdDLURERFJvYTJmWTk5S3ByWXJnNXlTSWxtS1pMX2QyTndqZ0JoRnhlQ2dQWFduSVJydk4zZlAyLU1BN3BpVVFUaHpRdXRqUUFPVzN1ZGs5dkZ2RENPRA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "eebbfb7eb08bb18f",
-   "type": "committed",
-   "player": "Recruiting Class",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Kentucky Recruiting Class 2027: Commits and Rankings",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50bmNXUC1NMFdBOUdnd0tPRGk2UDZMbkNkdEJxazNQR3h3MDVZOTlRdDdwSC1Fd21YV0Z0ZFdDczdqTi1rUUM5T2U5VllBUjlYTWk1TTVDUV80NkZXbHd3VDE1ZUhLYlRKT1M5amR2bGhaVmdhZlRR?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T06:56:04.000Z",
-   "first_seen_at": "2026-12-04T09:15:07.268Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50bmNXUC1NMFdBOUdnd0tPRGk2UDZMbkNkdEJxazNQR3h3MDVZOTlRdDdwSC1Fd21YV0Z0ZFdDczdqTi1rUUM5T2U5VllBUjlYTWk1TTVDUV80NkZXbHd3VDE1ZUhLYlRKT1M5amR2bGhaVmdhZlRR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obGZONWptQ0YxMUsyaTlRVG9OT1RCTDhBSG9YRW9ZUWFwaUg5a1AyWUVsWU9DVUlibjZUemhRSnJITF8wNlkxaUNIQ0pQdW5WV0NGQWVsM05xYnFaR0c5NEg4TDBIWGRId2w2T1R0OHMxUXhORjdN?oc=5",
-     "source": "Google News"
     }
    ]
   }
