@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0e2adb86e052d4b7",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "How Illini will approach the 2027 transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJhOVZiemhBZk9VOVBURlFhOEFRUEtCanZfaS1LQVd5akN0Z3FkajNhcXRrdnBPdUctN2RNM2x5ZzlKT1dWcWFQRnkwcnAwYV9pQ0FhaFM0U2VkWVBEWk5WRXV2YmpvTUxNZG9XTkxXTV9STXhPUHE5R043VUMySFBPWXZQbVNOMjM4NmRxVm1acXJmMElweFlmcmpiLVNSQS03Zkc0Mm5GU1BrT0xwVFcta3o?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T14:54:00.000Z",
+   "first_seen_at": "2026-12-06T15:27:29.574Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXJhOVZiemhBZk9VOVBURlFhOEFRUEtCanZfaS1LQVd5akN0Z3FkajNhcXRrdnBPdUctN2RNM2x5ZzlKT1dWcWFQRnkwcnAwYV9pQ0FhaFM0U2VkWVBEWk5WRXV2YmpvTUxNZG9XTkxXTV9STXhPUHE5R043VUMySFBPWXZQbVNOMjM4NmRxVm1acXJmMElweFlmcmpiLVNSQS03Zkc0Mm5GU1BrT0xwVFcta3o?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "2930aaf3de782d2d",
    "type": "news",
    "player": null,
@@ -13279,6 +13302,11 @@
      "outlet": "Spectrum News",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbl9Eeks3Snp4bnZUUXhXWTRoNS16TzZlcUNvNUlpR002eU9sWmJvMHNWS3pqVGNISXpEUUpNX3R4ZVhQOVYtMlBWejdUWlVCOEkyQkxTUnpVOEVrdXM1bjJ5b2R0RHpVN3MzS2pMSkZMQ2lCZUtTUHMwbzZxek4zWHRMQWtKOEtXVGc5LVlqSnlocHBOZjdPZGJOemtMS1o1WHU3RTlR?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHZRcXE3V0hMTXBBamIxTGVlUGtyMGtqeXdKQkkyamlxcl9TdTkyU2VRN0Z2SmROYm4yMUlGb3lVZUt4RmN0R2o4VEoxM3dLVFlUdlQxb2xVUzByWDV2RWV4WXp6YkszWi1ubWN5UE04cGx2V0kzaWZKT09pejgyWk9TblhrM1drSnhRS3Z0T1lRQ1h6YnF2VUlrLWw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18769,29 +18797,6 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
      "source": "ESPN News"
-    }
-   ]
-  },
-  {
-   "key": "d1ecf6aa24ab2158",
-   "type": "news",
-   "player": "Young Core Over",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State Prioritizes Retaining Young Core Over Transfers",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQci1jRWNHMGFMbHdlQnpuZzZRYzZ3eEcwNkZSUTJ4WDNEeUtDV3dtak5RdXM0NU5BNG1IT1ZDaVRrYUVMb1doVUNEMzJsQXZNY0M3bk5QcmJFbkRadEstX1diUk4tOWg3cFYwSmtVOTh0Y3JydFZlUkR2dHAyeU1mTFM5Y1NJaU05X0Q3bHg2TjhHdGljMlBrdGxjZEFVdw?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T21:18:21.000Z",
-   "first_seen_at": "2026-12-03T22:44:33.450Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQci1jRWNHMGFMbHdlQnpuZzZRYzZ3eEcwNkZSUTJ4WDNEeUtDV3dtak5RdXM0NU5BNG1IT1ZDaVRrYUVMb1doVUNEMzJsQXZNY0M3bk5QcmJFbkRadEstX1diUk4tOWg3cFYwSmtVOTh0Y3JydFZlUkR2dHAyeU1mTFM5Y1NJaU05X0Q3bHg2TjhHdGljMlBrdGxjZEFVdw?oc=5",
-     "source": "Google News"
     }
    ]
   }
