@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "418c60d078860a58",
+   "type": "visiting",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State looks to build on upset win as Maryland visits",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTVPX0tPVVhLeXA4ZDAxVXJFSUpaZzZkSWVRX3RpemRHMlN1TW5HdjU5cFNPa05JQTZra0t4d0RxNDFvYS1SbmRhMjhnVGttX3hqQTRSd0M3eFRqTHpzU1NleUl4czJJcHZncnBRUDlzSHRTTFkxa0FKZ2x3RWdoUHZCQWprY2pVV0VlOVYtMlRnRGZUX1VjR2hCYWF2UFlTeDhGc183S2oxTGFN?oc=5",
+   "outlet": "CBS Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T04:50:00.000Z",
+   "first_seen_at": "2026-12-06T05:07:02.525Z",
+   "sources": [
+    {
+     "outlet": "CBS Sports",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTVPX0tPVVhLeXA4ZDAxVXJFSUpaZzZkSWVRX3RpemRHMlN1TW5HdjU5cFNPa05JQTZra0t4d0RxNDFvYS1SbmRhMjhnVGttX3hqQTRSd0M3eFRqTHpzU1NleUl4czJJcHZncnBRUDlzSHRTTFkxa0FKZ2x3RWdoUHZCQWprY2pVV0VlOVYtMlRnRGZUX1VjR2hCYWF2UFlTeDhGc183S2oxTGFN?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "897e59fbe641c1b7",
    "type": "news",
    "player": null,
@@ -589,6 +612,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVU9JZW5Qc2FEZzFrMUdJdHJWREphclpMTTRWUFoxWENCUk5zSC1kYmdqcndVelBOR1gyMFFtTFRHTk9RaktfRUpyNUJXNjlLT0JxNjMxM2xya2JIQVB0dnB1NXdYM3hVQ2xYQ2xDV1ZuMzhzQ2MzVjZpWTNmU1M1cjlUY0djNm5xSUtITkRDSFNkY2dDUHZ2UlFIYWZaYTJTTVRRY3lB?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ucf-football-transfer-tracker-knights-232100279.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18733,34 +18761,6 @@
      "outlet": "Syracuse.com",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUhPUDQzMXVrMUpuS25zdjJ1Qy1xSW5TSHhod01YZktRLWJKN2JDWmx4YTc4RzVxWlZiSEhSbVAwNVBDQlJfMXZWbmlaMnhBdVRMNllmaWplME1kaWZfdXJ4N2FZZkZYcDhheEdvcklwVjk5OWZhS3dxS00tbTdaVWp2bk15eEt0anJvOHcwNElZX2R1WFEyN1lhd3lsNU1nMVB6VDEySXk5aDYzcGlGOTNCMmR0N0RoMDhTZEFsSE8zemlWNVpMaVJ3WjhfeU0?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d57d2c4b83bc1cdd",
-   "type": "news",
-   "player": "Bringing In",
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "General Manager Mark Pantoni Says Ohio State’s Offseason Focus Is On Retention, Bringing In A Smaller Portal Class",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFg5NXVkNUZSei11Z3dVS0lyMkd6a3JkSFZSSWc3VTVvaV9TMlFtMUc2Q09Tc1ZFdU4zbDhMU0xKTmVoSEhYZm50NnBYSkYyN0hLbjFhbGhDYWtndmxHX0xsa3ZnRjRsUWgwMGFFVkZKRExpc2Y4cmswRVRERklYb01hQzg5Yk5hWm1BUEdNXzdzLVpvWE03ZTFWT0MzQmhjNkItVjY1OW13OXdMM3FEeklhT281QmlyTFZSaWZSb3VPQVFQb040blQyaFpISTJJMnd5Q2ln?oc=5",
-   "outlet": "Buckeye Sports Bulletin",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T19:50:41.000Z",
-   "first_seen_at": "2026-12-03T19:54:33.021Z",
-   "sources": [
-    {
-     "outlet": "Buckeye Sports Bulletin",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOFg5NXVkNUZSei11Z3dVS0lyMkd6a3JkSFZSSWc3VTVvaV9TMlFtMUc2Q09Tc1ZFdU4zbDhMU0xKTmVoSEhYZm50NnBYSkYyN0hLbjFhbGhDYWtndmxHX0xsa3ZnRjRsUWgwMGFFVkZKRExpc2Y4cmswRVRERklYb01hQzg5Yk5hWm1BUEdNXzdzLVpvWE03ZTFWT0MzQmhjNkItVjY1OW13OXdMM3FEeklhT281QmlyTFZSaWZSb3VPQVFQb040blQyaFpISTJJMnd5Q2ln?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "buckeyesports.com",
-     "url": "https://buckeyesports.com/general-manager-mark-pantoni-says-ohio-states-offseason-focus-is-on-retention-bringing-in-a-smaller-portal-class/",
-     "source": "Perplexity Search"
     }
    ]
   }
