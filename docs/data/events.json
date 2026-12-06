@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "4d3606df82851f5c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UNC Football Transfer Portal Tracker: Who's In, Who's Out",
+   "url": "https://www.si.com/college/unc/tar-heels-football-transfer-portal-tracker",
+   "outlet": "si.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T11:17:16.116Z",
+   "sources": [
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/unc/tar-heels-football-transfer-portal-tracker",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "a3d87c207ced1758",
    "type": "entered",
    "player": "UH Otis",
@@ -18802,29 +18825,6 @@
     {
      "outlet": "heraldonline.com",
      "url": "https://www.heraldonline.com/sports/article318384779.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e113ec66f200f3c0",
-   "type": "news",
-   "player": "Mark Pantoni",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Mark Pantoni, Ohio State staff 'opening up the hood' on roster-building strategy",
-   "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/mark-pantoni-ohio-state-staff-opening-up-the-hood-on-roster-building-strategy/",
-   "outlet": "on3.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T21:44:33.985Z",
-   "sources": [
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/mark-pantoni-ohio-state-staff-opening-up-the-hood-on-roster-building-strategy/",
      "source": "Perplexity Search"
     }
    ]
