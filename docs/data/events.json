@@ -1,6 +1,57 @@
 {
  "events": [
   {
+   "key": "578a57fe9f957fc2",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Former Georgia football commitment to enter the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNclFhaW03djRFSXUyOF9MaTdpVy12VmVZTUcwa2lSbFNJMi0xb0dUSmZsLWdCQU1pSmpzdGhnbE4ySlhiMTRSQTB1M1kydHNNY25DM3l4bWRBR05TV1k3aV9fS3ZtQTVxM09OaVZMaEFXT0VxaUdKai01bXUxOC1qRmVFOVl3aFRrbFBfbHk2RWFDSTlVNTVxRkwxY2hSbFY5bzh3dzd6YmpMT0NGWUt4Y0pLS291NDhsU3Z6MjNDQ2NiQmlqQWdLSmh6WmF1Z0h5?oc=5",
+   "outlet": "UGA Wire",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T03:20:00.000Z",
+   "first_seen_at": "2026-12-06T12:17:30.130Z",
+   "sources": [
+    {
+     "outlet": "UGA Wire",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNclFhaW03djRFSXUyOF9MaTdpVy12VmVZTUcwa2lSbFNJMi0xb0dUSmZsLWdCQU1pSmpzdGhnbE4ySlhiMTRSQTB1M1kydHNNY25DM3l4bWRBR05TV1k3aV9fS3ZtQTVxM09OaVZMaEFXT0VxaUdKai01bXUxOC1qRmVFOVl3aFRrbFBfbHk2RWFDSTlVNTVxRkwxY2hSbFY5bzh3dzd6YmpMT0NGWUt4Y0pLS291NDhsU3Z6MjNDQ2NiQmlqQWdLSmh6WmF1Z0h5?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "sunherald.com",
+     "url": "https://www.sunherald.com/sports/article318411282.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "14a46b680e601207",
+   "type": "committed",
+   "player": "Allen Kennett",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Wisconsin Badgers Commitment 101: Four-star linebacker Allen Kennett V",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGFKR1hoZmh5M1BNVW0xdXpodXRCaUYwTl9vVWF5ZVEwNkdjUGJrUnlxX2tsdzhyb2JuSVB6blVBckhFbFFxb1poV0NoU29sbGF4bkVDTHMwa3JjZ1JxbGJYOS1KTkstTXNIYmVlSGUzZHNHT1Etdm15aVl2alhUWXVHeDVUX2NkT1RkN0VPR1ZCR2NLVi1LZkVIUmoyU0dlakVJaG1zOFl5SWhleWcyc1JUcVFyUjQxbzQwa0NJQkozSTBibDg4QlF6cWE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T22:15:22.000Z",
+   "first_seen_at": "2026-12-06T12:17:30.130Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGFKR1hoZmh5M1BNVW0xdXpodXRCaUYwTl9vVWF5ZVEwNkdjUGJrUnlxX2tsdzhyb2JuSVB6blVBckhFbFFxb1poV0NoU29sbGF4bkVDTHMwa3JjZ1JxbGJYOS1KTkstTXNIYmVlSGUzZHNHT1Etdm15aVl2alhUWXVHeDVUX2NkT1RkN0VPR1ZCR2NLVi1LZkVIUmoyU0dlakVJaG1zOFl5SWhleWcyc1JUcVFyUjQxbzQwa0NJQkozSTBibDg4QlF6cWE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "0efabaa7cdf0fc6b",
    "type": "news",
    "player": "Marcel Reed",
@@ -18717,111 +18768,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "f2194a03c76bcefe",
-   "type": "entered",
-   "player": "These Starters",
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State MUST Replace These Starters in the Transfer Portal!",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcTdzVGNTWkdhcDVfVWFVQk1HTDdBSFB1UnVfRjB3TkhUTlhjTHNDLS0tb0E2N0RLZ1czc2l6SUNGY1pqa09oVi1NMXBUbG9icmtpY21XYmpxNGJlRnhLaDZQcUpjZGx2akdDVGdlc281UmtxV29PZ2ZQZkIwbWVhVGtUZmN1UkZXcVRQRWtBVFFfSEZFVm9aMUZvZ3ViTGFJZUtVYVhoS2k1X3ltMGFXZVhXVExRR19YbVVlVUtwMUtjU2JFQ0E0UjVyTEdLVzVLc3BXTFMxVXJLZTNicTVmZTBlYmg2eWgyNUhXX2pGUVZfQ294MXZCWS0wZkpkNnJzRHRVVkEwUWd2NDdQMVpB?oc=5",
-   "outlet": "kens5.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T21:43:30.000Z",
-   "first_seen_at": "2026-12-03T21:54:33.349Z",
-   "sources": [
-    {
-     "outlet": "kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcTdzVGNTWkdhcDVfVWFVQk1HTDdBSFB1UnVfRjB3TkhUTlhjTHNDLS0tb0E2N0RLZ1czc2l6SUNGY1pqa09oVi1NMXBUbG9icmtpY21XYmpxNGJlRnhLaDZQcUpjZGx2akdDVGdlc281UmtxV29PZ2ZQZkIwbWVhVGtUZmN1UkZXcVRQRWtBVFFfSEZFVm9aMUZvZ3ViTGFJZUtVYVhoS2k1X3ltMGFXZVhXVExRR19YbVVlVUtwMUtjU2JFQ0E0UjVyTEdLVzVLc3BXTFMxVXJLZTNicTVmZTBlYmg2eWgyNUhXX2pGUVZfQ294MXZCWS0wZkpkNnJzRHRVVkEwUWd2NDdQMVpB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "lockedonpodcasts.com",
-     "url": "https://www.lockedonpodcasts.com/video/sports/locked-on/lo-columbus/locked-on-buckeyes-hit/ohio-state-must-replace-these-starters-in-the-transfer-portal/535-1ea5f375-5016-43d8-912a-9d13ca52a7d3",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "5newsonline.com",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNSTVJNmxkV3JFV2tGcnU1RWVYak1MRHA5Mzl1WEFLMTE1MEtwZGtndXNBOU4tZHNpMGdjQXI5dnJOZ0l3YllWUURzZ1NIRlZDOTRVdmNoSXIzczFwSGZZSUM3Y0NudVZzYmZEMkE4a1ppTDdxYmt3bEpiQ2pzYUExRGxmMTFrREVzbU5zTDk2ckFlNnNIeWZjeGY5TU9QSlJpRHhCbjF1UlJVZ2ZmOU1JT2piZTNMeVNzMXAxakVSNmNYTGFZZl9KdUk4SXdUUWhSV2lFdWppeF8xM2l5d0Ytb1lqYk5mZGl3aC1FcmVGMkNPOE1tSDFydjF0aHFQc3NIUk1sc19pTUxfQ005ZzNHMlJYUFgtczQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "THV11",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMGsycUZJS0dKRVVIaXpGSFl5WXFSLWFpdG5seVdWUFNLaVJZa3EtVVd3NE5icG5oUTU3Wlc0UlpuMnowWDF5X0J5V2trZGdJOGFJU3BwdXZBdG9nVDJEWE1BcTEwMjdjTnB5bUV4RDhvMEdzeVJIeUxLWVRfcnBBbEpxV0c1bGdmMTI4ZGhwWDN0OUd0S3YzTERZRnVNQ0V3UENVakswa1YxODBGd0VyQ0VLWXNKbWR5aXBoZllBRzVxcnktSzh0Q0llQWlnaEdYUGRtdHpKZDFDRVc4Qmd5ZFBPMXVpTnhka0pQekZicWtoY2h0SUl0a05ZVy10NG1xYWlXeUF3T1lFQlN1N1hB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "newscentermaine.com",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMExjNzNibUtIcC1US3dLS19iMy1MMFNyYmVWTGdpQkJXMm8yeTN2SFBQQVQxUy1ILXpPeW1wUWdwZ2NXZ0RKU2tBTGxfZEo3Y29ranVJT1FlUU4wQnlMZFg4djZuNkxlaGFUdDl4b2pLUHBHT1BXVVpNaGtWYVV1VlBpelE2VEVNUTQ3dVRpTURGaUJmXzdGWG45UDhRX0pwRVhPdEQwejZQYnR4ZDdudm9xSUtyT2t6ZnZYcEc5a3pzaXhCazE5c2NSM09jTUJ2Y053dU5JWTJlQnByVmxheF9PZHJLQnJ6aWd1akE2Tkk3Y2R1ZXFZZVZJa29wU0NxVHFGaGRubU41ZXRMR0Q2NFFqWlpabHBRai1DNg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "12News",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUlJ3WjdnUmlzb3VmdjJwVEdFUGlITnlSSW9mYnlJMzFKZUNlR1VYbHk2WjBIckxaal85V3RkWjVQNmRBOE0tZThyU0hXRGFTMmFhSTJDb0ZEU2N3ZmxVTFVDaGJfUkdDTGVmMnlQV2FaVGdZbUo4dUZHSGNnT0pNMkxCY2lFOGRkd1hIeEFrdzQ0eTNEc1ZkTE9LelVqVW9BcVZqTjB4SHItVUhoQ0d4UFlHYXJDQjlnR0lhZ1ZNS2xiWl9ZVWphV1ZXMVFkTl9kS3kxMFU5Vm5YckJoQUhFb1I5dDdNbzh4MEhBTU8wTHczSlJKU1h5QWdJZmc4TTJma25CUUhCYUJ1WW5VV2NDTw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "13newsnow.com",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWjlhNTQ5OU5fR0hrOWh3TUVtQl9IbE4weUxJQnc1OC1hMUd1RVBKXzY5WXlfcjVkXzVYckZ5bVdTbWMwdVRXY2pzNDRWQWYzX19jOWNuQVlaVWRHWUV3VVYxdmJGTDliSFdpMzNzdnNhS0pCTERydXhpRjMybG1nV210MGRNOExNTk1LbnoweWNpbmVDZ3p3OGV4RzgzTkVGcTl6VjlMdWFiS080eWVlX0Q5SnYxVU4zUGtjakVTbGNxUFhkeHNIZWhseGFPNHBwXzBEUGJQNXRoaUVJMlZWeFJrX0ZiU1RhOTB2ZHVWYXd5Rzd6dnlsRUJiU1FTcE1WTW10YzhzYnZwUEJQSk1DUUV2SW4?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "97a1e77c8e786eb7",
-   "type": "entered",
-   "player": "Larry Porter",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Kansas State WR Larry Porter to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX0V6UUZNNEEwcXM2bFJkbVZJd0QzSWxrdk1PX1djM0ZkTU1SRzdYN0pkN05KWklGcl9XOEtpZ2hUUE0wV3FweHQ3d2RTTnBWYjRralJLT0U1Vkk5dEdDaE5mWWRoUjZSel9hbWM0bVRmcmRwREY0UWdYSXRNaGZUNUhPR2loTVdBSkNvTDVPVFhQQVpXSkhpWm5LamxXRkxERmpkYW9TdUotM2hWLUVzWjByekk1UURfSTRnVUR0b2FyOF94UUpOMndyVjFKN2gtOHJyQUFQQ2dUenc?oc=5",
-   "outlet": "The Topeka Capital-Journal",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T21:35:00.000Z",
-   "first_seen_at": "2026-12-03T21:54:33.349Z",
-   "sources": [
-    {
-     "outlet": "The Topeka Capital-Journal",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX0V6UUZNNEEwcXM2bFJkbVZJd0QzSWxrdk1PX1djM0ZkTU1SRzdYN0pkN05KWklGcl9XOEtpZ2hUUE0wV3FweHQ3d2RTTnBWYjRralJLT0U1Vkk5dEdDaE5mWWRoUjZSel9hbWM0bVRmcmRwREY0UWdYSXRNaGZUNUhPR2loTVdBSkNvTDVPVFhQQVpXSkhpWm5LamxXRkxERmpkYW9TdUotM2hWLUVzWjByekk1UURfSTRnVUR0b2FyOF94UUpOMndyVjFKN2gtOHJyQUFQQ2dUenc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/kansas-state-wr-larry-porter-213553443.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "salina.com",
-     "url": "https://www.salina.com/story/sports/college/cat-zone/2026/12/03/larry-porter-kansas-state-football-wide-receiver-transfer-portal/93074721007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVHFyMW9ITHpvQmdXX2pxNGc0ajllMUtyT1o5NEFKSFVtQUQ1QmFGc0hrMG8wcnZtdzFIbDhway10UElkMTBBUG53MVpRdnAwd3BHZXZoUHlKemdUUXpMTWVKekVnQ215VEo2VkthMG83dnBkX3JMQWdtN1NsN0dyRDNmOWlKWVdDNWxUOFlITGtrUkZ0a0RLTExn?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5257270",
-    "name": "Larry Porter IV",
-    "team": "Kansas State Wildcats",
-    "team_short": "Kansas St",
-    "abbr": "KSU",
-    "color": "#330a57",
-    "alt": "#e2e3e4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png",
-    "pos": "WR",
-    "jersey": "18",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5257270.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5257270/larry-porter-iv"
-   }
   }
  ]
 }
