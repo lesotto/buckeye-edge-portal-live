@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "bbfeb8afbc4c36e4",
+   "type": "news",
+   "player": "Nainoa Lopes Becomes",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nainoa Lopes Becomes First Cal Football Transfer Portal Declaration",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORl9VT1h6QzBVYWxLdHlqZFREZzQ2ZFRNeXgxR0k2dUo1T1NnVlpndnpCWmVBRG5VS2lNUGQ5c215TnpWVmdFNmVOaVBOU0FjS1JPcXpRb21RTlNVWDRwRzBJLXN1NnhlY3hicWtlQWFIU2NJc1pSS3ZTcDdHb3hfM25NOUloOENLUUt0dnVCWVlCOHFQYi16a0xsVlQ4WGhKYnRDdlp5WVljNEl6NHplSDA5OU1FMWVXbGc?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T16:00:25.000Z",
+   "first_seen_at": "2026-12-06T16:07:29.691Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORl9VT1h6QzBVYWxLdHlqZFREZzQ2ZFRNeXgxR0k2dUo1T1NnVlpndnpCWmVBRG5VS2lNUGQ5c215TnpWVmdFNmVOaVBOU0FjS1JPcXpRb21RTlNVWDRwRzBJLXN1NnhlY3hicWtlQWFIU2NJc1pSS3ZTcDdHb3hfM25NOUloOENLUUt0dnVCWVlCOHFQYi16a0xsVlQ4WGhKYnRDdlp5WVljNEl6NHplSDA5OU1FMWVXbGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "fbd5614044f7a1b6",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arkansas Football Transfer Portal Live Tracker",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnp4Y1ZNSVM4VHFETTJhRGpFLXo4NDZUdzZMdS15TnZIMU9Xakk0dlFFdHpKSmc5ckJQLXAzU21aakFuX1dTV3lRRTR0UFl4T2pTQzdwLTRDMkVHYmxjbldWQXF1cW1tZU1SUzdjMEZ1WFRzN2kzM1I2dW1XenRjT3QwOU9jZ3d4MG9tX0doczZ4TURDdXBsR2VrSQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T13:32:59.000Z",
+   "first_seen_at": "2026-12-06T16:07:29.691Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnp4Y1ZNSVM4VHFETTJhRGpFLXo4NDZUdzZMdS15TnZIMU9Xakk0dlFFdHpKSmc5ckJQLXAzU21aakFuX1dTV3lRRTR0UFl4T2pTQzdwLTRDMkVHYmxjbldWQXF1cW1tZU1SUzdjMEZ1WFRzN2kzM1I2dW1XenRjT3QwOU9jZ3d4MG9tX0doczZ4TURDdXBsR2VrSQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "34a35743ad13f2f6",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "5-Star Big 12 QB makes decision on college football future amid transfer rumors",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81TTVYSlFSNDF3cTcydE5uX0xjQWw3bENyUmYwMTU2T29NR19qUHdodTFOMDVOOURkeDc3eDlzOVJEZmh5clM0eTJ3YWhGNjItWlV4YURaNG15clNCWlRpaEpjcU5QVVVIc2ZBREhjMUhIMjhiOVhj?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T03:30:00.000Z",
+   "first_seen_at": "2026-12-06T16:07:29.691Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81TTVYSlFSNDF3cTcydE5uX0xjQWw3bENyUmYwMTU2T29NR19qUHdodTFOMDVOOURkeDc3eDlzOVJEZmh5clM0eTJ3YWhGNjItWlV4YURaNG15clNCWlRpaEpjcU5QVVVIc2ZBREhjMUhIMjhiOVhj?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d76c5e1f5c1865dd",
    "type": "withdrew",
    "player": null,
@@ -10100,7 +10169,7 @@
    "player": "Michael Clayton",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers Football CB Michael Clayton set to enter the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazhKeEhKSnN2MmtvNXNZc1luZm91d1VDdlJneGRid2JuZmFPTlJnOGRqVTF0UG4wbXNtbFRwTkdrVnVxTFdHWmlUZ3p5WGtzaFVIQm4xUG52TWNDcWlISDdQZUhORmluRTNkMUhIaEg0Z01PajNvZEJnRTBVV3hZWGNqRjFvZjc5dUpqaF93RUk2cVRMUWpKZDFsaUgzR0NCWEpHbDFNSk02N2M1R285bw?oc=5",
    "outlet": "On3",
@@ -10113,6 +10182,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazhKeEhKSnN2MmtvNXNZc1luZm91d1VDdlJneGRid2JuZmFPTlJnOGRqVTF0UG4wbXNtbFRwTkdrVnVxTFdHWmlUZ3p5WGtzaFVIQm4xUG52TWNDcWlISDdQZUhORmluRTNkMUhIaEg0Z01PajNvZEJnRTBVV3hZWGNqRjFvZjc5dUpqaF93RUk2cVRMUWpKZDFsaUgzR0NCWEpHbDFNSk02N2M1R285bw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTjBkWkljRWxjb0tzdnBUUC1mcDlWdl9nRFdhSWcteW5xenpDTkkyOWM4eld1Um5OMXo4WmhvLXQzMHltNXpTa0o3YUpTRWxUX1NBTXJTZTQta2Q5M3RuSU1sNGRQeUZCVlZUempyQ1hHOU0wdG10ZU1pZGE1SU9GY09QanZ1SlMyakNwMkpR?oc=5",
      "source": "Google News"
     }
    ],
@@ -14115,6 +14189,11 @@
      "outlet": "MLive.com",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmFraldTTzlfdmtIaVlGTFJ3aDUzODRPSXdUNFZ6NmdvZG4wQ25NazVraVdOa2hITExTSV9HT1VQVUN3WDJLcG9DaEFFU0tkblJrcHNMWEVCSDJxekJkeTBMQTZ5aUUyR2xvLXF0aVpfNWNXa3htMmZPeWI4RUdUNDJ2THd2Rm5obDVmdzZyR1lHV3JfdXk3ekE4anhkelVVa01vbUl4ZEFpRG1CbTVN0gHDAUFVX3lxTE43RDNRdGNRU2c0UzlqXy1GRWxoMzNRSVhBdVhDcFhYX0lic3BvbGttQk41am9oQUxnVUV4TUdFaHhyRkhSRmR4V3BseUhBZjdZb2hDd1ZTb2xCcWNJcGpUdVExOGRqaDl1SGo3STdUNW53dlluYk1LRW1zalRuWnVpaVRzemZtMEdrX210bmUtS2RZbGdKY3hTLWsyXzRjcFhrOV9sdmdTUWJpeFh1TkhBYS1YVExRYUpzcEdNMUZ3STBzMA?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTR3ck81QlhpY0JzeHpmaWtRamcyT25kU2szczB0ajdRemhkM0V3VllzQTJVVHFnTHpMbGdZV1g1cXhXd2JhTnlzVF9DY0FRVW9uZzA2TlBwYjZPUEExMm1OeEVacHR2Tko1M1hFTzFpY3BDcWlZRnRfUVdvajh4NVZpWkxpZGdaZi1kZ3o1d3NuSTNlYVM1WUtCV3pKR2xTdW5OcENn?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -14811,6 +14890,11 @@
     {
      "outlet": "Merced Sun-Star",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XNXFSYWxqTGFwR2JGcjNnUzh6bFo3c21uNm1UOXFmdWNuTnU2clZKX3hvTWk3MnpTRFZXdkZGZDFIWk9UaWR3bkY3VjcyUkN3eG1ITnhScXZtS2cxMUVZVWhwQUFCYlFGYnc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYno3UGpKdE9oNXFIMTZjNkhPOFBRSXgyTXhzVG5mWVBFbGZYd09IbWZKLUFLdlcwS0ZoOUhqZS1NX2k2cFF2YW5NSndUMU1NZUhobWxHQ2RHOEhOMTIwT0YyUmxSd0hBcDRNcVVZYV8yRENLSkRBeXk0azdCLS1WZG81WElFSXppbzRlRHZ3YUktQjFOdjFkcnhpOXRqVHBS?oc=5",
      "source": "Google News"
     }
    ],
@@ -15597,6 +15681,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/stanford/article/fsu-qb-kevin-sperry-transfer-portal-293872443/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12N196TFRfRFFIcEpZWVNQZFM2UHdNbFlHRW1HU01sa1pwbEZ2Y2tfS3Jva1JmN3dkQlEtbHEzUEFhZkdXZ05ZWkxvVmczTl9jRzROejFqajdJSjkyMm92OXlQaTZuMHhKc1dtSGV6R2dxRGJwSWp6Q2NuLVk?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18741,75 +18830,6 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYUg4VDlSa1VPUlpfVzlwejhBdXpHelNvUHlDc2hwWktKTG1ZajRSaG9UcWhVaDdvTV9LX2ZwQzBxcml6MFo0VFBwckwwZUs1cEFNanlPR3FHZHBlNEp5bS12U2VzMzJsZUNnTlFvUW9BY1NKcnpSX2F4dmFMVUJ5UERaU2VUZkg5dUV1Tk1UTkRubU82UkFFdEJxeTNULV9CTURxVVNUSGF3MUFJZnFoNXpuSFJVUlcyUDY2b2llQ1EtMVJYaW1QVE5UUEYyTVZJUkFkUkxtRDh6VzF6R1VTMU5qaw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d1c9aa2b300b6a94",
-   "type": "news",
-   "player": "Legend Bey Time",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Legend Bey's Time as a Buckeye Appears To Be on the Rocks As Rumors Surface",
-   "url": "https://sports.yahoo.com/college-football/articles/legend-beys-time-buckeye-appears-222909351.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T23:44:33.868Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/legend-beys-time-buckeye-appears-222909351.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "46ad6f4b107a5938",
-   "type": "committed",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "UW Football Recruiting: 5-Star Wide Receiver's Commitment Still Not Secured For Washington Huskies",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVGRCQ3Y3dkVyT2xmVVVPMmNNQnRhaF94Nnd0bFNfR1ZJS004MDlsY0VsYmFxRGp6dWl1aVQweHZYdHpLWkN6NHRyb2phUENBbFJKc3NsUnVBbWdHeXB0NTF3bERuRThkTXhGS0ZNRzVmYmRGaEJfVDlaRDFQVlg5Wm5IQVlWZ2lVbk1CRDd4d0ZZWnlnVUZ4bTc3WEFjak5fcnBWNTNZNEFMSVhLRTZqRWZOU1d5cWtMR0RaOTdidUtHNHUxazR5eGh3WldsblJ2NXlFTkltU0xQVnpVOGl0bUxkOUc?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:17:36.000Z",
-   "first_seen_at": "2026-12-03T23:34:34.130Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVGRCQ3Y3dkVyT2xmVVVPMmNNQnRhaF94Nnd0bFNfR1ZJS004MDlsY0VsYmFxRGp6dWl1aVQweHZYdHpLWkN6NHRyb2phUENBbFJKc3NsUnVBbWdHeXB0NTF3bERuRThkTXhGS0ZNRzVmYmRGaEJfVDlaRDFQVlg5Wm5IQVlWZ2lVbk1CRDd4d0ZZWnlnVUZ4bTc3WEFjak5fcnBWNTNZNEFMSVhLRTZqRWZOU1d5cWtMR0RaOTdidUtHNHUxazR5eGh3WldsblJ2NXlFTkltU0xQVnpVOGl0bUxkOUc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4cd236d44db0d3ba",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse Football: Orange Set to Lose Multiple Players to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmZqc0o1MDZUdWdqRTZ6M3paMThPVjExVFNKbmlRTHkxb05sZHVmTjFuS2NWUm5XSzEtdlhFSG01OXcxSWpaR1JTa3hCREFyVXFsNTg5Nkg1SUxqYnp3RkVRUzlBZXFnbFVnd3hTMzNQZENSMHFTcHdPcldVTnJGQktvcW5BMDN2Uk1HSXdSSE1na1pMbS1UbmZRRTVPTTdo?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T22:44:28.000Z",
-   "first_seen_at": "2026-12-03T23:24:33.445Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmZqc0o1MDZUdWdqRTZ6M3paMThPVjExVFNKbmlRTHkxb05sZHVmTjFuS2NWUm5XSzEtdlhFSG01OXcxSWpaR1JTa3hCREFyVXFsNTg5Nkg1SUxqYnp3RkVRUzlBZXFnbFVnd3hTMzNQZENSMHFTcHdPcldVTnJGQktvcW5BMDN2Uk1HSXdSSE1na1pMbS1UbmZRRTVPTTdo?oc=5",
      "source": "Google News"
     }
    ]
