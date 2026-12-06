@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "79e48de1fdc801f1",
+   "type": "committed",
+   "player": "Keisean Henderson",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Houston QB Keisean Henderson Announces Career Decision After Freshman Season",
+   "url": "https://trending.thespun.com/college-football/houston-keisean-henderson-transfer-portal-decision-return-2027",
+   "outlet": "trending.thespun.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T15:37:29.419Z",
+   "sources": [
+    {
+     "outlet": "trending.thespun.com",
+     "url": "https://trending.thespun.com/college-football/houston-keisean-henderson-transfer-portal-decision-return-2027",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5159035",
+    "name": "Keisean Henderson",
+    "team": "Houston Cougars",
+    "team_short": "Houston",
+    "abbr": "HOU",
+    "color": "#c8102e",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "pos": "QB",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159035.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5159035/keisean-henderson"
+   }
+  },
+  {
    "key": "0e2adb86e052d4b7",
    "type": "news",
    "player": null,
@@ -18774,29 +18811,6 @@
      "outlet": "@mountaineersfandom.bsky.social",
      "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n3mlkuelaa25",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "c1be9ee4635c72b9",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games",
-   "url": "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T22:41:46.000Z",
-   "first_seen_at": "2026-12-03T22:44:33.450Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
-     "source": "ESPN News"
     }
    ]
   }
