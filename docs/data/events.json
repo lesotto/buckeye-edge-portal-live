@@ -1,6 +1,103 @@
 {
  "events": [
   {
+   "key": "2a92b20e6cdf6c05",
+   "type": "withdrew",
+   "player": "Devin Sanchez",
+   "position": "CB",
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Devin Sanchez, Jay Timmons expected to return to Ohio State",
+   "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/05/ohio-state-football-sanchez-timmons-return-2027/93109133007/",
+   "outlet": "buckeyeswire.usatoday.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T02:27:03.076Z",
+   "sources": [
+    {
+     "outlet": "buckeyeswire.usatoday.com",
+     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/05/ohio-state-football-sanchez-timmons-return-2027/93109133007/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141635",
+    "name": "Devin Sanchez",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "CB",
+    "jersey": "6",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141635.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141635/devin-sanchez"
+   }
+  },
+  {
+   "key": "8af7b5b7d15795f5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Mike Elko's Defensive Rebuild Continues With Another Portal Departure",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWpWUGRJUlNWWjRmdlN1ZFZYQXR2STg2aFdhbm5CNU9WTXVnS3kydFdTZlpOSHNKLVBfNzVzdFNnaklWNHlFb0prY1IyMGhkVmtvZ1VUaG5MMDNjNVRremxQS0JOYXhoZXUyQnp1UzFrMV9ITW5TYzVTOGlncFktekJNWHJ4MFVKTkQyQnFDX1B0MGJGb0JvU0s0M2g0WThDcER4a0tvcw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T23:00:42.000Z",
+   "first_seen_at": "2026-12-06T02:27:03.076Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWpWUGRJUlNWWjRmdlN1ZFZYQXR2STg2aFdhbm5CNU9WTXVnS3kydFdTZlpOSHNKLVBfNzVzdFNnaklWNHlFb0prY1IyMGhkVmtvZ1VUaG5MMDNjNVRremxQS0JOYXhoZXUyQnp1UzFrMV9ITW5TYzVTOGlncFktekJNWHJ4MFVKTkQyQnFDX1B0MGJGb0JvU0s0M2g0WThDcER4a0tvcw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e550538126e201dd",
+   "type": "entered",
+   "player": "Bryson Washington",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn RB Bryson Washington Announces Intention to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN05JNERyZnlSX3RCM1lTd0hwNVNvU1dOTWtSekROQ3Qwei1WaFFyNmtkU0hVLW9FYkJTTURQU0NNcWQ0RTNhVVhkbTJWcjVmY2Q1NjdybC16R2Y0bkw5TUxpMTN6MGlUSlZMWnZsZ0drZW54TVNjSE5OVlFDN3NHTmFRV1lUX3EyMk5VckJoUWxGbk5CRFBaT2ZLaFNQTkVQOTBrQkdB?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T09:01:50.000Z",
+   "first_seen_at": "2026-12-06T02:27:03.076Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN05JNERyZnlSX3RCM1lTd0hwNVNvU1dOTWtSekROQ3Qwei1WaFFyNmtkU0hVLW9FYkJTTURQU0NNcWQ0RTNhVVhkbTJWcjVmY2Q1NjdybC16R2Y0bkw5TUxpMTN6MGlUSlZMWnZsZ0drZW54TVNjSE5OVlFDN3NHTmFRV1lUX3EyMk5VckJoUWxGbk5CRFBaT2ZLaFNQTkVQOTBrQkdB?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4954455",
+    "name": "Bryson Washington",
+    "team": "Auburn Tigers",
+    "team_short": "Auburn",
+    "abbr": "AUB",
+    "color": "#002b5c",
+    "alt": "#f26522",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "pos": "RB",
+    "jersey": "30",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4954455.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4954455/bryson-washington"
+   }
+  },
+  {
    "key": "a4c5e342a9100c09",
    "type": "news",
    "player": "Opting Out",
@@ -371,7 +468,7 @@
    "player": "Knights Antione Jackson",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "UCF football transfer tracker: Knights’ Antione Jackson enters portal",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWhjczhldncyemw1S29QbDBta0UybjVzRjE2dHpKTm5XSm43bW1CeENmUEVETlhiT2d3YV84TWoyTEFIWVA4YXdfREROMEZHdWpwTHpla1pDS29saC1tTnVzb01ISmhrZTBXbXlub3FKSVYzX0U3MXF6cWExWlJXQ000d2J1TV85aFpzbGxfYmxzSEpxcDZ0dVpySGlDTGh0eWc?oc=5",
    "outlet": "Orlando Sentinel",
@@ -384,6 +481,11 @@
     {
      "outlet": "Orlando Sentinel",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbWhjczhldncyemw1S29QbDBta0UybjVzRjE2dHpKTm5XSm43bW1CeENmUEVETlhiT2d3YV84TWoyTEFIWVA4YXdfREROMEZHdWpwTHpla1pDS29saC1tTnVzb01ISmhrZTBXbXlub3FKSVYzX0U3MXF6cWExWlJXQ000d2J1TV85aFpzbGxfYmxzSEpxcDZ0dVpySGlDTGh0eWc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVU9JZW5Qc2FEZzFrMUdJdHJWREphclpMTTRWUFoxWENCUk5zSC1kYmdqcndVelBOR1gyMFFtTFRHTk9RaktfRUpyNUJXNjlLT0JxNjMxM2xya2JIQVB0dnB1NXdYM3hVQ2xYQ2xDV1ZuMzhzQ2MzVjZpWTNmU1M1cjlUY0djNm5xSUtITkRDSFNkY2dDUHZ2UlFIYWZaYTJTTVRRY3lB?oc=5",
      "source": "Google News"
     }
    ]
@@ -18688,100 +18790,6 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGxiOFRyckFzT1lQbXdrNnpkZUZ5R0Y5VXdURFUtS3dWNkhITnU3UFBMVW1JVVIwM1dsM2l6UWFRclV2eVRVNVNRS19hZEtBQlU0Q1BLd1Yydm52NnFyZmRpWlRlRnRmbWFZLVR5MUIzVWplVDRycXYyakZWMjRfZjVnVW9aTW42dnY2LTRVRQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2a5df2b9001d05e6",
-   "type": "entered",
-   "player": "Nick Saban Only",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Nick Saban's Only Legacy Recruit Enters Transfer Portal After Being Dismissed by Kalen DeBoer Over Multiple Arrests",
-   "url": "https://www.essentiallysports.com/ncaa-college-football-news-nick-sabans-only-legacy-recruit-enters-transfer-portal-after-being-dismissed-by-kalen-deboer-over-multiple-arrests-dre-kirkpatrick-jr/",
-   "outlet": "essentiallysports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:34:15.527Z",
-   "sources": [
-    {
-     "outlet": "essentiallysports.com",
-     "url": "https://www.essentiallysports.com/ncaa-college-football-news-nick-sabans-only-legacy-recruit-enters-transfer-portal-after-being-dismissed-by-kalen-deboer-over-multiple-arrests-dre-kirkpatrick-jr/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "EssentiallySports",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUkpWcjd0Mm1PTmFXa0lhcWlCS2JFNzlKRTdnbjBMeFVubE9yMzNTSENXc29DSjMwUllUVDA1UVdUb3NqdTJSUFFsSWMxRkF3VFdkbXZDMnNhdFJab0tNU1FWeFV6QlZ1bl9aWmlWLWhsMGo1R0hRX213Qk9kdTNQSWdVLUdaVkN5N0pYdnppRnFDQjFSNXNFQzVlb0FHSWdZVkJTWjAxa09pRGY1SUdJWkF2OHR0V0tDQ1JuNXYycTlsdDE5emlJTl9OQVdkRHkzODFhcU4zOVB0Q2RKWXJ3cGl3TENjXy00LV9weXRSOUhjc0F6WWNUVXFMQUZ5SVRHOUxGa004WmZpQ1Y3eXYxS2c3WW9Sd25YOHRSVmFRbEI?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNajI3SGI2SnhqTGc4SlgtbGZGUzZVaEs0RHM5djRoX2RSYUpYODlhYTlmbm43SnF0TDUyeUdpV0xvb3RVLUNFXy1DdldEUy11Slg1T0NGNE1XNWtNbkdkajV1WTYxeDlTMW5tSHpqak00YkxTZ04zNUk3N0FsYXh4aXlWei1ialZBbDl5TXo1ZW5telVwb0RNNkhYVnU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/college_football/articles/nick_sabans_only_legacy_recruit_enters_transfer_portal_after_being_dismissed_by_kalen_deboer_over_multiple_arrests/s1_17730_44657884",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c04adff3a4f61d9d",
-   "type": "entered",
-   "player": null,
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Auburn running back enters the transfer portal after one season on the Plains",
-   "url": "https://www.al.com/auburnfootball/2026/12/auburn-running-back-enters-the-transfer-portal-after-one-season-on-the-plains.html",
-   "outlet": "al.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-03T19:24:15.247Z",
-   "sources": [
-    {
-     "outlet": "al.com",
-     "url": "https://www.al.com/auburnfootball/2026/12/auburn-running-back-enters-the-transfer-portal-after-one-season-on-the-plains.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "AL.com",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2pwOFYwOHJEUVlQRUt4TVVaUXpnR1k4cy1qblZRX2pEYlBSeTFHbjJpbEdtbkZHN1pxU1NhM0RQSF9mSWNPRmR6YkRzZ3J5b3hlazZ2aDBJLWxRN2NvSENJdmJTXzYwTEFEZ0JkcXlvdzByZXhiYnBrQnhKSm51M1Q0RVRiSXlzbUdUR19ld3kwOVJRLVNhckNYT2FPcnBlaFU2QjZMUzZoNjhYTUdNakRscVFUWlVUam0zUmV0MTdMQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtnajcxbWZFSmd4ODFZVHRhaHFpa3FwMS1ORzltNG9uQkVRUXRpekE3Rk82WEhvZndXWURBX0trdHllRzg0a2ttODl5YU8yZ05TVTRtcnZObWZUTHdKOEk1VFpXLWZMbHJpNVRGS1FLZ29pRTI3akF3d0RsTHZmOW1aT1UzYS16NnQ1bzRZcTFIdjJwc0NzeUt4bXFwejhTeDRZ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5d73a3d57b58a4b2",
-   "type": "entered",
-   "player": "Boobie Johnson",
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse WR Boobie Johnson will enter name into transfer portal (report)",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOEFrM3VROUEzc0RDdzFVVzR6a09ybUViWjZ1U0hpOUF6dlZ5Rm44X2w4Ul96MEJ6RkJUbW5MWUFnSTR5V0hsaHBNRlZCMGpDUGZ1dXRDdXBLSUlIWFFmc0RCOVBxM3l0ZHpqNF9wbVFESXpPQURLWkNHMktNOHdGRFkwLW5IVU5Ta29DT1N5a1NHZDRUUnBlRjV4Tmd1ZkdBbFR6UmhvYlllZVk4dDJDVVhvVmdoaktra2JhUHZ3ZFA?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T19:08:00.000Z",
-   "first_seen_at": "2026-12-03T19:14:15.531Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOEFrM3VROUEzc0RDdzFVVzR6a09ybUViWjZ1U0hpOUF6dlZ5Rm44X2w4Ul96MEJ6RkJUbW5MWUFnSTR5V0hsaHBNRlZCMGpDUGZ1dXRDdXBLSUlIWFFmc0RCOVBxM3l0ZHpqNF9wbVFESXpPQURLWkNHMktNOHdGRFkwLW5IVU5Ta29DT1N5a1NHZDRUUnBlRjV4Tmd1ZkdBbFR6UmhvYlllZVk4dDJDVVhvVmdoaktra2JhUHZ3ZFA?oc=5",
      "source": "Google News"
     }
    ]
