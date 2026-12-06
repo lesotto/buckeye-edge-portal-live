@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "802377cad26c5f74",
+   "type": "entered",
+   "player": "Nainoa Lopes",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Cal QB Nainoa Lopes Plans to Transfer",
+   "url": "https://wisevoter.com/world/us/ca/berkeley/2026/12/06/nainoa-lopes-cal-football-transfer",
+   "outlet": "wisevoter.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T16:57:30.936Z",
+   "sources": [
+    {
+     "outlet": "wisevoter.com",
+     "url": "https://wisevoter.com/world/us/ca/berkeley/2026/12/06/nainoa-lopes-cal-football-transfer",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5291095",
+    "name": "Nainoa Lopes",
+    "team": "California Golden Bears",
+    "team_short": "California",
+    "abbr": "CAL",
+    "color": "#041e42",
+    "alt": "#ffc72c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+    "pos": "QB",
+    "jersey": "18",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5291095.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5291095/nainoa-lopes"
+   }
+  },
+  {
+   "key": "06d59d2d6f9c04a5",
+   "type": "news",
+   "player": null,
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Football Transfer and Roster Tracker - Another edge out the door",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVF4RHBuOWJSUnZpaGxVT2VpUTltMDJ1QzROSFd1Y2NYQmhseC1TNjRGNXpTN054LUNOcDA3Ym9xRzROTTZKbnBQTkZrNWJQZE1kODNkeGhzTDNWbDFrZVk5VGlBS1ZWT3J1UlhEZEd0RWNIcFpnRko2QUxSNlJ4UVFTY1VjT3JGbjQwc1Rramc5enZPamFXbFhGVXAwbkF5b3Q2MU1PQkVQTGNGdUJMSnJLSTM2QQ?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T17:30:00.000Z",
+   "first_seen_at": "2026-12-06T16:57:30.936Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVF4RHBuOWJSUnZpaGxVT2VpUTltMDJ1QzROSFd1Y2NYQmhseC1TNjRGNXpTN054LUNOcDA3Ym9xRzROTTZKbnBQTkZrNWJQZE1kODNkeGhzTDNWbDFrZVk5VGlBS1ZWT3J1UlhEZEd0RWNIcFpnRko2QUxSNlJ4UVFTY1VjT3JGbjQwc1Rramc5enZPamFXbFhGVXAwbkF5b3Q2MU1PQkVQTGNGdUJMSnJLSTM2QQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b181a440bbd40e0b",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "First Two Buckeyes Headed to the Transfer Portal | The Buckeye Weekly Podcast",
+   "url": "https://podcasts.apple.com/podcast/id1268657199?i=1000805907593",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T00:00:00.000Z",
+   "first_seen_at": "2026-12-06T16:57:30.936Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/podcast/id1268657199?i=1000805907593",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "2840c704741812af",
    "type": "entered",
    "player": null,
@@ -472,7 +555,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Indiana QB Recruit Enters Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWGtrU2NRX0V4SXpSZloyRlVhUTZjVXE1S0g0a0ZpNHdXUGRiWFFuZmNUcm9QeUdhcTU4a2FIQVF2cmRCNUIxQ3I0M1Ywc1F3MllXN2VYb2JQUXpOd3ZuUzhNSGx4QlFYM000cjl6d0pfY2JyVnZPMDd5MzVLUVEwQWY1Z21hYURmRVBNeXFLc1luM1ZSODdQZWNDMzJJMGlkemZNSmliSlBrbHl0?oc=5",
    "outlet": "heavy.com",
@@ -491,6 +574,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/indiana-hoosiers/former-indiana-qb-recruit-enters-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFl5YTkyOHZwT0NfeS02bGQwRXJ2QVI2N21PYU1MM3MwVWhYU3dwY0g2QzEyVHA4UU1NMjZNNWlkMHpmRnFyNlBCdmswWVNrdERNQjNrNWVYYnE3aXBGQTNtbWJWbGVlYzNXSGg2cVFqajJ2Nk9hdW9sYTl3SDVWclUxQWFjMy1MU2ZpeExENDMzdmZ0U0E5Vg?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18748,75 +18836,6 @@
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYmZOYTdkeXRiZk11MDJIcy05eGk2MG43eERDQjNEWkx2TzRvWFFMeURMdzFnWThHRExtQUdMMmZyS3M3LW9YQzhpYVNKZGZOWDR1Nmx4el9fN2pIZHpNRU5VYXN6cTd6dFdIbEZnRlFVbFVYVFZEOXZYVkI5SUtfaw?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c57f58f1a89af541",
-   "type": "news",
-   "player": "Kirby Smart Reveals",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Georgia’s Kirby Smart Reveals Expected Major Roster Losses Before SEC Championship vs. Texas",
-   "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-football-news-rumors-kirby-smart-signing-day/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T00:14:33.205Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-football-news-rumors-kirby-smart-signing-day/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "a87a70d4e8566961",
-   "type": "entered",
-   "player": "Versatile Vanderbilt DB",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Versatile Vanderbilt DB to enter transfer portal, per report",
-   "url": "https://www.saturdaydownsouth.com/news/college-football/versatile-vanderbilt-db-to-enter-transfer-portal-per-report/",
-   "outlet": "saturdaydownsouth.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T00:04:33.969Z",
-   "sources": [
-    {
-     "outlet": "saturdaydownsouth.com",
-     "url": "https://www.saturdaydownsouth.com/news/college-football/versatile-vanderbilt-db-to-enter-transfer-portal-per-report/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "c6a38046d5b79436",
-   "type": "committed",
-   "player": "Kirby Smart Reveals",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Georgia’s Kirby Smart Reveals Expected Major Roster Losses Before SEC Championship vs. Texas",
-   "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-football-news-rumors-kirby-smart-signing-day/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T00:04:33.969Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-football-news-rumors-kirby-smart-signing-day/",
-     "source": "Perplexity Search"
     }
    ]
   }
