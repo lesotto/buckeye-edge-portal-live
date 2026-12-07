@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "e01344160a17ed7c",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "From $40 million-plus to under $20M, this is how much every 2026 college football playoff roster costs",
+   "url": "https://247sports.com/college/transfer-portal/article/college-football-playoff-roster-cost-miami-notre-dame-texas-293991555/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T00:28:02.288Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/transfer-portal/article/college-football-playoff-roster-cost-miami-notre-dame-texas-293991555/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "7809a5cc3602e1f3",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Tracking the trends: is this light 2027 prep signing class a one-off or sign for Mississippi State's future?",
+   "url": "https://247sports.com/college/mississippi-state/article/coach-jeff-lebby-2027-bulldog-football-recruiting-mississippi-state-294026752/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T00:28:02.288Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/mississippi-state/article/coach-jeff-lebby-2027-bulldog-football-recruiting-mississippi-state-294026752/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "1eec8c3a7b9251a8",
    "type": "committed",
    "player": "Zavian Chones",
@@ -753,6 +799,11 @@
     {
      "outlet": "Sacramento Bee",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TdnEzbnFUbjJ0ZWMyd3RIVlpiVnhHOFBvM3VwYzRQVGVxN3BINE5CUU53VERrUmFCV2Jrc3Ewa0hsTzZvcmF2dFVIcUwyVHY5dkJ0M0JlX0NwZm5MRVJPdw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Maize n Brew",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnZaaEZ4WWg2b2ZsR3RsQ0M0UWREVTRIRGNRWkN1STlYcGRMUkw5MTNtYzdiSm9ZdXVUTVRCanU2YXFwZWZqWUJnd0RFZUpfOHUycUQ2N3dMQ0VOX0hPdkJwckNCV3ZjajkwdjR6b2pDNFk5OVdEQU4zSlo3U2V0ZnN2QWhUbHprVWZBc2R2SGpfVEIzUXZhZWd3VGowZG9nelBTVkVnNkt2RTVSbFYtbkNseEs0U00?oc=5",
      "source": "Google News"
     }
    ],
@@ -18812,52 +18863,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/wrap-signing-day-news-details-130100067.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "92c8ac4ccd917497",
-   "type": "news",
-   "player": "Dawn Plitzuweit",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Dawn Plitzuweit talks portal success, replacing Amaya Battle",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbmNlTUhzZnlDQjhyZTZYTlZ4QmhELXBKaHhPaXpfNS0tcTB6VVphRy0yN0ZWV25VOFZabFFtVkRFdHowOE5ZZ21HSlhwRnozX0E0Z25GRVBRSEM3OHNxbk5uSlV0c0dfa3NybmJmaDZTYlB5d1dZNTJPdmFVMi1RckNRTDUwNk1Xam5yNEpKM0F5akRjUXNPNkp0UG5yYUpEYm5NWHdhbGlrWUdIWVJqSFZUMFNSLUtDclhYbzR2OENza2tSeGdMUjNhQzdNSmRhUXdPVU9KV09FaWxUSjlEMzlYaE52S0p1MDJ3?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T18:25:00.000Z",
-   "first_seen_at": "2026-12-04T12:55:08.171Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbmNlTUhzZnlDQjhyZTZYTlZ4QmhELXBKaHhPaXpfNS0tcTB6VVphRy0yN0ZWV25VOFZabFFtVkRFdHowOE5ZZ21HSlhwRnozX0E0Z25GRVBRSEM3OHNxbk5uSlV0c0dfa3NybmJmaDZTYlB5d1dZNTJPdmFVMi1RckNRTDUwNk1Xam5yNEpKM0F5akRjUXNPNkp0UG5yYUpEYm5NWHdhbGlrWUdIWVJqSFZUMFNSLUtDclhYbzR2OENza2tSeGdMUjNhQzdNSmRhUXdPVU9KV09FaWxUSjlEMzlYaE52S0p1MDJ3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "008a81d59846bcfc",
-   "type": "committed",
-   "player": "Nate Carson",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Four-star OT Nate Carson explains UGA commitment on National Signing Day: 'It's the No. 1 team in the nation'",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd29GNjVPcEdyMjBndVRSZlJDakF6MEItOGJkWWVyV3FTb0lWMks1VW5qYVNpSnF2MHRlVUI0SEg2UmcwU0hoMXFYYnBpNHR2VmY0Vmp4cTlXUXBNSUlrenN1WDJmT0RLbHVuNUpxeFZ2bGhOdmpiWU9ucnp0MEVGb2JBRVhQOVdzM19WVWdPMHQ1V0VtZVRQUXpCZjE3em5XS2k1dVFBVQ?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T13:04:00.000Z",
-   "first_seen_at": "2026-12-04T12:45:07.916Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd29GNjVPcEdyMjBndVRSZlJDakF6MEItOGJkWWVyV3FTb0lWMks1VW5qYVNpSnF2MHRlVUI0SEg2UmcwU0hoMXFYYnBpNHR2VmY0Vmp4cTlXUXBNSUlrenN1WDJmT0RLbHVuNUpxeFZ2bGhOdmpiWU9ucnp0MEVGb2JBRVhQOVdzM19WVWdPMHQ1V0VtZVRQUXpCZjE3em5XS2k1dVFBVQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
