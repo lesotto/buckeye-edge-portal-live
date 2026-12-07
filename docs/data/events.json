@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "1c267fc3864c14c7",
+   "type": "committed",
+   "player": "Jarrid Williams",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Twitter reacts to Jarrid Williams commitment to Miami",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmFZd3pRb2xONmNCX3ZfRkZLWjRycmg0dDl2Q0dXbGZOaDQ2YjNHZVdVdlJJQUowdmJmYzlxT0RCRmQ3c1hfdDJ4WFA1eDZGckdsVm00bko4NTllazY4azgtbXoyS29jcWtqNVUtNjFfYnR5SFRFSWVfa3c4WGxxNXliR1AxNFY1NkNneUZ3OXhyNFduUjRLZGFYX00zWGV1YzVyV21FSTNDQzFyeGNmRGxjdjBXWVJyM2NQMmpuWngzWmdZamkzU2IwTElvSU9FUWpGU1N2bGRLYzJMeWYtQ1JISVhpT1pr?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T02:37:30.000Z",
+   "first_seen_at": "2026-12-07T04:38:02.180Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmFZd3pRb2xONmNCX3ZfRkZLWjRycmg0dDl2Q0dXbGZOaDQ2YjNHZVdVdlJJQUowdmJmYzlxT0RCRmQ3c1hfdDJ4WFA1eDZGckdsVm00bko4NTllazY4azgtbXoyS29jcWtqNVUtNjFfYnR5SFRFSWVfa3c4WGxxNXliR1AxNFY1NkNneUZ3OXhyNFduUjRLZGFYX00zWGV1YzVyV21FSTNDQzFyeGNmRGxjdjBXWVJyM2NQMmpuWngzWmdZamkzU2IwTElvSU9FUWpGU1N2bGRLYzJMeWYtQ1JISVhpT1pr?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "0277ac008cb3e4e4",
    "type": "entered",
    "player": "Trevaughn Martinez",
@@ -1832,7 +1855,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Kyle Whittingham fired at Michigan, Wolverines to skip bowl game",
    "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/06/ohio-state-football-kyle-whittingham-fired-michigan-bowl/93115840007/",
    "outlet": "buckeyeswire.usatoday.com",
@@ -1845,6 +1868,11 @@
     {
      "outlet": "buckeyeswire.usatoday.com",
      "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/06/ohio-state-football-kyle-whittingham-fired-michigan-bowl/93115840007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "bradenton.com",
+     "url": "https://www.bradenton.com/sports/article318424189.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18882,29 +18910,6 @@
      "outlet": "@livepowerrankings.com",
      "url": "https://bsky.app/profile/livepowerrankings.com/post/3n3u2nc64mr2p",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "6eb00c6d2dc04281",
-   "type": "entered",
-   "player": null,
-   "position": "K/P",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse football’s punter says he will enter name in transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1EwSTZya0FQa3Mza1NvbXVoWGhlNDJfVEdqd2xtRHByRDBfSER2Y01JYVFOeFZ3ZWo5clNKVEdsUl9tbUl0RnNrSjdLRmFJMlVGYWF4YlJDd09OdGZuSk9aWVhJaVRUcEdvbmZFRjVLd29NOUpJd29XT3VYaTB6MnVrS3Z2Tm9mMmV1MElocGNfZWpxYlVlLVFvbGIzeXZac3RiNjZPLVlEOXhNMVhFN1h5TVZ4bW9uekpkXzZB?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T14:50:00.000Z",
-   "first_seen_at": "2026-12-04T15:05:21.598Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY1EwSTZya0FQa3Mza1NvbXVoWGhlNDJfVEdqd2xtRHByRDBfSER2Y01JYVFOeFZ3ZWo5clNKVEdsUl9tbUl0RnNrSjdLRmFJMlVGYWF4YlJDd09OdGZuSk9aWVhJaVRUcEdvbmZFRjVLd29NOUpJd29XT3VYaTB6MnVrS3Z2Tm9mMmV1MElocGNfZWpxYlVlLVFvbGIzeXZac3RiNjZPLVlEOXhNMVhFN1h5TVZ4bW9uekpkXzZB?oc=5",
-     "source": "Google News"
     }
    ]
   }
