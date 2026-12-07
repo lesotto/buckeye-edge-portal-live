@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "7458c24cb3969c58",
+   "type": "committed",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ben Murawski Accepts Invite to the Senior Bowl",
+   "url": "https://roundtable.io/sports/ncaa/michigan-state/football/ben-murawski-accepts-invite-to-the-senior-bowl",
+   "outlet": "roundtable.io",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T01:18:01.584Z",
+   "sources": [
+    {
+     "outlet": "roundtable.io",
+     "url": "https://roundtable.io/sports/ncaa/michigan-state/football/ben-murawski-accepts-invite-to-the-senior-bowl",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e1ef92f415f17174",
    "type": "entered",
    "player": "Hardley Gilmore",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Kentucky wide receiver Hardley Gilmore is entering transfer portal again",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFVWlN5UkJpamFVci1zckNUODRyZURwaWp3aWtaU1ZSN0wxdUxFMEJOeGM4bm5tYWVSeDc0dWpyX3M3ZmFlYlRtUmVrZEtiZWtwQWxrU0JRVC00aVYybkNmemR1ci0yRWoxZ1FEdy03TnRyd0tmWDRJbXNsMEE1M3FKR2pINUQtaW5zVUk5b2NJdnJCQktVQjViSWY3TTND?oc=5",
    "outlet": "On3",
@@ -20,6 +43,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFVWlN5UkJpamFVci1zckNUODRyZURwaWp3aWtaU1ZSN0wxdUxFMEJOeGM4bm5tYWVSeDc0dWpyX3M3ZmFlYlRtUmVrZEtiZWtwQWxrU0JRVC00aVYybkNmemR1ci0yRWoxZ1FEdy03TnRyd0tmWDRJbXNsMEE1M3FKR2pINUQtaW5zVUk5b2NJdnJCQktVQjViSWY3TTND?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/kentucky-wildcats/news/hardley-gilmore-transfer-portal-kentucky-football/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18854,29 +18882,6 @@
      "outlet": "reddit.com",
      "url": "https://www.reddit.com/r/OhioStateFootball/comments/1yc6ari/earlier_i_posted_days_comments_on_portal_ideology/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "80567766eb8c07ca",
-   "type": "committed",
-   "player": "Marcus Fakatou",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Commitment Analysis: Close up look at what Marcus Fakatou brings to the Buckeyes",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGFXU2JKdF8xdU93WDRpbFlRdDJsWGgzd2djMlcwclVCbDdqM2FhbU9MOERkN0tKTm9PdUJRajhSTU5GOEN5eEl1alZjQXBpT1A1WF9SLWp6TGs1SlpEb18wbzVLY2pkZlhQWnJ6cjZiaEQyaVItT1VGSGRlUWJSWDA3Q2E1TGhJcjBvWnI1ZVdhcjNkQ3h0LWt6b2Y4QWVYV3FHWElwQnNiRHlWdDlCLVNUXzRLRGNJWTM1clU0WTlLVElYWnd6YUZB?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T21:11:34.000Z",
-   "first_seen_at": "2026-12-04T13:55:22.012Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGFXU2JKdF8xdU93WDRpbFlRdDJsWGgzd2djMlcwclVCbDdqM2FhbU9MOERkN0tKTm9PdUJRajhSTU5GOEN5eEl1alZjQXBpT1A1WF9SLWp6TGs1SlpEb18wbzVLY2pkZlhQWnJ6cjZiaEQyaVItT1VGSGRlUWJSWDA3Q2E1TGhJcjBvWnI1ZVdhcjNkQ3h0LWt6b2Y4QWVYV3FHWElwQnNiRHlWdDlCLVNUXzRLRGNJWTM1clU0WTlLVElYWnd6YUZB?oc=5",
-     "source": "Google News"
     }
    ]
   }
