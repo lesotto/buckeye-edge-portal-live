@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "c4ba18e4800e084b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse football transfer portal tracker",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1RJUUotdHR2c3hrNHpUVHR1dGZGOUphaEY0RHNGSWZvaHRtTEhtQ1E3UzJ4cElUMGlPemVmNk1zYWlBWGhiLUd4X2RTVFl2SElQTjVzRjcyYzAyRHRSYnZfNnNEVDRFazV5S3FENUN3QnNwVWg4YVJZbHN6cGpuVjJSX2RVTVpveFE?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T01:47:29.000Z",
+   "first_seen_at": "2026-12-07T07:28:16.684Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1RJUUotdHR2c3hrNHpUVHR1dGZGOUphaEY0RHNGSWZvaHRtTEhtQ1E3UzJ4cElUMGlPemVmNk1zYWlBWGhiLUd4X2RTVFl2SElQTjVzRjcyYzAyRHRSYnZfNnNEVDRFazV5S3FENUN3QnNwVWg4YVJZbHN6cGpuVjJSX2RVTVpveFE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "6d6da3f29c582616",
    "type": "news",
    "player": "Optimism Around FSU",
@@ -18808,29 +18831,6 @@
      "outlet": "Cleveland.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzJLVDkxeUctSFNITXRfWEh3aDBaYWpMYlNHTjROaEFjVUlMTktDODRSZ3dZaWxENWxyaG83cm9yVVNDY01Ud05uanNuSTZvM0QzRjE5eDc3T3JOb2lCLTNJZjhld3BoNEN2bExoRngtaVBrYU1LNXRNN0JFNkZyblk1Yl9ranJmakRxQ2NQaWxWdW1Ibmc4M2xGNlhQS0VKa2NONk5ON1FaR09DZEVtaWtvNmNkZms?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4d273e9be53043e4",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "3 Opponents Tennessee Could Face in College Football Playoff",
-   "url": "https://sports.yahoo.com/college-football/articles/3-opponents-tennessee-could-face-205726540.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T15:45:22.224Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/3-opponents-tennessee-could-face-205726540.html",
-     "source": "Perplexity Search"
     }
    ]
   }
