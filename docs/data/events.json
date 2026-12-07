@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "23229dfaf82d713a",
+   "type": "news",
+   "player": "Real Reasons",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "The Real Reasons Why Ohio State Opted Out of Bowl Season | The OHIO Podcast",
+   "url": "https://www.patreon.com/theohiopodcast/posts/real-reasons-why-177421048",
+   "outlet": "patreon.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T05:18:01.834Z",
+   "sources": [
+    {
+     "outlet": "patreon.com",
+     "url": "https://www.patreon.com/theohiopodcast/posts/real-reasons-why-177421048",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "bc0f7d70b80d5296",
    "type": "news",
    "player": null,
@@ -1668,7 +1691,7 @@
    "player": "Mikey Munn",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers Football CB Mikey Munn plans to enter the Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWY4S1N1M2g1OHk5c0lGUlZIQklDaTNUVjNiODNPTm1YaG11alUzQ0NfbDFkeklQWTgtM1BXQTNOWFJPMGVDYWRQbWRVT1lPaUtLMm1hNm1LUUt0QXVTSzZwTTJ1SDluck5kQXQycXcyeElhWXhueDJBckt1cmVES0N3dlFfNzBrNk55bkk4T2xIY2hWU1ZEZ2tMYUxuTEZHbEcyYzlRRzEtY3IzcE1rY2dLQUoxUQ?oc=5",
    "outlet": "On3",
@@ -1682,6 +1705,11 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWY4S1N1M2g1OHk5c0lGUlZIQklDaTNUVjNiODNPTm1YaG11alUzQ0NfbDFkeklQWTgtM1BXQTNOWFJPMGVDYWRQbWRVT1lPaUtLMm1hNm1LUUt0QXVTSzZwTTJ1SDluck5kQXQycXcyeElhWXhueDJBckt1cmVES0N3dlFfNzBrNk55bkk4T2xIY2hWU1ZEZ2tMYUxuTEZHbEcyYzlRRzEtY3IzcE1rY2dLQUoxUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "onthebanks.com",
+     "url": "https://www.onthebanks.com/rutgers-football/59212/cornerback-mikey-munn-to-depart-rutgers-via-the-transfer-portal",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18887,29 +18915,6 @@
      "outlet": "@maizenbrewsbn.bsky.social",
      "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3u36gxd3l2o",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "44ce34a393f056e3",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Nebraska WR, Son of 6-Time NFL Pro Bowler Set to Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzNPTFlvaHJBejhUOE9jWVA1VVJxQksxQmNwZVZmRFliYmNGSXRVR3dFdU84VkxvTUlLbnJIa3VSQ0F5ME1OSmhoV2lVNTlTZzRSUTNhNG1KNW5vM3lELWo2X1lmNm55QzFvNGdGdU5KdlhaTGY3Y0pOdk1qUVNYdGJIRkRJMk5yTDBRVHhFZXRBRW9ONC1qVEc0TVpqRk5QWHdqVHI5WUVwbmw3a3lVLTJ3?oc=5",
-   "outlet": "Heavy.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T15:06:21.000Z",
-   "first_seen_at": "2026-12-04T15:15:22.300Z",
-   "sources": [
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzNPTFlvaHJBejhUOE9jWVA1VVJxQksxQmNwZVZmRFliYmNGSXRVR3dFdU84VkxvTUlLbnJIa3VSQ0F5ME1OSmhoV2lVNTlTZzRSUTNhNG1KNW5vM3lELWo2X1lmNm55QzFvNGdGdU5KdlhaTGY3Y0pOdk1qUVNYdGJIRkRJMk5yTDBRVHhFZXRBRW9ONC1qVEc0TVpqRk5QWHdqVHI5WUVwbmw3a3lVLTJ3?oc=5",
-     "source": "Google News"
     }
    ]
   }
