@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "2ca7a6b43016f78f",
+   "type": "withdrew",
+   "player": "Grumpy Old",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "The Grumpy Old Buckeye: On the premature end of Ohio State's season",
+   "url": "https://www.landgrantholyland.com/ohio-state-football/127621/the-grumpy-old-buckeye-on-the-premature-end-of-ohio-states-season",
+   "outlet": "landgrantholyland.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T17:08:42.798Z",
+   "sources": [
+    {
+     "outlet": "landgrantholyland.com",
+     "url": "https://www.landgrantholyland.com/ohio-state-football/127621/the-grumpy-old-buckeye-on-the-premature-end-of-ohio-states-season",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "3d1aa63de13e2723",
+   "type": "news",
+   "player": "Corner Recruiting Show",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "The Corner Recruiting Show: Auburn signs top-15 class | Auburn Live Show",
+   "url": "https://podcasts.apple.com/podcast/id1579096216?i=1000806189022",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T17:08:42.798Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/podcast/id1579096216?i=1000806189022",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "9cd53ca8dd66057f",
    "type": "entered",
    "player": "Winston Berglund",
@@ -18504,71 +18550,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUUxxMFZUeVNPeEw1UWhMNUFQVXJlTS1ESFNKd24wTGUtTDRGQXRTR2o4SUk4R0YyTk1aZjdVN1RxUTYtYjBmSUxMcE9TU0loVWh5Wlhpb20zY1JHaHhCbjZkM3RlYW5wT0MxdGxLcHF4aW5oN0ZfZENhVndYeXJPREhVVDBuX09ld2JJNW9kRERyZ2dNTGNta0VsN0M?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bd38bcc9c298ebf7",
-   "type": "entered",
-   "player": "Saquon Miles",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Offensive lineman Saquon Miles plans to enter the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjlQbXZfMUhMTEJreUF5S2NuejV2dlg0a19xeVQ2RTZYYmVDTUFiakU1ZGxzT0pMX0FNLWh6NFFDZVlYaDdlUXRzekdlNENsX1FOc05GQksxMGhrd0VjRDdGbkZ4N0VQLS0tYUlGRjhieEI3RjlwYm5kbVpTQUdfckNvcDhEbndDVmpUNGxJMkJtVnVlc2hrSkliUXZMS1A1eFAwcjhCS2xqeHIyMTFGbkx1NWp5VE1FY040?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T18:17:17.000Z",
-   "first_seen_at": "2026-12-04T20:05:40.558Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjlQbXZfMUhMTEJreUF5S2NuejV2dlg0a19xeVQ2RTZYYmVDTUFiakU1ZGxzT0pMX0FNLWh6NFFDZVlYaDdlUXRzekdlNENsX1FOc05GQksxMGhrd0VjRDdGbkZ4N0VQLS0tYUlGRjhieEI3RjlwYm5kbVpTQUdfckNvcDhEbndDVmpUNGxJMkJtVnVlc2hrSkliUXZMS1A1eFAwcjhCS2xqeHIyMTFGbkx1NWp5VE1FY040?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5294656",
-    "name": "Saquon Miles",
-    "team": "Mississippi State Bulldogs",
-    "team_short": "Mississippi St",
-    "abbr": "MSST",
-    "color": "#5d1725",
-    "alt": "#c1c6c8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-    "pos": "OL",
-    "jersey": "71",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5294656.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5294656/saquon-miles"
-   }
-  },
-  {
-   "key": "a47e7fd742b6402f",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Where do transfer portal players end up? 7 takeaways from new NCAA data",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
-   "outlet": "The New York Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T19:45:18.000Z",
-   "first_seen_at": "2026-12-04T19:55:41.296Z",
-   "sources": [
-    {
-     "outlet": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "nytimes.com",
-     "url": "https://www.nytimes.com/athletic/7837040/2026/12/04/ncaa-transfer-portal-data-dashboard-fbs-fcs-outcomes/",
-     "source": "Perplexity Search"
     }
    ]
   }
