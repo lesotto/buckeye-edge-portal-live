@@ -1,6 +1,163 @@
 {
  "events": [
   {
+   "key": "943a21edfbcb9bae",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "All-ACC Running Back Entering Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjhkQkxIRkJETnR1Q0xSS1E0ZGpCRXVkbGlFSWtIOGVUSjBvXzlCcmVYendlak42XzJUakNCYXllU0wxMG1GQURMb0hXbWVxUHhucUdteHFPV1NVd01QOV9nUHBVSVVNa29QaHNiX1dFTTJfLXlPcndkRzljczdSUHJ0bENZOGJTUU9jWWJGX2k5dw?oc=5",
+   "outlet": "heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:43:36.000Z",
+   "first_seen_at": "2026-12-07T17:48:43.104Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjhkQkxIRkJETnR1Q0xSS1E0ZGpCRXVkbGlFSWtIOGVUSjBvXzlCcmVYendlak42XzJUakNCYXllU0wxMG1GQURMb0hXbWVxUHhucUdteHFPV1NVd01QOV9nUHBVSVVNa29QaHNiX1dFTTJfLXlPcndkRzljczdSUHJ0bENZOGJTUU9jWWJGX2k5dw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "d570ae6a55c38ffa",
+   "type": "news",
+   "player": "Jo'Ziah Edmond",
+   "position": "CB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Michigan CB Jo'Ziah Edmond hits the Transfer Portal after whiffing on punch vs. Ohio State",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2dSNjJFYklpaDV6bl9HQXI2RFI3R2EyUm82VGVVMHQ3S2t6VGUyUWFLOWdrVlRDNlR5c2t5NVl3TEE1dW5VLVBORmgzQXFKQkN1aGpFWC1sc2xhSUpReGxuYUxuLWFlbHZ5c1diMzVQcjIxX29teFA2RnNxREdxaTA1czJMOFJ0UVFDdk5lelBkVEF5cVpjcUlhQ29qT2EwTGFscUlIWFMyYWY1NXpDUENHbXZ4dWM?oc=5",
+   "outlet": "Scarlet and Game",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:37:13.000Z",
+   "first_seen_at": "2026-12-07T17:48:43.104Z",
+   "sources": [
+    {
+     "outlet": "Scarlet and Game",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2dSNjJFYklpaDV6bl9HQXI2RFI3R2EyUm82VGVVMHQ3S2t6VGUyUWFLOWdrVlRDNlR5c2t5NVl3TEE1dW5VLVBORmgzQXFKQkN1aGpFWC1sc2xhSUpReGxuYUxuLWFlbHZ5c1diMzVQcjIxX29teFA2RnNxREdxaTA1czJMOFJ0UVFDdk5lelBkVEF5cVpjcUlhQ29qT2EwTGFscUlIWFMyYWY1NXpDUENHbXZ4dWM?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5084045",
+    "name": "Jo'Ziah Edmond",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "CB",
+    "jersey": "16",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084045.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5084045/joziah-edmond"
+   }
+  },
+  {
+   "key": "70c86567f426bf95",
+   "type": "entered",
+   "player": "Malachi Hosley",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Jackets' RB Malachi Hosley intends to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:24:30.000Z",
+   "first_seen_at": "2026-12-07T17:48:43.104Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5155366",
+    "name": "Malachi Hosley",
+    "team": "Georgia Tech Yellow Jackets",
+    "team_short": "Georgia Tech",
+    "abbr": "GT",
+    "color": "#b3a369",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "pos": "RB",
+    "jersey": "0",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5155366.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5155366/malachi-hosley"
+   }
+  },
+  {
+   "key": "cf10ae78a502af51",
+   "type": "entered",
+   "player": "Steven Robinson",
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Southern Miss football starting running back Steven Robinson to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR28zdzhYTk1oNG9TZWc5S3B4Q0JUbkwwYjRLd2RfRlhiRjUtYjBPa2pfVzhSSExtQnRBSFpUWTVlUTU4c2d4NnJyNlBZeW1XVUU4LWZJVk5Yc3NDRlRxYy1HRGpGVnREOHBsMnpZSWJpRUpuV1lZMFBRRUliUlk2aG5tZW5Jc2RUNWRJQ1F5eFBsaVlxYW5MUjB0TkhVak9tTTVPLVFmZWd6SElhSTRWRk5pUUVYUGV2eVl1MjQ2REdpSjU0RVQycXBWYXZ3cW9FRl9mZ2ZCZHc2b09yc05Pc0VOOGNWYXRFNTRzMUxOX0FjOXY1LTRmRnhXb3R0c3ZC?oc=5",
+   "outlet": "Hattiesburg American",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:13:00.000Z",
+   "first_seen_at": "2026-12-07T17:48:43.104Z",
+   "sources": [
+    {
+     "outlet": "Hattiesburg American",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR28zdzhYTk1oNG9TZWc5S3B4Q0JUbkwwYjRLd2RfRlhiRjUtYjBPa2pfVzhSSExtQnRBSFpUWTVlUTU4c2d4NnJyNlBZeW1XVUU4LWZJVk5Yc3NDRlRxYy1HRGpGVnREOHBsMnpZSWJpRUpuV1lZMFBRRUliUlk2aG5tZW5Jc2RUNWRJQ1F5eFBsaVlxYW5MUjB0TkhVak9tTTVPLVFmZWd6SElhSTRWRk5pUUVYUGV2eVl1MjQ2REdpSjU0RVQycXBWYXZ3cW9FRl9mZ2ZCZHc2b09yc05Pc0VOOGNWYXRFNTRzMUxOX0FjOXY1LTRmRnhXb3R0c3ZC?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5394596",
+    "name": "Steven Robinson",
+    "team": "Southern Miss Golden Eagles",
+    "team_short": "Southern Miss",
+    "abbr": "USM",
+    "color": "#ffc72c",
+    "alt": "#231f20",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+    "pos": "RB",
+    "jersey": "14",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5394596.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5394596/steven-robinson"
+   }
+  },
+  {
+   "key": "7aecdb461723b2a3",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "West Virginia's Isaiah Patterson Eyes Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pfRWRjRnd1NGc3ZThjZmlGZlN5Z2ZHN2pYZ29PZ04zMjVWUFFzQ3RrdnZQUk1yWEh0ak1jcGg1VkFZVFhFU2c0Ry1obWx3VmtLd2NnVGRYbE44QTJSb3JjTFNSd1lPU3BrR3dNYmhmYWx3bW4xeUg3WDBTZ3lqaW5nMHVaUV9Dc09oaklaUHBPS3BfRXBjeTEzc3Y2WmMxTW8xcQ?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:01:00.000Z",
+   "first_seen_at": "2026-12-07T17:48:43.104Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pfRWRjRnd1NGc3ZThjZmlGZlN5Z2ZHN2pYZ29PZ04zMjVWUFFzQ3RrdnZQUk1yWEh0ak1jcGg1VkFZVFhFU2c0Ry1obWx3VmtLd2NnVGRYbE44QTJSb3JjTFNSd1lPU3BrR3dNYmhmYWx3bW4xeUg3WDBTZ3lqaW5nMHVaUV9Dc09oaklaUHBPS3BfRXBjeTEzc3Y2WmMxTW8xcQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "a47e7fd742b6402f",
    "type": "news",
    "player": null,
@@ -167,7 +324,7 @@
    "player": "Winston Berglund",
    "position": "LB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Purdue linebacker Winston Berglund plans to enter NCAA transfer portal",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajhBSkp3REt2aFBubUo4SktWRk40S0w2Ump3OHlaRjJlLWN5bE9nejdHc2R2TDdlZHVNTXpsa2ptdTlYZ2ZuN1l2eVlfcjdnaG9MblBDUEVwQ1NXTmVtVy1XcXhMT2Zna1RuRGRhTnJkZzZqVnJTeDZuTjZWZEdPMklkM1REUlZPdkp3aXNnUUdLUHN4NmE4U0NUeEZXMEpuRWIwZHVjOHVsVEtFTGVGdndR?oc=5",
    "outlet": "On3",
@@ -180,6 +337,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajhBSkp3REt2aFBubUo4SktWRk40S0w2Ump3OHlaRjJlLWN5bE9nejdHc2R2TDdlZHVNTXpsa2ptdTlYZ2ZuN1l2eVlfcjdnaG9MblBDUEVwQ1NXTmVtVy1XcXhMT2Zna1RuRGRhTnJkZzZqVnJTeDZuTjZWZEdPMklkM1REUlZPdkp3aXNnUUdLUHN4NmE4U0NUeEZXMEpuRWIwZHVjOHVsVEtFTGVGdndR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckRfU2JfTnFuSTdWV0NsOGpiNmhUMFRVY1hJZGFqSDhuUVhSX0wyNVpiVnZUVG9xNXFZeTRhWmdXRi1ISWZUUkM1YjJrSHZOcUIzbzNtYnJWeEZ2UFdHMGI5akM2YzdsdG5YWWhEVDBkN2llbzBKUXpxVUxFSUVjQ3RrNWRzTHM4QWdFVWtoRUQwWjI4akl6YnFuRnZZNHktRTd4MGRFdl94dw?oc=5",
      "source": "Google News"
     }
    ],
@@ -241,7 +403,7 @@
    "player": "Noah Carter",
    "position": "EDGE",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Noah Carter Plans to Enter Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3JXbDV2MDlCUTFhbE5INjRKOUNZdVg3WmVxZ0U4MDh5N1BoSmItazduQlUxOU9vTDh0ZDhpSmFOa0c2d01nN1dMcF8tZ2VFV3dSaW9PMUJfcDRmamV4MndJVWtBUTlLdjR1Q2RtT25PRXJqVi1aUnM3QVA5UFU4ZQ?oc=5",
    "outlet": "Wisevoter",
@@ -254,6 +416,11 @@
     {
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3JXbDV2MDlCUTFhbE5INjRKOUNZdVg3WmVxZ0U4MDh5N1BoSmItazduQlUxOU9vTDh0ZDhpSmFOa0c2d01nN1dMcF8tZ2VFV3dSaW9PMUJfcDRmamV4MndJVWtBUTlLdjR1Q2RtT25PRXJqVi1aUnM3QVA5UFU4ZQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLXF2VFR2WkxPSzRNTDZYNVlDdi14Z0RDbXVsUGxJN3huZ0RxSEhrTVk0QUh0WVBYdm5hRzdfalRQQzU2NGJOR1hYSlBrZm41Tk9SOWFOcUdqdDJXQmMwaVlGeXpmcmxjRktvZHJFVl9ibVlHb2dDajJQaEZEWnRjbGtNS3M3MDdwWThYYXF4dll4N09waEUyMGYxaw?oc=5",
      "source": "Google News"
     }
    ],
@@ -536,6 +703,11 @@
     {
      "outlet": "Heartland College Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWm50V1pFM0twLXliUm9YTkhydlVmYnVub0xhVnFYSHVPdjFIZVZYVDkyWWtvZkY2cHRRaEF6anZvNEZ3cThRbkJjT25QVFVNTE1pbTJGOF9vNHJjQmtEUm0wOFNSZzhIS0pTSWRuUVRUZTh6WEdyWTVxYVdLWmE3ZW9iV2ZoVTB1R0FvNm9kcEVUbW1jNEFGUng0NA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHpKWUZ4NEdiRzkyNjZTdDJIVDktY0VtbkN6T2xSbWdOb29sSU82cVBESjhPSmxEak50WGNseGlqclM5djliV1ctNGktZVRQZUlEUnZZcTZUMmJWSExFSENQcHJkT0JHU2RKQlU5UWZqYi13UWhRWlllZE1zX1J0Z183UmZqM2s3SkhtY1RFNnU?oc=5",
      "source": "Google News"
     }
    ],
@@ -4713,6 +4885,11 @@
     {
      "outlet": "Bradenton Herald",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiWHk5T2g5N1dXUEY2MG9heTVUNWpTU2d4a3NSellXWE1paFJ0RkpxVElrbmZSQTJmMmY5WDVDYUs2OTRtYUJOcXRMcjBuZENWMDFNVnRaZFg3eXNKNkpBZzBQWUQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Tacoma News Tribune",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsVFF6N1N3bzR6d3QzbkRHbWNNemRtaE1Ld2xrX2hCTVFSQjlsRVRHOGlKQ2Y0aTY4aWRrcUE0cmxuYXVmVEZYRXVhV195Vk5xUUFrU3ViV3Z6UGdCTXFNbmUwMW1fa0dnNzFj?oc=5",
      "source": "Google News"
     }
    ]
@@ -18351,186 +18528,6 @@
      "outlet": "@jtwashin.bsky.social",
      "url": "https://bsky.app/profile/jtwashin.bsky.social/post/3n3unpg4fsk2v",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "cd08c3b0d6b475e0",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State football withdraws from bowl consideration",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
-   "outlet": "The Columbus Dispatch",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:24:00.000Z",
-   "first_seen_at": "2026-12-04T20:45:40.564Z",
-   "sources": [
-    {
-     "outlet": "The Columbus Dispatch",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaV9iZWRid2dqUThad3lCUE5uLWdqUDIzRG14eE4xQjdiU0IyYWJKdzkxUTBwaURqcTlfcGtQSmFIV2hnck1XSFE5WHhtcWZBQUFJZjMzT1F1LXBUN18wc3E2bEVGZWtyV1VEWTF6T25RMU15YXlyUUVkNXViLXZmTmoweE9lMnNPU1c1Z3Y2RVVmMUpzR085d2tENlZDMjBpS3VZd2hvcVdoLW9HS3hQTWpWbDdGMWtVVVpHaDlIRTV1cjR2V0F4aVJ3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Merced Sun-Star",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kRklqd1ZJeEwyT3c3LWV1SzZ0NVFSajNER3BpaFRLRWRqcjhlS3lydHdfdEJqYkRjN3JrZGYtWnlMVWllQnhIRW1QSzdYVmN1R1lNTEdqZ1RjTUtBbFpSUTBVYW1iQjQ2dWc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Detroit News",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUU9EMnVXeXJkRGZ2U3ltcmMtaklJTjZBTlRZZjVGNnhwazJVeGlvUU42Y0pyY2RycmdPbWhyZ3huVDVvUlREMG1PdElIc1I5aTF1MzIzRDdFcnlJVHN0eUZVUnpodTRpS3BUcnBHVFdGNGh0bGhNNDBDY19JRjZKajNDbExrbE5hN25jUVJGX2NrVGI1WFE1OHZISnVLX2dFckZ3cWdyWGpGN3hBb25tTHNYNlZoVHAzaTMwajZ0OEJMTENJVnI1S1V3TTZhNXg3VUhnYw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "e61150cd0cba45bf",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State withdraws from bowl game consideration",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDFhUXVnRlVlZG9NMkxfUzZ3VWtYNHIySzhwLUgxZnFHZW42czBOcXdOTXVlMkxrZkRmVld5bWtQdy1XNHdnalZacFM4QWFJOHIzWTVqcHB1SXlmX3dObUJEX0VQVG1kUEtTc0MxU2dtVFZvUHlUWk5Ib2VycnpQazlhN3QtTXU5bmVVZF9lX1VVQmpaWEd6SE1LU1NyUi1VeWtldE1PLWY?oc=5",
-   "outlet": "Spectrum News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:11:00.000Z",
-   "first_seen_at": "2026-12-04T20:45:40.564Z",
-   "sources": [
-    {
-     "outlet": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSDFhUXVnRlVlZG9NMkxfUzZ3VWtYNHIySzhwLUgxZnFHZW42czBOcXdOTXVlMkxrZkRmVld5bWtQdy1XNHdnalZacFM4QWFJOHIzWTVqcHB1SXlmX3dObUJEX0VQVG1kUEtTc0MxU2dtVFZvUHlUWk5Ib2VycnpQazlhN3QtTXU5bmVVZF9lX1VVQmpaWEd6SE1LU1NyUi1VeWtldE1PLWY?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WDTN.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZExDcWpxY1lzVmJhbFNnLU9EbzFadWVhY3N1UWRwV2VrUmZUY1VMejhaRUR0a0huTDlOYzZoYnFMSWZESUNmX1FuYWlSLW9sa2dFSmVvQk5ILUxtYVA5Zmk2aHNjbThrTWZ5amZFQ2k2S0tEYjlwd3FWZjZBc3lQekhmZExhWHZBZ0thYWowaEF2VTdwNzdsNGxFU3FKV0tUNy1R0gGjAUFVX3lxTFBkTENxanFjWXNWYmFsU2ctT0RvMVp1ZWFjc3VRZHBXZWtSZlRjVUx6OFpFRHRrSG5MOU5jNmhicUxJZkRJQ2ZfUW5haVItb2xrZ0VKZW9CTkgtTG1hUDlmaTZoc2NtOGtNZnlqZkVDaTZLS0RiOXB3cVZmNkFzeVB6SGZkTGFYdkFnS2FhajBoQXZVN3A3N2w0bEVTcUpXS1Q3LVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "WOWK 13 News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWh4aldPSVY1blFobHZWY3JIUm9ZeEFHVldDRTczX3UyaEdIVFluUEVXeDNNU2FYVzdZMlVRZ3lPNGFaREthRTdZdUtRR2k5OXp5YlpqVUpfcEMyQ2RYcHNGT0dDWjNzc1BiT0tVOG03eVVoeWprSmR2VHU1cmRSdDFDZjjSAZcBQVVfeXFMTi12dXlDSHZlTHY4MklKbTJ3QmlLVmZNYVZvWl9GVnlENHhKcFh0LTlEUDdGX01yNnQ0azRnU3lsMDNuOGwyb0ttQTE2M0REbU5QVTlyb1ppSkZ6UXVKZHZRWDFiVmFHYmFFVXJCYVNVOXlrWWFnalRvVkcySFd1TUFULUszci1tWTk1LU5wU2phN3ZfaS1JSQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHZ5Mmg3ek5QX3BUbGFDR243RF9wM2VfR1EyRmVfSHFFY0pNc2lmd3lnRkVZMUhIMlZRRjJ1Z0VvWDlrR2FFZm1jRGE5NkxaMV9rT3k5R0RNU3h1dFZtSTFiSm9PSWYwWndRTmt5bHY1UmNKd1NrMW51SzNvcl9Db0pzRlBjZnoyTXVpWVhfYy1uYTlqbnhoZ1lka3ZjbE5xMzVZenVocw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NBC4 WCMH-TV",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQk9oeVo4RkpHS004aWNSeDQySi1OVkRoZ3hTQVdzUWFXaEh5UXdEdk10MW9PZjJwNld6NnJCalZpNGJDeXlXM3dhc1F4STRwWHgtRENIVVpFTHc4UEV1cHh0MkhJRnE3WlJIVl9scU5pTVFJelFNZUUwR2p4VUtoUFFLSGg2dzlOdU1jWEFWTGt5dzZCWG9BUmtR0gGaAUFVX3lxTE9CT2h5WjhGSkdLTThpY1J4NDJKLU5WRGhneFNBV3NRYVdoSHlRd0R2TXQxb09mMnA2V3o2ckJqVmk0YkN5eVczd2FzUXhJNHBYeC1EQ0hVWkVMdzhQRXVweHQySElGcTdaUkhWX2xxTmlNUUl6UU1lRTBHanhVS2hQUUtIaDZ3OU51TWNYQVZMa3l3NkJYb0FSa1E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbl9Eeks3Snp4bnZUUXhXWTRoNS16TzZlcUNvNUlpR002eU9sWmJvMHNWS3pqVGNISXpEUUpNX3R4ZVhQOVYtMlBWejdUWlVCOEkyQkxTUnpVOEVrdXM1bjJ5b2R0RHpVN3MzS2pMSkZMQ2lCZUtTUHMwbzZxek4zWHRMQWtKOEtXVGc5LVlqSnlocHBOZjdPZGJOemtMS1o1WHU3RTlR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHZRcXE3V0hMTXBBamIxTGVlUGtyMGtqeXdKQkkyamlxcl9TdTkyU2VRN0Z2SmROYm4yMUlGb3lVZUt4RmN0R2o4VEoxM3dLVFlUdlQxb2xVUzByWDV2RWV4WXp6YkszWi1ubWN5UE04cGx2V0kzaWZKT09pejgyWk9TblhrM1drSnhRS3Z0T1lRQ1h6YnF2VUlrLWw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "4630177cea6ad8bb",
-   "type": "withdrew",
-   "player": "NFL Draft",
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State withdraws from bowl consideration, citing injuries, NFL Draft and portal",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
-   "outlet": "The New York Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:30:49.000Z",
-   "first_seen_at": "2026-12-04T20:35:41.178Z",
-   "sources": [
-    {
-     "outlet": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaklsTXhJZTdSR0ZWRDhPX0pBUmg5Z1NfWGd6TjJaclR2b2pUZWpDSFpKeG5GR2JPZTR1bV85LUxObVVqX2ZRdnJqVmVQUGNlX3pkVUdPbVJEeUtzQzVIa2NPaDJpTFBIYmE3b0FXSjcxMTBfY3NrMUZQcHZ6YnlnWlM4Z2xVdFVwSXc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@nytimes-news.bsky.social",
-     "url": "https://bsky.app/profile/nytimes-news.bsky.social/post/33fnj4dly4i6t",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "@fnyt.bsky.social",
-     "url": "https://bsky.app/profile/fnyt.bsky.social/post/3n3ur5shs4523",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "nytimes.com",
-     "url": "https://www.nytimes.com/athletic/7837159/2026/12/04/ohio-state-bowl-game-withdraw/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "ccedb83cf8ac23cf",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Buckeyes bow out of bowl consideration",
-   "url": "https://dayton247now.com/sports/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
-   "outlet": "dayton247now.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T20:35:41.178Z",
-   "sources": [
-    {
-     "outlet": "dayton247now.com",
-     "url": "https://dayton247now.com/sports/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "abc6onyourside.com",
-     "url": "https://abc6onyourside.com/sports/the-football-fever/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "myfox28columbus.com",
-     "url": "https://myfox28columbus.com/sports/ohio-state-sports/buckeyes-osu-ohio-state-bow-out-of-bowl-consideration-games-cfp-college-football-playoff-ryan-day-julian-sayin-bo-jackson-jeremiah-smith-luke-fahey",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "51131b3ff33595d3",
-   "type": "entered",
-   "player": "Davis Seaman",
-   "position": "OL",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State OL signee Davis Seaman ends prep career with third straight state title",
-   "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-ol-signee-davis-seaman-ends-prep-career-with-third-straight-state-title-293869674/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T20:35:41.178Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-ol-signee-davis-seaman-ends-prep-career-with-third-straight-state-title-293869674/",
-     "source": "Perplexity Search"
     }
    ]
   }
