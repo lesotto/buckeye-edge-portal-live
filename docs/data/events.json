@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "bc0f7d70b80d5296",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Sarkisian confused by Texas players leaving team before CFP",
+   "url": "https://www.newsweek.com/sports/ncaa/steve-sarkisian-confused-by-texas-players-leaving-team-before-cfp-12798896",
+   "outlet": "newsweek.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T05:08:01.627Z",
+   "sources": [
+    {
+     "outlet": "newsweek.com",
+     "url": "https://www.newsweek.com/sports/ncaa/steve-sarkisian-confused-by-texas-players-leaving-team-before-cfp-12798896",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "db25d89a5da8b4fc",
    "type": "entered",
    "player": null,
@@ -18887,29 +18910,6 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzNPTFlvaHJBejhUOE9jWVA1VVJxQksxQmNwZVZmRFliYmNGSXRVR3dFdU84VkxvTUlLbnJIa3VSQ0F5ME1OSmhoV2lVNTlTZzRSUTNhNG1KNW5vM3lELWo2X1lmNm55QzFvNGdGdU5KdlhaTGY3Y0pOdk1qUVNYdGJIRkRJMk5yTDBRVHhFZXRBRW9ONC1qVEc0TVpqRk5QWHdqVHI5WUVwbmw3a3lVLTJ3?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c15284f2e2e477dd",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "BM5: What's next for Buckeyes? | Who stays, goes? | Bowl opt-out?",
-   "url": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-podcast-293866165/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T15:15:22.300Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-podcast-293866165/",
-     "source": "Perplexity Search"
     }
    ]
   }
