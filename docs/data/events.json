@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "11919850020e5e0f",
+   "type": "withdrew",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Arizona football returns to the Holiday Bowl to face Duke",
+   "url": "https://tucson.com/sports/arizonawildcats/football/article_76a49bfd-7103-415f-8c85-e31295619efa.html",
+   "outlet": "tucson.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T08:48:16.537Z",
+   "sources": [
+    {
+     "outlet": "tucson.com",
+     "url": "https://tucson.com/sports/arizonawildcats/football/article_76a49bfd-7103-415f-8c85-e31295619efa.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "d90e94420fb2a2fa",
    "type": "rumor",
    "player": null,
@@ -1575,6 +1598,11 @@
     {
      "outlet": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41dXhVZHU3YVZHU2tTblBDaGQtS2hwN0xGekhvN0Ywc3paekUxWkFLWWxfSkRTTVF4ZXllcmF5VUxUdEpoVDFvQ3NoUVVDTzg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVR3cG9TcVpxSnp1RE53VC1OcFBMVklCck1IcFdCTkduV3lmakhlU3U2dEVYQkVRN204eU54RGlfMmtyRnVTcWRmVkFKc3VsaVREbUw3ci1HVjFnS2NNOXNCNFZVSS1XZi1aRGpyenVzUk9ScWJlMkdwQ3NtMGZ1SjA0cU9EcFlMdV9PLUV5RGstaUViUXZfUDB0RE9IWUEyaWV6VUtzclRNT28?oc=5",
      "source": "Google News"
     }
    ],
@@ -18812,39 +18840,6 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOem1KWVNIOXdkYll3eGF0SUZIVG96aENYMlBUa0NCNU1ZU0E3bnFJMVl1YWxackY2bkRlTDlYbnN1a0l1M0JvTjIyMXJaUWI5TTE3dFpLOGZfZkhpY2lzMHZJQWtuTGVxVUJQblYyV3lKczVMWkVGa1NWak1VRHhaVXdMU1BDdmJqN3JIWlJyRG10dnAteWJXXw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "19e57acbc33881be",
-   "type": "news",
-   "player": "Market Works",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "The College Football Transfer Portal in 2027: How the Market Works and What Every Conference Needs | Yardbarker",
-   "url": "https://www.yardbarker.com/college_football/articles/the_college_football_transfer_portal_in_2027_how_the_market_works_and_what_every_conference_needs/s1_17668_44662193",
-   "outlet": "yardbarker.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T15:55:21.903Z",
-   "sources": [
-    {
-     "outlet": "yardbarker.com",
-     "url": "https://www.yardbarker.com/college_football/articles/the_college_football_transfer_portal_in_2027_how_the_market_works_and_what_every_conference_needs/s1_17668_44662193",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "ballexclusives.com",
-     "url": "https://ballexclusives.com/the-college-football-transfer-portal-in-2027-how-the-market-works-and-what-every-conference-needs/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbnNqYTNGWFEzOHdGelkySVF0SzkydXNJbVQwSEdUaEgwNXFmcXVHREFjYnNzTWlRcDdldnZaVFlxMURMWVZoTmU1RWxhYzhLTlcyT3BiN0RvS2pMcnNERVRwdTFkU2dqdWdNdk95X3BmQ216NjRVU25YTHFyMVVXdklkTXlzeWdPTGctNmgtcWd4djRGSk9wa3hfTmVCdnNXTnN4OV93TGJEM29UVjNlQUtPa2pIdnZwWmNCU2VOaGFIS1VBUlpTTDZfMDlROHlCTF9jMkQyZjlJdkd6RVJNbmdrNDVOZW9oemtWOS1sUFlxT0ZId3c?oc=5",
      "source": "Google News"
     }
    ]
