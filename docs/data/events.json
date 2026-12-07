@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "655376cc225c0a2b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ETDFlXzVVT3lTNTVicHRrWllrZ1c5YUQ0RDJ0VEJxNmdlRzVXa2YxS29QNTVwQS1jcGlyWUtpZDk0QmwwY0RzVmxKbDNVczUyYzFvN212VUZ1WFdBLVhSNVRteklPZUdtb0ZscjZ3NThvdXJNQjRF?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T04:57:59.000Z",
+   "first_seen_at": "2026-12-07T12:08:28.748Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ETDFlXzVVT3lTNTVicHRrWllrZ1c5YUQ0RDJ0VEJxNmdlRzVXa2YxS29QNTVwQS1jcGlyWUtpZDk0QmwwY0RzVmxKbDNVczUyYzFvN212VUZ1WFdBLVhSNVRteklPZUdtb0ZscjZ3NThvdXJNQjRF?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "27e4f54d5116f08b",
    "type": "entered",
    "player": null,
@@ -18779,29 +18802,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5290980.png",
     "url": "https://www.espn.com/college-football/player/_/id/5290980/jimmy-gregg"
    }
-  },
-  {
-   "key": "151ba5bdc89e1a55",
-   "type": "entered",
-   "player": "Freshman All-American",
-   "position": "LB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Penn State LB, Freshman All-American Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmVFRTJpXzBXV3R2MzhYNU0tNm5UQ0V5eGprQXlsbkM0U1Z5WVBwWmd2WTBSLWswVmZCQzQ2Qm5pVld2enY4S2QyTW01QTJ3eVlnNEdVZEIwLWZvZU1MVU9SWUlUdHhyNUoxR1VNNGZDOVVoczBNX1lfSENfcVZPYlM3bVVVbFEzUG85WElzUUxLUm5NV3k1Ym56Yw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T16:02:08.000Z",
-   "first_seen_at": "2026-12-04T17:25:21.945Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmVFRTJpXzBXV3R2MzhYNU0tNm5UQ0V5eGprQXlsbkM0U1Z5WVBwWmd2WTBSLWswVmZCQzQ2Qm5pVld2enY4S2QyTW01QTJ3eVlnNEdVZEIwLWZvZU1MVU9SWUlUdHhyNUoxR1VNNGZDOVVoczBNX1lfSENfcVZPYlM3bVVVbFEzUG85WElzUUxLUm5NV3k1Ym56Yw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
