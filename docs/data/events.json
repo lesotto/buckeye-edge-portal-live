@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "8bcd0e906534480c",
+   "type": "entered",
+   "player": "Deuce Bailey",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Deuce Bailey to Enter Transfer Portal - College Football News | Fantasy CFB",
+   "url": "https://www.rotoballer.com/player-news/deuce-bailey-to-enter-transfer-portal/2015205",
+   "outlet": "rotoballer.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T19:28:43.176Z",
+   "sources": [
+    {
+     "outlet": "rotoballer.com",
+     "url": "https://www.rotoballer.com/player-news/deuce-bailey-to-enter-transfer-portal/2015205",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5296439",
+    "name": "Deuce Bailey",
+    "team": "Coastal Carolina Chanticleers",
+    "team_short": "Coastal",
+    "abbr": "CCU",
+    "color": "#006f71",
+    "alt": "#a27752",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296439.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5296439/deuce-bailey"
+   }
+  },
+  {
+   "key": "4a5cd72d87fcd794",
+   "type": "entered",
+   "player": "Well Gee Ohio",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Well Gee Ohio State, Tell us how many of your players are entering the transfer portal without actually telling us...",
+   "url": "https://bsky.app/profile/emptya.bsky.social/post/3n3uqqpu2kk22",
+   "outlet": "@emptya.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:37:04.746Z",
+   "first_seen_at": "2026-12-07T19:28:43.176Z",
+   "sources": [
+    {
+     "outlet": "@emptya.bsky.social",
+     "url": "https://bsky.app/profile/emptya.bsky.social/post/3n3uqqpu2kk22",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "4f9744bbc264ea2e",
    "type": "entered",
    "player": "Two More Orange",
@@ -3515,6 +3575,11 @@
     {
      "outlet": "podcasts.apple.com",
      "url": "https://podcasts.apple.com/podcast/id1635745525?i=1000806086987",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "listennotes.com",
+     "url": "https://www.listennotes.com/zh-hant/podcasts/the-buckeye-weekly/live-reaction-michigan-fires-18ZCPK_HOsy/",
      "source": "Perplexity Search"
     }
    ]
@@ -18451,66 +18516,6 @@
    "from": "Michigan",
    "to": null,
    "published_at": "2026-11-13T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:05:41.040Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "4fa156e9f80764e4",
-   "type": "entered",
-   "player": "Nate Marshall",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "EDGE Nate Marshall (Michigan) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Michigan",
-   "to": null,
-   "published_at": "2026-11-11T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:05:41.040Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141534",
-    "name": "Nate Marshall",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "DE",
-    "jersey": "94",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141534.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141534/nate-marshall"
-   }
-  },
-  {
-   "key": "c9d81a3bdfe9b7dc",
-   "type": "entered",
-   "player": "Kelvion Riggins",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Kelvion Riggins (Texas A&M) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas A&M",
-   "to": null,
-   "published_at": "2026-11-04T00:00:00.000Z",
    "first_seen_at": "2026-12-04T22:05:41.040Z",
    "sources": [
     {
