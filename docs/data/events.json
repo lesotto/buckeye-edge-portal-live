@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "c9309ed0fc3ad08c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Kiffin Says LSU Has Work to Do in Portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmZQU19VTDRrUkIzU2t1aVNGc2oxeXp5bThNZkt2NDgybnN6NGVkaEt6OEJpYWhZekZtdXNXVTJpcEF0NVNBelY0VlVkNnZtclAwbUE2NXdEc2RUWExEOGFwXzNqR3AwakZ0MlYzbWZGRXFRNTByWVJyZGZHaU9NWUdYU1kyNm56aDlEMHVkUXQ5ZEZKM0JCQVZR?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T02:44:00.000Z",
+   "first_seen_at": "2026-12-07T14:18:28.857Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYmZQU19VTDRrUkIzU2t1aVNGc2oxeXp5bThNZkt2NDgybnN6NGVkaEt6OEJpYWhZekZtdXNXVTJpcEF0NVNBelY0VlVkNnZtclAwbUE2NXdEc2RUWExEOGFwXzNqR3AwakZ0MlYzbWZGRXFRNTByWVJyZGZHaU9NWUdYU1kyNm56aDlEMHVkUXQ5ZEZKM0JCQVZR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "109ac978ad2806a1",
    "type": "entered",
    "player": null,
    "position": "LB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Start your week by catching up on Ohio State news you missed",
    "url": "https://sports.yahoo.com/college-football/articles/start-week-catching-ohio-state-130100997.html",
    "outlet": "sports.yahoo.com",
@@ -19,6 +42,11 @@
     {
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/start-week-catching-ohio-state-130100997.html",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "landgrantholyland.com",
+     "url": "https://www.landgrantholyland.com/ohio-state-news/127681/start-your-week-by-catching-up-on-ohio-state-news-you-missed",
      "source": "Perplexity Search"
     }
    ]
@@ -5229,6 +5257,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ucf-football-transfer-tracker-knights-232100279.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sun Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEtUOG1tQnJNN2JEZzNEbm5NWUcwekNXYUNtRHU0NjRBVnM4VjctRDdEUWIxcUpDV0kzYUdxUVJPZ3R5bk5uLVotX0dHSWNlVjVsVnNaV2xQelFUZjB2WExTbjRxZzMyUml3cGwxY1E4M2RaY3JMWXc4aHhlTzRXWHBULTMtVlgwelgxdzlONm1JQ0Y2UHB4ZFhJQkk4dw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18655,29 +18688,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/2-ohio-state-starters-lead-173700688.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "4e3a7645ae04be35",
-   "type": "entered",
-   "player": "Zay Gentry",
-   "position": "CB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "SMU CB Zay Gentry entering NCAA Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjhvT09DUnFxOE9UZ3YyOVRrNFB5QTFYSVFwR2gyWkY3NEN5Vnh4MjdGUGk3Z0xhdmxqbFl1RE1ZTnIwT3IzVkdyWEp4cU91dXBTTzdacVhOakZUZzJhUFM5QlRDd2tzZmp3d0ktaTQxT0RkcTBEbGVHUUlCcmxhakZnVXlXeXlQampwSXl5UlZrLWlMVmM0?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T17:37:27.000Z",
-   "first_seen_at": "2026-12-04T17:45:21.826Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjhvT09DUnFxOE9UZ3YyOVRrNFB5QTFYSVFwR2gyWkY3NEN5Vnh4MjdGUGk3Z0xhdmxqbFl1RE1ZTnIwT3IzVkdyWEp4cU91dXBTTzdacVhOakZUZzJhUFM5QlRDd2tzZmp3d0ktaTQxT0RkcTBEbGVHUUlCcmxhakZnVXlXeXlQampwSXl5UlZrLWlMVmM0?oc=5",
-     "source": "Google News"
     }
    ]
   }
