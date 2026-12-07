@@ -1,6 +1,57 @@
 {
  "events": [
   {
+   "key": "307a4af27cfd8ccd",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan AD takes action to keep players from hitting transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZRmlNZ3VDaEdwSk00UWg5T3JPOHVCYWN3WVBhUDBzeTdNczFvNjkwanEwWmxoMEYxbnhNb3ZfNG9SN1RvZi1PWnNqX1VPQlFwSDNibzF3MVN0aE5DTWNYSmVySjNvc1pZUGhMVkg3a3Z3YnVkdlBSMUpNUmlmQQ?oc=5",
+   "outlet": "AOL.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T16:50:26.000Z",
+   "first_seen_at": "2026-12-07T17:58:42.909Z",
+   "sources": [
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZRmlNZ3VDaEdwSk00UWg5T3JPOHVCYWN3WVBhUDBzeTdNczFvNjkwanEwWmxoMEYxbnhNb3ZfNG9SN1RvZi1PWnNqX1VPQlFwSDNibzF3MVN0aE5DTWNYSmVySjNvc1pZUGhMVkg3a3Z3YnVkdlBSMUpNUmlmQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4630177cea6ad8bb",
+   "type": "withdrew",
+   "player": "NFL Draft",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Ohio State withdraws from bowl consideration, citing injuries, NFL Draft and portal (Gift Article)",
+   "url": "https://bsky.app/profile/fnyt.bsky.social/post/3n3ur5shs4523",
+   "outlet": "@fnyt.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:44:23.659Z",
+   "first_seen_at": "2026-12-07T17:58:42.909Z",
+   "sources": [
+    {
+     "outlet": "@fnyt.bsky.social",
+     "url": "https://bsky.app/profile/fnyt.bsky.social/post/3n3ur5shs4523",
+     "source": "Bluesky"
+    },
+    {
+     "outlet": "@nytimes-news.bsky.social",
+     "url": "https://bsky.app/profile/nytimes-news.bsky.social/post/33fnj4dly4i6t",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "943a21edfbcb9bae",
    "type": "entered",
    "player": null,
@@ -103,7 +154,7 @@
    "player": "Steven Robinson",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Southern Miss football starting running back Steven Robinson to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR28zdzhYTk1oNG9TZWc5S3B4Q0JUbkwwYjRLd2RfRlhiRjUtYjBPa2pfVzhSSExtQnRBSFpUWTVlUTU4c2d4NnJyNlBZeW1XVUU4LWZJVk5Yc3NDRlRxYy1HRGpGVnREOHBsMnpZSWJpRUpuV1lZMFBRRUliUlk2aG5tZW5Jc2RUNWRJQ1F5eFBsaVlxYW5MUjB0TkhVak9tTTVPLVFmZWd6SElhSTRWRk5pUUVYUGV2eVl1MjQ2REdpSjU0RVQycXBWYXZ3cW9FRl9mZ2ZCZHc2b09yc05Pc0VOOGNWYXRFNTRzMUxOX0FjOXY1LTRmRnhXb3R0c3ZC?oc=5",
    "outlet": "Hattiesburg American",
@@ -117,6 +168,11 @@
      "outlet": "Hattiesburg American",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR28zdzhYTk1oNG9TZWc5S3B4Q0JUbkwwYjRLd2RfRlhiRjUtYjBPa2pfVzhSSExtQnRBSFpUWTVlUTU4c2d4NnJyNlBZeW1XVUU4LWZJVk5Yc3NDRlRxYy1HRGpGVnREOHBsMnpZSWJpRUpuV1lZMFBRRUliUlk2aG5tZW5Jc2RUNWRJQ1F5eFBsaVlxYW5MUjB0TkhVak9tTTVPLVFmZWd6SElhSTRWRk5pUUVYUGV2eVl1MjQ2REdpSjU0RVQycXBWYXZ3cW9FRl9mZ2ZCZHc2b09yc05Pc0VOOGNWYXRFNTRzMUxOX0FjOXY1LTRmRnhXb3R0c3ZC?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "hattiesburgamerican.com",
+     "url": "https://www.hattiesburgamerican.com/story/sports/college/southern-miss/football/2026/12/07/southern-miss-football-running-back-steven-robinson-transfer-portal/93129366007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18458,76 +18514,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-international/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "610f1d213e0890c1",
-   "type": "news",
-   "player": "Jon Sumrall",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Florida, Jon Sumrall Set to Lose Young Defender to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXZ0bnlxb1gyWkF4RkhmMzI3WHdDQS1OZ2NzTENpNGxLOUVYN0lvWnlaTHBoajRfbEc0TVJLRVVURUpKVkxLQmlTdEtuUUtrSThGTHlISHM4Rml6VDB1SmRpbDljRmw4YnllZEVjck9Sai1aWGZYNEllc2lROWV5c0phaHRFTnQ1dU5ZV182MkRGUUlMZDJPd1pYdlZDRGR5elZzVkY1SlVzQ3NmSFZHRVhKYlg3bnM?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T22:26:29.000Z",
-   "first_seen_at": "2026-12-04T20:55:40.437Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXZ0bnlxb1gyWkF4RkhmMzI3WHdDQS1OZ2NzTENpNGxLOUVYN0lvWnlaTHBoajRfbEc0TVJLRVVURUpKVkxLQmlTdEtuUUtrSThGTHlISHM4Rml6VDB1SmRpbDljRmw4YnllZEVjck9Sai1aWGZYNEllc2lROWV5c0phaHRFTnQ1dU5ZV182MkRGUUlMZDJPd1pYdlZDRGR5elZzVkY1SlVzQ3NmSFZHRVhKYlg3bnM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1QwcWVPUHVJN0lHMzNwOGwyWGtPUnNWaDQ2WUNjNVpsbjNSMUdNQ2lGTUtrRE5xRzRJcXhOMTN0d1ludXhpV0dEZTFPNDBtR0VFbjVLME1aSVdwMFdpeTJLQjBSM3Jyb3VWOVZfSm5BbEwycGtScE1iRFhUYmJsblZoWjNvTS1Uc3hjSDRjRmFMT0RqT28xcHFIeUNBYXViRkE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdG5Qd2p4YW5MNVBEcV9TWWhwMmY2eWZyM2dySkd5c3gyUjY3YVR6Yk1tZ1FkT0tOVkVka3pFNnVkQUotY0JCaUwzRjRMNGJTTEFBaG10OVozdndDVTRJTEJBby15ZEcyYlhSTXZVQUx6d2dzaktQNzNxd044enh0eFV4RW4?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "129643",
-    "name": "Jon Sumrall",
-    "team": "Kentucky Wildcats",
-    "team_short": "Kentucky",
-    "abbr": "UK",
-    "color": "#0033a0",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-    "pos": "LB",
-    "jersey": "44 ",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/129643.png",
-    "url": "https://www.espn.com/college-football/player/_/id/129643/jon-sumrall"
-   }
-  },
-  {
-   "key": "a7e1c0fe3c637663",
-   "type": "withdrew",
-   "player": "Charmin Soft",
-   "position": null,
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Charmin Soft.",
-   "url": "https://bsky.app/profile/jtwashin.bsky.social/post/3n3unpg4fsk2v",
-   "outlet": "@jtwashin.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:42:39.755Z",
-   "first_seen_at": "2026-12-04T20:45:40.564Z",
-   "sources": [
-    {
-     "outlet": "@jtwashin.bsky.social",
-     "url": "https://bsky.app/profile/jtwashin.bsky.social/post/3n3unpg4fsk2v",
-     "source": "Bluesky"
     }
    ]
   }
