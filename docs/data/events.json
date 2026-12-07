@@ -1,6 +1,209 @@
 {
  "events": [
   {
+   "key": "212269e8a1945dc0",
+   "type": "news",
+   "player": null,
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former UCLA LB Leaving West Virginia for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWlBVHR4bDZKTmpZYURFcS1PUnFYLUJsMEdJdXVsWFB0dHZsQjkyZENFUHIwT2NHYXRobVdzcTZ3NVlIVDdEUzh3SG5LZmJRWjdNNlJWVGJEbzlZeFlSWDk5VVo3VW02NXFUMWJ0QU9LVm9rb1podC16ZTh1RTI0cjk1eVJHd0l2X0VkQTVCc25iaWpvS1ZSWg?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T20:30:07.000Z",
+   "first_seen_at": "2026-12-07T21:08:42.873Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWlBVHR4bDZKTmpZYURFcS1PUnFYLUJsMEdJdXVsWFB0dHZsQjkyZENFUHIwT2NHYXRobVdzcTZ3NVlIVDdEUzh3SG5LZmJRWjdNNlJWVGJEbzlZeFlSWDk5VVo3VW02NXFUMWJ0QU9LVm9rb1podC16ZTh1RTI0cjk1eVJHd0l2X0VkQTVCc25iaWpvS1ZSWg?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "637ae6da2de3a12a",
+   "type": "entered",
+   "player": "Locklan Hewlett",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn QB Locklan Hewlett plans to enter transfer portal",
+   "url": "https://auburnundercover.com/s/1325/auburn-qb-locklan-hewlett-plans-to-enter-transfer-portal",
+   "outlet": "auburnundercover.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:08:42.873Z",
+   "sources": [
+    {
+     "outlet": "auburnundercover.com",
+     "url": "https://auburnundercover.com/s/1325/auburn-qb-locklan-hewlett-plans-to-enter-transfer-portal",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146713",
+    "name": "Locklan Hewlett",
+    "team": "Auburn Tigers",
+    "team_short": "Auburn",
+    "abbr": "AUB",
+    "color": "#002b5c",
+    "alt": "#f26522",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "pos": "QB",
+    "jersey": "3",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146713.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146713/locklan-hewlett"
+   }
+  },
+  {
+   "key": "ca4fca261a381019",
+   "type": "entered",
+   "player": "Cam Vaughn",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Cam Vaughn (Miami) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Miami",
+   "to": null,
+   "published_at": "2026-11-19T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:08:42.873Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5150904",
+    "name": "Cam Vaughn",
+    "team": "Miami Hurricanes",
+    "team_short": "Miami",
+    "abbr": "MIA",
+    "color": "#f47423",
+    "alt": "#035131",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+    "pos": "WR",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5150904.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5150904/cam-vaughn"
+   }
+  },
+  {
+   "key": "eef4b609b05a0efb",
+   "type": "entered",
+   "player": "AK Dear",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB AK Dear (Alabama) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Alabama",
+   "to": null,
+   "published_at": "2026-11-18T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:08:42.873Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ]
+  },
+  {
+   "key": "a15722fe84fde659",
+   "type": "entered",
+   "player": "Chuck Kennon",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Chuck Kennon (Florida State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Florida State",
+   "to": null,
+   "published_at": "2026-11-18T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:08:42.873Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ]
+  },
+  {
+   "key": "b235f33a7495b4ce",
+   "type": "committed",
+   "player": "Jerome Myles",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Jerome Myles (Texas A&M) committed to Utah",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Texas A&M",
+   "to": "Utah",
+   "published_at": "2026-11-17T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:08:42.873Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5148650",
+    "name": "Jerome Myles",
+    "team": "Texas A&M Aggies",
+    "team_short": "Texas A&M",
+    "abbr": "TA&M",
+    "color": "#500000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+    "pos": "WR",
+    "jersey": "80",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148650.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5148650/jerome-myles"
+   }
+  },
+  {
+   "key": "95f36f6a76bea833",
+   "type": "entered",
+   "player": "Jason Hewlett Jr.",
+   "position": "LB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "LB Jason Hewlett Jr. (Lake Erie) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Lake Erie",
+   "to": null,
+   "published_at": "2026-11-17T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T21:08:42.873Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ]
+  },
+  {
    "key": "53b88e1eb55e1c81",
    "type": "committed",
    "player": "Geo McKnight",
@@ -99,6 +302,11 @@
      "outlet": "The Tuscaloosa News",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzIzOFdGSVpIajVXUjV0NVBxRzNZQU5YUnpOWEpGZHZ3RTVIZE1TaUtsUjlQcmtSeVRvRzVBU2xwaDBzLU5QdFVtenV5VlkyV0hiTXRUeV9tcTZqcFphXzRGMTJxVG5JWk1sMkZDZDlxbmxsZmp1cHdPWGhkTV8wLVoxZE1fbDlkdU13YU8waDF3Z2ptUlcwSzhBT1VFcFlYa3VwYzdfdERMRjBuNnVGOTc3ZDRLbmZGcHhCaVpRSjJXVjkxeTBNMw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://roundtable.io/sports/ncaa/alabama/news/alabama-quarterback-austin-mack-plans-to-enter-ncaa-transfer-portal",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -284,7 +492,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Auburn reserve QB set to enter the transfer portal",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUGFjT0Q4UEVIZkp5WGk4NjRPR3J0OHdLV29uM1RRUVRSQ1FrNC1Wc1NDMWhGU0FrdWpqd2llUGZtdHE1NlUyZGFVeUZiZFVlQ2pmVWx0ZXE2UldaWi0wbmQ1Tm9oZlJxeEpLQ3lJczB4YVZiZGUtQ1hWbmp6MHFVc1dqNmRBeGxTcW9zSlN1SlhKV29hMFJNNWxmRTRzSXYyWHVIY1hteFc5MHhmU1RWNkZsd2hvaTlINTZicTJzdmVuOGd1MUhMWEdhNzc3LTBDNFh5NklDYTBwYXhyY1JZNg?oc=5",
    "outlet": "Auburn Wire",
@@ -298,6 +506,11 @@
      "outlet": "Auburn Wire",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUGFjT0Q4UEVIZkp5WGk4NjRPR3J0OHdLV29uM1RRUVRSQ1FrNC1Wc1NDMWhGU0FrdWpqd2llUGZtdHE1NlUyZGFVeUZiZFVlQ2pmVWx0ZXE2UldaWi0wbmQ1Tm9oZlJxeEpLQ3lJczB4YVZiZGUtQ1hWbmp6MHFVc1dqNmRBeGxTcW9zSlN1SlhKV29hMFJNNWxmRTRzSXYyWHVIY1hteFc5MHhmU1RWNkZsd2hvaTlINTZicTJzdmVuOGd1MUhMWEdhNzc3LTBDNFh5NklDYTBwYXhyY1JZNg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "auburnwire.usatoday.com",
+     "url": "https://auburnwire.usatoday.com/story/sports/college/auburn/football/2026/12/07/auburn-football-transfer-portal-locklan-hewlett-enters/93132919007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18421,191 +18634,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5225486.png",
     "url": "https://www.espn.com/college-football/player/_/id/5225486/christian-magliacano"
    }
-  },
-  {
-   "key": "cc55289ed6c9c972",
-   "type": "entered",
-   "player": "Bradford Blattner",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "OT Bradford Blattner (Holy Cross) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Holy Cross",
-   "to": null,
-   "published_at": "2026-11-22T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5157407",
-    "name": "Bradford Blattner",
-    "team": "Holy Cross Crusaders",
-    "team_short": "Holy Cross",
-    "abbr": "HC",
-    "color": "#582c83",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
-    "pos": "OL",
-    "jersey": "72",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5157407.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5157407/bradford-blattner"
-   }
-  },
-  {
-   "key": "3bfb40f7111869e7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State under even more pressure to nail roster retention, transfer portal after bowl opt out",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUVp0T3VUMU5ZRzV3UjJiUmhVMGFXMGxVaVFxd1daemlQNk1GcmdRSF9aZmwzdTVZVEp6QzlVUjBCTC14VWdpX2RYQmRxRGtiQ3kxazJfdEZmZGtGVDZ3STJITF9YeGZxd1JnREFGc3VtZEZIX0RudUo3M2FobFBZY19Hd0xYQS1fOUMxVTBJcW82VUlNa0pTTzdTT2xyUFVOQ0JOTGFHdWFtaHRhYnE0QzJnS1BZaVVENHlUd2FxMi0yZ01rMG40UEhDOUJtNTViNnU4NjNSYlJLU0plRDc5cw?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T22:46:17.000Z",
-   "first_seen_at": "2026-12-04T22:55:41.309Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUVp0T3VUMU5ZRzV3UjJiUmhVMGFXMGxVaVFxd1daemlQNk1GcmdRSF9aZmwzdTVZVEp6QzlVUjBCTC14VWdpX2RYQmRxRGtiQ3kxazJfdEZmZGtGVDZ3STJITF9YeGZxd1JnREFGc3VtZEZIX0RudUo3M2FobFBZY19Hd0xYQS1fOUMxVTBJcW82VUlNa0pTTzdTT2xyUFVOQ0JOTGFHdWFtaHRhYnE0QzJnS1BZaVVENHlUd2FxMi0yZ01rMG40UEhDOUJtNTViNnU4NjNSYlJLU0plRDc5cw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-under-even-more-pressure-to-nail-roster-retention-transfer-portal-after-bowl-opt-out/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "bb17756004db373f",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida Gators’ 6-Foot-8 Starter Leaving for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXlLeVV5dU5jam4yTXEyNTFuZ2llSEdBMkM3RzBmNXJfT25HekN4S1JnR3RkS2NLUWlhd2otV0hHUTZQR2VOXzdEWjNQcHhnX1JZSHJvMWtodGhST1RISUhxcGRNa29LVGVkMGFIM0pVVWp3emozaVBZNU5sUlJ4d2xLaGF4NzVZVzZJd0t3YmRLVHc?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T22:07:50.000Z",
-   "first_seen_at": "2026-12-04T22:55:41.309Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXlLeVV5dU5jam4yTXEyNTFuZ2llSEdBMkM3RzBmNXJfT25HekN4S1JnR3RkS2NLUWlhd2otV0hHUTZQR2VOXzdEWjNQcHhnX1JZSHJvMWtodGhST1RISUhxcGRNa29LVGVkMGFIM0pVVWp3emozaVBZNU5sUlJ4d2xLaGF4NzVZVzZJd0t3YmRLVHc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d5cd9e934530bf9c",
-   "type": "entered",
-   "player": "Two Years Left",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Johnson Enters Transfer Portal With Two Years Left",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOei1JdlVJUkJrdVgybjhFZXFXTGxidjVGby0xNEJuUnhyR3RMOFJDWjRjYmhyUndXZERRQ1NWcVZObzRGWGp2Y0x6Vmx0WFdGeWxjVl9CbzRjc2F2VlNyd1VWTlM3QUp4anNOUnpvdWhsbXFhMVBhNUdfbVRyWFNHSzctVW1waUVkeE03dk1B?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:07:09.000Z",
-   "first_seen_at": "2026-12-04T22:55:41.309Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOei1JdlVJUkJrdVgybjhFZXFXTGxidjVGby0xNEJuUnhyR3RMOFJDWjRjYmhyUndXZERRQ1NWcVZObzRGWGp2Y0x6Vmx0WFdGeWxjVl9CbzRjc2F2VlNyd1VWTlM3QUp4anNOUnpvdWhsbXFhMVBhNUdfbVRyWFNHSzctVW1waUVkeE03dk1B?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "77d9632f5a0c59b9",
-   "type": "entered",
-   "player": "Seneca Valley",
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Seneca Valley grad set to enter transfer portal after leading ACC team in tackles",
-   "url": "https://www.pennlive.com/sports/2026/12/seneca-valley-grad-set-to-enter-transfer-portal-after-leading-acc-team-in-tackles.html",
-   "outlet": "pennlive.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:55:41.309Z",
-   "sources": [
-    {
-     "outlet": "pennlive.com",
-     "url": "https://www.pennlive.com/sports/2026/12/seneca-valley-grad-set-to-enter-transfer-portal-after-leading-acc-team-in-tackles.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "PennLive.com",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3VuT1ZVR2RRRmpiTnh1ZkVrLUVDd3Z4NFlaSDFYSHdyRzVKa1RuTUhTRWN3Y0xEOV94SkdkV25FTjNGOEhVSDl4MEpwY1pQZjFoYnVKdldUTS1yaTcwTTd1akMwdUVSZW9ubjF4ejBCc1czN1ZEYm41eWQzVGtpRF85dUZ3ODZuTXFvc2k0dG9uMHRfYmQ0bWtFLW5zWk11R3FWNmNHZmlyNk9wVXBXU193Vl92dVVxbFRKS2hWVnEwUzVH0gHYAUFVX3lxTE5kYTc1Y2ZaR3VxeDhmN2NTYXF3NC1QY1JXeG5RRnRkYlRtdkdwaGZVdHhSLVhSOEFHR2RRdkxBOUFQYUw5MW0yQTBNMXB4NzlRdS1wZVlTSTlqQjd2cm5hR0RDQVNTODdnYXdvT2d3ZE4zbFlSWFZ4bm9kY0hsbG0tSERreGk5SmNDTmU3MlgtM25jbUVkb05IM3JNQTFwUmlTMmhvWlBHb2xlcHNJeHhEMllWX191T1dTNVNxcEhFd1ZQM0pXa2NTNm9YOXdQSHpQSmFyanJmag?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8e39ae8cbb0b2884",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "WKU QB Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/wku-qb-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:55:41.309Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/wku-qb-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "07123e1f482356c4",
-   "type": "news",
-   "player": null,
-   "position": "S",
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Lol 😆 ",
-   "url": "https://bsky.app/profile/kjsteelers72.bsky.social/post/3n3uuhomz522h",
-   "outlet": "@kjsteelers72.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T22:43:36.443Z",
-   "first_seen_at": "2026-12-04T22:45:41.000Z",
-   "sources": [
-    {
-     "outlet": "@kjsteelers72.bsky.social",
-     "url": "https://bsky.app/profile/kjsteelers72.bsky.social/post/3n3uuhomz522h",
-     "source": "Bluesky"
-    }
-   ]
   }
  ]
 }
