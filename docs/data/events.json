@@ -1,6 +1,112 @@
 {
  "events": [
   {
+   "key": "f38adc03b9531d2a",
+   "type": "entered",
+   "player": null,
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former No. 8 Edge Rusher Plans to Enter College Football's Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQektoUFhGdC11UVc4bXAzbE1vSGlCMDZCc21sbXZSQVBqV2xvN0JLT1RzRGc0cVdrRWRnaUZCeGRGZzVYTl9mekFySzFuOGRIV3dKTVNVVENJdktMSG1NbEVncXBfUWcwMmRYMmhjbEQyQ2VCZVdCeUQ1NG1DMTVnMmU1ZXBYZm1sRWRZTGJqYVhTVlFTZnRhRzRoQjFfaFd2dUtnc3ZndWxnbXdrb0E?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T21:34:30.000Z",
+   "first_seen_at": "2026-12-07T21:38:42.671Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQektoUFhGdC11UVc4bXAzbE1vSGlCMDZCc21sbXZSQVBqV2xvN0JLT1RzRGc0cVdrRWRnaUZCeGRGZzVYTl9mekFySzFuOGRIV3dKTVNVVENJdktMSG1NbEVncXBfUWcwMmRYMmhjbEQyQ2VCZVdCeUQ1NG1DMTVnMmU1ZXBYZm1sRWRZTGJqYVhTVlFTZnRhRzRoQjFfaFd2dUtnc3ZndWxnbXdrb0E?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5210c5c1e0841181",
+   "type": "entered",
+   "player": "AJ Hill",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "QB AJ Hill to transfer from Arkansas after limited snaps in only season",
+   "url": "https://www.espn.com/college-football/story/_/id/50716765/qb-aj-hill-transfer-arkansas",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T21:31:57.000Z",
+   "first_seen_at": "2026-12-07T21:38:42.671Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50716765/qb-aj-hill-transfer-arkansas",
+     "source": "ESPN News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141473",
+    "name": "AJ Hill",
+    "team": "Arkansas Razorbacks",
+    "team_short": "Arkansas",
+    "abbr": "ARK",
+    "color": "#a32136",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141473.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141473/aj-hill"
+   }
+  },
+  {
+   "key": "d492f37fe328634c",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "FSU football transfer portal tracker: Latest on roster movement",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjlBTk04QmdsVjVfS0FIam9jT2JvRndTdThDQjhUWmtNT0xzSVZaYmF1dlV0SkNLSExhbGlxdjhFTEh0M0h6N3VkOWhDMEtOb2Y3RTYycHJ6alJ5UnoxSlZQMG9XU0prbm5xVHFQejhkYzZkSng2X3hqYUtLR2lSanJqNmV5Tk5IanI1b0J6bjNBX0EzVWxKVXZqVUt2UjVTRVViTw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T21:09:10.000Z",
+   "first_seen_at": "2026-12-07T21:38:42.671Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjlBTk04QmdsVjVfS0FIam9jT2JvRndTdThDQjhUWmtNT0xzSVZaYmF1dlV0SkNLSExhbGlxdjhFTEh0M0h6N3VkOWhDMEtOb2Y3RTYycHJ6alJ5UnoxSlZQMG9XU0prbm5xVHFQejhkYzZkSng2X3hqYUtLR2lSanJqNmV5Tk5IanI1b0J6bjNBX0EzVWxKVXZqVUt2UjVTRVViTw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6bac04d2ca62c200",
+   "type": "news",
+   "player": "Philip Rivers",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "NC State football's 5 biggest transfer portal needs in Year 1 for Philip Rivers",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcGdXRkxhc2JHdUNETVN4dFUyYWllckVlbWFqSFowSEYyNGpoNGJ6eTlWazZHNC1YX01ISEJlUHZvaTNla1YyTVgzeXAwSVZqTGpOX2c1OHd5YTN4Y1c4cHB4a01oZWZxc0RTRjdmZ2JqaUpMaFYzSlBrX083VEtBZWVJenl2MGtjNlJoNFdSSm5ncEFEVUc0SjdGTjFUU19SOUxnWldCdUxUcU5WVkJIdVdHTW5IelJtcm9VVDZFOEwxQlZPTVhXZEQwbUdnbWRsMmJINDVPVWVobTd1WlRiOWN3?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T21:02:18.000Z",
+   "first_seen_at": "2026-12-07T21:38:42.671Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcGdXRkxhc2JHdUNETVN4dFUyYWllckVlbWFqSFowSEYyNGpoNGJ6eTlWazZHNC1YX01ISEJlUHZvaTNla1YyTVgzeXAwSVZqTGpOX2c1OHd5YTN4Y1c4cHB4a01oZWZxc0RTRjdmZ2JqaUpMaFYzSlBrX083VEtBZWVJenl2MGtjNlJoNFdSSm5ncEFEVUc0SjdGTjFUU19SOUxnWldCdUxUcU5WVkJIdVdHTW5IelJtcm9VVDZFOEwxQlZPTVhXZEQwbUdnbWRsMmJINDVPVWVobTd1WlRiOWN3?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "447a425da7b29104",
    "type": "entered",
    "player": null,
@@ -467,7 +573,7 @@
    "player": "Geo McKnight",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Top247 DB Geo McKnight sets six finalists, commitment on CBS Sports College Football YouTube channel",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDV6SndJamEzeWowb2ZyV28tWWxPdEV4WFEzQ1NCZFQ0UEVMc2I5Mk5saTM3T0d5Y0dZOXdqRXUyRkpScjg2MTNSMEZuUVdwYTR3TDBtVVh3TW51UDhETGlQaFlDTkZxNmdBdUpYbEI4YmxBamM0U3RmZjFocUJRZXdjMlZXb0NQQm1tR2V2WjBNa1RiTGFCWDU0b0lhZi1FVm4tXy13WUZMUDAxNWFITEUzMjV5TVpTM0tXam1iRVhyLVlhMTBhZl91MEQ2YWFSODg0?oc=5",
    "outlet": "247Sports",
@@ -491,6 +597,16 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeWJwajNKYzBzbkxnbXNQYXRRZFg1OGdaMTdxeEdBa3A5NFd4TUtLZFdfcXJsYWxXZlZ5Q3ZkVWd1NUExUnlQVDMzcnZPX3N3WUlXT3NCTWZ3RjZwekRjZnRZV1gzRjJXb2E0U01iM0U1MkpPZ25PSF9wMVhUQXBwdkoyWnhIM0dQMFFTOF9NZlc4VDdKbXZZQ2I3M05aTzd0RDk3RWhoOTE3UGxRbUczenZua3ZETmRSSzJPejJMZVJNcHIyaHBPNVZ6UVhfVzVSOFNr?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdFJkWkFtUEgtLUxPMGVxQ2tITGdtUzhxLVIxNzhIVjdkaWUyN0lIRWdzczZGWFBZZDRnOC1RWGRVaHBoUWFDTThiQVZqRW1WYVZJdFEteG15X2hCRjNxSEVqbElPQnRBdFJ4RU5reWhZcDByU0xxaXJnWlZiVnREN0hnMmt6VlRaTUVVT2JrQTVlT0tMZUhhUEphMXo3N3RnSW1hUGRIQlk1RG0yTllPYkZraTNSNy1udDJfNXNvQm9rYjc5VUktR2M0b0xDSlk?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/alabama/article/geo-mcknight-finalists-commitment-cbs-sports-college-football-youtube-channel-294067491/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -605,6 +721,21 @@
      "outlet": "@grimaldi.tv",
      "url": "https://bsky.app/profile/grimaldi.tv/post/3n44bggtrlq2l",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "ESPN",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYm1Za0htbFhUWm9vV2ZnUnZuM0ZVbFg0czlGeTFOb3pmMUZscDc1eFFrekNoLU84RGw1cUQtd29QZmc4V056Rkd4bEZiSXNxMG9DNUNyRks3VzhLenhLekMtMGtrLU8zdndrRGFrT1h0Tm5tS1pEUTI3N2ZJdHAxX195NU9VQzF6MlJRdGtNS0kwRzVCWWJYUEtURUU1Wi10M2wxMFdUOXNGM1RPOXc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Saturday Down South",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUVrYXh1ei1iZ05BVEpacllteUlFeWVxLWxMdlpXLXY3OURia0pCNDBlRjFLWFVRRUZCMWJfRm1uaEFkVFZsVWZvYkxJRUZ1XzRCbDQyeWE3OEFlNXZRWnJpX1VSQ08xZVRDM3J5SXl4d1RPdFppem9xVHhmQ0Q4cXhxSFBlOUtUQ0xLSUQtX0FDVW96NjFGa1ZCWGFnbnVKb2xmeTdJRkFxRkpYekROeXlwdFBiQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUlGZW1fVzZvYnhmQ3FfOE9nNElEYlh5M1dBQ2VIcFFJVXZtSW1VOENJQUpacXI4dHRWSzNZaFlNQXgtanh5YUJRYmplTjJMSWhmQ3ZocG1YclVES2VEZEVpSndfUjBnTWF4NDNJTWlid3hnSXVyYkp3SnB3eVBqV2hCOW5HWGdTRkpj?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -628,7 +759,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "College football transfer portal 2027: Top 10 available players set to enter when January window opens",
    "url": "http://247sports.com/college/oregon-state/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
    "outlet": "247sports.com",
@@ -647,6 +778,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/coastal-carolina/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRW44VE9xUlFXM0RONzdNMXliTDEwMndSTDJBRExpUGowYlR1cEFsWkxEOGN2WmFhNjRoMzZIOFowaWxGYk5NOGk5TjFiSjlELUItWDBCbG1LbGhTWloyVHViYVFRY2VHRU03d3A5REZ3azhhZnJDT3E0WmZCZnNfblFYbDd2N2hBcW5pOFBwbVQ1RWNmNzZnX3FpeWZsMTVQekEyX0FjNG5xUU1zSTVmUjJLT1BBaExSTmN3SDZ6OEhqeWxBQ2Jj?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1956,6 +2092,11 @@
     {
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ex-ohio-state-commit-transfer-portal-decision-acc-news/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "newsbreak.com",
+     "url": "https://www.newsbreak.com/a-to-z-sports-1666355/5053842530307-former-ohio-state-football-commit-has-made-it-known-he-s-going-to-be-entering-the-transfer-portal-following-his-freshman-season",
      "source": "Perplexity Search"
     }
    ]
@@ -3432,6 +3573,11 @@
     {
      "outlet": "Modesto Bee",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTYnlpVXlZcEdwd2F2c1RmamtzcW8xdlNHeW5PbjFxaUtvSnNEaGpiVnZycnM2OXA5blNPOGNOQVFSdWNyeHhYMFlGQmh4UmlsQnhoMnFwYjNQdzlpcUVWVQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Kansas City Star",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qeFNUdTh2dzRsNlZhTTFxcUZQMlJhTlZkblpqdTZSRTRIZjNyX05YVUNRZlhlQ3pWSldiSG1SNldBTW9aQ29xdzY5NTNfek5qdVVWWU1DRDhRV0VhTUhJejJNVVlyUQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -18420,154 +18566,6 @@
     "jersey": "9",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5217104.png",
     "url": "https://www.espn.com/college-football/player/_/id/5217104/donovan-moyer"
-   }
-  },
-  {
-   "key": "6d2b66a04075e94b",
-   "type": "entered",
-   "player": "Justyn Toler",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Justyn Toler (Colgate) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Colgate",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5152582",
-    "name": "Justyn Toler",
-    "team": "Colgate Raiders",
-    "team_short": "Colgate",
-    "abbr": "COLG",
-    "color": "#821019",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
-    "pos": "DB",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5152582.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5152582/justyn-toler"
-   }
-  },
-  {
-   "key": "39c7d8e7fa81560d",
-   "type": "entered",
-   "player": "Kemari Nix",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Kemari Nix (Delaware State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Delaware State",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5147235",
-    "name": "Kemari Nix",
-    "team": "Delaware State Hornets",
-    "team_short": "Delaware St",
-    "abbr": "DSU",
-    "color": "#009cdb",
-    "alt": "#d51c28",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
-    "pos": "S",
-    "jersey": "17",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5147235.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5147235/kemari-nix"
-   }
-  },
-  {
-   "key": "29d322b2ef4c7640",
-   "type": "entered",
-   "player": "Wes Thompson",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "OT Wes Thompson (UT Rio Grande Valley) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "UT Rio Grande Valley",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5300909",
-    "name": "Wes Thompson",
-    "team": null,
-    "team_short": null,
-    "abbr": null,
-    "color": null,
-    "alt": null,
-    "logo": null,
-    "pos": "OL",
-    "jersey": "79",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5300909.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5300909/wes-thompson"
-   }
-  },
-  {
-   "key": "b3bfdbb37b5e0268",
-   "type": "entered",
-   "player": "Zion Rogers",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "OT Zion Rogers (Howard) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Howard",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5301215",
-    "name": "Zion Rogers",
-    "team": "Howard Bison",
-    "team_short": "Howard",
-    "abbr": "HOW",
-    "color": "#003a63",
-    "alt": "#e51937",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
-    "pos": "OL",
-    "jersey": "51",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5301215.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5301215/zion-rogers"
    }
   }
  ]
