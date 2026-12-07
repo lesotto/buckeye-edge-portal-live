@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "86c64d9d7ad34d42",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "North Dakota State Transactions: Transfers and Commitments",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkIwNVcxV0hmQlB0b3NXMWs1X2wwV1ItcHBmSzZHVWlSTS1qc0hLMGlwRVVGaERpemcwUy1DU05hRmhQNXd2QnhDQmo4RDh5OG5ZTGtHVldNMnhwcTJDcy0tY0FoZGJFcFNoTkRoZlNTUzVaeGItNFFYUkFCYklvcGZtRHhMcDA?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T11:35:05.000Z",
+   "first_seen_at": "2026-12-07T06:08:17.038Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkIwNVcxV0hmQlB0b3NXMWs1X2wwV1ItcHBmSzZHVWlSTS1qc0hLMGlwRVVGaERpemcwUy1DU05hRmhQNXd2QnhDQmo4RDh5OG5ZTGtHVldNMnhwcTJDcy0tY0FoZGJFcFNoTkRoZlNTUzVaeGItNFFYUkFCYklvcGZtRHhMcDA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "018d3c02523d4006",
+   "type": "entered",
+   "player": "Keelan Smith",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska WR Keelan Smith to enter transfer portal, per his representative",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SzU1YUtpVEZvaExweXBxdm96Y1BGOGN3QjZWNV9NVkNsNW5TZW5mZlE0X3BmSXItbXVGcXV1WnFGQWprdEp0NUlXY044RVE?oc=5",
+   "outlet": "懂球帝",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T07:50:00.000Z",
+   "first_seen_at": "2026-12-07T06:08:17.038Z",
+   "sources": [
+    {
+     "outlet": "懂球帝",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SzU1YUtpVEZvaExweXBxdm96Y1BGOGN3QjZWNV9NVkNsNW5TZW5mZlE0X3BmSXItbXVGcXV1WnFGQWprdEp0NUlXY044RVE?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144160",
+    "name": "Keelan Smith",
+    "team": "Nebraska Cornhuskers",
+    "team_short": "Nebraska",
+    "abbr": "NEB",
+    "color": "#e31937",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "pos": "WR",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144160.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144160/keelan-smith"
+   }
+  },
+  {
    "key": "1ae005f88e515b43",
    "type": "news",
    "player": null,
@@ -18768,121 +18828,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "4e5e895b6b74e5f1",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan Football WR entering the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmVWMXM4c1p6WW5pejN4bXZCcG4tSU83WWtjaTE1QzBUSlEzRUpuRWhveE9RMmNhWXdPaGdsS29XbnB5dGtSNmxvZk9ndENFUmpCSWM4bTVpckFHTzJFT2FXd2ptT1l5MVpCWVY3akJGZEJjN1AyalpvZ2ozaEtxSmRLUU1KTmxtYmpVcWVnOURhNUF2ZFA4Yjk4b1JBX0I2czhSdllSRQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T15:10:00.000Z",
-   "first_seen_at": "2026-12-04T15:25:22.054Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmVWMXM4c1p6WW5pejN4bXZCcG4tSU83WWtjaTE1QzBUSlEzRUpuRWhveE9RMmNhWXdPaGdsS29XbnB5dGtSNmxvZk9ndENFUmpCSWM4bTVpckFHTzJFT2FXd2ptT1l5MVpCWVY3akJGZEJjN1AyalpvZ2ozaEtxSmRLUU1KTmxtYmpVcWVnOURhNUF2ZFA4Yjk4b1JBX0I2czhSdllSRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/michigan-football-wr-entering-transfer-151000697.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "5dfc211842f743a0",
-   "type": "entered",
-   "player": "Jamar Browder",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan Football WR Jamar Browder entering the transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
-   "outlet": "Maize n Brew",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T15:10:00.000Z",
-   "first_seen_at": "2026-12-04T15:25:22.054Z",
-   "sources": [
-    {
-     "outlet": "Maize n Brew",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam9Zc0s4c3c2TU9CNGUyYW16QW5GR2YwZzltMVV4RHZnYzI5dVVCM2I0a2dCYXVpSzBrZGh2SFFaV3ZqQ1o3UmQ2YVJraTVZM3VrTEV5SHBOVklGUk1HNU9YN2t0OE5HNnU5MW5WdlBJR1lWNnlTcWoweHB3ekJVT0VGT2Y1Q3haWWRsN3NUQ2I5czVMeE9IYmpXbEZIei1MazhTSEd5SmthLUdNMlI2NVdfUlVtY28?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wolverines Wire",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcTM5dHJhQlZ1YnNiVFh3VHhGbnpTSWdpbW9jMG1YdHcyMFJEY0ZKQ09tV1VaSmx0ZW5YUTFUeWtUXzA3ZFJBNGNJNkVLbEVzd2FpcDFyZ1FSY1RQVXU0ZmRqenVxdGc5LXR6bVU2RDVIRlJYMzBDQkJ1Szc0dkNid0ttc1ZDUmRZZFBOYm1QTmJwZlVZNVl1eVJxSGtySVlEa3FvTUwtbTZCZFFpSDFITHFfZ3FtM1ZYTTRtem9CVDdrSzNScEtCYVNyeVZIZXdDRDNsMUNMNmdTZ0QzRXpqTzVpSF94cXR1Zi1qYk1PVHpVYUJ6dGFsQmZWWlE2c0FW?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "si.com",
-     "url": "https://www.si.com/college/michigan/football/michigan-football-wr-jamar-browder-makes-transfer-portal-decision",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb3pwSzNxLUYzR3Nlb2pWRWgyVGxoUGdiWmdGSkFSaVB5YkFHbHIwbmtqa21NVXhsbm01SnJ2bXA4X2NoV3p3QnVjOVM4NWpacmtNV25sQ0lDaGtfaDBPY3hyUWVpYkFWcUJBQjNyTC1XaDNKZjJzQ3c5NGZlWGl3dzltei1qa09lZ0t1NVJ1SFhxUnNJT2dRWFU1YlNtWDRCY2tlRVYwRTc3SDVMRndiWjNwdV80M1Q4eDB5cGx1UTFiYzByd1BlSk1kTGRVNHEy?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "on3.com",
-     "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-wolverines-football-wr-jamar-browder-intends-to-enter-ncaa-transfer-portal/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETMI93084926007?channel=vqx101",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmN2QUY2RnJ4cWpaWmNLTm9ZZWVHd2JXdWR2Q2VDZk1aNFYzaTZVS1h1YnN0ZERtekVqbnlMbVRmdFI0dmdya29FWGdpbmI5Qy1qZ2djTlF4YVRyVktBWGxBMlNSdXdDRDZVT0JQUVZNS0l0RkJ1QmdnVVRNT1BUUVlFQTBhU2tJNjZiUVNOaUttd3ZDTHRfcTZZSzBZY01IT2c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Fresno Bee",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Zk1RWHk4T3F0VkRqM0tkRUMxb2tSZy1lMXMyUmpUTm9Lel9NRHNxZ3FydElPRkg0ZTM0YWxzM1Qxa0NPVS1UVjlMbWZHSHRrVDFhRGVYM1ZZM1JGVUs4TjFEMVI?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LR2RqZ1MyNzlGeHNkYnhYcXRHZWR4WUJTRll4TExzY2phYW50VFI5Zmhxd2FiUDRFeDMycVFTRmVIT19ZWE5DUlY2N2NVY1E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Tacoma News Tribune",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9keWlVYXh4U29sd2U1SlFFbXh6QTF5MFc4ZEYzbUowMVZwd0VfSng0dXJWODAyY0hfN0I2M0JpQUg5WDFhMk4zVnV2WmVVQ19zT3BCdEFPNWpaSVhQcFp6VzN1NmlHalNRMzA0?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Sacramento Bee",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RMXVaajF3M1hTeDFmRlFIUDRWc3ZtOEhIU2hpWGZfVnFkZUhxdzVyODc5V25PNnFfT2RMeVlHSi11RV85Wld6ai1ETFVWdVVuMExXOVNkMFFpVmhVdGtNWg?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5215236",
-    "name": "Jamar Browder",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "WR",
-    "jersey": "81",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215236.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5215236/jamar-browder"
-   }
   }
  ]
 }
