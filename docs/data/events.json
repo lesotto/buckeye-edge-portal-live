@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ee52e5450d68553d",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Football WR Set to Enter Transfer Portal | Yardbarker",
+   "url": "https://www.yardbarker.com/college_football/articles/michigan_football_wr_set_to_enter_transfer_portal/s1_16580_44673893",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T05:28:16.420Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/michigan_football_wr_set_to_enter_transfer_portal/s1_16580_44673893",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "23229dfaf82d713a",
    "type": "news",
    "player": "Real Reasons",
@@ -18894,29 +18917,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144160.png",
     "url": "https://www.espn.com/college-football/player/_/id/5144160/keelan-smith"
    }
-  },
-  {
-   "key": "90bdd013ec3ff03f",
-   "type": "entered",
-   "player": "Another Michigan",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Another Michigan Football player is set to enter the transfer portal: www.maizenbrew.com/football/130...",
-   "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3u36gxd3l2o",
-   "outlet": "@maizenbrewsbn.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T15:11:00.769777Z",
-   "first_seen_at": "2026-12-04T15:15:22.300Z",
-   "sources": [
-    {
-     "outlet": "@maizenbrewsbn.bsky.social",
-     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3u36gxd3l2o",
-     "source": "Bluesky"
-    }
-   ]
   }
  ]
 }
