@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "a47e7fd742b6402f",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Where do transfer portal players end up? 7 takeaways from new NCAA data",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
+   "outlet": "The New York Times",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T14:44:00.000Z",
+   "first_seen_at": "2026-12-07T17:38:42.787Z",
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGhMX3JsVVRaaTdqa1dmeXZKRHVFREdMVlE0QU05RGxJX1NFeUh2dE81UVh0bHo2a0t0ZzV4aGlTa2U0MUg4cUVicWNEb1B0bFFXWkNfSlhROG13b2lrTTEyUktqcEJLeUwyaGhKVmdoSFV5Y0VKWGtmdmZLaktDaGdaUHFuVWNvT3ZHSTh0N1pGeTBoSF9qYnUtUmtRbHNodHg3TVdGbE4?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ed71de022c576373",
    "type": "entered",
    "player": null,
@@ -18508,29 +18531,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-ol-signee-davis-seaman-ends-prep-career-with-third-straight-state-title-293869674/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8f376cb71ae7402c",
-   "type": "withdrew",
-   "player": null,
-   "position": "S",
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State withdraws from bowl game consideration, citing player health and safety concern",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONV9SemVXYzJSQU1JTUc3T1BXbGlkUERSVXhoVE5uSkxPM0Jnc1U1a2ZvSVVhcmhwTlljQTJmM3h6T01sb3BfZnZIZXV3QzVDSUdaQWFsVXFBTmRZV3huVlF6UWFGeHNxZmV6VzRtQm1SLU53ZndTcHV2LXU5UmpXY0Q5VTN3Qm1rSHpvZ2ZpN2ZZdUtfYWFPZ0E1TnVLUm1NQ2ZYUEVwNVVlTFF6MzRLMkpTbFJVZS1qMXdQcERNMlRLaVpTeHZWejBHR29Mek4ySm9TZEQwNmxnYUl0czcxc2huX0JKT3lPcHhDS1RXQ0hZVkJf?oc=5",
-   "outlet": "10TV",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:19:00.000Z",
-   "first_seen_at": "2026-12-04T20:25:41.080Z",
-   "sources": [
-    {
-     "outlet": "10TV",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONV9SemVXYzJSQU1JTUc3T1BXbGlkUERSVXhoVE5uSkxPM0Jnc1U1a2ZvSVVhcmhwTlljQTJmM3h6T01sb3BfZnZIZXV3QzVDSUdaQWFsVXFBTmRZV3huVlF6UWFGeHNxZmV6VzRtQm1SLU53ZndTcHV2LXU5UmpXY0Q5VTN3Qm1rSHpvZ2ZpN2ZZdUtfYWFPZ0E1TnVLUm1NQ2ZYUEVwNVVlTFF6MzRLMkpTbFJVZS1qMXdQcERNMlRLaVpTeHZWejBHR29Mek4ySm9TZEQwNmxnYUl0czcxc2huX0JKT3lPcHhDS1RXQ0hZVkJf?oc=5",
-     "source": "Google News"
     }
    ]
   }
