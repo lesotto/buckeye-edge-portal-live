@@ -1,6 +1,186 @@
 {
  "events": [
   {
+   "key": "59299a36dde60c28",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "3 players Ohio State can't afford to lose in the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGltRmxKU0V3RHJ4WE5BM2tPRDZpMVRUcUdJelVWMXRGZ1dHOHp2OGY0ajRlR1RET05iUkpfQzdQSUlFVjFVOC15VF93bmx6YWdUWWVaWFktZTRVM0MwT2QyWG1odEJFRHhzeTdzVTZYQ0s2Z0JRekg1V3BwQWYwWEU3Um5hMWF6Vll4NDU0X0hTeF9tQmc?oc=5",
+   "outlet": "Scarlet and Game",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T21:57:03.000Z",
+   "first_seen_at": "2026-12-07T22:08:43.073Z",
+   "sources": [
+    {
+     "outlet": "Scarlet and Game",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGltRmxKU0V3RHJ4WE5BM2tPRDZpMVRUcUdJelVWMXRGZ1dHOHp2OGY0ajRlR1RET05iUkpfQzdQSUlFVjFVOC15VF93bmx6YWdUWWVaWFktZTRVM0MwT2QyWG1odEJFRHhzeTdzVTZYQ0s2Z0JRekg1V3BwQWYwWEU3Um5hMWF6Vll4NDU0X0hTeF9tQmc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "b829948c51d09415",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama Transfer Leaving Georgia Tech for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWZ0Z2lMYlAxanljSTFwTnpyR0NYN1ZhWHRQel9qQVFjZ01Lc3dQbHVUcS1LWjM4a3VLMDJMZEpLcmdWZ2JUUTdqeFRDdk5tbkZraDg2bXNuM0hMOVJIcGxUTEIwSTA2dWNuUzc4UFUxLW5yNVJOQ2xkZmdjTHB3aDd0Tk1OdnVVeUo4c3pjVWpUZFd3MHc?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T16:21:40.000Z",
+   "first_seen_at": "2026-12-07T22:08:43.073Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWZ0Z2lMYlAxanljSTFwTnpyR0NYN1ZhWHRQel9qQVFjZ01Lc3dQbHVUcS1LWjM4a3VLMDJMZEpLcmdWZ2JUUTdqeFRDdk5tbkZraDg2bXNuM0hMOVJIcGxUTEIwSTA2dWNuUzc4UFUxLW5yNVJOQ2xkZmdjTHB3aDd0Tk1OdnVVeUo4c3pjVWpUZFd3MHc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ff895130a6480c95",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama QB Makes Shocking Decision to Leave Crimson Tide",
+   "url": "https://sports.yahoo.com/college-football/articles/alabama-qb-makes-shocking-decision-204131713.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T22:08:43.073Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/alabama-qb-makes-shocking-decision-204131713.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "bb83149d3bd96855",
+   "type": "entered",
+   "player": "Jarmaine Mitchell",
+   "position": "OL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "OT Jarmaine Mitchell (Arizona State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Arizona State",
+   "to": null,
+   "published_at": "2026-11-24T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T22:08:43.073Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5377920",
+    "name": "Jarmaine Mitchell",
+    "team": "Arizona State Sun Devils",
+    "team_short": "Arizona St",
+    "abbr": "ASU",
+    "color": "#ffc627",
+    "alt": "#8c1d40",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+    "pos": "OL",
+    "jersey": "75",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5377920.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5377920/jarmaine-mitchell"
+   }
+  },
+  {
+   "key": "0ffa2f9f36468520",
+   "type": "entered",
+   "player": "Mason Mims",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Mason Mims (East Tennessee State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "East Tennessee State",
+   "to": null,
+   "published_at": "2026-11-24T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T22:08:43.073Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5164309",
+    "name": "Mason Mims",
+    "team": "East Tennessee State Buccaneers",
+    "team_short": "ETSU",
+    "abbr": "ETSU",
+    "color": "#002d61",
+    "alt": "#ffc423",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+    "pos": "QB",
+    "jersey": "12",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5164309.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5164309/mason-mims"
+   }
+  },
+  {
+   "key": "649f6a3611a628d7",
+   "type": "entered",
+   "player": "Shaun Boykins Jr.",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB Shaun Boykins Jr. (Delaware State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Delaware State",
+   "to": null,
+   "published_at": "2026-11-23T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T22:08:43.073Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5143595",
+    "name": "Shaun Boykins Jr.",
+    "team": "Delaware State Hornets",
+    "team_short": "Delaware St",
+    "abbr": "DSU",
+    "color": "#009cdb",
+    "alt": "#d51c28",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
+    "pos": "WR",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5143595.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5143595/shaun-boykins-jr"
+   }
+  },
+  {
    "key": "e9e88c34da583736",
    "type": "entered",
    "player": "Kalen DeBoer Daughter",
@@ -909,7 +1089,7 @@
    "player": "Michael Clayton II",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Report: Illini QB Michael Clayton II plans to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmZ4Zkxlajd2WGtwUDBONGZzdzRBb01CaXdhOXBILVcxUWhtY3NSOWN5R051UmptUnd5dkJrc0djWlNmY2MwQzB1Tm8zcWRqbnMwSXN0Z2F0UWJWdklXZnBWV2NoaGhHYzlFTWgyY0dvM0Eta2t0YmxXUHBNQWNGYW83QU12OVRBdVFJejF0LWRCcm1XMk9GU0EtUG9GUXRUR0RkOFE5LWtjRGtxZ1FrX0tsMzc2bWx1ZVhsdDZvQmhLZDFSWS1Da2NPak9lWjNh?oc=5",
    "outlet": "247Sports",
@@ -927,6 +1107,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVJadkxCaEtadGpLTDRhekdzMGF6TTVxR2VZc1NrWV9ZMkxFb1JlbndkeEtMTzI0aVh1R040NWp1RUtRbTZ0WlR6STBwVzFfYnJBSUJuN3NrQkRKWWpCckRLUnNUZDBGQXdhc0NQUTRFNWFJS0tOaFBROURTdHpncWJWb3BwSS1ZWGZuSDNrRW5pT3B0cWFRQnMwZmNqa3UtenVQZXhHVVNNVzlrZkp3eDVDNzdKZFk5RWc1c0kxc0RVdE12ODl2ZDJUT2VEY0Fl?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "The Daily Illini",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjVDOVpsZlU5T1h0YjNrTUNtSnk4UGVwVktFLThfZm9POWVkSGZPYmFfUHhidVduWDcyRDg0b2gwSkg2Rk5lRmF3QnNVdmM5QkVtcTdabmRBME14YVdNNTJZdWxTZUNvLW5RUlpHZndZSnc0ak0yS1RxVWFqNlk2YWdIblZERkhJSG1iOEprZTAzbW41NVN0dmJ1ZExQQnRlVjlUczVNRmlvUQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -18408,200 +18593,6 @@
     "jersey": "2",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5299473.png",
     "url": "https://www.espn.com/college-football/player/_/id/5299473/kory-jones"
-   }
-  },
-  {
-   "key": "ac08eeb273680fc4",
-   "type": "entered",
-   "player": "Tareq Council",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Tareq Council (Chicago State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Chicago State",
-   "to": null,
-   "published_at": "2026-11-27T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5225677",
-    "name": "Tareq Council",
-    "team": "Chicago State Cougars",
-    "team_short": "Chicago St",
-    "abbr": "CHST",
-    "color": null,
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2130.png",
-    "pos": "CB",
-    "jersey": "2",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/5225677/tareq-council"
-   }
-  },
-  {
-   "key": "57de65d881f59cb6",
-   "type": "entered",
-   "player": "Andrew Osmun",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Andrew Osmun (Fordham) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Fordham",
-   "to": null,
-   "published_at": "2026-11-26T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5152609",
-    "name": "Andrew Osmun",
-    "team": "Fordham Rams",
-    "team_short": "Fordham",
-    "abbr": "FOR",
-    "color": "#830032",
-    "alt": "#909090",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
-    "pos": "LB",
-    "jersey": "12",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5152609.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5152609/andrew-osmun"
-   }
-  },
-  {
-   "key": "8eedb7f4f3f1e855",
-   "type": "entered",
-   "player": "Galen Combs",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Galen Combs (Robert Morris) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Robert Morris",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5151680",
-    "name": "Galen Combs",
-    "team": "Robert Morris Colonials",
-    "team_short": "Robert Morris",
-    "abbr": "RMU",
-    "color": "#00214D",
-    "alt": "#a21d2b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
-    "pos": "WR",
-    "jersey": "9",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5151680.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5151680/galen-combs"
-   }
-  },
-  {
-   "key": "136fae19bdbd28cd",
-   "type": "entered",
-   "player": "Aydden Moody",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Aydden Moody (Alabama State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Alabama State",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "c964188d4a3247fb",
-   "type": "entered",
-   "player": "Red Martel",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Red Martel (Southwestern Oklahoma State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Southwestern Oklahoma State",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "65b92effe051a3b2",
-   "type": "entered",
-   "player": "AJ Mebane",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "EDGE AJ Mebane (Gardner-Webb) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Gardner-Webb",
-   "to": null,
-   "published_at": "2026-11-25T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T23:05:40.923Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5092212",
-    "name": "AJ Mebane",
-    "team": "Gardner-Webb Runnin' Bulldogs",
-    "team_short": "Gardner-Webb",
-    "abbr": "GWEB",
-    "color": "#c12535",
-    "alt": "#909090",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
-    "pos": "DL",
-    "jersey": "6",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5092212.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5092212/aj-mebane"
    }
   }
  ]
