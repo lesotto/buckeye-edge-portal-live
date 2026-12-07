@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "99fc920963f55a58",
+   "type": "entered",
+   "player": null,
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan hit with another transfer blow following Kyle Whittingham firing",
+   "url": "https://www.newsweek.com/sports/ncaa/michigan-hit-with-another-transfer-blow-following-kyle-whittingham-firing-12800254",
+   "outlet": "newsweek.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T16:18:28.545Z",
+   "sources": [
+    {
+     "outlet": "newsweek.com",
+     "url": "https://www.newsweek.com/sports/ncaa/michigan-hit-with-another-transfer-blow-following-kyle-whittingham-firing-12800254",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "125f72e9d9254891",
+   "type": "committed",
+   "player": "Troy Bowens",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "What Troy Bowens’ commitment means for Michigan football",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTR3ck81QlhpY0JzeHpmaWtRamcyT25kU2szczB0ajdRemhkM0V3VllzQTJVVHFnTHpMbGdZV1g1cXhXd2JhTnlzVF9DY0FRVW9uZzA2TlBwYjZPUEExMm1OeEVacHR2Tko1M1hFTzFpY3BDcWlZRnRfUVdvajh4NVZpWkxpZGdaZi1kZ3o1d3NuSTNlYVM1WUtCV3pKR2xTdW5OcENn?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T16:48:51.000Z",
+   "first_seen_at": "2026-12-07T16:18:28.545Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTR3ck81QlhpY0JzeHpmaWtRamcyT25kU2szczB0ajdRemhkM0V3VllzQTJVVHFnTHpMbGdZV1g1cXhXd2JhTnlzVF9DY0FRVW9uZzA2TlBwYjZPUEExMm1OeEVacHR2Tko1M1hFTzFpY3BDcWlZRnRfUVdvajh4NVZpWkxpZGdaZi1kZ3o1d3NuSTNlYVM1WUtCV3pKR2xTdW5OcENn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "78ed98d0e8b3692d",
    "type": "entered",
    "player": null,
@@ -66,7 +112,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Michigan State DB, Former WVU Commit Leaving for Transfer Portal",
    "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
    "outlet": "heavy.com",
@@ -80,6 +126,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPblBxb3BfTjQ0Z1pmT2hJQzhCa1otalpoZzdLS3lsQlUtWmo3NzNwREV3NzBoQkx2bDhWeGZMTVYzVzVTaW9zY2o2WVJZZS1lcktBSzdIdmt4aHhnTXBOMi1EUm4wLTVsZXJiT0V5ZkJRVy1FTzI4MG9uMHJNUTIxdlNzVGVvQnhYTm9DZ1pRbFZKeFdMVmxaR2llOXBmTExFN0VNTzFqYndLc291clE2Ty1obzNPeDhUWG4yX2h1NEZncS1SYzIzZ0NmUk5DeDR3R2NlbjZidFJoaE1LVG1RXw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18465,66 +18516,6 @@
     "jersey": "0",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141480.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141480/aj-ia"
-   }
-  },
-  {
-   "key": "40a5ece7459df31c",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "How Transfers Out of the BYU Football Program Fared in 2026",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHhiWEhPbFF0bUJ1RGpGVTVLZXczMk5aUVl0M1pneTdjUVFLR2RxaXR3VktZa3pDTzJSakpjdnNDOURSLUVNTUJDR0N4V3M1U2ZZdFpzWDhRcDNSX05BcTlPQ2tIUjJ0MEZwQkUzbHpxXzN4ZXg0ZFdSZ3ZnQUZXLUhBazFOOW5aUnpQUWpMeUQteFpvcktlXzZRNlVydHFU?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T14:30:00.000Z",
-   "first_seen_at": "2026-12-04T19:45:41.293Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHhiWEhPbFF0bUJ1RGpGVTVLZXczMk5aUVl0M1pneTdjUVFLR2RxaXR3VktZa3pDTzJSakpjdnNDOURSLUVNTUJDR0N4V3M1U2ZZdFpzWDhRcDNSX05BcTlPQ2tIUjJ0MEZwQkUzbHpxXzN4ZXg0ZFdSZ3ZnQUZXLUhBazFOOW5aUnpQUWpMeUQteFpvcktlXzZRNlVydHFU?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "00eea6bc267a31c2",
-   "type": "committed",
-   "player": "Marcus Stokes",
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Circling back to former top-rated commit Marcus Stokes isn't Penn State's QB answer",
-   "url": "https://victorybellrings.com/circling-back-to-former-top-rated-commit-marcus-stokes-isn-t-penn-state-s-qb-answer",
-   "outlet": "victorybellrings.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T19:45:41.293Z",
-   "sources": [
-    {
-     "outlet": "victorybellrings.com",
-     "url": "https://victorybellrings.com/circling-back-to-former-top-rated-commit-marcus-stokes-isn-t-penn-state-s-qb-answer",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5165807",
-    "name": "Marcus Stokes",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
    }
   }
  ]
