@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "a2f818d84df8668e",
+   "type": "news",
+   "player": "Caden Jones",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators OT Caden Jones among six planning to transfer",
+   "url": "https://sports.yahoo.com/college-football/articles/florida-gators-ot-caden-jones-141202407.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T15:18:28.326Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/florida-gators-ot-caden-jones-141202407.html",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4921252",
+    "name": "Caden Jones",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "OL",
+    "jersey": "63",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921252.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4921252/caden-jones"
+   }
+  },
+  {
+   "key": "15be19e3deea24ff",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Has 6 Players Make Transfer Decisions",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGVEbl9LaktJOHZHZEM0aUpES0FicEVMMEpqMVN0VHEwS19LbUNUT2x4c1puZXY5WklzVjB1XzJEeGY0cXFpTHFZaFFyTjJRYk9QSWg3ZG95eVdtRDVmLTZELUo2eDFlLXVkYUFldVBialJLQmd1dGFKMVBXOEs1Skl0eDE5V0JfVXZPOEJhQmZZQ2RaMVJkZzcwQQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-05T17:39:29.000Z",
+   "first_seen_at": "2026-12-07T15:18:28.326Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGVEbl9LaktJOHZHZEM0aUpES0FicEVMMEpqMVN0VHEwS19LbUNUT2x4c1puZXY5WklzVjB1XzJEeGY0cXFpTHFZaFFyTjJRYk9QSWg3ZG95eVdtRDVmLTZELUo2eDFlLXVkYUFldVBialJLQmd1dGFKMVBXOEs1Skl0eDE5V0JfVXZPOEJhQmZZQ2RaMVJkZzcwQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "7f65ced74ec2258c",
    "type": "committed",
    "player": "Ace Herman-Dawson",
@@ -215,6 +275,11 @@
     {
      "outlet": "on3.com",
      "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-defensive-back-joziah-edmond-to-enter-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/michigan-football-cb-joziah-edmond-143455892.html",
      "source": "Perplexity Search"
     }
    ],
@@ -725,6 +790,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmQ2Qlk4NFhWaDducGlDOFJPaWFxd0NtTnlMdXYxQ040QXlzUkgxLUg0RThUYjhYNjk3R19KZUYybnFQOVdNNF9CdVZ4b25EMzAwYzRzMERFam80M2x0bk44dFloeXhzdGdFSnpKdldPV0JRUkhtLS01cTRaTUUwSVZoOHVxRXNHM3EwemM0WTJRR002Sno2b3ZJekR4SXdGbkE4?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "knoxnews.com",
+     "url": "https://www.knoxnews.com/story/sports/college/zips/2026/12/07/akron-football-transfer-portal-news-updates/93099491007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18490,87 +18560,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154294.png",
     "url": "https://www.espn.com/college-football/player/_/id/5154294/tim-brantley-jr"
    }
-  },
-  {
-   "key": "c02de8811b871a81",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "How Kentucky's outgoing transfers fared elsewhere in 2026",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXdzQmVUZkRld19ZaGhyal8tWUZ6V25BaW84azg3c3dkOERxR3hqUWpvUWE3cEpDNWhTaWJweFZwc0hNZG5hVV9KaEJJc0wtblNRY0RlNk5xY1JIeEpiNlc3bkZXaFIwenpELUIwNTk5bzR4VnNTeW5oMTN2cDRRVmNaT3M4NDBhY2FVV2hMdHBuVDYzUWdUdHF3X3YzR3ND?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T18:22:30.000Z",
-   "first_seen_at": "2026-12-04T18:35:21.893Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXdzQmVUZkRld19ZaGhyal8tWUZ6V25BaW84azg3c3dkOERxR3hqUWpvUWE3cEpDNWhTaWJweFZwc0hNZG5hVV9KaEJJc0wtblNRY0RlNk5xY1JIeEpiNlc3bkZXaFIwenpELUIwNTk5bzR4VnNTeW5oMTN2cDRRVmNaT3M4NDBhY2FVV2hMdHBuVDYzUWdUdHF3X3YzR3ND?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "bcf76a3b8fe80c41",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "NCAA launching transfer portal dashboard in college sports to track outcomes",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3pHVWw5QmdnY2dJRW95Vk8xLTFjeUZSTWR6YUZ1NFEzalJ2OS1sMUhGbGpUYzBBaS1xYXVxdlZWTVhCbFl5Wl9LYzNnenc3Q2xQQmxPNDg4eGVrVmRCb0xsSG5aU2lueFVMbG1YWllTc0IyVXowazNhWjd6SVhWRmpkZlYxNlpQSFFhYmpMWWhTWVU3RkxBVWVRZ3hrRVBWWDAxa01PMA?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T18:02:29.000Z",
-   "first_seen_at": "2026-12-04T18:35:21.893Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3pHVWw5QmdnY2dJRW95Vk8xLTFjeUZSTWR6YUZ1NFEzalJ2OS1sMUhGbGpUYzBBaS1xYXVxdlZWTVhCbFl5Wl9LYzNnenc3Q2xQQmxPNDg4eGVrVmRCb0xsSG5aU2lueFVMbG1YWllTc0IyVXowazNhWjd6SVhWRmpkZlYxNlpQSFFhYmpMWWhTWVU3RkxBVWVRZ3hrRVBWWDAxa01PMA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "usatoday.com",
-     "url": "https://www.usatoday.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "courierpress.com",
-     "url": "https://www.courierpress.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDFsYTZzZVNlMFVCMjFvS3IzdDlJajZUN0xjVDgtek9pc1VxNHJRTjVfQ3BvMXVWNVhwNHpYV1hFbGhKU3hMc2NfT3c3MENyWFo5SjVwOFF4RWFaek5Yc1FjT29yVGRESWFtcmF2bFZyQmlHbTliNXBLa1hoRkRRYTBCaFNiTTZLekE0QmY3V0ZTQQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "shelbystar.com",
-     "url": "https://www.shelbystar.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "naplesnews.com",
-     "url": "https://www.naplesnews.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "hattiesburgamerican.com",
-     "url": "https://www.hattiesburgamerican.com/story/sports/college/2026/12/04/ncaa-transfer-portal-dashboard-launch/93087526007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVpmSGF5Tk8yUFQ2U0V5bnIydFgwT29kR1FDaWUxaHpWdHRWeG1uUzAzLTBVWklEMkp3SUF1NWFjYXRoOGhCZnJVbTNsZmdOMUdESEwxWnNoVFFiU25YS01nS3I0YTZvUTBRX05XbmI2ZjlYaVZ4WFpxZzVDVUxHaEVmWWVmNmpfd1hteg?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
