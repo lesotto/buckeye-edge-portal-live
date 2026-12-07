@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "42b180b8f42ef453",
+   "type": "entered",
+   "player": "Jordyn Woods",
+   "position": "LB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Transfer Portal Tracker: Cornerback Jordyn Woods, Linebacker Eli Lee Are First Buckeyes to Head for the Portal",
+   "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker",
+   "outlet": "elevenwarriors.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T19:38:43.293Z",
+   "sources": [
+    {
+     "outlet": "elevenwarriors.com",
+     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166143/ohio-state-transfer-portal-tracker",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5214523",
+    "name": "Jordyn Woods",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "CB",
+    "jersey": "19",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214523.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5214523/jordyn-woods"
+   }
+  },
+  {
    "key": "8bcd0e906534480c",
    "type": "entered",
    "player": "Deuce Bailey",
@@ -18493,29 +18530,6 @@
    "from": "Southeastern",
    "to": null,
    "published_at": "2026-11-15T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:05:41.040Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "4228acff09aa0e02",
-   "type": "entered",
-   "player": "Colin Hurley",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Colin Hurley (Michigan) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Michigan",
-   "to": null,
-   "published_at": "2026-11-13T00:00:00.000Z",
    "first_seen_at": "2026-12-04T22:05:41.040Z",
    "sources": [
     {
