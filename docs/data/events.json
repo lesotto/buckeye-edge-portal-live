@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "62eb6924ffa512b8",
+   "type": "committed",
+   "player": "Broncs Baker",
+   "position": "LB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former WVU linebacker commit Broncs Baker signs with Washington State",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUQ1WmNpcTl1MVB5SVNjNkh2Y25PMG1UbE5pd3FoQjZVTjR6aTFDSUswdjZUUjZ5ZTg1VmRoRDBFY3Vjb2FyalFnemI2YjFKVkQzU0toZmhTcTFlbnVneXRaWW9NMnlnbUtCSmNDS0tJcmsyWmhFcHowcnZOT1RJbm1Pc05ubWhfVld2bHRsTDk?oc=5",
+   "outlet": "The Voice Of Motown",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T10:19:56.000Z",
+   "first_seen_at": "2026-12-07T09:38:16.326Z",
+   "sources": [
+    {
+     "outlet": "The Voice Of Motown",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUQ1WmNpcTl1MVB5SVNjNkh2Y25PMG1UbE5pd3FoQjZVTjR6aTFDSUswdjZUUjZ5ZTg1VmRoRDBFY3Vjb2FyalFnemI2YjFKVkQzU0toZmhTcTFlbnVneXRaWW9NMnlnbUtCSmNDS0tJcmsyWmhFcHowcnZOT1RJbm1Pc05ubWhfVld2bHRsTDk?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "88bc6f6f1e6a8b90",
    "type": "news",
    "player": "Conference Championship Weekend",
@@ -6495,6 +6518,11 @@
     {
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSHlwYWwyYUdIZS1QMW1WNWdmbUhIeFNfNGlpWmVRTmpZcmpORlFHVmUzZ2FVOWM2OGpiWnZJWTJLckpSQW0xNUhhbmRVNnNqS1ZyTVNtYXUxejJpWkU4MUlVc3VxbFpjLTV4T3ZtYmxHb1lYTjdQemJFYjNoek9CRnZ0cGJuSC1kczkxaldxdkM?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Bradenton Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBESXRnQUM1eV9hdGFrZl9oMlVjb3FRcGhuaDYtR2UzRnBTblJ1azRmNmVPUzB2V01RTW1JcTFFN3ZMUU5SWjNXYndpcmM1Nm0wamxsWW1NRUp3M3JmSEo4N09FLXA?oc=5",
      "source": "Google News"
     }
    ]
@@ -18816,43 +18844,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "250f514c198fa8b1",
-   "type": "entered",
-   "player": "Sam Hamilton",
-   "position": "TE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Sam Hamilton Enters Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFp1eHMwMlZsREszRGkwTWVDZm5nS1hRLTVfeTJOai0xdnpqRkVqbTMzUVhBTUhELW13Q3VId1BvTXVqNzBBTlpNRUNvS0VOVmhKX1B0d1gtS09KeHRlRUcxaHRESmJPTkYwSk5VWlFMSUVzZXhtajdOMm1GUXFTVlpWMDAzSTVOb1pkM1diQ21wbUx4NXc?oc=5",
-   "outlet": "Wisevoter",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T18:00:02.000Z",
-   "first_seen_at": "2026-12-04T16:15:21.966Z",
-   "sources": [
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFp1eHMwMlZsREszRGkwTWVDZm5nS1hRLTVfeTJOai0xdnpqRkVqbTMzUVhBTUhELW13Q3VId1BvTXVqNzBBTlpNRUNvS0VOVmhKX1B0d1gtS09KeHRlRUcxaHRESmJPTkYwSk5VWlFMSUVzZXhtajdOMm1GUXFTVlpWMDAzSTVOb1pkM1diQ21wbUx4NXc?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5265135",
-    "name": "Sam Hamilton",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "TE",
-    "jersey": "88",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265135.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5265135/sam-hamilton"
-   }
   }
  ]
 }
