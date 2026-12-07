@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "1ae005f88e515b43",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illinois loses 4 players to transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGlGa28yQWVpbjdVRDBMcDNtRWNILThSbUdPRGVod3NIRzhMbEgxZDBIdEZzY0c1cEpVTVlKeE9mRFZFX2I2RU5UeTlpTGJZN3hoUWZodW1oSVZHMzNrQ1lVTTdlOUZsRG83QS1Wd1R5S2Q3Szc4b1hPalNMWHVBUEVjVmJ6Zm1BR2l2UjBaUjh1VlRJSjJhZWNlcjJmRGZjcjRMbWZTcmM2YVExQjh0ci1YNVNXRUQ3S1FZ?oc=5",
+   "outlet": "The Daily Illini",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T05:42:30.000Z",
+   "first_seen_at": "2026-12-07T05:48:17.208Z",
+   "sources": [
+    {
+     "outlet": "The Daily Illini",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGlGa28yQWVpbjdVRDBMcDNtRWNILThSbUdPRGVod3NIRzhMbEgxZDBIdEZzY0c1cEpVTVlKeE9mRFZFX2I2RU5UeTlpTGJZN3hoUWZodW1oSVZHMzNrQ1lVTTdlOUZsRG83QS1Wd1R5S2Q3Szc4b1hPalNMWHVBUEVjVmJ6Zm1BR2l2UjBaUjh1VlRJSjJhZWNlcjJmRGZjcjRMbWZTcmM2YVExQjh0ci1YNVNXRUQ3S1FZ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ee52e5450d68553d",
    "type": "entered",
    "player": null,
@@ -330,6 +353,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/oklahoma/football/another-oklahoma-lineman-enters-transfer-portal-01m970ktfq5v",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1VycXB1OF9ZcGpfZU55ZDVSaWtkWmRiV1FGY09HdUFkNE1KS3ZLdDV4aG9jXzhzVGpKeVlLN3pXZmNfcUtYTE1fYjVTQUJfUDJ3VXB3VlByYmZNQTZvWUlLMEFoS3NuY1pJM1VEVERIMm1RczU2cVZVX3hoOWdxUURLVkFvdFVnRkdxRDd6ZmE3dEw4VUVlYnJsd1BCN1ZqTXNTWFFrM2JaUQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18854,68 +18882,6 @@
     "jersey": "81",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215236.png",
     "url": "https://www.espn.com/college-football/player/_/id/5215236/jamar-browder"
-   }
-  },
-  {
-   "key": "018d3c02523d4006",
-   "type": "entered",
-   "player": "Keelan Smith",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Nebraska receiver Keelan Smith enters transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
-   "outlet": "Omaha World-Herald",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T15:00:00.000Z",
-   "first_seen_at": "2026-12-04T15:25:22.054Z",
-   "sources": [
-    {
-     "outlet": "Omaha World-Herald",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE1nUm9IZDUyV05wUldYemk1Q1pEWDU4eTBOcjdER19DSTFtaGlHVllZRUg5TVZrWGhqSXJ5Zi1uRTFuaHNnNy1HV3B3ZGRNeXU0ODgtVmp4ZGxTNnlLeUc5ZUJYVHlDY3B6Nm9RVFpMMGNyREFqY2xmMGl4Z1hBejM1by12aFhtdFFySnBEbGZnUTdKdVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZlJNb096d25kd29lT2g3UU1rR1lXbXNGVGVzZ3FSODY1UXBiS2tLdFBxOFN3a0VaSlUzR2I3OFZ1R0gwenpSUE5HY2lWVHZtLXpFQmdnZTVEdGptNjJvTHAyRVlCcHJLb1pDSUZ3ZHJPX1dGQk1zc0xtSV9lQnVZYWNLSVZZNFloY041emltZ3A3ejZrZ1RSWFRITDJMZ2tVNUljS3BmV2JZdzZLSzZTTFIzTFdEU3BNNEVidw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHNuLVdncFFRMEx0dTJjY2dGdFdkcmotNEpnLXpGbGFnQUREenVUMkR1VXhrTHgxbkh0QVd2bmZ5cUtSWGlBbnRwU2hjSXpaNk0tV0xjS1Y3TmloMWc4ZGs0M2dFUHI3Vm5wV01FRndzWlg4bzFqendodU91aEdKQjVySmxEZHN1UlptTWprOXZvOTJTeXJqcC1DYTNBN0FxTl9QYUdiSnhPUll3ZnZnZ3Q0X1B5MUlvZl9r?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "KLKN-TV",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOERGVE9iVUxwNTIwQWh6Z2lwSVBKb1hoTk04bi1IamtRQjFESk9LekpsTFpXT1IydjAwbGpJbkZ3Wk1ESjUwY0hNRnpsNktOZ1ZXNzB1QVhLb0M5RFVmTHhENGRVV2ZRTzFhbFctOVB3NWp5VmxvV1RUZDl2RXRsNGFvS1pwZTdDQ3RxTTdJS1l1R1FsSXNn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52SzU1YUtpVEZvaExweXBxdm96Y1BGOGN3QjZWNV9NVkNsNW5TZW5mZlE0X3BmSXItbXVGcXV1WnFGQWprdEp0NUlXY044RVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUE8zbG1ucnp3TFI5bjROODhRcXRGZXg1bk1uVFBaSmgyNVJzN1ItQnJWSDBlZ1lOSnJ4c19tSlVoNWtwMG9wVFZnZ0lWenpFVmZhUHpzV3E2aTByTHpha1l4M2t5a0prbUlxcXAxOWRnbEdIQlgwMllMZkl0SlVnR0tfQ0cxb0dRcGJ5NmpJNmZMUjQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5144160",
-    "name": "Keelan Smith",
-    "team": "Nebraska Cornhuskers",
-    "team_short": "Nebraska",
-    "abbr": "NEB",
-    "color": "#e31937",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-    "pos": "WR",
-    "jersey": "15",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144160.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5144160/keelan-smith"
    }
   }
  ]
