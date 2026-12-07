@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "e6de4372f814a584",
+   "type": "news",
+   "player": "Jordyn Woods",
+   "position": "LB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Transfer Portal Tracker: Cornerback Jordyn Woods, Linebacker Eli Lee Are First Buckeyes to Head for the Portal",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjVwLWI5eDRrT19CcC0wS1pYMC1teGxUa0RrZmItUUc1YzNtMklaaG52cERyUHhCOXhxR3JxekZjdC1NaVNpSkY2TFI2TUtCTnM2dG92N05DdVRRbVJiTm1RSWtuYXg1Sktxa19ZNGkzNGRWM3RTcll6V01VQ21XZlk4Mm53OFpaNEp6M2dvZ24tMThNd1ItTnRMZWhqLW1aWGc?oc=5",
+   "outlet": "Eleven Warriors",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T18:36:37.000Z",
+   "first_seen_at": "2026-12-07T18:38:42.945Z",
+   "sources": [
+    {
+     "outlet": "Eleven Warriors",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjVwLWI5eDRrT19CcC0wS1pYMC1teGxUa0RrZmItUUc1YzNtMklaaG52cERyUHhCOXhxR3JxekZjdC1NaVNpSkY2TFI2TUtCTnM2dG92N05DdVRRbVJiTm1RSWtuYXg1Sktxa19ZNGkzNGRWM3RTcll6V01VQ21XZlk4Mm53OFpaNEp6M2dvZ24tMThNd1ItTnRMZWhqLW1aWGc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5214523",
+    "name": "Jordyn Woods",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "CB",
+    "jersey": "19",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214523.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5214523/jordyn-woods"
+   }
+  },
+  {
+   "key": "37d4187330ccab33",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Ranking College Football Playoff teams by transfer portal impact: Who got the most out of their new additions?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3Zfc3JoR0NIVVRaOUpZRTFvVEZmZ044OGthR1JmeGZHRmZBZkhJOEhBaGE4OVZTQnFYZWRKMzNmQmJ4YzdmQktDelk3Y2wwV1VnRTRlN2NxRDhHVWlyYzY3YmZGQUxWeWtqYnJNdXhvaU9yVGo2b1FHNDRINFhzMmJkNTIyR3F5VG5DZ0VCRU9SNUlQMlNYMTV4UkpBVVE5MUQwanhR?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T18:20:47.000Z",
+   "first_seen_at": "2026-12-07T18:38:42.945Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3Zfc3JoR0NIVVRaOUpZRTFvVEZmZ044OGthR1JmeGZHRmZBZkhJOEhBaGE4OVZTQnFYZWRKMzNmQmJ4YzdmQktDelk3Y2wwV1VnRTRlN2NxRDhHVWlyYzY3YmZGQUxWeWtqYnJNdXhvaU9yVGo2b1FHNDRINFhzMmJkNTIyR3F5VG5DZ0VCRU9SNUlQMlNYMTV4UkpBVVE5MUQwanhR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "94f01ae455e0e160",
+   "type": "entered",
+   "player": null,
+   "position": "DL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "BH: Retention train | Zips it up",
+   "url": "https://247sports.com/college/ohio-state/article/ohio-state-bowl-game-roster-retention--294059069/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T18:38:42.945Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-bowl-game-roster-retention--294059069/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "aae5c20d7bab4abd",
    "type": "entered",
    "player": null,
@@ -1012,6 +1095,11 @@
     {
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-transfer-portal-departure-may-already-have-an-obvious-landing-spot-before-he-can-even-officially-leave/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "newsbreak.com",
+     "url": "https://www.newsbreak.com/a-to-z-sports-1666355/5053554942890-ohio-state-transfer-portal-departure-may-already-have-an-obvious-landing-spot-before-he-can-even-officially-leave",
      "source": "Perplexity Search"
     }
    ]
@@ -7215,6 +7303,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWYtOEp5bEs4enl0NnliLWI4RzdZMVFZNzdKVkhrS0ZIdm5rTG1VQWc0dzRMcDdKdHJvS2FoU2hBdVlxZWZXY09GS3ZXYXJDbzd6TkZ0emlJN3l5OE01MWU3ZXVlV0xadXJSWld5N2UwUEdWa19abVhxZ1RlN0MtSGFCZTVzbjNZRThxVHdIY0l5dVFUUmxlQ0h3SU41eUx0cmRwcnpkMzZzb3RYNG80NHc1OGVYNktMYThtNjJPVnE3ZjBKNFlmTkVvQmk3VUNVODJwcGRJejdBcHRrVGR0ZnNB?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa3U5WDEyV2kyUlRYQ0VSWWVETjZKQkdORjh0SlVIZWM3VzBxNmRzOHUxcFhEQnFHRGEydjJqN2FzWDdlandfQU85TnhudWtGc0FHWm5fcmNFNE13b1YxVkY5NnB6YW00Y0RGd2h1a20ybFhjQWdZc2tXMEtxenNhWGduR01UT1NZZHlnVXBpRWZuRDY0VWNFUmd2YlA3eWdSSTYwd3M5VVJFSjZhVjA0dVpYMU00VzNDZUFETG9GWVpab3dyTlN5ZzRVekgyd0pmT0Z5NUdNUFRJbUxZc0pXcnRpcWxfZ3JPWmc?oc=5",
      "source": "Google News"
     }
    ]
@@ -18460,75 +18553,6 @@
     {
      "outlet": "tcpalm.com",
      "url": "https://www.tcpalm.com/story/sports/college/basketball/2026/12/04/florida-football-loses-veteran-offensive-tackle-to-transfer-portal/93085562007/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d1e2115a49a57ab4",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State football program makes stunning bowl game decision",
-   "url": "https://scarletandgame.com/ohio-state-football-program-makes-stunning-bowl-game-decision",
-   "outlet": "scarletandgame.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T21:15:40.447Z",
-   "sources": [
-    {
-     "outlet": "scarletandgame.com",
-     "url": "https://scarletandgame.com/ohio-state-football-program-makes-stunning-bowl-game-decision",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d66d032e619dd700",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Signing day notebook: Illini searching for transfer QB?; Recruiting department spearheads 27 class",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbUF6X3J4aEhvSUpGb2lUM2pTRU11VEU3Y3E2SzAxN3JvSlNDWUdKa2Q1Q3FfYWc3UGxlUWU0T0xhX21qZkpWcExHMjNZMWZJUTRGZnppdFhJc29sLWdROUpLa2pNUm03T0lQNXZaMkFFVHNKaFp2VndYOE5FT3NUU25rNFlUeXZiQW0tdkhGYmhNRGtkOGxQSXFCSHhqa2xZUGxEX1RodjlpWklKbXR3Mnk2QTloUzRjVXNTSGVXcWZoUGR4TGtwZnhna29taWM1N0Y0N3BiTGJjdnpwQ1Z3UFZ2emc?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T10:49:00.000Z",
-   "first_seen_at": "2026-12-04T21:15:40.447Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbUF6X3J4aEhvSUpGb2lUM2pTRU11VEU3Y3E2SzAxN3JvSlNDWUdKa2Q1Q3FfYWc3UGxlUWU0T0xhX21qZkpWcExHMjNZMWZJUTRGZnppdFhJc29sLWdROUpLa2pNUm03T0lQNXZaMkFFVHNKaFp2VndYOE5FT3NUU25rNFlUeXZiQW0tdkhGYmhNRGtkOGxQSXFCSHhqa2xZUGxEX1RodjlpWklKbXR3Mnk2QTloUzRjVXNTSGVXcWZoUGR4TGtwZnhna29taWM1N0Y0N3BiTGJjdnpwQ1Z3UFZ2emc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "de43ba3ef0540fcf",
-   "type": "rumor",
-   "player": null,
-   "position": "DL",
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Ohio State makes the cut for 2028 defensive line target",
-   "url": "https://www.landgrantholyland.com/ohio-state-recruiting/127564/ohio-state-makes-the-cut-for-2028-dl-target",
-   "outlet": "landgrantholyland.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T21:05:40.661Z",
-   "sources": [
-    {
-     "outlet": "landgrantholyland.com",
-     "url": "https://www.landgrantholyland.com/ohio-state-recruiting/127564/ohio-state-makes-the-cut-for-2028-dl-target",
      "source": "Perplexity Search"
     }
    ]
