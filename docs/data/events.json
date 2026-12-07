@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9f6cd64466a4574a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Rutgers football offseason tracker 2026: Which players are staying, going?",
+   "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-offseason-tracker-2026-111219450.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T12:48:28.676Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/rutgers-football-offseason-tracker-2026-111219450.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "655376cc225c0a2b",
    "type": "news",
    "player": null,
@@ -18765,43 +18788,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "2aa06e4551b9c972",
-   "type": "entered",
-   "player": "Jimmy Gregg",
-   "position": "K/P",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse starting punter Jimmy Gregg to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkhLMlpTWG8wMF9fQVYtMnJuY0t1N0FtVVdRNUlwaUxpM0VkaUFkOHFXUF8yZjc2QVVvYlJBNHZCdE9vcVEydFdRam1qTWUtTVBmNFplR1gyU0JvU0V0eDNtNVpYTG9Oa21HdkRacDNsdmxOS1ZFdWd2QnpHR2VNeXp2bEI?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T16:13:51.000Z",
-   "first_seen_at": "2026-12-04T17:25:21.945Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkhLMlpTWG8wMF9fQVYtMnJuY0t1N0FtVVdRNUlwaUxpM0VkaUFkOHFXUF8yZjc2QVVvYlJBNHZCdE9vcVEydFdRam1qTWUtTVBmNFplR1gyU0JvU0V0eDNtNVpYTG9Oa21HdkRacDNsdmxOS1ZFdWd2QnpHR2VNeXp2bEI?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5290980",
-    "name": "Jimmy Gregg",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "P",
-    "jersey": "41",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5290980.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5290980/jimmy-gregg"
-   }
   }
  ]
 }
