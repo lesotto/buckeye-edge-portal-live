@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e19dc29a58dcc0ef",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "@dangerusswilson goes head-to-head against Ohio State commit Chr",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGFhdTlnUDd0LXl5Q3pCT2t2OEZxMzY3c2FpOEZ1VVZwTGxGVGRRLW5rODBkWWZ1NUZ5cHhpYzFjTkU0anZmdUZFcndXclhhVWdHOW05eGIzRVBzM1NZdjcwRWxoMllXVUlsWWEtYTR2VV9GdzFDQkxUazY2SUlwRjg5YTRpcGZxdFpJa3dpY1Q4SWVvUFcyaEYxbE1EZzVTRG9JR2ZFMHI4RkVfb0FtWkxfb3lJU2lpaUJTUFZwRzJfWE1qblJfU0x5VXpFd28?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T18:00:35.000Z",
+   "first_seen_at": "2026-12-07T00:08:01.373Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGFhdTlnUDd0LXl5Q3pCT2t2OEZxMzY3c2FpOEZ1VVZwTGxGVGRRLW5rODBkWWZ1NUZ5cHhpYzFjTkU0anZmdUZFcndXclhhVWdHOW05eGIzRVBzM1NZdjcwRWxoMllXVUlsWWEtYTR2VV9GdzFDQkxUazY2SUlwRjg5YTRpcGZxdFpJa3dpY1Q4SWVvUFcyaEYxbE1EZzVTRG9JR2ZFMHI4RkVfb0FtWkxfb3lJU2lpaUJTUFZwRzJfWE1qblJfU0x5VXpFd28?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "fe2def783d8f1e49",
    "type": "news",
    "player": null,
@@ -1170,7 +1193,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "4 Arizona State freshman football players say they're staying",
    "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
    "outlet": "rmb.reuters.com",
@@ -1183,6 +1206,11 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAZ93115334007?channel=sde526",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "azcentral.com",
+     "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/06/jake-fette-leads-key-freshman-players-returning/93115334007/",
      "source": "Perplexity Search"
     }
    ]
@@ -18835,39 +18863,6 @@
      "outlet": "charlotteobserver.com",
      "url": "https://www.charlotteobserver.com/sports/article318392964.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "7579b074a5c42aac",
-   "type": "news",
-   "player": "ESPN Reporter Predicts",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "ESPN Reporter Predicts QB Crisis in January as Miami, Indiana Plan Aggressive Transfer Portal Moves",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BOG1QS2VXV3BqU1ZjSGpaU2VVSlpCa0h0dmxPSkxJSDA0ZV9JajN0a0UySTFQWmZZd3lTQS1XVlp2a2NkZEwwVW9neU1tR29keHc4?oc=5",
-   "outlet": "شبكة تواصل الإخبارية",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T11:37:51.000Z",
-   "first_seen_at": "2026-12-04T11:45:07.613Z",
-   "sources": [
-    {
-     "outlet": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BOG1QS2VXV3BqU1ZjSGpaU2VVSlpCa0h0dmxPSkxJSDA0ZV9JajN0a0UySTFQWmZZd3lTQS1XVlp2a2NkZEwwVW9neU1tR29keHc4?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaHJhbjJDVWh1RVF4QzB2ZEZnMEpLWlpXMHNQUzVQRm00dkJaSjFXWllPR0syaUI0YjZEdTJ6MFVOWnQ4a3BXM3RSZ2xhc256b3RsbENNWFA4djNJeDlTb2JSVTJmb2dHVmI1cnAxQk1SSjRwSkRDXzhQU2VFQk5oM3YyQkxkREwwN0JQSVNDR3NaemRmS3REY0g3b01ITTg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yardbarker",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbjhUMzN1S0pkbFNZRHNHZXg1MlhYSmQyMFJ5Tkw3R1k1SjVLUXhjUTQxdWNjUFhYTlhWaHZoWlFfY3NBTTM4bjV4ekZWbTAyQ0d2THM2Yk1CWjl4aXRmSnBHYnBpVm52QmNMNXlRaGFZc3VFWU53ZkZkcFdNV0Jld1JyamVpZEliRDFsRVFrLUhtMHYwbkJWeXF2U2hHMmk0dFFlSGtWT21TNWR2Yk1ZT2RhUnFEa1J4c2hhZGFzZE9SNnhuY2U2bzQ3NjcwcWJpOFgyaUNRLV8tengyRXUzdDdJc3kxcFlOSzJWMGY0TWdaS2VQSjJiZXFIZ2p1Zw?oc=5",
-     "source": "Google News"
     }
    ]
   }
