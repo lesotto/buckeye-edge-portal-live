@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "e1ef92f415f17174",
+   "type": "entered",
+   "player": "Hardley Gilmore",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Kentucky wide receiver Hardley Gilmore is entering transfer portal again",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFVWlN5UkJpamFVci1zckNUODRyZURwaWp3aWtaU1ZSN0wxdUxFMEJOeGM4bm5tYWVSeDc0dWpyX3M3ZmFlYlRtUmVrZEtiZWtwQWxrU0JRVC00aVYybkNmemR1ci0yRWoxZ1FEdy03TnRyd0tmWDRJbXNsMEE1M3FKR2pINUQtaW5zVUk5b2NJdnJCQktVQjViSWY3TTND?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T01:00:51.000Z",
+   "first_seen_at": "2026-12-07T01:08:01.806Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWFVWlN5UkJpamFVci1zckNUODRyZURwaWp3aWtaU1ZSN0wxdUxFMEJOeGM4bm5tYWVSeDc0dWpyX3M3ZmFlYlRtUmVrZEtiZWtwQWxrU0JRVC00aVYybkNmemR1ci0yRWoxZ1FEdy03TnRyd0tmWDRJbXNsMEE1M3FKR2pINUQtaW5zVUk5b2NJdnJCQktVQjViSWY3TTND?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141471",
+    "name": "Hardley Gilmore IV",
+    "team": "American International Yellow Jackets",
+    "team_short": "American Int'l",
+    "abbr": "AIC",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2022.png",
+    "pos": "WR",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141471.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141471/hardley-gilmore-iv"
+   }
+  },
+  {
+   "key": "3cfc0941bf224ac4",
+   "type": "news",
+   "player": "West Virginia Mountaineers",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "West Virginia Mountaineers football 2026-2027 transfer portal tracker",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1psMTBhWWR4anVVRFUzdmxSaXhkS01BY3NrT0t4enZvdlNLUlZ5eVhrZVF4S1lYOHVHbmR6dzZ0LU9tMXlNMmxfaW1OVWlfNFhmY0dpM1hfMU1GTzR1QldNS3FjamU0R0M3R3JsaXdJSzdZc2FHNVhOSklNcFVXajBydFZTWlY4RWc4em9NYVRBQQ?oc=5",
+   "outlet": "Hail WV",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:14:00.000Z",
+   "first_seen_at": "2026-12-07T01:08:01.806Z",
+   "sources": [
+    {
+     "outlet": "Hail WV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1psMTBhWWR4anVVRFUzdmxSaXhkS01BY3NrT0t4enZvdlNLUlZ5eVhrZVF4S1lYOHVHbmR6dzZ0LU9tMXlNMmxfaW1OVWlfNFhmY0dpM1hfMU1GTzR1QldNS3FjamU0R0M3R3JsaXdJSzdZc2FHNVhOSklNcFVXajBydFZTWlY4RWc4em9NYVRBQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6a4daa826b8e35e6",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Portnoy slams Ohio State's 'lowest moment' after bowl decision crushes fans",
+   "url": "https://www.the-express.com/sport/american-football/221013/dave-portnoy-ohio-state-bowl-buckeyes-fan",
+   "outlet": "the-express.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T01:08:01.806Z",
+   "sources": [
+    {
+     "outlet": "the-express.com",
+     "url": "https://www.the-express.com/sport/american-football/221013/dave-portnoy-ohio-state-bowl-buckeyes-fan",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "e01344160a17ed7c",
    "type": "entered",
    "player": null,
@@ -18794,85 +18877,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGFXU2JKdF8xdU93WDRpbFlRdDJsWGgzd2djMlcwclVCbDdqM2FhbU9MOERkN0tKTm9PdUJRajhSTU5GOEN5eEl1alZjQXBpT1A1WF9SLWp6TGs1SlpEb18wbzVLY2pkZlhQWnJ6cjZiaEQyaVItT1VGSGRlUWJSWDA3Q2E1TGhJcjBvWnI1ZVdhcjNkQ3h0LWt6b2Y4QWVYV3FHWElwQnNiRHlWdDlCLVNUXzRLRGNJWTM1clU0WTlLVElYWnd6YUZB?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1268d5d423141a59",
-   "type": "committed",
-   "player": "Recruiting Class Means",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "What Penn State's 2027 Recruiting Class Means for the Program's Future",
-   "url": "https://sports.yahoo.com/college-football/articles/penn-state-2027-recruiting-class-200021834.html",
-   "outlet": "sports.yahoo.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T13:35:21.648Z",
-   "sources": [
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/penn-state-2027-recruiting-class-200021834.html",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "e5b810713b0f0a5e",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Buckeyes News: Ohio State Targets Elite Transfer Portal Prospects",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXlXQXZEV3VpNmlHcnp6ejNVNmxIeHpqbEc1MkhwanpWZ1BRNW9IS3JrR2w3a29oV0d3SDVjTEl4RzI2Q2FraEw1Z24xdWg2VDZRMlpCN0dhbXE0OFAzVEpON0RIUEhFeHg2SUthQlRmM0d0RlhTMUp0dHh4NkQxRUdLMXdhU0VvVWh3V3lkNGVRbHhvTmRjNzhnTUphclBKa2RqSWctSUQ0Sm5NN0JLSnllM2dkbFc0eW00?oc=5",
-   "outlet": "Chat Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T13:05:03.000Z",
-   "first_seen_at": "2026-12-04T13:15:21.879Z",
-   "sources": [
-    {
-     "outlet": "Chat Sports",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXlXQXZEV3VpNmlHcnp6ejNVNmxIeHpqbEc1MkhwanpWZ1BRNW9IS3JrR2w3a29oV0d3SDVjTEl4RzI2Q2FraEw1Z24xdWg2VDZRMlpCN0dhbXE0OFAzVEpON0RIUEhFeHg2SUthQlRmM0d0RlhTMUp0dHh4NkQxRUdLMXdhU0VvVWh3V3lkNGVRbHhvTmRjNzhnTUphclBKa2RqSWctSUQ0Sm5NN0JLSnllM2dkbFc0eW00?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "chatsports.com",
-     "url": "https://www.chatsports.com/ohio-state-buckeyes/a/buckeyes-news-ohio-state-targets-elite-transfer-portal-prospects-56636",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "a991309abe5d5a71",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Wrap up Signing Day news and get the details on J.J.’s latest honor",
-   "url": "https://www.landgrantholyland.com/ohio-state-news/127551/ohio-state-football-signing-day-wrap-up-jeremiah-smith-honor",
-   "outlet": "landgrantholyland.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T13:15:21.879Z",
-   "sources": [
-    {
-     "outlet": "landgrantholyland.com",
-     "url": "https://www.landgrantholyland.com/ohio-state-news/127551/ohio-state-football-signing-day-wrap-up-jeremiah-smith-honor",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/wrap-signing-day-news-details-130100067.html",
-     "source": "Perplexity Search"
     }
    ]
   }
