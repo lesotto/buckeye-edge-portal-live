@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "7a234eb6035c2dbe",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State transfer portal departure may already have an obvious landing spot before he can even officially leave",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMTIxUTduQzNxWnQ2SWdNSnVhUTVmUGJUQ3M5TVRIZ3NhNmNsTTRIb2tCeF82d3NDZEMwNGtFQjBDT0xuTl9HdEVhbENKb3RfMGRqdHdWbF9KY1R0U1lHek5MbmNPbGtKZFNNeTJwVi1EMk8wcnV2eldxVzVRZ3VRTWRwelpwZUt1b2NQbk0zMGptcXh4dERvNnhNZ0lGU2FFU1pndnJGSXp1Ylphc1RDNUZCWnhqNXU1TmdtNXgyQ1kxSTl0WWNlZ21OR0dKdHEzemRrZENneUlxdERaT0RQQkoxM24tQWVnUFhGVDNJR2VpbFpuOW5vMk5xVVdnV3BXTUhMeWZpMjZ2TE0?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T15:32:11.000Z",
+   "first_seen_at": "2026-12-07T15:38:28.584Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMTIxUTduQzNxWnQ2SWdNSnVhUTVmUGJUQ3M5TVRIZ3NhNmNsTTRIb2tCeF82d3NDZEMwNGtFQjBDT0xuTl9HdEVhbENKb3RfMGRqdHdWbF9KY1R0U1lHek5MbmNPbGtKZFNNeTJwVi1EMk8wcnV2eldxVzVRZ3VRTWRwelpwZUt1b2NQbk0zMGptcXh4dERvNnhNZ0lGU2FFU1pndnJGSXp1Ylphc1RDNUZCWnhqNXU1TmdtNXgyQ1kxSTl0WWNlZ21OR0dKdHEzemRrZENneUlxdERaT0RQQkoxM24tQWVnUFhGVDNJR2VpbFpuOW5vMk5xVVdnV3BXTUhMeWZpMjZ2TE0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "aa5e0b1be2a470f7",
    "type": "news",
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "USC Trojans Transfer Portal Tracker as First Players Leave Program",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGNRd2hOOUdnSWFXM3NUbFFuSkRCLTZJLXRsZV91VlE0U1dYY2MxRHBpZEVhZDd5QTJXVUQ2VXAyN0RKd25adjdnVTQwbkNZZi1sMG12SzE4WFp1RzVjSllELUhxYXhYQUtNU00zTjhnVVFManBSaXFXMnY4Sno0OFFrSkVxa1pJTlp6Vy1YQU1DSU1DODB1dlRwMFBsMVZYa056bVJSMGx3dUdmU3loMXpMblhvUQ?oc=5",
    "outlet": "Sports Illustrated",
@@ -20,6 +43,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGNRd2hOOUdnSWFXM3NUbFFuSkRCLTZJLXRsZV91VlE0U1dYY2MxRHBpZEVhZDd5QTJXVUQ2VXAyN0RKd25adjdnVTQwbkNZZi1sMG12SzE4WFp1RzVjSllELUhxYXhYQUtNU00zTjhnVVFManBSaXFXMnY4Sno0OFFrSkVxa1pJTlp6Vy1YQU1DSU1DODB1dlRwMFBsMVZYa056bVJSMGx3dUdmU3loMXpMblhvUQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/usc/football/usc-trojans-transfer-portal-tracker-first-players-leave-program-ryon-sayeri",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -4173,6 +4201,11 @@
     {
      "outlet": "x.com",
      "url": "https://www.x.com/CollegeFL",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "x.com",
+     "url": "https://www.x.com/CollegeFL/header_photo",
      "source": "Perplexity Search"
     }
    ]
@@ -18510,34 +18543,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921252.png",
     "url": "https://www.espn.com/college-football/player/_/id/4921252/caden-jones"
    }
-  },
-  {
-   "key": "32a73d2ca982df9e",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Source: Michigan's Marsh set to enter portal as WR's court case plays out",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUdkZ1hFMFAwbDQxbHFSVFJPdnpKaDROMkI2bVZINFVQQXRibjl5QzdRbFlYNk4wNzdLbzc3dF9lQXY4aWtnTnpkM1EzeHRyS3JwWldyMnlyWG8zQWQyYUVZUnNqZEg4SHBqZ29iclk1UlBVU29TclpTMnVQMnp0UUNVMGJNb05Dc0VvRW5iYlNwemFXd1ZWdWRHR3RfXzluUVowSThfN21wYVlDX2gwRw?oc=5",
-   "outlet": "ESPN",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T18:26:00.000Z",
-   "first_seen_at": "2026-12-04T18:55:22.171Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUdkZ1hFMFAwbDQxbHFSVFJPdnpKaDROMkI2bVZINFVQQXRibjl5QzdRbFlYNk4wNzdLbzc3dF9lQXY4aWtnTnpkM1EzeHRyS3JwWldyMnlyWG8zQWQyYUVZUnNqZEg4SHBqZ29iclk1UlBVU29TclpTMnVQMnp0UUNVMGJNb05Dc0VvRW5iYlNwemFXd1ZWdWRHR3RfXzluUVowSThfN21wYVlDX2gwRw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
-     "source": "ESPN News"
-    }
-   ]
   }
  ]
 }
