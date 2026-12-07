@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "b0f5b2495c4ad123",
+   "type": "news",
+   "player": "DI Men Grad",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "DI Men's Grad Transfer Portal Tracker for 2028",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaWXpRanlFdS10cDA1TTdlSEhsb2tidl9ZZWVzUFFCXzVzc2oteTRyb0M3MHBOejJURmF5WDBYNDYyYXJrVjFqSU16aW51RUlmeG9UOWZKaWY2eVZCWFJvRVc5NmZxT1VDc3NBaU5tYnBOZ3RSczQ5dnE3QXpMOTFpSG5jREE3UEx3a1QyMDBCRUpWcEhVWncxa2FyNXB5ZUl3SzlUM2dtTmZ4bU1BSGg5YVJTVHhjekVXMFJn?oc=5",
+   "outlet": "Inside Lacrosse",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T13:30:00.000Z",
+   "first_seen_at": "2026-12-07T19:58:42.954Z",
+   "sources": [
+    {
+     "outlet": "Inside Lacrosse",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWlaWXpRanlFdS10cDA1TTdlSEhsb2tidl9ZZWVzUFFCXzVzc2oteTRyb0M3MHBOejJURmF5WDBYNDYyYXJrVjFqSU16aW51RUlmeG9UOWZKaWY2eVZCWFJvRVc5NmZxT1VDc3NBaU5tYnBOZ3RSczQ5dnE3QXpMOTFpSG5jREE3UEx3a1QyMDBCRUpWcEhVWncxa2FyNXB5ZUl3SzlUM2dtTmZ4bU1BSGg5YVJTVHhjekVXMFJn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "2a1333d4bcbb6da6",
    "type": "news",
    "player": null,
@@ -18503,29 +18526,6 @@
    "from": "Missouri Southern State",
    "to": null,
    "published_at": "2026-11-17T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:05:41.040Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "0fec079f4671a219",
-   "type": "entered",
-   "player": "James Koslosky",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB James Koslosky (Henderson State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Henderson State",
-   "to": null,
-   "published_at": "2026-11-16T00:00:00.000Z",
    "first_seen_at": "2026-12-04T22:05:41.040Z",
    "sources": [
     {
