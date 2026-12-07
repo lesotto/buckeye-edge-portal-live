@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "171dc87d90e4c89b",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Former Ohio State football commit has made it known he’s going to be entering the transfer portal following his freshman season",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkxfcHFFTy0tcGhndzlCUWk1S0FnMGVPQlhveUV4Y2FTWVdmQ0pNeEpwTEUxWkctWWRPM2czUFpOZUVuSlo3cDZHMEhKX25ScGxOMFRiZWI3YW1EQjRvMmhjd3c5dXVVV1djSmw4MHVoeFdUUHdBckRyN3lmRjdHNWRfdDJodWNhUDVjeVhycG1ic0I3V2g2amN3ZGRXQVpkYXR2X0I1ZEtqSS0wOHNLSXU5ZW5xNHJWUE82aw?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T18:03:29.000Z",
+   "first_seen_at": "2026-12-07T18:08:42.924Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQkxfcHFFTy0tcGhndzlCUWk1S0FnMGVPQlhveUV4Y2FTWVdmQ0pNeEpwTEUxWkctWWRPM2czUFpOZUVuSlo3cDZHMEhKX25ScGxOMFRiZWI3YW1EQjRvMmhjd3c5dXVVV1djSmw4MHVoeFdUUHdBckRyN3lmRjdHNWRfdDJodWNhUDVjeVhycG1ic0I3V2g2amN3ZGRXQVpkYXR2X0I1ZEtqSS0wOHNLSXU5ZW5xNHJWUE82aw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "a7e1c0fe3c637663",
+   "type": "withdrew",
+   "player": "Charmin Soft",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Charmin Soft.",
+   "url": "https://bsky.app/profile/jtwashin.bsky.social/post/3n3unpg4fsk2v",
+   "outlet": "@jtwashin.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T20:42:39.755Z",
+   "first_seen_at": "2026-12-07T18:08:42.924Z",
+   "sources": [
+    {
+     "outlet": "@jtwashin.bsky.social",
+     "url": "https://bsky.app/profile/jtwashin.bsky.social/post/3n3unpg4fsk2v",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
    "key": "307a4af27cfd8ccd",
    "type": "news",
    "player": null,
@@ -117,7 +163,7 @@
    "player": "Malachi Hosley",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Jackets' RB Malachi Hosley intends to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
    "outlet": "On3",
@@ -130,6 +176,11 @@
     {
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcThIdnkwc0ZzOUhBYlBGUEEwV2JsZjdlRmhEYVVGYkNNUi1LRDZ0NTd6MDNOWkhYS000dnpTUzdHa0hGWlpDZngzWklVZ0lVVVZZMDFaM0Z3WmR1X0s1aHZoaDJ0Z3poOXlTaEpmQXJzaTZIRTF3SEdHR3J6Sm5NUVhwVGVoRVppSHlnMkVrcUhXenlkb243cmRJSnktanhQRTVyVw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3QyaUpNc0VHTGNwcEt6S3MyRzBTaEZ3c01Fd0M4REdSemZNRWhDb3ZDNy1VaE5OMUlqS0hHZ3hTbnBBU20tMFJNbEFwaWt4d2NNSU5TSTFBWDdzYUxsdk5ka3VydUk1SlhCWUNMVTJndUtWYk9na09CMzhRY1pzMDRqN2FQcThPeG95SVlLYWFEenlPbkloNDVjcXc1ZzlXMmZwdWxtU09KSlN1UnptMWFJcENoSm9PMVpFYVVHaG1oZ2ps?oc=5",
      "source": "Google News"
     }
    ],
@@ -422,7 +473,7 @@
    "player": "Isaiah Patterson",
    "position": "LB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "West Virginia linebacker Isaiah Patterson to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHVNcWxHT0k3UGJIbmdLT2Z5MXo2Unptb2tIaHpWaWpabmVKci12ZU9NWXJ6V3FOSzgwNk5WVVJDeC0xeE9Ia2JNQmNHaHUzQ0tvSkdVN0gwSXFBQTZsOGxRendlZG9rZDRqVUJUY256Tl9IQm9WaFVHN0VZM3g5Um5LYWYtaDh2aEwxS3lRX0I?oc=5",
    "outlet": "On3",
@@ -436,6 +487,16 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHVNcWxHT0k3UGJIbmdLT2Z5MXo2Unptb2tIaHpWaWpabmVKci12ZU9NWXJ6V3FOSzgwNk5WVVJDeC0xeE9Ia2JNQmNHaHUzQ0tvSkdVN0gwSXFBQTZsOGxRendlZG9rZDRqVUJUY256Tl9IQm9WaFVHN0VZM3g5Um5LYWYtaDh2aEwxS3lRX0I?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "WV Sports Now",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQME11eVV2elE1ZGdvTEN3ak9tc05BM1VMOXg1cUR3ZmdwWndFbHpmamRxWEZkbm5DVHNCMEIzc1JrQ2hwM0wwMTBTWXZ2YlhJRTNTVkJuX2lFYXNrSzdyM0tERVlBUURoSWV5MEMwd0FxWTBSOEJ4aUI2eFRjMFBxM01qZXJHOE9ZZFJzZmtSeVR4dUpUWU9NVGllOA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "@mountaineersfandom.bsky.social",
+     "url": "https://bsky.app/profile/mountaineersfandom.bsky.social/post/3n43whpdi7m27",
+     "source": "Bluesky"
     }
    ],
    "pinfo": {
@@ -1339,6 +1400,11 @@
     {
      "outlet": "Sacramento Bee",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GbzNKcndLMG9aYnBDVFQyeHFfUnJkaGFRd3UzQXVDcXY4WFNrZjZGb0xZZkZpdFNYOWVXUEkwXzVZckdWaU8xY3loUU15QjF3YWhMUXlVdG5vOGs4LWUwZg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "MSN",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTTk3SGlJMXhtVVJsOFBzbVRTOGlOQjdNalJnTWlsbTEyaFFyY0p0YjlNSWhMamloclo0cUM2MVo3dmd5ZXJlTjIzWENoN19DVnhhSlktenltUzlwMUY5WUQxRHljeHVQejdvSGF0YzA3RTloZE80Y21QQk9zSm1YRVd0WDNSbEVrUjFnRW1DTmpHX20yQXpRNmZXa1dJT0FQTDJyMEFEUFJReGMtdzVJWWh3eFVXWkZCRW1BbmFJa25MQQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -18443,77 +18509,6 @@
      "outlet": "Syracuse.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFU2U1ZsRmpnQjNvUTdoVWp6azBFR3h1aTBNUHNoS19pNEZqbVd1ZlR4SlNyaV9MeDFoSTFERU9PMlVSZS1HQkV3ZG0tRjRWZzFCUFZJWnJCNTQzQzVhLWYxSUdNMlJibGdtZnVJbVZkX3VCWjdfUngzbThMUlg2dm9QWlltV215Zm02UWtsTGFIQTJTUjRaVEFrQTdkcDdxS3ByRTFrbEdGWWt3QUVSTVJ0WEV0OWM?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8767c2d9569216c9",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Tracking potential transfer portal targets for Texas",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9DdmlISkFhSlBSbTZKX28xbHA0UlJ5RGpGZ1kwYkJSREN6T3NwRTdBOVYzSEdUTGhTallpejZKY1VuS255UEVYWFlqWTJKUGlIaWh6QVBpNGtuNHMxc0h4Z0g4MVJSdW5ybEN2WlVuRWxyOTEwLVZ2c2FRc1pOSjhUSTRIV0ZqakVuaGRzYW9vQzMwT1VhbDJvSUpxTm9LMHdlUXNkSXo?oc=5",
-   "outlet": "Burnt Orange Nation",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:10:58.000Z",
-   "first_seen_at": "2026-12-04T20:55:40.437Z",
-   "sources": [
-    {
-     "outlet": "Burnt Orange Nation",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9DdmlISkFhSlBSbTZKX28xbHA0UlJ5RGpGZ1kwYkJSREN6T3NwRTdBOVYzSEdUTGhTallpejZKY1VuS255UEVYWFlqWTJKUGlIaWh6QVBpNGtuNHMxc0h4Z0g4MVJSdW5ybEN2WlVuRWxyOTEwLVZ2c2FRc1pOSjhUSTRIV0ZqakVuaGRzYW9vQzMwT1VhbDJvSUpxTm9LMHdlUXNkSXo?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "025dcd2c9602f054",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "College football transfer portal 2027: Top 10 available players set to enter when January window opens",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T17:07:48.000Z",
-   "first_seen_at": "2026-12-04T20:55:40.437Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRFlxR21xYmZTbV85YkJQZWpONXZab3ZuMy01eEtTMEFLWnhOMnVyQWJkYmVvQ0YwdzZqUTdEQVlNRURLQmx4Nk1RdEZxYW9XcEZWbV9RTVJxVVVaRThxd0dGV0dIaWNibmVBLVFOb1V0cUFCMjBac2RlOEVNX3k5Um91cDlCT1FvY3NNUm9NMEptNlM4cGYtVFBCdDBmN3N0anRyQVpiYjlzNW52MGRlRmZHWno1YmE2aEF2bU1BVzVhUzFvTVRsag?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/jackson-state/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/cofc/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
-     "source": "Perplexity Search"
     }
    ]
   }
