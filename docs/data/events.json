@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "0c79710f8893d66a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State staff tracker: Who’s out and who’s in on the Buckeyes coaching staff?",
+   "url": "https://www.billanddougshow.com/p/ohio-state-staff-tracker-whos-out",
+   "outlet": "billanddougshow.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T02:38:01.961Z",
+   "sources": [
+    {
+     "outlet": "billanddougshow.com",
+     "url": "https://www.billanddougshow.com/p/ohio-state-staff-tracker-whos-out",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "f152d744a4551514",
    "type": "news",
    "player": "New Mexico",
@@ -925,6 +948,11 @@
      "outlet": "si.com",
      "url": "https://www.si.com/college/michigan/football/michigan-football-wr-set-to-enter-transfer-portal",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV09jYXh0QmRSUkx5M3hFbHVHRXZUZ1ktT3hKYVdLZktaUmkzc2VvaF8zQXliYzM4ejZQT2hlQ3pISFpuNmpHR0RaVld0bTg4Y29Hem81SnZ2TW9ERk43b2t5N1Z0RDNScTVna2xwOVdzcThmcktaRUtBdzhZT2I3MWEwd3FlanhMWmxZRm54UndDYUNBOFliNDVFVzg?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18827,29 +18855,6 @@
     {
      "outlet": "WRUF 98.1 FM",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2lhTjlxRlVNUWJxa3dHck05eDhndXVDWGsyZlF5WU0wRThyMnMwRTRieTQyeVUyVFNkcm42UEJZMXFVMEw4dWF6Q3o2OUxRcGdGenQwNnltZ0VBQUhTazdJdUxVbElMRGd5bkEwT2gybS10QmpwbkZFb2FUXy1KdzljSUNJLXZfOTM3U2lYay1ES2JqQmUzV2JwWlZEX3F2cm5hTHhHcDJHSXFM?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7832e5858b969fd7",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Rich Rodriguez Overhauls WVU Defense as Nine Players Enter Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56a3JTU1hxcGJlcGVkQU41NW5mMjJPTC1RRzVqWW5yTHRUVFhVVklPNFRtSzl0Z0R1eWJWVlE4QXlFZ0FOZzJQdkxYaUNqVEk?oc=5",
-   "outlet": "懂球帝",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T07:22:00.000Z",
-   "first_seen_at": "2026-12-04T15:05:21.598Z",
-   "sources": [
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56a3JTU1hxcGJlcGVkQU41NW5mMjJPTC1RRzVqWW5yTHRUVFhVVklPNFRtSzl0Z0R1eWJWVlE4QXlFZ0FOZzJQdkxYaUNqVEk?oc=5",
      "source": "Google News"
     }
    ]
