@@ -1,6 +1,103 @@
 {
  "events": [
   {
+   "key": "579066991845c491",
+   "type": "entered",
+   "player": "Another Oklahoma",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Another Oklahoma Lineman Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0xVZFV5T2dialdpUHpOZWxmeFF2VVlvT1FWdUJXVTUyX3A2M2ttX0c3N0V5OEw1bkJDVXBvOFhOU01BSUFuQ3BVSzNPVVBGWndPY1dRUUNLNHdheXFqZHV3QmNLU19Qamd5REd4WlB2VE43aE1aNW9PRF9XYlRwakdFRE9vS3NsMUtKWWhDbEk5OWkyVW5DNVd2b19mMnZSeEozaXIxRlE?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T01:23:54.000Z",
+   "first_seen_at": "2026-12-07T01:28:01.719Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0xVZFV5T2dialdpUHpOZWxmeFF2VVlvT1FWdUJXVTUyX3A2M2ttX0c3N0V5OEw1bkJDVXBvOFhOU01BSUFuQ3BVSzNPVVBGWndPY1dRUUNLNHdheXFqZHV3QmNLU19Qamd5REd4WlB2VE43aE1aNW9PRF9XYlRwakdFRE9vS3NsMUtKWWhDbEk5OWkyVW5DNVd2b19mMnZSeEozaXIxRlE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "342dfd9c69707ac9",
+   "type": "news",
+   "player": "Marcus Washington Jr",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Syracuse's Marcus Washington Jr. Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYUVKVGpwOWhQOW91d05JM1hKNnlqVlZ4aXQ3WGlMY3lkbUNMT2pURFFPVENieEx0dUpSZkdSNG1IcGdHM19mNlpWMV84dUFyYy0teWNDbHRmaTdGeGloczZTdXl0ZnhBQzUtVWhfbHM0UFU4a0xQZ3VQYnB4ajNMUjlOcTZESkhmVjFVVy0tTDZXdnZW?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T01:15:00.000Z",
+   "first_seen_at": "2026-12-07T01:28:01.719Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYUVKVGpwOWhQOW91d05JM1hKNnlqVlZ4aXQ3WGlMY3lkbUNMT2pURFFPVENieEx0dUpSZkdSNG1IcGdHM19mNlpWMV84dUFyYy0teWNDbHRmaTdGeGloczZTdXl0ZnhBQzUtVWhfbHM0UFU4a0xQZ3VQYnB4ajNMUjlOcTZESkhmVjFVVy0tTDZXdnZW?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5081058",
+    "name": "Marcus Washington Jr.",
+    "team": "Syracuse Orange",
+    "team_short": "Syracuse",
+    "abbr": "SYR",
+    "color": "#000e54",
+    "alt": "#ff431b",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "pos": "DB",
+    "jersey": "31",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5081058.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5081058/marcus-washington-jr"
+   }
+  },
+  {
+   "key": "932bc5ae0a5fa3a8",
+   "type": "entered",
+   "player": "Hardley Gilmore IV",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Former Kentucky Receiver Hardley Gilmore IV Enters Portal",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXhJSC1rVDdSTVpiUjhEcm1LUDZjb0F1eWRleUZOZmxFbi1WNDJMY3BvMGtmSkpuSnVuV3JuUEJvSnpjMm84TXh0eTExNzUybFVrT1JRbVc5X21qWlFIcVZjZE11ZW9la0JVV3BPdDc4di1qcDJqaGMxOXdfUUh1aFJ3?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T01:14:00.000Z",
+   "first_seen_at": "2026-12-07T01:28:01.719Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXhJSC1rVDdSTVpiUjhEcm1LUDZjb0F1eWRleUZOZmxFbi1WNDJMY3BvMGtmSkpuSnVuV3JuUEJvSnpjMm84TXh0eTExNzUybFVrT1JRbVc5X21qWlFIcVZjZE11ZW9la0JVV3BPdDc4di1qcDJqaGMxOXdfUUh1aFJ3?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141471",
+    "name": "Hardley Gilmore IV",
+    "team": "American International Yellow Jackets",
+    "team_short": "American Int'l",
+    "abbr": "AIC",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2022.png",
+    "pos": "WR",
+    "jersey": "17",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141471.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141471/hardley-gilmore-iv"
+   }
+  },
+  {
    "key": "7458c24cb3969c58",
    "type": "committed",
    "player": null,
@@ -18798,89 +18895,6 @@
     {
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/syracuse-miami-native-wr-leaving-transfer-portal/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "15b50ee0a292d163",
-   "type": "entered",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Is Indiana About To Steal A Top QB in the Portal?",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHBDQ1Y3TF9ZRHUtMzJWVUFIZUpDZ1l1S3JuQmVNX1FJOU1SY3UxYVZmX2ppSFVwTU54STlzR2JzdjZQSW9vRXRrYk15Nk03U1BDcjhfRm9GV2Y2MEttbjlqTFo1LXFxTlN3aTBPS1B3Z1ROR1YxOHE0eXlKaHlaRmdaN2hWSG54YkE?oc=5",
-   "outlet": "BVM Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T13:21:34.000Z",
-   "first_seen_at": "2026-12-04T14:05:21.780Z",
-   "sources": [
-    {
-     "outlet": "BVM Sports",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHBDQ1Y3TF9ZRHUtMzJWVUFIZUpDZ1l1S3JuQmVNX1FJOU1SY3UxYVZmX2ppSFVwTU54STlzR2JzdjZQSW9vRXRrYk15Nk03U1BDcjhfRm9GV2Y2MEttbjlqTFo1LXFxTlN3aTBPS1B3Z1ROR1YxOHE0eXlKaHlaRmdaN2hWSG54YkE?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d8d1c0945791d990",
-   "type": "entered",
-   "player": "Anthony Iliano",
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "UMaine co-captain Anthony Iliano enters NCAA transfer portal after 1-10 season",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iLTlaM3o1amlkalpLdnZUQU56dDg4UnhEalBNX0l2Y2hpVG1ZbEU4UWJwRFV3Sm15VjRIS0FSQk4wblA5cndIRUVXZTBMQkk?oc=5",
-   "outlet": "懂球帝",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T08:36:00.000Z",
-   "first_seen_at": "2026-12-04T13:55:22.012Z",
-   "sources": [
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iLTlaM3o1amlkalpLdnZUQU56dDg4UnhEalBNX0l2Y2hpVG1ZbEU4UWJwRFV3Sm15VjRIS0FSQk4wblA5cndIRUVXZTBMQkk?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5153831",
-    "name": "Anthony Iliano",
-    "team": "Maine Black Bears",
-    "team_short": "Maine",
-    "abbr": "ME",
-    "color": "#127dbe",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/311.png",
-    "pos": "OL",
-    "jersey": "74",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5153831.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5153831/anthony-iliano"
-   }
-  },
-  {
-   "key": "ac31a4299166af27",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Earlier I posted Days comments on portal ideology. Pantoni dove into roster building and big game hunting in the portal a little deeper:",
-   "url": "https://www.reddit.com/r/OhioStateFootball/comments/1yc6ari/earlier_i_posted_days_comments_on_portal_ideology/",
-   "outlet": "reddit.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T13:55:22.012Z",
-   "sources": [
-    {
-     "outlet": "reddit.com",
-     "url": "https://www.reddit.com/r/OhioStateFootball/comments/1yc6ari/earlier_i_posted_days_comments_on_portal_ideology/",
      "source": "Perplexity Search"
     }
    ]
