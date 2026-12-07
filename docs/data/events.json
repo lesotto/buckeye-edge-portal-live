@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "109ac978ad2806a1",
+   "type": "entered",
+   "player": null,
+   "position": "LB",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Start your week by catching up on Ohio State news you missed",
+   "url": "https://sports.yahoo.com/college-football/articles/start-week-catching-ohio-state-130100997.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T14:08:28.541Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/start-week-catching-ohio-state-130100997.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "5f70eb327a943f35",
    "type": "news",
    "player": null,
@@ -18655,44 +18678,6 @@
      "outlet": "On3",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjhvT09DUnFxOE9UZ3YyOVRrNFB5QTFYSVFwR2gyWkY3NEN5Vnh4MjdGUGk3Z0xhdmxqbFl1RE1ZTnIwT3IzVkdyWEp4cU91dXBTTzdacVhOakZUZzJhUFM5QlRDd2tzZmp3d0ktaTQxT0RkcTBEbGVHUUlCcmxhakZnVXlXeXlQampwSXl5UlZrLWlMVmM0?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "c562b47c9505e918",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Transfer portal QB preview: The names college football programs are monitoring ahead of 2027",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2QyeE1mbHN2cl9LVHNPTVJjcWhEcGNQRzNTdHhaQ2xfV0MyVzJ2LUZKS0YyRlNSUmZsUWlmQmxqb3FySjRHZENGNHludjQ2UnlBNndrVC1iaUk2N3E4a3ZsWUJ2SGpXSFVMSG9iTTNsSlItVWFJT0FFd2ZVVHNuTXJkeTRveE1MREtlM05Ba3lQU1NtVUNDWENLU085UVVfZ1VxUmVqMXZUcWFyY2RVak5TOV8wOXNWUkJmMEFPUWxzWDhlQ1A1U2xDX2pEMEtfTVE?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T17:28:11.000Z",
-   "first_seen_at": "2026-12-04T17:45:21.826Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY2QyeE1mbHN2cl9LVHNPTVJjcWhEcGNQRzNTdHhaQ2xfV0MyVzJ2LUZKS0YyRlNSUmZsUWlmQmxqb3FySjRHZENGNHludjQ2UnlBNndrVC1iaUk2N3E4a3ZsWUJ2SGpXSFVMSG9iTTNsSlItVWFJT0FFd2ZVVHNuTXJkeTRveE1MREtlM05Ba3lQU1NtVUNDWENLU085UVVfZ1VxUmVqMXZUcWFyY2RVak5TOV8wOXNWUkJmMEFPUWxzWDhlQ1A1U2xDX2pEMEtfTVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/new-hampshire/Article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/florida-international/Article/transfer-portal-preview-the-quarterbacks-college-football-programs-are-monitoring-ahead-of-2027-293693550/",
-     "source": "Perplexity Search"
     }
    ]
   }
