@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "7f65ced74ec2258c",
+   "type": "committed",
+   "player": "Ace Herman-Dawson",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Commitment Impact - OL Ace Herman-Dawson",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2pMLXRUWjBGZlBhWVlBbHpHdUxiQnBBRGRwenhkR01VQnNqT1BlZjlOSF9kRWNaSnI4TDZkOHBYWUh1UE1XMXM5QUc2ZFRYSGdzMm4tVkxvSHl6d2lMVVJVZG1raExkT0hKSk5iNVI5MGFELVVLc205b1RhRzdZU0VpclVfRlVkZG8yTjdlM1ZUM0hHS0sxZDd3TmtEcVRUc1VqRHhJV3pxdzBjZkk1Tms1TFRQa2REYW1jblRCZ1lQd1oxdVFraENVbmpIclNRQm9j?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T14:26:27.000Z",
+   "first_seen_at": "2026-12-07T15:08:28.659Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2pMLXRUWjBGZlBhWVlBbHpHdUxiQnBBRGRwenhkR01VQnNqT1BlZjlOSF9kRWNaSnI4TDZkOHBYWUh1UE1XMXM5QUc2ZFRYSGdzMm4tVkxvSHl6d2lMVVJVZG1raExkT0hKSk5iNVI5MGFELVVLc205b1RhRzdZU0VpclVfRlVkZG8yTjdlM1ZUM0hHS0sxZDd3TmtEcVRUc1VqRHhJV3pxdzBjZkk1Tms1TFRQa2REYW1jblRCZ1lQd1oxdVFraENVbmpIclNRQm9j?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c5ae10add70fc1cb",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 UConn Football Transfer Portal Tracker",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXdNU1dQT25pREtjOVU4bWFZU21JWFZ4alJQSkRPQnpQOUZsMVg1R1JKNGhfajVmVG5PUXdSV2RPenl2Mnk3aHg4RWZPbk9UOHprVmZxSHNVb1NyU2Nvc3R2RWFibUdxQVNYVnZVa2VGdVZFNHBENXNVVmVVRjZYbDlkZ25UQklTcWh4RUJ5Wkoydw?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T13:15:23.000Z",
+   "first_seen_at": "2026-12-07T15:08:28.659Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXdNU1dQT25pREtjOVU4bWFZU21JWFZ4alJQSkRPQnpQOUZsMVg1R1JKNGhfajVmVG5PUXdSV2RPenl2Mnk3aHg4RWZPbk9UOHprVmZxSHNVb1NyU2Nvc3R2RWFibUdxQVNYVnZVa2VGdVZFNHBENXNVVmVVRjZYbDlkZ25UQklTcWh4RUJ5Wkoydw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "1977f1bbc04fdec2",
+   "type": "rumor",
+   "player": "It Be",
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "LSU Football Will Learn Its Bowl Sunday – Could It Be The Deathly Cold Liberty?",
+   "url": "https://www.tigerrag.com/lsu-football-will-learn-its-bowl-sunday-could-it-be-the-deathly-cold-liberty/",
+   "outlet": "tigerrag.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T15:08:28.659Z",
+   "sources": [
+    {
+     "outlet": "tigerrag.com",
+     "url": "https://www.tigerrag.com/lsu-football-will-learn-its-bowl-sunday-could-it-be-the-deathly-cold-liberty/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "0cb29ab575f7c5eb",
    "type": "visiting",
    "player": "Derrell Hines",
@@ -131,6 +200,21 @@
     {
      "outlet": "wolverineswire.usatoday.com",
      "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/12/07/michigan-football-transfer-portal-cornerback-joziah-edmond-to-leave/93127381007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVNLa2dsaWRBUWhtS1BSS3A0cVE1a0VNNnhaR1pCd21PV0ZuM0RPRnFOUC1sNTNvOUhXLVZ2TTBsTzlqYm1Nb29ua2hTdWRLck5BQ2wyNF9LeV83SWFyT05XRHdKU3hMZkczOXhIOVhhUzQ3cnN6bTlJc2hCS3dzZGhxaGhJMWN1S3V6RHF4ZGVKRWNMTkMyUnpR?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Hilton Head Island Packet",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5RU9od2UwSDh5U050ZE1waXBvLTAwS3pDcnJoNTBudnZWRkZXLW5qRW9JR1ByX2JRR2pRT0hyaWRXdW5CalFNemN6ZlY4RzBqQW10LXdVaEI3T0UwUmFYLU96R0lfT1ha?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-defensive-back-joziah-edmond-to-enter-transfer-portal/",
      "source": "Perplexity Search"
     }
    ],
@@ -18484,89 +18568,6 @@
     {
      "outlet": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVpmSGF5Tk8yUFQ2U0V5bnIydFgwT29kR1FDaWUxaHpWdHRWeG1uUzAzLTBVWklEMkp3SUF1NWFjYXRoOGhCZnJVbTNsZmdOMUdESEwxWnNoVFFiU25YS01nS3I0YTZvUTBRX05XbmI2ZjlYaVZ4WFpxZzVDVUxHaEVmWWVmNmpfd1hteg?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9b02b2b0aceae21d",
-   "type": "entered",
-   "player": "Martavious Boswell",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "West Virginia RB Martavious Boswell Entering Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdUJneFdsX2tpUVNhM3N2VElPbFJORWF5MXpYcGl3UVRrcm9mX1o0Z05zSHBEdGFtZWFtSE5TTnBpbGRNOGhDMXB4dUJHQzhySnZxdHlHTDlwaTNyY1Z1SFBveU9FZGNEbmd1d2VoZlNFZjlfdGY1WGNMc1NxeHB2QXV3QTdzdml0dDh2RDJRUTFKTlVJR0tBQ09STTRvMHBES0xuLW5Wc2NzeFJvZ2c?oc=5",
-   "outlet": "Sports Illustrated",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T17:50:58.000Z",
-   "first_seen_at": "2026-12-04T18:35:21.893Z",
-   "sources": [
-    {
-     "outlet": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdUJneFdsX2tpUVNhM3N2VElPbFJORWF5MXpYcGl3UVRrcm9mX1o0Z05zSHBEdGFtZWFtSE5TTnBpbGRNOGhDMXB4dUJHQzhySnZxdHlHTDlwaTNyY1Z1SFBveU9FZGNEbmd1d2VoZlNFZjlfdGY1WGNMc1NxeHB2QXV3QTdzdml0dDh2RDJRUTFKTlVJR0tBQ09STTRvMHBES0xuLW5Wc2NzeFJvZ2c?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5384821",
-    "name": "Martavious Boswell",
-    "team": "West Virginia Mountaineers",
-    "team_short": "West Virginia",
-    "abbr": "WVU",
-    "color": "#eaaa00",
-    "alt": "#002855",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
-    "pos": "RB",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384821.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5384821/martavious-boswell"
-   }
-  },
-  {
-   "key": "403c4ff57b2d2ca8",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "USC Football 2026-27 Transfer Portal Departure Tracker",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXJFZGtiWi13U1MyTUpDUUNidjVnU0ttendWajJ2NEtDZVcyVm9QeENxN01kUXFUMVlsbjhfTjc0QVBJbXR5YnNfaEx2cFZocG5GVVVQdEJwNExtcEVYUEJuUzhTVlRkSHMxRTFLajdJVXJTZm1XY0pBUHA3NEpUd0dHVWdYZjgwQm1WZ1kzVGhnR000MGp3UFVaVjF6YkU?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T09:28:11.000Z",
-   "first_seen_at": "2026-12-04T18:35:21.893Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXJFZGtiWi13U1MyTUpDUUNidjVnU0ttendWajJ2NEtDZVcyVm9QeENxN01kUXFUMVlsbjhfTjc0QVBJbXR5YnNfaEx2cFZocG5GVVVQdEJwNExtcEVYUEJuUzhTVlRkSHMxRTFLajdJVXJTZm1XY0pBUHA3NEpUd0dHVWdYZjgwQm1WZ1kzVGhnR000MGp3UFVaVjF6YkU?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "656b8c4707f2b23c",
-   "type": "committed",
-   "player": "Recruiting Cycle",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Huskies' First Commit From The 2028 Recruiting Cycle, AJ Tuivaiave, Talks About His Decision",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOUJiUF9xWWd2TjNqUFBtUmI5dzA5VmdHNHljVTYwMWZDcmNibDRPUmZ5X2xEN2U3YUpHN1E2dVZuU0ZWVFBpWFdNckFzWi16WGtTb3V2M0FBSkR2cEpMOFRrNzdrSXZ3RzhZclBIWFVsN2VRcFJ1RnJCdzlGZ2Q3NlNzem40U2lfVDdFcENnOHBiTmlZYVNGNFUwc0Nla2piWFV1NUJvUG5wN0JwTW5HQXBCRW5JdzZ3bTl1OElTNmVqUU1YWHNpcXA3cVlyRmpvcEhyZU1jTW4tbEFnSUdMNUZvRWpuc0xwRG5rbEV3UWsycTZVcDRHT1JUbzdveWIxZkhULUVIYmc3cjJlMHd6V0pGQ0ZKMkE?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T03:41:40.000Z",
-   "first_seen_at": "2026-12-04T18:35:21.893Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOUJiUF9xWWd2TjNqUFBtUmI5dzA5VmdHNHljVTYwMWZDcmNibDRPUmZ5X2xEN2U3YUpHN1E2dVZuU0ZWVFBpWFdNckFzWi16WGtTb3V2M0FBSkR2cEpMOFRrNzdrSXZ3RzhZclBIWFVsN2VRcFJ1RnJCdzlGZ2Q3NlNzem40U2lfVDdFcENnOHBiTmlZYVNGNFUwc0Nla2piWFV1NUJvUG5wN0JwTW5HQXBCRW5JdzZ3bTl1OElTNmVqUU1YWHNpcXA3cVlyRmpvcEhyZU1jTW4tbEFnSUdMNUZvRWpuc0xwRG5rbEV3UWsycTZVcDRHT1JUbzdveWIxZkhULUVIYmc3cjJlMHd6V0pGQ0ZKMkE?oc=5",
      "source": "Google News"
     }
    ]
