@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "2a1333d4bcbb6da6",
+   "type": "news",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC Football Q&A:Transfer Portal, Quarterback Plans, NIL Budget",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOREIzbDg5NTdDaDIycEgyZVFBa3hrYWF5SjR6bkNvV3pxd1ZQZzhDUFhsbzJsZEMzcTNuTEZRSS01ZlZOVWlLeUpVUzQ2N1pmSWt5d1Q0ZkZaS1g5V1VkRFh6b0VrenVHV0pqVDRMVGpVRk1uTDZHLXFpejd2ZE5qSnBYMGlmRlJjN0JxTnQ5STdNdmpFUi1sS0JfRVVJdDhFaGJEMklOQnM5T1VBY0tkN1p2YnFHbkdfS29rUmdaWXZRc0tuVEtOb2IwSF9fZ1hIRFpWTVdtWGRLd21JTk9WWFdLYlEyRzJER3c?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T18:42:17.000Z",
+   "first_seen_at": "2026-12-07T19:48:43.204Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOREIzbDg5NTdDaDIycEgyZVFBa3hrYWF5SjR6bkNvV3pxd1ZQZzhDUFhsbzJsZEMzcTNuTEZRSS01ZlZOVWlLeUpVUzQ2N1pmSWt5d1Q0ZkZaS1g5V1VkRFh6b0VrenVHV0pqVDRMVGpVRk1uTDZHLXFpejd2ZE5qSnBYMGlmRlJjN0JxTnQ5STdNdmpFUi1sS0JfRVVJdDhFaGJEMklOQnM5T1VBY0tkN1p2YnFHbkdfS29rUmdaWXZRc0tuVEtOb2IwSF9fZ1hIRFpWTVdtWGRLd21JTk9WWFdLYlEyRzJER3c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "6ce29b0d8577acac",
+   "type": "entered",
+   "player": "Brock Purdy",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Auburn QB With Brock Purdy Connection Entering Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/auburn-locklan-hewlett-transfer-portal-brock-purdy/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T19:48:43.204Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/auburn-locklan-hewlett-transfer-portal-brock-purdy/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "42b180b8f42ef453",
    "type": "entered",
    "player": "Jordyn Woods",
@@ -1571,6 +1617,11 @@
     {
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPblBxb3BfTjQ0Z1pmT2hJQzhCa1otalpoZzdLS3lsQlUtWmo3NzNwREV3NzBoQkx2bDhWeGZMTVYzVzVTaW9zY2o2WVJZZS1lcktBSzdIdmt4aHhnTXBOMi1EUm4wLTVsZXJiT0V5ZkJRVy1FTzI4MG9uMHJNUTIxdlNzVGVvQnhYTm9DZ1pRbFZKeFdMVmxaR2llOXBmTExFN0VNTzFqYndLc291clE2Ty1obzNPeDhUWG4yX2h1NEZncS1SYzIzZ0NmUk5DeDR3R2NlbjZidFJoaE1LVG1RXw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSU8wTmNFZUozdnZyTzl4a1U2ajRjOG9EbE9LOU1ha056UUpTcEFKb2hRXzN1Y1JEb2NaZVctZDRNYS11LWsydmVmZzlicXFDNjhlZENDTm9jR1ZEdk5YcHdZN0tIOU51MG4zN3I2Wk5GdWFxVHpmZ0Mzc0QweDVMc1Zyc3liWTA0YjJLbVF5Yzd0bUYxeXRiOHB3?oc=5",
      "source": "Google News"
     }
    ]
@@ -13173,7 +13224,7 @@
    "player": "Michael Clayton",
    "position": "CB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Rutgers CB Michael Clayton Announces Intentions to Transfer",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWRSdDRYVldHNV9CdXZaNnpWczBwbFpIRHJUcXVnNS1mR2xuVHUyS3pTaG9DeW9zc0l1S0ZGNHVISHNGOFhQQUdEWHduYTdUZE1tT3NFZDZFcFpZTThVT0VTdVdidmVZa0dSaEc2cFV3WTl3d21jd0NUMWFGa3ZySXpBM0xucDdTQWFpLVRnbkNVMWc0RDFoX1FCcUxFVVFzQ0Y4UA?oc=5",
    "outlet": "Yahoo Sports",
@@ -13186,6 +13237,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWRSdDRYVldHNV9CdXZaNnpWczBwbFpIRHJUcXVnNS1mR2xuVHUyS3pTaG9DeW9zc0l1S0ZGNHVISHNGOFhQQUdEWHduYTdUZE1tT3NFZDZFcFpZTThVT0VTdVdidmVZa0dSaEc2cFV3WTl3d21jd0NUMWFGa3ZySXpBM0xucDdTQWFpLVRnbkNVMWc0RDFoX1FCcUxFVVFzQ0Y4UA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR3MyclMxSEpILXdheHFEUG5NYkdyUGR5dm4tOHYtLVVsSFpmNktGSVhDRjJXa2x5dUcyQXdHTE9Rb3F1MGQ3YVpKQUlKWm8zS2t5dzRZLU00cUZxTXUwRVRRQW9pMloyS0tiNFZDLVhzMG56WkJpdUR5bnl2dUFwSEYzTFo5NUI0bnlUNzFZSUhZQQ?oc=5",
      "source": "Google News"
     }
    ],
@@ -18470,66 +18526,6 @@
    "from": "Henderson State",
    "to": null,
    "published_at": "2026-11-16T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:05:41.040Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "e15e0f68c2527a63",
-   "type": "entered",
-   "player": "Zay Williams",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Zay Williams (Anderson) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Anderson",
-   "to": null,
-   "published_at": "2026-11-16T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T22:05:41.040Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5404096",
-    "name": "Zay Williams",
-    "team": "Anderson (SC) Trojans",
-    "team_short": "Anderson (SC)",
-    "abbr": "ANSC",
-    "color": null,
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/129469.png",
-    "pos": "WR",
-    "jersey": "3",
-    "headshot": null,
-    "url": "https://www.espn.com/college-football/player/_/id/5404096/zay-williams"
-   }
-  },
-  {
-   "key": "680772f4d4d1ce06",
-   "type": "entered",
-   "player": "Jermaine Tyler Jr.",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Jermaine Tyler Jr. (Southeastern) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Southeastern",
-   "to": null,
-   "published_at": "2026-11-15T00:00:00.000Z",
    "first_seen_at": "2026-12-04T22:05:41.040Z",
    "sources": [
     {
