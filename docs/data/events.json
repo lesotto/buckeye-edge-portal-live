@@ -1,6 +1,178 @@
 {
  "events": [
   {
+   "key": "a692f6648cbebbe7",
+   "type": "entered",
+   "player": "Eli Lee",
+   "position": "LB",
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "Hoban graduate Eli Lee plans to leave Ohio State, enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjJwcjBCcmFmMldldl9zTGFPMUhRdFRiOTRrc1ZhbldydW9LLUoxZ0YtalR2SmhkTTU0eGl5ZGhZSEQtQUJmRDJ1Vy1QeXdHZ0RjRHpJQ21DRHhPVy1BRHdTMElMdUktQlJtdXdTTVdwY0t6ZDMtcDJocjc2c2NMQ2dXYmcwLWZQS0F5WGU5dHJPblpoTVQzU01CUVRHaW5EV2djWVlxTEYtRlBBVjNUX1A3VmU3eGJQUjkydERsU21jcF9HZ2c?oc=5",
+   "outlet": "Akron Beacon Journal",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T16:14:00.000Z",
+   "first_seen_at": "2026-12-07T19:08:43.046Z",
+   "sources": [
+    {
+     "outlet": "Akron Beacon Journal",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjJwcjBCcmFmMldldl9zTGFPMUhRdFRiOTRrc1ZhbldydW9LLUoxZ0YtalR2SmhkTTU0eGl5ZGhZSEQtQUJmRDJ1Vy1QeXdHZ0RjRHpJQ21DRHhPVy1BRHdTMElMdUktQlJtdXdTTVdwY0t6ZDMtcDJocjc2c2NMQ2dXYmcwLWZQS0F5WGU5dHJPblpoTVQzU01CUVRHaW5EV2djWVlxTEYtRlBBVjNUX1A3VmU3eGJQUjkydERsU21jcF9HZ2c?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "beaconjournal.com",
+     "url": "https://www.beaconjournal.com/story/sports/college/football/2026/12/07/eli-lee-transfer-portal-ohio-state-football/93127555007/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "@elevenwarriors.com",
+     "url": "https://bsky.app/profile/elevenwarriors.com/post/3n3uugucdcz2f",
+     "source": "Bluesky"
+    },
+    {
+     "outlet": "@elevenwarriors.com",
+     "url": "https://bsky.app/profile/elevenwarriors.com/post/3n3uubwgcbd25",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5179362",
+    "name": "Eli Lee",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "LB",
+    "jersey": "33",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5179362.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5179362/eli-lee"
+   }
+  },
+  {
+   "key": "8ec461b4b6b79cb7",
+   "type": "news",
+   "player": "Deuce Bailey",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Coastal Carolina QB Deuce Bailey Makes Transfer Decision",
+   "url": "https://heavy.com/sports/college-football/coastal-carolina-qb-deuce-bailey-makes-transfer-decision/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T19:08:43.046Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/coastal-carolina-qb-deuce-bailey-makes-transfer-decision/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5296439",
+    "name": "Deuce Bailey",
+    "team": "Coastal Carolina Chanticleers",
+    "team_short": "Coastal",
+    "abbr": "CCU",
+    "color": "#006f71",
+    "alt": "#a27752",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296439.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5296439/deuce-bailey"
+   }
+  },
+  {
+   "key": "f5970a6c9aa07708",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "UCLA Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MSFJlYXROektENnZpa0Nwc045Tkd2TWdaOTNlR3FSTjVzbGJLY1BFQTJiWVJNR2dKUFhCeTNSdS1pRkV1RkdIbE5kSGpWMzlGNmxrVzVrSDBEWTllRzdiLUdrem1aQzFpUWtES3J2akdERnhMVWdPeA?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-06T02:20:37.000Z",
+   "first_seen_at": "2026-12-07T19:08:43.046Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MSFJlYXROektENnZpa0Nwc045Tkd2TWdaOTNlR3FSTjVzbGJLY1BFQTJiWVJNR2dKUFhCeTNSdS1pRkV1RkdIbE5kSGpWMzlGNmxrVzVrSDBEWTllRzdiLUdrem1aQzFpUWtES3J2akdERnhMVWdPeA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "04ca418e0c49502d",
+   "type": "news",
+   "player": null,
+   "position": "S",
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Ohio State has announced that it will not be participating in a bowl game this season, citing player health and safety concerns, potential NFL draft departures and anticipated transfer portal entries ",
+   "url": "https://bsky.app/profile/tsnofficial.bsky.social/post/3n3up5s7vds2s",
+   "outlet": "@tsnofficial.bsky.social",
+   "source": "Bluesky",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-04T21:08:35.942Z",
+   "first_seen_at": "2026-12-07T19:08:43.046Z",
+   "sources": [
+    {
+     "outlet": "@tsnofficial.bsky.social",
+     "url": "https://bsky.app/profile/tsnofficial.bsky.social/post/3n3up5s7vds2s",
+     "source": "Bluesky"
+    }
+   ]
+  },
+  {
+   "key": "99b7828917579fbd",
+   "type": "entered",
+   "player": "Jacoby Mathews",
+   "position": "S",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "S Jacoby Mathews (Auburn) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Auburn",
+   "to": null,
+   "published_at": "2026-09-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T19:08:43.046Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4685465",
+    "name": "Jacoby Mathews",
+    "team": "Auburn Tigers",
+    "team_short": "Auburn",
+    "abbr": "AUB",
+    "color": "#002b5c",
+    "alt": "#f26522",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "pos": "S",
+    "jersey": "20",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4685465.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4685465/jacoby-mathews"
+   }
+  },
+  {
    "key": "fba6f366f3631718",
    "type": "entered",
    "player": null,
@@ -18335,131 +18507,6 @@
      "outlet": "@emptya.bsky.social",
      "url": "https://bsky.app/profile/emptya.bsky.social/post/3n3uqqpu2kk22",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "27a5db4ea1538868",
-   "type": "entered",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Colorado football transfer portal tracker: Every offseason addition, departure entering 2027",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdnlFWV90ajl4WnhoWmIxVGxlZHdGRjZfSkhWdmVPd09vTU5yZDNrWVpza3N2amFsSDNRb3UyaE1SaUx4ZHM4R3UwRlBId0ZrVmhhVzIwc3dzZElFa2JaUVFkOUJqQkZveU1LSVhHZWx0c0hhQ3d0ZWxPR3pVZ3pVRERXSl94V2c5WmxlVl9HUzEtdkd0WFpBeHlRZnNkcGR6Mmt4SGxNUE9xTlQ2YmdmVXFvc0RJRlNVaTlTYnVMQWthbHY2ekp5Yko2OHByemlTMWxSX3VHbDV6TUZzU3FFUFJwdVQ2R1FpVURheDR5ZzBLdE81?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:04:53.000Z",
-   "first_seen_at": "2026-12-04T21:45:41.010Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdnlFWV90ajl4WnhoWmIxVGxlZHdGRjZfSkhWdmVPd09vTU5yZDNrWVpza3N2amFsSDNRb3UyaE1SaUx4ZHM4R3UwRlBId0ZrVmhhVzIwc3dzZElFa2JaUVFkOUJqQkZveU1LSVhHZWx0c0hhQ3d0ZWxPR3pVZ3pVRERXSl94V2c5WmxlVl9HUzEtdkd0WFpBeHlRZnNkcGR6Mmt4SGxNUE9xTlQ2YmdmVXFvc0RJRlNVaTlTYnVMQWthbHY2ekp5Yko2OHByemlTMWxSX3VHbDV6TUZzU3FFUFJwdVQ2R1FpVURheDR5ZzBLdE81?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXhVY2lRZm9sbVg0cVExRmdYNnBhZ3ZzSFJkMGlrTGc0VmpWcERiSG5ZWERMY2k1YXVCdC1KREZrbEtaY2VVNHhMMmlrUVpobkM0cWJCNUZhajBuUTJ4WkpFbllYRkFXM09WR1pfZWRLVHhmeGJfX3RrUkktOXg5YTJtTGtxd2ZxUkd5T2I2dXgxNVByWGlDQjh5RU1Qam5veGRCQWhZVXFyOXhuNmZ6UjlUdWphTFZiel85dUl2TmI5TGZKOUZfd0NDZWY4VVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYUlHa3poREZvcGw4QjZXdUxuZi00eTFDSVg3UXFTQjVfMDNzRnZEb0F5eTNZODhHSVNFVmpaQ094Rm1EN29kTG1yb1dtUFZ2N1dVV2lvNDZpSkFfc01rMzVvbU9yRFZZNGNCeVY5aVJQaFV3UUp1ZlZEemNkYkVKOTNJcWtMMFphSUs2RTBHbVZOa25sQVFUQWpSbEJEdlpGVXpzMFVCRGV2TXNoYm91c3ExWEpzVFNxYnh2UEtDVS1yb0N5LTVmMUJ4R09NbjZ5VzVVcnJYTjUtQndPWHNFTA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "2d32a9c70e594516",
-   "type": "news",
-   "player": "Marshall Faulk",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Southern football transfer portal tracker: Who’s in, who’s out for Marshall Faulk after 2026 season",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcjZ3U3JVbk5MdkVKQVFZeDhkaDcybndzVWtCbFczRXRXR0Y5MEJRTi1HZ0tFUlBsRUFYYVVON0l6ZjNBU085UHJ1LTltUFNidll1YW9NdDZpeWRKNlV4WEI5X014enhIZ3B5ZFVMMWhGdEFyeTU4MFk4SlpDb21RRGpJUnNjQ09heUdYM1BhSFFoeThMaHZ0WEQtSWI4eFVjRDMtckVQUzVsaTRlWHRqa3F3SElrWlhrQkx0U1FTRDFEalQ0VW9qLXhYWDJvaTRReFNZWUpqX3VVMVdUZ0t5TUJqWW91NnZkQ2tkXzZvRjVISEZDWENzX3B3?oc=5",
-   "outlet": "The Advocate",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T19:44:55.000Z",
-   "first_seen_at": "2026-12-04T21:45:41.010Z",
-   "sources": [
-    {
-     "outlet": "The Advocate",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcjZ3U3JVbk5MdkVKQVFZeDhkaDcybndzVWtCbFczRXRXR0Y5MEJRTi1HZ0tFUlBsRUFYYVVON0l6ZjNBU085UHJ1LTltUFNidll1YW9NdDZpeWRKNlV4WEI5X014enhIZ3B5ZFVMMWhGdEFyeTU4MFk4SlpDb21RRGpJUnNjQ09heUdYM1BhSFFoeThMaHZ0WEQtSWI4eFVjRDMtckVQUzVsaTRlWHRqa3F3SElrWlhrQkx0U1FTRDFEalQ0VW9qLXhYWDJvaTRReFNZWUpqX3VVMVdUZ0t5TUJqWW91NnZkQ2tkXzZvRjVISEZDWENzX3B3?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "8ec7e9bd9e18bf6a",
-   "type": "entered",
-   "player": null,
-   "position": "OL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Florida sees experienced offensive lineman opt for transfer portal after 4 seasons with Gators",
-   "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
-   "outlet": "saturdaydownsouth.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T21:45:41.010Z",
-   "sources": [
-    {
-     "outlet": "saturdaydownsouth.com",
-     "url": "https://www.saturdaydownsouth.com/news/college-football/florida-sees-experienced-offensive-lineman-opt-for-transfer-portal-after-4-seasons-with-gators/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "efa8055a22f9c9a6",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State Transfer Portal Tracker 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1lBZ2JfaHNla0xlS19Nc0czSHg0cy1hWXFnZGRmME84eEZEZmlmMFRvTnl5bFF6MkItUGU1R0NLWnFpY1lQWGQ1RDlLX0xkYlZfYkh2VlFTQ012QktJU1dmSHB1SGJrM3NQZkNhQWdicHJqY0tnNHYzVUs2bUtCTA?oc=5",
-   "outlet": "A to Z Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:34:22.000Z",
-   "first_seen_at": "2026-12-04T21:35:40.650Z",
-   "sources": [
-    {
-     "outlet": "A to Z Sports",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1lBZ2JfaHNla0xlS19Nc0czSHg0cy1hWXFnZGRmME84eEZEZmlmMFRvTnl5bFF6MkItUGU1R0NLWnFpY1lQWGQ1RDlLX0xkYlZfYkh2VlFTQ012QktJU1dmSHB1SGJrM3NQZkNhQWdicHJqY0tnNHYzVUs2bUtCTA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7117290baeea62c8",
-   "type": "withdrew",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State Won't Play in a Bowl Game: Buckeyes Withdraw After 8-4 Season",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Cc1RTV3NuTkkzRUpfc0pUemhxUVVLcm1ybDNNYTV5MHdCOEs3RjMxYUtSR2ZzMFJBQ2tv?oc=5",
-   "outlet": "Howl.Link",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T20:53:47.000Z",
-   "first_seen_at": "2026-12-04T21:35:40.650Z",
-   "sources": [
-    {
-     "outlet": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Cc1RTV3NuTkkzRUpfc0pUemhxUVVLcm1ybDNNYTV5MHdCOEs3RjMxYUtSR2ZzMFJBQ2tv?oc=5",
-     "source": "Google News"
     }
    ]
   }
