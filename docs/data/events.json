@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f152d744a4551514",
+   "type": "news",
+   "player": "New Mexico",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "New Mexico State’s 45-TD QB Leaving for Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHpqQVhKSTc4TVNoODkxc0d1ZW9CSUxlV1dkbDZOdENkSWZOYVF4NllYTWE4dmtMNjd2TTQzUDJ3c2ZGcXhremdBQmY5NTlVMUZheXVzR3l5YmpEYkVqZVY0TzlmNVJUV1p1TDgxdjlpU2ZmSG5RaDJDVGpxczNDTWNvUU03U1lxWTkxYUpLd1Y?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T01:40:36.000Z",
+   "first_seen_at": "2026-12-07T02:18:01.387Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHpqQVhKSTc4TVNoODkxc0d1ZW9CSUxlV1dkbDZOdENkSWZOYVF4NllYTWE4dmtMNjd2TTQzUDJ3c2ZGcXhremdBQmY5NTlVMUZheXVzR3l5YmpEYkVqZVY0TzlmNVJUV1p1TDgxdjlpU2ZmSG5RaDJDVGpxczNDTWNvUU03U1lxWTkxYUpLd1Y?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "e5d672be3e0ef213",
    "type": "committed",
    "player": "Gives Russell",
@@ -1631,6 +1654,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ucf-football-2027-transfer-portal-181733108.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdm1Qc0k2QlFmSUhNcDk1ZGI4M3N5ZXRQX0h5akRFNElTU0Q0OGlydUwyU3U3eUp6TjRBYkJNZHNucFhiUFlfMk5oaUNnSmlWalJDTTBWYkZDZXVKY2lHemMzU0tsUTZRUkROeUxpVTc1Z2lYR1lRak9XaVNOa0NQNEQ2elNXRk1aTVkxcWJJUlhKX0l2bDMySFZIRXB0cnVP?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18823,44 +18851,6 @@
      "outlet": "懂球帝",
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56a3JTU1hxcGJlcGVkQU41NW5mMjJPTC1RRzVqWW5yTHRUVFhVVklPNFRtSzl0Z0R1eWJWVlE4QXlFZ0FOZzJQdkxYaUNqVEk?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "d38d22c40c5b8c43",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "confirmed",
-   "title": "Ohio State needs to parlay its strong recruiting class into an impactful transfer portal class",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR1dFaDU0Tm9CQ0pGQWZMTGxuSTFCS3ExNV9wMkVvZWVuMms2OUdMX0lMUS1IV29IQWp6dXJTQndvTVBjUldzTUR1WnVLeFdqaEwwRlB0TUhUbVYxVWltbHdGUFQ3SThBSWk4QjQ0OVNwN05lRmJDUXl0VDU5SEJaUjkxTnJ4WFlRX1ZIUzJfaHhsWEFvQVVaLW5SZzQyZ0hxWWVBZ2V3S0NDS3dyTDRYTEdKZXM5X09QY2xxQXlmSDg5dVl3VkYtZHJaYktvMFlYX0M3TUdHdG4tSml4Unc0dnpNZ092Y2t1eTZ6SGF3?oc=5",
-   "outlet": "Land-Grant Holy Land",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T14:31:00.000Z",
-   "first_seen_at": "2026-12-04T14:45:21.938Z",
-   "sources": [
-    {
-     "outlet": "Land-Grant Holy Land",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR1dFaDU0Tm9CQ0pGQWZMTGxuSTFCS3ExNV9wMkVvZWVuMms2OUdMX0lMUS1IV29IQWp6dXJTQndvTVBjUldzTUR1WnVLeFdqaEwwRlB0TUhUbVYxVWltbHdGUFQ3SThBSWk4QjQ0OVNwN05lRmJDUXl0VDU5SEJaUjkxTnJ4WFlRX1ZIUzJfaHhsWEFvQVVaLW5SZzQyZ0hxWWVBZ2V3S0NDS3dyTDRYTEdKZXM5X09QY2xxQXlmSDg5dVl3VkYtZHJaYktvMFlYX0M3TUdHdG4tSml4Unc0dnpNZ092Y2t1eTZ6SGF3?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTlJBckVTQkoyeGpxclEzLUFKa1VweGkxMmFBMHhqQU9lX005dVM1RnpPRU9hNDJpdEdNOGIzRXFLUGgtVnA1V2NBZVIwM3Via0E0LTVtUlNjNzZISGNqYjFnVjRXcWRNUHlQNVVWMmJLTkhBWVJ6Y0hIbkNnbHZKTnB4ZXgzVkg5VjJiV1Z6bURvRzFINjBoYVQ1RWQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "landgrantholyland.com",
-     "url": "https://www.landgrantholyland.com/ohio-state-recruiting/127457/ohio-state-needs-to-parlay-its-strong-recruiting-class-into-an-impactful-transfer-portal-class",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-needs-parlay-strong-143100269.html",
-     "source": "Perplexity Search"
     }
    ]
   }
