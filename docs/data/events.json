@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "2576e21ce0eb54ac",
+   "type": "entered",
+   "player": "Fires Kyle Whittingham",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "LIVE REACTION: Michigan Fires Kyle Whittingham - Part 3 | The Buckeye Weekly Podcast",
+   "url": "https://www.spreaker.com/episode/live-reaction-michigan-fires-kyle-whittingham-part-3--76886780",
+   "outlet": "spreaker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T01:38:01.872Z",
+   "sources": [
+    {
+     "outlet": "spreaker.com",
+     "url": "https://www.spreaker.com/episode/live-reaction-michigan-fires-kyle-whittingham-part-3--76886780",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "579066991845c491",
    "type": "entered",
    "player": "Another Oklahoma",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Another Oklahoma Lineman Enters Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0xVZFV5T2dialdpUHpOZWxmeFF2VVlvT1FWdUJXVTUyX3A2M2ttX0c3N0V5OEw1bkJDVXBvOFhOU01BSUFuQ3BVSzNPVVBGWndPY1dRUUNLNHdheXFqZHV3QmNLU19Qamd5REd4WlB2VE43aE1aNW9PRF9XYlRwakdFRE9vS3NsMUtKWWhDbEk5OWkyVW5DNVd2b19mMnZSeEozaXIxRlE?oc=5",
    "outlet": "Sports Illustrated",
@@ -20,6 +43,11 @@
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0xVZFV5T2dialdpUHpOZWxmeFF2VVlvT1FWdUJXVTUyX3A2M2ttX0c3N0V5OEw1bkJDVXBvOFhOU01BSUFuQ3BVSzNPVVBGWndPY1dRUUNLNHdheXFqZHV3QmNLU19Qamd5REd4WlB2VE43aE1aNW9PRF9XYlRwakdFRE9vS3NsMUtKWWhDbEk5OWkyVW5DNVd2b19mMnZSeEozaXIxRlE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/oklahoma/football/another-oklahoma-lineman-enters-transfer-portal-01m970ktfq5v",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18872,29 +18900,6 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/semo/article/december-2026-247sports-subscription-special-for-new-subcribers-293865556/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "55e5aa4924664f59",
-   "type": "entered",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Syracuse's Miami-Native WR Leaving for Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/syracuse-miami-native-wr-leaving-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T14:15:21.883Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/syracuse-miami-native-wr-leaving-transfer-portal/",
      "source": "Perplexity Search"
     }
    ]
