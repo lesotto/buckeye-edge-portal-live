@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "78ed98d0e8b3692d",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State's Eli Lee Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObi1Ha2pDX1U0UFh1Y25iWkdKZm82bk9PNTZaWWRTOVROWGZzX25EUGZCdHA1akhrZGZBSXVXdlpoSk1mVXZ4bFdmSHBDVlZ3R3ZfRXBtRFd6Y1JvNl9zd3BUdlQxVnM2VVlVeVg3SEw5OENBY0xyU2o2clJEMkNtR2NuanJlZw?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T15:45:00.000Z",
+   "first_seen_at": "2026-12-07T15:58:28.801Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObi1Ha2pDX1U0UFh1Y25iWkdKZm82bk9PNTZaWWRTOVROWGZzX25EUGZCdHA1akhrZGZBSXVXdlpoSk1mVXZ4bFdmSHBDVlZ3R3ZfRXBtRFd6Y1JvNl9zd3BUdlQxVnM2VVlVeVg3SEw5OENBY0xyU2o2clJEMkNtR2NuanJlZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "9deffe8fb3b0784c",
+   "type": "entered",
+   "player": "Caden Jones",
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators OT Caden Jones among six planning to transfer",
+   "url": "https://gatorswire.usatoday.com/story/sports/college/gators/football/2026/12/07/florida-football-caden-jones-transfer-portal/93123288007/",
+   "outlet": "gatorswire.usatoday.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T15:58:28.801Z",
+   "sources": [
+    {
+     "outlet": "gatorswire.usatoday.com",
+     "url": "https://gatorswire.usatoday.com/story/sports/college/gators/football/2026/12/07/florida-football-caden-jones-transfer-portal/93123288007/",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4921252",
+    "name": "Caden Jones",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "OL",
+    "jersey": "63",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921252.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4921252/caden-jones"
+   }
+  },
+  {
+   "key": "acca9b28492511c0",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State DB, Former WVU Commit Leaving for Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-07T15:58:28.801Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/michigan-state-spartans-college-football/michigan-state-db-former-wvu-commit-leaving-for-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "54597f39a5553c90",
    "type": "entered",
    "player": "Ryon Sayeri",
@@ -7480,6 +7563,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/buckeyes-great-news-two-potential-155654024.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "roundtable.io",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd3lZNmJnNVJ1ZmNaeUhBY05sbGRDS3VYdDJFVUVwbGdKN0lxclJPZzJOYnd4cS05QWN4QS1qaWl2T1ZJRkJ3eTlFMUg0N2VVcVBOSjFUYlhWZExTR29PSXN6RE9PaHVkRFJpMDNFQ0hUeXlUSlFob1hQYThsbHdLSWZ0aVJfUk04dFQ0RnFGU3I5OWJqSVRvRjlidS1fZVJpVDktWGltdVJYMDEzcGtPS2VKb18tTmdHRXQtaV9DNTZuYlQwUURnMXYwTEpDQQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18438,75 +18526,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
     "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
    }
-  },
-  {
-   "key": "a3c2527a8bf2ac2f",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "West Virginia QB Leaving for Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEhGZ3RpVlZYOU0yb3lTOTJ0WVp0UUlFZlJXTjlsWm9TdkhpU2hYVXJ4U1Z0aHZwQlNHaGZqS1hJenlGZUYxNnozWFp2RU5xZEU4MmltZzd2QlIxVnctRHV5Tno0S1kzSmNHRFVjeUVWN2xwSUVxbzRXOWRqUnA4QTJfcHM0Y1EwR2hlSnJKT2pNZUdlVXZNeGptb1Ezcm54?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-03T20:54:07.000Z",
-   "first_seen_at": "2026-12-04T19:45:41.293Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEhGZ3RpVlZYOU0yb3lTOTJ0WVp0UUlFZlJXTjlsWm9TdkhpU2hYVXJ4U1Z0aHZwQlNHaGZqS1hJenlGZUYxNnozWFp2RU5xZEU4MmltZzd2QlIxVnctRHV5Tno0S1kzSmNHRFVjeUVWN2xwSUVxbzRXOWRqUnA4QTJfcHM0Y1EwR2hlSnJKT2pNZUdlVXZNeGptb1Ezcm54?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "7bd6d71eb5f1f036",
-   "type": "committed",
-   "player": "Haloti Ngata",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Haloti Ngata’s son makes commitment to Oregon official: ‘I want to be just like you, Dad’ - The Athletic",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzd2eExyMnNNR2FBM1RCdEV3a0JlQl8yWkt6cml5cWFmdk5NejdyR1FLdkUzbmdkaHBIc1VETW1ycXJfeEc2UWVVck1xRzRDVUVQRjhNLVRjT0YyTWFlWVhFejFPN3A5V0ZZN3pUUHlwWm16UjNWWGNMSkFrQUp3d1pQSEtrNHVVR0JGS1JWRnZrdw?oc=5",
-   "outlet": "The New York Times",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T20:46:17.000Z",
-   "first_seen_at": "2026-12-04T19:45:41.293Z",
-   "sources": [
-    {
-     "outlet": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzd2eExyMnNNR2FBM1RCdEV3a0JlQl8yWkt6cml5cWFmdk5NejdyR1FLdkUzbmdkaHBIc1VETW1ycXJfeEc2UWVVck1xRzRDVUVQRjhNLVRjT0YyTWFlWVhFejFPN3A5V0ZZN3pUUHlwWm16UjNWWGNMSkFrQUp3d1pQSEtrNHVVR0JGS1JWRnZrdw?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "1bbb8d9fef45caad",
-   "type": "news",
-   "player": null,
-   "position": "WR",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Michigan Set to Lose 6-Foot-4 WR to Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1FHQTJ5ZkhQdk1tZ2s2bHVjNTI4QVUtZFBOWHc4NGZ4TkVLbHI2TWZubURCN0JYZEdURm9ZaExVTnAyMlZTZjRIYXBQM3pFZWdQUExxSnZVOC1XRUFIUUNVVlZrSlRpTURfUVFNRThBNm1zSjlBUHNlSk53RTloc01GZFNCNThCWVNYT0YwRm9qVWZK?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T18:32:56.000Z",
-   "first_seen_at": "2026-12-04T19:25:40.500Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1FHQTJ5ZkhQdk1tZ2s2bHVjNTI4QVUtZFBOWHc4NGZ4TkVLbHI2TWZubURCN0JYZEdURm9ZaExVTnAyMlZTZjRIYXBQM3pFZWdQUExxSnZVOC1XRUFIUUNVVlZrSlRpTURfUVFNRThBNm1zSjlBUHNlSk53RTloc01GZFNCNThCWVNYT0YwRm9qVWZK?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
