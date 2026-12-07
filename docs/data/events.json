@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "key": "10d12b683c8289be",
+   "type": "entered",
+   "player": "Jo’Ziah Edmond",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "Michigan Football CB Jo’Ziah Edmond entering the transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3JZTlhFTnZ5UjFQQXNIMVlBdnFJdV9QLUszLWFXMmMtdmVzRzdpQ0ttNDBkLWV4N2dudzltQUYzUXRjcjRiVVBSRTRHOGtSRUlSbjRkM3pEdE1xUTI2X0hXVkppemNYRFBxdXhvRkVUR2phOUFHQzdXcVg4MVR4eEtsaGZheHBPRmpZR3dqZ0JoVV9Zd01CSG94LV95SGdDZW5fWUpUNEhjQVo5b1ZYOUtHYw?oc=5",
+   "outlet": "Maize n Brew",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T14:24:18.000Z",
+   "first_seen_at": "2026-12-07T14:38:29.172Z",
+   "sources": [
+    {
+     "outlet": "Maize n Brew",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3JZTlhFTnZ5UjFQQXNIMVlBdnFJdV9QLUszLWFXMmMtdmVzRzdpQ0ttNDBkLWV4N2dudzltQUYzUXRjcjRiVVBSRTRHOGtSRUlSbjRkM3pEdE1xUTI2X0hXVkppemNYRFBxdXhvRkVUR2phOUFHQzdXcVg4MVR4eEtsaGZheHBPRmpZR3dqZ0JoVV9Zd01CSG94LV95SGdDZW5fWUpUNEhjQVo5b1ZYOUtHYw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU3dOczI0Y1o4bk5IcDdodUFoLXBfYTFnaVJ6QjZBYkM4SW9sbjhRUDFQNm1GMHpuYWo1LXVCeGZJUWp5cEwxb0FhM3BSRFlLTGI5T3FnQU9ObnR2MVpfdlBLU3lkaHkxWUh5SWw2YjVxakdqTTdWVVQzS1M0WC1tR2VlY28wOGl5d2NIdTdxZDFjMkpiVXVGZnNWUXRMT1VGeE4xZVFTVF9ad0M1UWlDeml6Q18?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "@grimaldi.tv",
+     "url": "https://bsky.app/profile/grimaldi.tv/post/3n43klkkdia2v",
+     "source": "Bluesky"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5084045",
+    "name": "Jo'Ziah Edmond",
+    "team": "Michigan Wolverines",
+    "team_short": "Michigan",
+    "abbr": "MICH",
+    "color": "#00274c",
+    "alt": "#ffcb05",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "pos": "CB",
+    "jersey": "16",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5084045.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5084045/joziah-edmond"
+   }
+  },
+  {
+   "key": "712f4a49f2e6666f",
+   "type": "news",
+   "player": null,
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan Loses Former 4-Star CB to Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlkwX3oyTnNaUlMyOW9kdDJ2eHBjZk9PQTBPTjkwZ1JTVkl0TEtLa2s3TklrY19JYzc5S2JrSGFaMFRINkxNLUZJMXAtMXk0eGQ1ZW5KRFotUG9pU3BiaHVKanlSVmJiTmFuM3c3OHBqLUtVbmhYVzN2YlA5MzlPQi1qU00tYWtsS3ZyMW9UckJPemZvY3E1azFn?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T14:22:06.000Z",
+   "first_seen_at": "2026-12-07T14:38:29.172Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTlkwX3oyTnNaUlMyOW9kdDJ2eHBjZk9PQTBPTjkwZ1JTVkl0TEtLa2s3TklrY19JYzc5S2JrSGFaMFRINkxNLUZJMXAtMXk0eGQ1ZW5KRFotUG9pU3BiaHVKanlSVmJiTmFuM3c3OHBqLUtVbmhYVzN2YlA5MzlPQi1qU00tYWtsS3ZyMW9UckJPemZvY3E1azFn?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ac7385109871c18f",
    "type": "entered",
    "player": "JUST IN",
@@ -2371,6 +2441,11 @@
     {
      "outlet": "Fresno Bee",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pUF9LY3VlTHZGY2ZBc1hfQUpkNV85N1ltQUhhcDRGTTN3cFRIem9EVGhvUVJoQXkweUtuRVVmOWl4a2htNkpSUng3UzRGT0g4YmtER3hDTVBaVmxjbjNoZEJYRlA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Bellingham Herald",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rMlpNc19RSkU2djNMSE1lNWRZbjZCakp3QWs0a3FCbFRsY1VmWVktMGk3VUJiVGdZU092d1RqeUxENFlhcjFHaWJtcklkVkM2UzJlOXgwSEcyVXNmeTJQUElJNUJVZjl1VWNkdUJR?oc=5",
      "source": "Google News"
     }
    ],
@@ -18480,191 +18555,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "832ca7cb2e9e5d1c",
-   "type": "news",
-   "player": null,
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Oklahoma State Champion QB, 4-Star Recruit in Transfer Portal After Sooners Miss",
-   "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-state-champion-qb-4-star-recruit-transfer-portal-sooners-miss/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-04T18:05:21.642Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/oklahoma-sooners/oklahoma-state-champion-qb-4-star-recruit-transfer-portal-sooners-miss/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Heavy.com",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDQxbndhakQzZWd3QVdZSEYwTEtSbGZxOG5KdkRaamJ5Y0VnUEtfdlY2WnItTVNuY3dza1hxYlEzYVF2STJiclJtQzRJWm9fU0ZwR1JxaGd2U2ZLVUt5SUtRRkw0aUdmOXZGZlFBeDBrOUUtSGN5bzViT182bXVidU1OY3N0cTJzSWh1QmxJREExanpQWXVmbGN1ZzUxZTMzOWRfcW1xMm1kSFUtWm82c0cyalJKNFY0dGpGVHpYVWVJSW1UQjJPaFdR?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "971a53fc5477a4e6",
-   "type": "entered",
-   "player": "Andrew Marsh",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Michigan WR Andrew Marsh entering transfer portal: Report",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm1pVF9WUHdjZUFWRW9sVDVOdEllOWRPaEpNYVJaN20wVDVlLUJLb3c2NlJJYi1zVWRSYkdXMXNSaEhjRVVacjJUYUR0aktiYlFwb3JGODJtZ0xzSHRST1g0cGFtOUdWV1N1QUZvU2FIVkxENk9JUWVRMjQxMlBJZHczRVl2cG0xS3FOM0ZHWjRabm9UbE5pN2xMelVxMVpiX25GVW1oMlJYdC1Ua3NoSVRrc3QxV2hXdjc5bGgxaXZfNEZUWWd5SmJOMnktQmtJV2pnTFhYNG1Tdkp0Q2h5WjR6cmNtNDZTX3c?oc=5",
-   "outlet": "Detroit Free Press",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T17:52:00.000Z",
-   "first_seen_at": "2026-12-04T17:55:21.302Z",
-   "sources": [
-    {
-     "outlet": "Detroit Free Press",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm1pVF9WUHdjZUFWRW9sVDVOdEllOWRPaEpNYVJaN20wVDVlLUJLb3c2NlJJYi1zVWRSYkdXMXNSaEhjRVVacjJUYUR0aktiYlFwb3JGODJtZ0xzSHRST1g0cGFtOUdWV1N1QUZvU2FIVkxENk9JUWVRMjQxMlBJZHczRVl2cG0xS3FOM0ZHWjRabm9UbE5pN2xMelVxMVpiX25GVW1oMlJYdC1Ua3NoSVRrc3QxV2hXdjc5bGgxaXZfNEZUWWd5SmJOMnktQmtJV2pnTFhYNG1Tdkp0Q2h5WjR6cmNtNDZTX3c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVgxd0l6cDNyaHVHUXRhOFJ1RXlNbjZmRnVKTUpZMldnakJWQ0F0cVBUcHZvQWxtWS1MVkVaNDctbE5zQV94akpZZzhmb1doVzhHSG9wbWtua0tMbndiLTRUXy1Vb2Q2Q0RZS1d4amo0dzIyN2ZxZFZub1RIREhfUHd2YmEzMC1vX3NlVm1OLXRueDFkRGtlV0t0d1U?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "@maizenbrewsbn.bsky.social",
-     "url": "https://bsky.app/profile/maizenbrewsbn.bsky.social/post/3n3udtllogr2v",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "@grimaldi.tv",
-     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3ufhku2mq2m",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "ESPN",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUdkZ1hFMFAwbDQxbHFSVFJPdnpKaDROMkI2bVZINFVQQXRibjl5QzdRbFlYNk4wNzdLbzc3dF9lQXY4aWtnTnpkM1EzeHRyS3JwWldyMnlyWG8zQWQyYUVZUnNqZEg4SHBqZ29iclk1UlBVU29TclpTMnVQMnp0UUNVMGJNb05Dc0VvRW5iYlNwemFXd1ZWdWRHR3RfXzluUVowSThfN21wYVlDX2gwRw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Maize n Brew",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHFhMVhZTG9fZWFlSU1XSVBwZGZ0a3RMeWc1UkxUdDNGWjF5Y014U1IxUFhnd0JqU3JJTEtPUFdMOE9leHZ3VkREYWNIZGh2QVBmMXYwRC1CT2FfZVp1eGtXNUhFcGJqRFZIZlZHbjQ2b21vNzV4UUxjS0E0dXU1dDdqcVZBbExYaXpxY0x5c2lEckZkZTJoa1c1WmFDbnEyb00w?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wolverines Wire",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVEFCNUpleGR2X0hidnF6c1VudFZRVGVZS2FuSWJkVlROSWNQNFFsMXVCYWd4dHZjOGVwU1pXSlJaOU9mUklSWHN2Z1FLUFYtbzJuUEhqUGZSNVVTTEI0UEdTRzNYbzdmaUV0QlN1b1pCTUV6ZHVjWE95YkR1MzZzUmZtcnExaVhsTU1VNjVQNm8zZXZfTnh5VEJfNFlFNGQ5NVBNNmZiOTBGWTBUcks3dVdNQTl5U05UbUtnQlllSXEyLVFFT20xb0ZKdjQwV05PS1FJQVl1SkdLaTJBdTFjYktZX0RWN29vTHlPWkFkTWU1X3hzdTNVZWFR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUFp1T0E0ZHJ6ZkN3NlJtSW5OcEV3S0ZFbWJkaXZPOG90T3J1OVVLYVAzdGtWNWtkZGlUNk1GbUtzd1lkQmpQcHBwSVNwNDRoV0tkVVc3cjF6UG4wYzhGdXRfdnRvZDJKdDlpTkpEX0diSlN1VEp2NnVESjJEa0t6Sk44bE5OY2kyeDc2NDlyUk5qQmJ5VkI3TWs5SDI?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTk52WFZma003NGN2MTl6ZFkyRHdtRUFDZ1czWlI0QjRWcDg3c3JIX085aDZfakZxWXhRa3o5OUNRejlraGxRZVV1YXlhZjZqN1NmNkRoRzZxLS1qcmdpaUZEV1FHeGdSbjM2UW1QUzJ3eExZdkRQUnVPNG5aQ3NqOExFR3BsTUxsWmd2WTNTX0htRm5QQTROTGNqSUxGZ05palAtUDdkVjVCdDFqNk5xbEJn?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
-     "source": "ESPN News"
-    },
-    {
-     "outlet": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55YU1EX2FsX29wLWgyZWRwUGMwZkRRNVdlT2l6WmR4MmR5MjNrWkxtdGlPaWFRSF84bzNId0ZkYmtyVVk3UEVoZmkzemxnUGdtbEoxS09sdGc3aE9EdG1RVA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1FSbEhvQ3ZOR05SYnhNbW1CcU1MWDUtTlN6N0JmcURXMl9zSUdGX2dfM1VHUmFCb3EtNlBZWlkwVFJrSUJxY21QTU5CbTdteHJjN3dldExWc0FMSnE0VTB5anN5eTY0alFnWGcxMXh1bnh6bUc4UVEybDJaSnk4ODh0eGVPczVOVGNR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWNwTkcyMkdYZkZjRWdGczQ5LUg0bDNtV3dMV2kydC02RHVWaGZoaURBRTdOd0MyYTRaVEZFQ280M3k1T2dKbjFxUEdLU1JRdlNERnBzbjVicjBsUVFBYTBXMVBtSmx2SVpyQ2xCRTVObno0RFYzX2gwb1N1TTI4MkhpdldMRUlzWVJWNE9PNXVIOHBmeGVHcndVRm1CT2o2c2JFbjNSVGZPYWJLSXR2VURybks1b2dDczFsUWlCbw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPblhJbVF6QTVqQktaRmh1NTJweHVSak5GU0pManEteVpoaDV2c04zazEyS1JYRWU2NXB1eVBidUw0YV82NW1vVUFYcWVlTmFvSUx4Y3dMdEdFWWI4NEJ0TnhQdFFpOElnZWdIUUlaNXNNdlFRaFZQV3oxc0g0MUZidVZqMWh0blAtSlhXM2REVmEtOTlSYWVVOHpBWGJLaTVhOXNv?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "gbmwolverine.com",
-     "url": "https://gbmwolverine.com/michigan-s-transfer-portal-exodus-starts-with-wide-receiver-andrew-marsh",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "SuaraGarut.ID",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxNVFsNWZpSnJ0UTVIbU11WUtrbXVLRjV6TUtId3NZWWprNnU1bHdKbk9peGwtdmZPTGpvM2cxM3djbVhjc0h4Ty1UblF1bmhYU1Y2VDdzdm14Q2ZZV1V0VjJzWUhJV01TZy1ocjVpUQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1FoajVPREE5T0xiNkg0S1NTbmJGejFycTJWTVJZSEc4eUpxYnluazY5aWhLUzV0NkVVN0ZYdXN2cElkcVdzZ21YZ2h0X0JpSDYydTJjUE0zRThURzZyakkzaGMxamUyYmpocFFVd28yWnpoQkVfUmJiWlVOZjN5VWQ5R2JCb29VOXBHUFJOaTBFWEk0czZDV3A4NEU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "MLive.com",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUZnMkMyWlpiNXdUbFUxd3hIY19CX0EtZl90bm9EQXp3eVVDNGFpMTUwd3hxS1YyLTB0TjhWRmszaHRBNVVjUDZVd05IME1HdklBVlNNWWhEZ0tHVzRnYUZBMHdQcUtQcGdfWkxpeDNrb0lQTHhCTW82Y0JqNGc5b0ZYZDRSOXFYaUxROUVUeWRxRFAxbWlF0gGrAUFVX3lxTE1qLWU5eV9DWnNvZkpxN1I0ck9Kam1zTW0wS0tWM1JYczJPYlQxLUpqdEV5U3I3Z21KU2hISUNleTl0Y1NENk9EMVZYZkphZ1I4cHZsei1PeUpjenF5RTVjUzM4bEJJYjdMdTFrdzZ4Vy05RXptN2ttdk40VDQ1LTRMa0hwdEl2S1FQVmE3RmF1eEpsN3pIZF9ZVjg4Sk1XcDZjUE42aEY2NlFnMA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "gadget.qoo10.co.id",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbG1ROFJxcWxpUTRTellqaFF0TWdncTNXbWxKZ0xaa3huVm5Ya3RJRlU3UkRTeXgzRVNnbHJLZmxUNnFLNlNVNHo5OC0wUUNmQkluR2RiejZnTzJ2VWpUdDJrRFZqWHl1cnV2SEhWam00TFRRT0J4dkxOZi1HV18zS3pRX0lkRVU?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc3FNSzFvTDFBSkRQTmpsSnBUa29mWDl0NlJ6RGFvNVlsU2RLX1hsZXV4aVJFdlVkLTZyT3BadVQtX2g4NFhUa21adE9EelpwSk5YWWhEWU51OFd6Q2pjeWE5ZFB4QjBxaE9JZTN3WGlFekl5dURMeHg3eHBlc05MUFA1Z3B3VmoxN01OWWtLY1Z2TXBoQ1FmNlVKcFVielhXblYwMjQwT2lzSi1zdzk1S3ZBUjRsdDBsWEJBM2lYSjkxc3AwbGdoNmFEVjhpSkNxOXl6Rg?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByS2xsYjltaVRadWxRQldnUE42bW9Tdm5wZ1c5bERpUlRWWlBpTlNTX29YMUs1UEE0c3hKQS15M0t1SnVRRl9zTlVTWHdFOXM?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Columbus Ledger-Enquirer",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VVnVMVnRXVXBKOGZ2OGZlU3k1aHdfeF8tUlVTOXZqbU14UmpXU0FTRXhXTlhXOXM5TnJrV01NMmc3N3RfcDd4eW1RNTM0aTZSTTFpemtSOEIyNkpmVklQbXYtX04wanYtY0E1bw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Fort Worth Star-Telegram",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FTWI1SXhXaHN6LS1ScEdPS3NNVjkzcFQ1NmxILWFINkc3WUgtUG13c0JyS3NUNjBZV3UwVU1lb3QwVjI2bnZuV0ZvbkRmWWFtM2pYdlU3dEdHVm5lclVLQmk4cWJoZS05UVE?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Merced Sun-Star",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XNXFSYWxqTGFwR2JGcjNnUzh6bFo3c21uNm1UOXFmdWNuTnU2clZKX3hvTWk3MnpTRFZXdkZGZDFIWk9UaWR3bkY3VjcyUkN3eG1ITnhScXZtS2cxMUVZVWhwQUFCYlFGYnc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYno3UGpKdE9oNXFIMTZjNkhPOFBRSXgyTXhzVG5mWVBFbGZYd09IbWZKLUFLdlcwS0ZoOUhqZS1NX2k2cFF2YW5NSndUMU1NZUhobWxHQ2RHOEhOMTIwT0YyUmxSd0hBcDRNcVVZYV8yRENLSkRBeXk0azdCLS1WZG81WElFSXppbzRlRHZ3YUktQjFOdjFkcnhpOXRqVHBS?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141572",
-    "name": "Andrew Marsh",
-    "team": "Michigan Wolverines",
-    "team_short": "Michigan",
-    "abbr": "MICH",
-    "color": "#00274c",
-    "alt": "#ffcb05",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
-    "pos": "WR",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141572.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141572/andrew-marsh"
-   }
   }
  ]
 }
