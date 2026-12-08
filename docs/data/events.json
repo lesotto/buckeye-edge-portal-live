@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9f2ab5c509d5a07a",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2 expected transfer portal entrants hold strong crimson ties to WSU",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEVleEtjM3lXSjdrUGNXMUk2ejdXLWNpWDljZzRiMU5OaFVWcWlzVWJ5T1VaWlR2UGR5VUtNbnRWVXQ5SkZ0b0ZqQzI4U3plSzh3VlZvZlM4NVRObGhDeFg3SU92WEhrVkgyWVVpTEp4cms5TE9TeUlYLUdINFhDc043RkoyaTZfQUJlTXZ1am1sUHp5SzJyYkFwM0pnR0NnVTdac1RwbXNDNGxjeU5fbDdnOXZyYlFPZTl0UXg4QUgtdHRsSy1KWHMwWTZqSU5YWm1PN245Z2cySTVkdVpoU2cybFU?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T01:32:29.000Z",
+   "first_seen_at": "2026-12-08T04:18:56.599Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVEVleEtjM3lXSjdrUGNXMUk2ejdXLWNpWDljZzRiMU5OaFVWcWlzVWJ5T1VaWlR2UGR5VUtNbnRWVXQ5SkZ0b0ZqQzI4U3plSzh3VlZvZlM4NVRObGhDeFg3SU92WEhrVkgyWVVpTEp4cms5TE9TeUlYLUdINFhDc043RkoyaTZfQUJlTXZ1am1sUHp5SzJyYkFwM0pnR0NnVTdac1RwbXNDNGxjeU5fbDdnOXZyYlFPZTl0UXg4QUgtdHRsSy1KWHMwWTZqSU5YWm1PN245Z2cySTVkdVpoU2cybFU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "b1e13aefa758b99d",
    "type": "entered",
    "player": "Marcus Stokes",
@@ -3952,6 +3975,11 @@
     {
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOVFPMmxhay1LNldVcmFSajlkcWxRb2plaUJhWkZ2RlI2WjZkbUR5OXZOTl9tdG1TUE03WkVhX3BLZlpVSFJ1SmRZZlJNWDFCUGFpUHdaN0E0RDZrUmpJaGJRZU40bmJDQTFiUl9MYURHcGJIa3VaeGpRQkk3WWxSXzBwalpFblUxLWF6RE1Oa2kzY1YwM3ViclcxV1FBT0hSb3ZzU2ZfTEJtYmpqTGZRVUwxbDdmSXpWVjI1UEJVVnNFR3VjcXRGYzRPN05RYzA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXd6WUZvRWdmQ1VDekpybVVFY0lwc1BtOW1Qb1FUMExCaHdtekZqaUl4UUc4RGNkQmplUHVjT3VTTU9xZkp2c2Q2YzNOWU9DVTVoVUNDWkdiR3g3TnJXbmtnT05KSVNFZjk0OWtvWVBDcjRVNHFzZGhfekdMVjMtSU9xT0JNSURpZGs4ZmMyVW9SSE9GbE1FbFY1NjZCdm1oNkdFdEdLWQ?oc=5",
      "source": "Google News"
     }
    ]
@@ -11168,6 +11196,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/boston-college-losing-qb-transfer-161953961.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjFNa016TWNYRlZWMmFuOHhwdE9qc1lrM0JIVWRjbmx2SkZua2dHS0JJTjRYdl9BaVluTkZxNk10NjJCX3RwUkNIRW9ib3I3ZmpmTGZoeHdVUnJncXN2d3cxSEMzZzFraTFfSVVsU2xBUVhNZDhGdW9Sekc1VmVaWVZQRi1nTF9hSDljeEdjRFBDdGluZklTUEhYeE9yUjlz?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18444,43 +18477,6 @@
     "jersey": "84",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870754.png",
     "url": "https://www.espn.com/college-football/player/_/id/4870754/rodney-gallagher-iii"
-   }
-  },
-  {
-   "key": "178a0575f4db1014",
-   "type": "entered",
-   "player": "Andrew Brinson IV",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Andrew Brinson IV (Michigan State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Michigan State",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5147374",
-    "name": "Andrew Brinson IV",
-    "team": "Michigan State Spartans",
-    "team_short": "Michigan St",
-    "abbr": "MSU",
-    "color": "#173f35",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-    "pos": "CB",
-    "jersey": "14",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5147374.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5147374/andrew-brinson-iv"
    }
   }
  ]
