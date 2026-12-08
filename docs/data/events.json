@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d08d93785c2c4504",
+   "type": "visiting",
+   "player": "Better Child",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "School Health Centers Linked to Better Child Visits",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUpJM1hqSWdMaXFrVm9pQ09wQ2lCRDhOT3hCM0x4WnNOOU10c1B0UXJFbmVfOUlUOVJzRFZfc19sS2FVMTczOGs0MmhTRUlsZWo2c2dZVmM2MzhYV3Z3UkFWb21uRm9mQ3BtU0hpdmV2aUdQYzBGcFJZdkhtYWtIVlBLNnhCUDFBUlEzZUY1RDJmYVlINGdlSklfeEUyUVdr?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T10:22:00.000Z",
+   "first_seen_at": "2026-12-08T19:49:47.851Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUpJM1hqSWdMaXFrVm9pQ09wQ2lCRDhOT3hCM0x4WnNOOU10c1B0UXJFbmVfOUlUOVJzRFZfc19sS2FVMTczOGs0MmhTRUlsZWo2c2dZVmM2MzhYV3Z3UkFWb21uRm9mQ3BtU0hpdmV2aUdQYzBGcFJZdkhtYWtIVlBLNnhCUDFBUlEzZUY1RDJmYVlINGdlSklfeEUyUVdr?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "eab279bfff0b8ee1",
    "type": "news",
    "player": "Tommy Bowden",
@@ -658,6 +681,11 @@
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-football-just-had-a-2026-starter-make-it-clear-hes-going-to-the-transfer-portal-once-it-opens/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZ2JLWlhmWmdiQjFRX01wZDM0bTFfeUdPWm80OFZRVHc1NXZ3aG83UFVQdG1zRi13RGlkSUJxWEV3Ml9ocGVYRjBnTVlPbTMyUnY4VUpOd25GeDZva2JzblRTVlhmR0hQSHE3VTR0eG9oaVQ5cjhKZm1BRWZTaEd0ZmRaXzYwVU9rS0s0bmJURnJISUpJekZ6cGgwckNoeE1vMzd2aUVsTnk4LVdtMDlYYWhUQm5OWU9hMEd1Q3d1Rm01WktmcjlnWnE0M0MxTUEyQXVWNnRhWExOYU9sS205ZkUyUFMzTnhINE4zTVk1andWcWl6VVFyN3JCZlh2aHE0aWhxMTRB?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -685,6 +713,11 @@
     {
      "outlet": "Spartans Wire",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTDNNaVhPUC1PdHJLMVRXcjlBSWF2V3JKaV9IYlRScEd2d1ZXNC0xTUMyTHZTclZoX256OFlBQ3NPWEZQUVZ5V21McngzN2ZTNTZ5aVZZV0R6dTJMNkxyV19vLU5udDJ1X3dzSU5wZVdJTEgtSzk2MUZPeHpNNkx4MmdudHZNNUhMZ3dRcUI0TTlWTmpwRDFmR01Bb010WEdqLWZBaHNDTk5nMnNzZzd1QlN1QXdMN3BFU0l4TW9wbnd1UzhrWkZLanBENzhLR2d3bFpVTXJvYWFrYVU3aFRPdGtWWkNTYjBDQnZMbWJtUXNwSmc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Miami Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5haVF1QkNQdXdtRXgyZlBqOThWaHRLR1NQLVhySGMxM1RHV2dXSGpyQ2QwcG93dUlWWHdrQmdVZFNMQ1pkMmZNdDJ3dVlYeUQteHpHNV9xUEl6U2xNemowV2NiVzIxMUU?oc=5",
      "source": "Google News"
     }
    ]
@@ -908,6 +941,11 @@
     {
      "outlet": "scarletandgame.com",
      "url": "https://scarletandgame.com/ohio-state-loses-defensive-lineman-john-walker-after-just-one-year",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-dt-john-walker-intends-to-enter-the-transfer-portal-294109896/",
      "source": "Perplexity Search"
     }
    ],
@@ -18684,29 +18722,6 @@
      "outlet": "elevenwarriors.com",
      "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166101/what-comes-next-for-ohio-state-after-opting-out-of-its-bowl-game",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "aeecccd162dc3fb0",
-   "type": "rumor",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Potential 2027 Rutgers Football Transfer Portal Targets: Interior Offensive Linemen",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclF4cnZ1ZW9nd3A4aWhCaHJ3c2ZzQ1ZfMEdlbUhRZ1pjUHFUblhaN3VUb2tuazZIOGJhSllsQkZIaHpKRWEzcnIxR0JXb255ekhwNzh1QWNIeVhPNHNhMXA1N2tZLWs2djNFeXFOUVhPSVU4YWFFUF9LaFlWd3pLbnZGbnZIM3RJLXRHZnRTY2hvOEh4c2xiTkNFUW1Sd3I4cE01cEgxWVRkeGRNSVBPTHJuQ0F1ZnU1alE?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T14:30:30.000Z",
-   "first_seen_at": "2026-12-05T20:46:48.450Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclF4cnZ1ZW9nd3A4aWhCaHJ3c2ZzQ1ZfMEdlbUhRZ1pjUHFUblhaN3VUb2tuazZIOGJhSllsQkZIaHpKRWEzcnIxR0JXb255ekhwNzh1QWNIeVhPNHNhMXA1N2tZLWs2djNFeXFOUVhPSVU4YWFFUF9LaFlWd3pLbnZGbnZIM3RJLXRHZnRTY2hvOEh4c2xiTkNFUW1Sd3I4cE01cEgxWVRkeGRNSVBPTHJuQ0F1ZnU1alE?oc=5",
-     "source": "Google News"
     }
    ]
   }
