@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8eddafe5b0b00b89",
+   "type": "rumor",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "No. 7 Miami Hurricanes Reportedly Lose First Player to Transfer Portal",
+   "url": "https://sports.yahoo.com/college-football/articles/no-7-miami-hurricanes-reportedly-233920581.html",
+   "outlet": "sports.yahoo.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T05:29:12.489Z",
+   "sources": [
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/no-7-miami-hurricanes-reportedly-233920581.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "7ae446beb2e8aa13",
    "type": "entered",
    "player": "Rodney Gallagher III",
@@ -726,6 +749,11 @@
     {
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHRySVBYSjJPZ2dmN191b0RVb0VuVm9sZDBINUVlWkFUbW13MnFIM29yM0d2UU9QTEhQZnN3bmstWGl4Z0pfTmtWTklwV2N5RnRuN05FVHI5MGJDWmJpRU15aTIzUzlKNHA0Ql9rR1AxSWlPYmcwQUJhNFp2bjZ3V1hmcFR2WEx2SzU3eTdqMzBSODk5NWxjb20tWG9CbWpiZHpDdUdud0Z0dE13VDl4cW9qNVY5RUpfblkyeDdCTDUzSEk4WXc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjJwTFRWTWI2U1pyMmdFb3VjWldQZ204Qm1rcEktYzFEU2pNNzJZLVVOSkhSbDNGR1BfV0tBRktNeERydkZfdzNOTU5jNG1DTzYyQlFnYnFaOEhFSXk3a1UxTk9qdE9mQnNhN2FGV3BORWJpMV9xQzFWZDdwTlF1blNUdnNjaC1QZEtXaU9fWkY5SW9UcG9EMjVJUVJxQWVLTnVKcnJiOA?oc=5",
      "source": "Google News"
     }
    ]
@@ -2964,7 +2992,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State Football: Transfer Portal Tracker for Incoming and Outgoing Buckeyes",
    "url": "https://tsilverbulletin.com/2026/12/ohio-state-football-transfer-portal-tracker-for-incoming-and-outgoing-buckeyes/",
    "outlet": "tsilverbulletin.com",
@@ -2977,6 +3005,11 @@
     {
      "outlet": "tsilverbulletin.com",
      "url": "https://tsilverbulletin.com/2026/12/ohio-state-football-transfer-portal-tracker-for-incoming-and-outgoing-buckeyes/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "bucksinsider.com",
+     "url": "https://www.bucksinsider.com/2026/12/07/ohio-state-football-transfer-portal-tracker-for-incoming-and-outgoing-buckeyes/",
      "source": "Perplexity Search"
     }
    ]
@@ -6147,6 +6180,11 @@
     {
      "outlet": "The Clarion-Ledger",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTXhTZXVRQ1F3QTBXTUFRd3g3Z0JoNGVZN1liblZXcnE1VjFjQkRqUEYxdUJoZlhnS0VuWWptUTlhWkh3bVJfeWo0LTBlMnhjcml0ckdQNkpqeHVSd0xzVXNDdkpEUTZNalhVYWx0elpKQnZ1aXUwOTBreXZ3S2xEem9McXhyaGxrVkNWZHVhM2Z1SVdFQ2tRZThkeFVVWWFzUnk1S3FBNjFwbjFJWUtBdjNSVmxHeGV0MUV1YmNpYkNDb283VWNrQVIzSWdIZEpldmdpVXNxQi1ITk1Ea3R1dFF3bTNqMDVWTU5zSm5YdFM4Q1hfMEJtTg?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "SuperTalk Mississippi Media",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbUxJYTZuX1NyN0NzMm1CZUJpUkphbHVvMTVoWUVnVVFiOVdYcUx3c3AtblRoWkZ2WF9KbVl4N0FkbU5mcE1makZBRGF3OGhiQ3otWVhzbXNuanRyOTRzMDVxM0tZcldiaGxOMm9QaUIwUjlINEVWY09GdmxzQXNfVm5xUHlLZnhjRFhhOTF1YnNBcTZReG16cw?oc=5",
      "source": "Google News"
     }
    ],
@@ -18557,29 +18595,6 @@
     {
      "outlet": "@lincolnvb.bsky.social",
      "url": "https://bsky.app/profile/lincolnvb.bsky.social/post/3n3pf4zlvm22m",
-     "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "4792c822857e2486",
-   "type": "entered",
-   "player": "Sophomore Jamar Browder",
-   "position": "WR",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Michigan is set to lose another wide receiver. Sophomore Jamar Browder intends to enter the NCAA transfer portal. https://detroitsportsnation.com/michigan-football-jamar-browder-transfer-portal/richar",
-   "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4o6b75i2r",
-   "outlet": "@grimaldi.tv",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T01:10:21.056121+00:00",
-   "first_seen_at": "2026-12-05T01:15:57.681Z",
-   "sources": [
-    {
-     "outlet": "@grimaldi.tv",
-     "url": "https://bsky.app/profile/grimaldi.tv/post/3n3v4o6b75i2r",
      "source": "Bluesky"
     }
    ]
