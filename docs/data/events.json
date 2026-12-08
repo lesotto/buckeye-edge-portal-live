@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "88601cae5252851a",
+   "type": "news",
+   "player": "Cole McConathy II",
+   "position": "TE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Miami's Cole McConathy II Plans Transfer Portal Exit",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3FpLVQ1bWhjX002YlhkQkE0OWR3M3RJU3BjR01ubUtBQmtxWG8wcjBiODJqRDJmaFNxbnF3YUVxZlFHenVYY3BMNThCYVNfNFYxQWE2TjNMSVdEQjJ6cmRVaUd2SUdRTlRVODZ1cXIybjFJVVcyTjRGUXJYQks0dEhLZUlLUDQzcDg3aDNhdm4?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T01:04:00.000Z",
+   "first_seen_at": "2026-12-08T01:38:57.057Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX3FpLVQ1bWhjX002YlhkQkE0OWR3M3RJU3BjR01ubUtBQmtxWG8wcjBiODJqRDJmaFNxbnF3YUVxZlFHenVYY3BMNThCYVNfNFYxQWE2TjNMSVdEQjJ6cmRVaUd2SUdRTlRVODZ1cXIybjFJVVcyTjRGUXJYQks0dEhLZUlLUDQzcDg3aDNhdm4?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146893",
+    "name": "Cole McConathy II",
+    "team": "Miami Hurricanes",
+    "team_short": "Miami",
+    "abbr": "MIA",
+    "color": "#f47423",
+    "alt": "#035131",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+    "pos": "TE",
+    "jersey": "86",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146893.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146893/cole-mcconathy-ii"
+   }
+  },
+  {
+   "key": "7858473a16534e8b",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "FSU Football Loses Former Blue-Chip Recruit To Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOTJUdDFLMWd1YTk0UUZDa0pfeG1fajgyaHNzbnBQcDRSN1k1czl1eXV1czR4S2ZTZ203RC1xVmp3YkcydHFhZnZXTkFNS3NuR3F0eGF2QklJTWtuaEYzTVl4T1F1OF9LdXl5V1FLMlFTS0ZXNlc5SjcyVjEzdGNMTVJnQlJpTDFrVDVyMTJPS0hLUmF4MWNrQW5hZWx1ZjJ3YlgtOTZtaUxXXzBMVVcwWXd5R1JWLXZJOFdQNVJUNHRuZm9DVGRTODNoWDh1UmZkRUxDRzktZldLQThpdDdJ?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T23:51:50.000Z",
+   "first_seen_at": "2026-12-08T01:38:57.057Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOTJUdDFLMWd1YTk0UUZDa0pfeG1fajgyaHNzbnBQcDRSN1k1czl1eXV1czR4S2ZTZ203RC1xVmp3YkcydHFhZnZXTkFNS3NuR3F0eGF2QklJTWtuaEYzTVl4T1F1OF9LdXl5V1FLMlFTS0ZXNlc5SjcyVjEzdGNMTVJnQlJpTDFrVDVyMTJPS0hLUmF4MWNrQW5hZWx1ZjJ3YlgtOTZtaUxXXzBMVVcwWXd5R1JWLXZJOFdQNVJUNHRuZm9DVGRTODNoWDh1UmZkRUxDRzktZldLQThpdDdJ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f7bfa21a0201c64f",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "WVU Football Transfer and Roster Tracker - QB into the portal",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUVhNV9nRjVNS1RfZkJ3SmxjOXduQTNlUGZUN3RKMWVETXVSdnpQTVJBTDBIblNPVlRWbUtxWG1NQllpOG9VUkxKaFhrelR6ME52V2swdXdTVlZsaXJ5S1MxSkRLdDJrRGxqMlVReEI1c21WSFA4MS03Mks3aXBoNERzOGtUd3VlZFczcVd5NnBmOFJ1RFc5VlBiZ1RyWlBmODk5R0VHbHBFN1NOU29SOGNpVF8?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T23:24:01.000Z",
+   "first_seen_at": "2026-12-08T01:38:57.057Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUVhNV9nRjVNS1RfZkJ3SmxjOXduQTNlUGZUN3RKMWVETXVSdnpQTVJBTDBIblNPVlRWbUtxWG1NQllpOG9VUkxKaFhrelR6ME52V2swdXdTVlZsaXJ5S1MxSkRLdDJrRGxqMlVReEI1c21WSFA4MS03Mks3aXBoNERzOGtUd3VlZFczcVd5NnBmOFJ1RFc5VlBiZ1RyWlBmODk5R0VHbHBFN1NOU29SOGNpVF8?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "f1ad77ccf4140d48",
    "type": "news",
    "player": "Colin Cowherd",
@@ -52,7 +135,7 @@
    "player": null,
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Miami Defender, Ex-Louisville Commit Enters Transfer Portal",
    "url": "https://heavy.com/sports/college-football/miami-hurricanes/miami-defender-ex-louisville-commit-enters-transfer-portal/",
    "outlet": "heavy.com",
@@ -66,6 +149,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/miami-hurricanes/miami-defender-ex-louisville-commit-enters-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWU1nMDM2R3ZhRExjaEl5di1IZjRYbkptSmtxd09sRlAxandsdTE0dVJkY2ZxcUZRR1NZNlZNRWpNaUNxTWtHWFVKal9iT2pKbXhrSGJuQ1lpeEU3QW0zSVNMTk13NkE2dGQ3MXhRYzFZTlM5T1F2ZlEzNUI2d2VqMnlpVXFhRGpXdDRkZHBMbkljemRGZHJIbzFwQTRLRnJ3R3dHSjk1bFhCNTItbGZPSXd3T3NUczZHT2c?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -2702,7 +2790,7 @@
    "player": null,
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Illinois Losing History-Making QB to Transfer Portal",
    "url": "https://heavy.com/sports/college-football/illinois-losing-history-making-qb-transfer-portal/",
    "outlet": "heavy.com",
@@ -2716,6 +2804,11 @@
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/illinois-losing-history-making-qb-transfer-portal/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGpPZWp5X3FRb1lHSUtCSHZhLW8yOFE4cEdnbl9ROFhhX2NMUjdrQU9yUU5aSVR1VHd5dnctRU9nYjlXNmpzVVdCU1BGcnNKVDRXUG9aclVBbDRqZlY4aTh0dTVVNmxfb09SNEd3NHh0VDhlY2Jxei1JVXEyNFlRNnhQWnlJdWQ3TW1tVnctczFZX1RuYTY0?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -7919,6 +8012,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRjl1eDREekRCLXVsWXZsLXludzRXdkZmZi1qVHpJQU42Rm5UM2Y3X0lPNXloV1pKUjE3bTJ1b1l5am1rS0p1a2VkT0hTSUpsTklDckFWcVJWWjl2TWpyVjQ3WGtYb09BYVlxRlE0akVBemRMSG5pdUtabEF4MmFCU01CdHY5UXNlYTZQUnpzdmFJNDZsTlJGTkk5TjJqd0g0MGNsbzRJWlRraGpBbENtdmZVd1JyWUtkQXdIUjVSbGlIdlVJZkMyM2pZU2VodnhicFhmUHptVkFEdmp4SWtTT2hMNWJZazQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWGRYWUcyTHM2YWhnd0RFdHFodi1HejdOdTBnWXBuYTBmZy1zWUMyWjN5anRXQ1ROUHhMaVZ5TWRWRmFuczhwU0hJSUZaOWYtZGRSSlRiU0FiNWo5ZzQzMGZRdnE3SWZMODFWd21pMW9nQ2JkZzRqLXFBb1NkcllOcW1YYUtQcEtJUnlXUGhyV3l6VXhndFRteTVQWHV1b2hNMkpBLXRfS0NwR2lDQ3dwYkMxUms3LWhpLUo4OFNINHltX1BGYWpTcFhueVFIcXN3?oc=5",
      "source": "Google News"
     }
    ]
@@ -18403,117 +18501,6 @@
     "jersey": "1",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154303.png",
     "url": "https://www.espn.com/college-football/player/_/id/5154303/zion-fowler-el"
-   }
-  },
-  {
-   "key": "6312e50e08457610",
-   "type": "entered",
-   "player": "Ashton Coker",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Ashton Coker (UTEP) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "UTEP",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5151551",
-    "name": "Ashton Coker",
-    "team": "UTEP Miners",
-    "team_short": "UTEP",
-    "abbr": "UTEP",
-    "color": "#ff8200",
-    "alt": "#041e42",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png",
-    "pos": "DT",
-    "jersey": "90",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5151551.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5151551/ashton-coker"
-   }
-  },
-  {
-   "key": "ca7373cb5894e008",
-   "type": "entered",
-   "player": "Bull Mitchell",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Bull Mitchell (Mississippi State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Mississippi State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5239160",
-    "name": "Bull Mitchell",
-    "team": "Mississippi State Bulldogs",
-    "team_short": "Mississippi St",
-    "abbr": "MSST",
-    "color": "#5d1725",
-    "alt": "#c1c6c8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-    "pos": "WR",
-    "jersey": "10",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5239160.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5239160/bull-mitchell"
-   }
-  },
-  {
-   "key": "260841717e8cb5c4",
-   "type": "entered",
-   "player": "Caleb Pyfrom",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "IOL Caleb Pyfrom (New Mexico State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "New Mexico State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5146773",
-    "name": "Caleb Pyfrom",
-    "team": "New Mexico State Aggies",
-    "team_short": "New Mexico St",
-    "abbr": "NMSU",
-    "color": "#7e141b",
-    "alt": "#231f20",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
-    "pos": "OL",
-    "jersey": "66",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146773.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5146773/caleb-pyfrom"
    }
   }
  ]
