@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "22743c5cc2c7545d",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State football transfer portal tracker: Who's coming and going for 2027",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1R2NTF3VXJtTWZGWnczZkhIb0dTV0FGQjVfcFlqMGJDOTBhMnVDVmREdVVDYTZoNkl2eXdHNnNKY1BSdm91WW1qQ25uUmxfblhMU0NwRXVSdi1OTmk5NHRXMWpwV0dqRmxZNGo0MnkzcW5ONmtiMk1PTFA1U1ZIVWdqV2hCdWRyWHBmRDkyVzVWN05mVEdVRFNhMThFOEh5bUpZTWJpZDRnaUphU3FEXzh5UVhNZXZKTkVlVlVsU1BLMTZ0dWc?oc=5",
+   "outlet": "The Columbus Dispatch",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T23:17:00.000Z",
+   "first_seen_at": "2026-12-08T23:20:08.646Z",
+   "sources": [
+    {
+     "outlet": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1R2NTF3VXJtTWZGWnczZkhIb0dTV0FGQjVfcFlqMGJDOTBhMnVDVmREdVVDYTZoNkl2eXdHNnNKY1BSdm91WW1qQ25uUmxfblhMU0NwRXVSdi1OTmk5NHRXMWpwV0dqRmxZNGo0MnkzcW5ONmtiMk1PTFA1U1ZIVWdqV2hCdWRyWHBmRDkyVzVWN05mVEdVRFNhMThFOEh5bUpZTWJpZDRnaUphU3FEXzh5UVhNZXZKTkVlVlVsU1BLMTZ0dWc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "bd6ee8d60363ca86",
+   "type": "committed",
+   "player": "Sting Factor",
+   "position": "CB",
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Sting Factor: Ohio State cornerback target Geo Mcknight commits to Notre Dame",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb2NGcTR6YU52ZEZNU05FcXpqbVBiSjE2c1V5WmNKTUJYSlA2Y0xWazhIRXZJRUhWYUF3d2QxdThjaVhZeUw3VTNSd3BtQW1yRjhLNko0WEpnVkg3UVh4NF9DVmNDZlRCZEV5ajJDSUlrUkFCSmxnb1MwWnhfaE5sMFlPX2VGS1BCSUVLeENnZVczVFIzbDZoNnU4ZzBydW9jSTA3RTRKUXNGc0h0U0Zza3JIYmFRbDhjTE13YlFrZGdVM1NMQkd3NGVQLXhlTHE2RnlPeDFR?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T23:08:23.000Z",
+   "first_seen_at": "2026-12-08T23:20:08.646Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb2NGcTR6YU52ZEZNU05FcXpqbVBiSjE2c1V5WmNKTUJYSlA2Y0xWazhIRXZJRUhWYUF3d2QxdThjaVhZeUw3VTNSd3BtQW1yRjhLNko0WEpnVkg3UVh4NF9DVmNDZlRCZEV5ajJDSUlrUkFCSmxnb1MwWnhfaE5sMFlPX2VGS1BCSUVLeENnZVczVFIzbDZoNnU4ZzBydW9jSTA3RTRKUXNGc0h0U0Zza3JIYmFRbDhjTE13YlFrZGdVM1NMQkd3NGVQLXhlTHE2RnlPeDFR?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5bed2af98d8144e9",
+   "type": "withdrew",
+   "player": "Withdraw Troops",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Zelensky Hopes Trump Drops Threat to Withdraw Troops",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1I2c3FOdDdZdXZMTUxXQWNnOVd6OWhSYTFuSUpqZlRjb25kVUpNd1hzWk5jdW05eVlabGptZENMRHlsS21OWEd4SHFsWDNKU2RjRHlRcWlrWUFzYmMzU1ZzM01paExJRUxpbEJjbjE4d1FvUnlaMjFrTzU4MWVNN0pPbjRVUWduM05YVXFxa1NEdnhUdlA0?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T15:41:00.000Z",
+   "first_seen_at": "2026-12-08T23:20:08.646Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1I2c3FOdDdZdXZMTUxXQWNnOVd6OWhSYTFuSUpqZlRjb25kVUpNd1hzWk5jdW05eVlabGptZENMRHlsS21OWEd4SHFsWDNKU2RjRHlRcWlrWUFzYmMzU1ZzM01paExJRUxpbEJjbjE4d1FvUnlaMjFrTzU4MWVNN0pPbjRVUWduM05YVXFxa1NEdnhUdlA0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "ab54842249ac50ae",
    "type": "entered",
    "player": "Kamore Harris",
@@ -1014,6 +1083,11 @@
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMU1NelBFUUI0QldhOFdrdWpzaTRYWmgzSnNaWHo2bzk1U0kwLVpxLTVtMzdoTkN4TTIteld3bGdiX1BnSlJoMnA0OVF1b2dNWjYyZTRyS2JEMkVWNmgySld2WWc4Rk5ETTZPSHhNaG9LX2RoMHU0M0pkWUtjTDh1OGt4U0NPeWxLcWJjTHA3VnFjd2xCczN3N082NkpPaVRNMmtMYXJySVFGSnZM?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/florida-set-lose-key-young-195720910.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -1842,6 +1916,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXRkc3UzRV9DdWxxaWVVMEtJUjJiU1JkRnU4VTZCRUF3LVRZSUF4VUZtYzN1TFVFT1RyQlV1WkxqS3VkUmlzb3duMHpCNl8tOURqeVQtSWk1S3RMNzY5cVZUNnJUSjRHai15UVpGMFhsZWJsUnY4ZGduRXhQT1ZTN2ZxUzJDT1B4WTlMaGttbFU3QUp1Vmx1eHhYVnpZdzZl?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "essentiallysports.com",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-ryan-days-ohio-state-loses-former-freshman-all-american-to-transfer-portal/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2983,7 +3062,7 @@
    "player": "Lincoln Kienholz",
    "position": "QB",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State fans are going to love everything about former Buckeyes QB Lincoln Kienholz’s transfer portal comment",
    "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-transfer-portal-comment-lincoln-kienholz-michigan-louisville/",
    "outlet": "atozsports.com",
@@ -2996,6 +3075,11 @@
     {
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-transfer-portal-comment-lincoln-kienholz-michigan-louisville/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "bigredlouie.com",
+     "url": "https://bigredlouie.com/lincoln-kienholz-makes-his-louisville-loyalty-clear-with-honest-message-to-michigan-",
      "source": "Perplexity Search"
     }
    ],
@@ -9787,6 +9871,11 @@
      "outlet": "Whole Hog Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlpJTHo0WXZnMWZiQkQtLVE0MjhVOHBQN3o4eWh2ZkV5ejh2cHliN1JaZXVBUXFPS0U0dHBIb3FrZy1pZ1JFZXFXRXVOQVlrSkZCbDgwS3U0V2xyTm84OTB0aE1JRWVrUGJqN3hINDZOUXFRd012SmFnd3N2WVZ4cC16MTMyb0VLTUJrU29Wc25iU2NIWWs5Q3BDT193cFVJeUc2eg?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "si.com",
+     "url": "https://www.si.com/college/arkansas/football/arkansas-qb-aj-hill-enters-transfer-portal-as-razorbacks-face-another-quarterback-reset-",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18642,94 +18731,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "f57a2f43ee39e008",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Former Georgia Commit James Morgan Enters Transfer Portal Amid Team Roster Turmoil",
-   "url": "https://lazyfounder.in/news/james-morgan-georgia-transfer-portal",
-   "outlet": "lazyfounder.in",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T04:17:03.121Z",
-   "sources": [
-    {
-     "outlet": "lazyfounder.in",
-     "url": "https://lazyfounder.in/news/james-morgan-georgia-transfer-portal",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "8d2228dc24de6813",
-   "type": "withdrew",
-   "player": "It Means",
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Why Ohio State Skipped Its Bowl Game, and What It Means for 2027",
-   "url": "https://ballexclusives.com/why-ohio-state-skipped-its-bowl-game-and-what-it-means-for-2027/",
-   "outlet": "ballexclusives.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T03:47:02.710Z",
-   "sources": [
-    {
-     "outlet": "ballexclusives.com",
-     "url": "https://ballexclusives.com/why-ohio-state-skipped-its-bowl-game-and-what-it-means-for-2027/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "2a92b20e6cdf6c05",
-   "type": "withdrew",
-   "player": "Devin Sanchez",
-   "position": "CB",
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Devin Sanchez, Jay Timmons expected to return to Ohio State",
-   "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/05/ohio-state-football-sanchez-timmons-return-2027/93109133007/",
-   "outlet": "buckeyeswire.usatoday.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T02:27:03.076Z",
-   "sources": [
-    {
-     "outlet": "buckeyeswire.usatoday.com",
-     "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/football/2026/12/05/ohio-state-football-sanchez-timmons-return-2027/93109133007/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "rmb.reuters.com",
-     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETOH93109133007?channel=med415",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141635",
-    "name": "Devin Sanchez",
-    "team": "Ohio State Buckeyes",
-    "team_short": "Ohio State",
-    "abbr": "OSU",
-    "color": "#ba0c2f",
-    "alt": "#a8adb4",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-    "pos": "CB",
-    "jersey": "6",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141635.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141635/devin-sanchez"
-   }
   }
  ]
 }
