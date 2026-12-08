@@ -1,6 +1,237 @@
 {
  "events": [
   {
+   "key": "8b947bc76982825b",
+   "type": "visiting",
+   "player": "Signing Day-Monday",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ryan Day Media National Signing Day-Monday | OSU Insider",
+   "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000806313377",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T12:09:30.528Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000806313377",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "3bde2a00dd496c07",
+   "type": "entered",
+   "player": "Wyatt Brown",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "BREAKING: West Virginia Quarterback Wyatt Brown Plans to Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYldkWXVaVjlGV2xWbDZPZVRIU3RhWlBoQmJhby14Rjc5MnZtdzZaQnpPLS1Ocm1PTVZ3Wmx6VW1fQlByWWQ5ZnFvZGh1S0M0NDNfZkdaWjVleVFtYVlBaGdNSHVvbDBYWDh2YVVfZGhGVzdZVkcxZnBGSEsxcW5pZTBmTWIwY2U4RG1jTTk4cWxJZldFaEVFcjhaR0ZKMHdrQlNEdDZpVQ?oc=5",
+   "outlet": "The Voice Of Motown",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T22:25:12.000Z",
+   "first_seen_at": "2026-12-08T12:09:30.528Z",
+   "sources": [
+    {
+     "outlet": "The Voice Of Motown",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYldkWXVaVjlGV2xWbDZPZVRIU3RhWlBoQmJhby14Rjc5MnZtdzZaQnpPLS1Ocm1PTVZ3Wmx6VW1fQlByWWQ5ZnFvZGh1S0M0NDNfZkdaWjVleVFtYVlBaGdNSHVvbDBYWDh2YVVfZGhGVzdZVkcxZnBGSEsxcW5pZTBmTWIwY2U4RG1jTTk4cWxJZldFaEVFcjhaR0ZKMHdrQlNEdDZpVQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "7e0014b2db944943",
+   "type": "entered",
+   "player": "Trey Holly",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB Trey Holly (Southern) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Southern",
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T12:09:30.528Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870784",
+    "name": "Trey Holly",
+    "team": "Southern Jaguars",
+    "team_short": "Southern",
+    "abbr": "SOU",
+    "color": "#004B97",
+    "alt": "#ffc82d",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+    "pos": "RB",
+    "jersey": "6",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870784.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870784/trey-holly"
+   }
+  },
+  {
+   "key": "3fae3c642a1eef8d",
+   "type": "entered",
+   "player": "Bryson Washington",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB Bryson Washington (Auburn) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Auburn",
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T12:09:30.528Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4954455",
+    "name": "Bryson Washington",
+    "team": "Auburn Tigers",
+    "team_short": "Auburn",
+    "abbr": "AUB",
+    "color": "#002b5c",
+    "alt": "#f26522",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "pos": "RB",
+    "jersey": "30",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4954455.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4954455/bryson-washington"
+   }
+  },
+  {
+   "key": "7a3d824b702d050c",
+   "type": "entered",
+   "player": "Chance Ables",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Chance Ables (Arizona State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Arizona State",
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T12:09:30.528Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5196815",
+    "name": "Chance Ables",
+    "team": "Arizona State Sun Devils",
+    "team_short": "Arizona St",
+    "abbr": "ASU",
+    "color": "#ffc627",
+    "alt": "#8c1d40",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+    "pos": "WR",
+    "jersey": "82",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5196815.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5196815/chance-ables"
+   }
+  },
+  {
+   "key": "dbe94e665620fb58",
+   "type": "entered",
+   "player": "Lebron Hill",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Lebron Hill (Vanderbilt) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Vanderbilt",
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T12:09:30.528Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5211192",
+    "name": "Lebron Hill",
+    "team": "Vanderbilt Commodores",
+    "team_short": "Vanderbilt",
+    "abbr": "VAN",
+    "color": "#000000",
+    "alt": "#cfae70",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+    "pos": "WR",
+    "jersey": "85",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5211192.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5211192/lebron-hill"
+   }
+  },
+  {
+   "key": "616f4c7090687f6a",
+   "type": "entered",
+   "player": "Scotty Fox Jr.",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Scotty Fox Jr. (West Virginia) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "West Virginia",
+   "to": null,
+   "published_at": "2026-12-03T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T12:09:30.528Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5164314",
+    "name": "Scotty Fox Jr.",
+    "team": "West Virginia Mountaineers",
+    "team_short": "West Virginia",
+    "abbr": "WVU",
+    "color": "#eaaa00",
+    "alt": "#002855",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "pos": "QB",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5164314.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5164314/scotty-fox-jr"
+   }
+  },
+  {
    "key": "1d8f206b17cea398",
    "type": "news",
    "player": "CFP. Here",
@@ -18552,223 +18783,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5078214.png",
     "url": "https://www.espn.com/college-football/player/_/id/5078214/cj-blocker"
    }
-  },
-  {
-   "key": "d49da32c91e6b7d0",
-   "type": "entered",
-   "player": "Kendall Guervil",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Kendall Guervil (Florida) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Florida",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5209354",
-    "name": "Kendall Guervil",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "DL",
-    "jersey": "94",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209354.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5209354/kendall-guervil"
-   }
-  },
-  {
-   "key": "73eb7df7cc54c6a1",
-   "type": "entered",
-   "player": "Kendall Jackson",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Kendall Jackson (Texas A&M) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas A&M",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5127032",
-    "name": "Kendall Jackson",
-    "team": "Texas A&M Aggies",
-    "team_short": "Texas A&M",
-    "abbr": "TA&M",
-    "color": "#500000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-    "pos": "DE",
-    "jersey": "42",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5127032.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5127032/kendall-jackson"
-   }
-  },
-  {
-   "key": "e521e1646f59ce26",
-   "type": "entered",
-   "player": "ATH Martel Hight",
-   "position": "ATH",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "ATH Martel Hight (Vanderbilt) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Vanderbilt",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "7e11f39c15b90a25",
-   "type": "entered",
-   "player": "Tico Crittendon Jr.",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Tico Crittendon Jr. (Mississippi State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Mississippi State",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "7d8b635700de12e7",
-   "type": "entered",
-   "player": "Cameran Dickson",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Cameran Dickson (Vanderbilt) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Vanderbilt",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5215106",
-    "name": "Cameran Dickson",
-    "team": "Vanderbilt Commodores",
-    "team_short": "Vanderbilt",
-    "abbr": "VAN",
-    "color": "#000000",
-    "alt": "#cfae70",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-    "pos": "WR",
-    "jersey": "89",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215106.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5215106/cameran-dickson"
-   }
-  },
-  {
-   "key": "e1a78260c4ebbafa",
-   "type": "entered",
-   "player": "JaMichael Garrett",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB JaMichael Garrett (Ole Miss) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Ole Miss",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5209347",
-    "name": "JaMichael Garrett",
-    "team": "Ole Miss Rebels",
-    "team_short": "Ole Miss",
-    "abbr": "MISS",
-    "color": "#13294b",
-    "alt": "#cf142b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-    "pos": "LB",
-    "jersey": "30",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5209347.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5209347/jamichael-garrett"
-   }
-  },
-  {
-   "key": "df4f522b715cb39a",
-   "type": "entered",
-   "player": "Justin Denson Jr.",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Justin Denson Jr. (Purdue) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Purdue",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
   }
  ]
 }
