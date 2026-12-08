@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "efa8055a22f9c9a6",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State Transfer Portal Tracker 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1lBZ2JfaHNla0xlS19Nc0czSHg0cy1hWXFnZGRmME84eEZEZmlmMFRvTnl5bFF6MkItUGU1R0NLWnFpY1lQWGQ1RDlLX0xkYlZfYkh2VlFTQ012QktJU1dmSHB1SGJrM3NQZkNhQWdicHJqY0tnNHYzVUs2bUtCTA?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T03:50:47.000Z",
+   "first_seen_at": "2026-12-08T04:49:12.681Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb1lBZ2JfaHNla0xlS19Nc0czSHg0cy1hWXFnZGRmME84eEZEZmlmMFRvTnl5bFF6MkItUGU1R0NLWnFpY1lQWGQ1RDlLX0xkYlZfYkh2VlFTQ012QktJU1dmSHB1SGJrM3NQZkNhQWdicHJqY0tnNHYzVUs2bUtCTA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "9f2ab5c509d5a07a",
    "type": "news",
    "player": null,
@@ -805,7 +828,7 @@
    "player": "Alleigh Dutton",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Volleyball Loses Aspen Maxwell, Alleigh Dutton & Ema Grubanov to the Transfer Portal in One Day",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODdYSXdMc3FPOFFndWNJTHFnYzdRamgwWUdBNDYtMnNuSkwyR3RxRU14M0JNdlpONmVVdHAxVWVhczRJRThGN05CUXhEQUlBUHN0UHIxSklQeDA1Y1JxWXc4REJjdGlrMWtRWWRXczNFNmdvT29YYTRDcnNiMHFXOEhTWmdEQnhrdFhaaWw2Q0d4NzdJckd0VW1nejVOYUlrcXdTaQ?oc=5",
    "outlet": "Yahoo Sports",
@@ -818,6 +841,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODdYSXdMc3FPOFFndWNJTHFnYzdRamgwWUdBNDYtMnNuSkwyR3RxRU14M0JNdlpONmVVdHAxVWVhczRJRThGN05CUXhEQUlBUHN0UHIxSklQeDA1Y1JxWXc4REJjdGlrMWtRWWRXczNFNmdvT29YYTRDcnNiMHFXOEhTWmdEQnhrdFhaaWw2Q0d4NzdJckd0VW1nejVOYUlrcXdTaQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On the Banks",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONnNwSFFaTzRRYUNRa1I5MXdsUkt3amU2UkZOVmxVN200LWg0Q3NCbUdla2hUY3RGWVZMaHF5QmttSkFNMS1sbFhuRG0xd1RISWlqVTNrcGQwNEtmRUI3WGFmNUhFdmJaRXVYc2dCelcwUDFGZ3o4bWNLMWJlbVh6aFlyVzY0RkoySHFQNjlkOWtvbVRPNE5zZF9adE1qOWxEU0dIX21oS1VpU1JsTjZ6VTNIYVN1V1FhcVBaNE05R2pFSG9YeXdQZEVuSjRXNDBmWUlSVWNLYnNRWlhjZ2w2a09UMENaQ3JiYUMyUg?oc=5",
      "source": "Google News"
     }
    ]
@@ -1522,6 +1550,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQODRCU3kwNUo1d094dG83bVZEVk5uVlR2aF91dGV6czZ6b0NpYXlxbkJITS16VUxyYWZ6ZnVmMUtHRmJWcmNKWDJ5Ry04QUNVQzZkdlVoeHFpdTBWSURWUUk2ZVJ5Y2ZHMW9XdGhJUUg1TFN6ekgwYm9RVVFmejVXSTZ0OGktUkIzMjFaa2xsOUZPaUEyZWJQZmpPTmRCMmRadTNF?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/miami-defender-ex-louisville-commit-034917053.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18460,43 +18493,6 @@
     "jersey": "8",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079572.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079572/dylan-raiola"
-   }
-  },
-  {
-   "key": "7ae446beb2e8aa13",
-   "type": "entered",
-   "player": "Rodney Gallagher III",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Rodney Gallagher III (Arizona) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arizona",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870754",
-    "name": "Rodney Gallagher III",
-    "team": "Arizona Wildcats",
-    "team_short": "Arizona",
-    "abbr": "ARIZ",
-    "color": "#cc0033",
-    "alt": "#003366",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-    "pos": "WR",
-    "jersey": "84",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870754.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870754/rodney-gallagher-iii"
    }
   }
  ]
