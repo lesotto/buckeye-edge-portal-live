@@ -1,6 +1,339 @@
 {
  "events": [
   {
+   "key": "d8f82664746d1101",
+   "type": "entered",
+   "player": "Drake Lindsey",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Drake Lindsey (Minnesota) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Minnesota",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144959",
+    "name": "Drake Lindsey",
+    "team": "Minnesota Golden Gophers",
+    "team_short": "Minnesota",
+    "abbr": "MINN",
+    "color": "#5e0a2f",
+    "alt": "#fab41c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+    "pos": "QB",
+    "jersey": "5",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144959.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144959/drake-lindsey"
+   }
+  },
+  {
+   "key": "054b1fafd2599528",
+   "type": "entered",
+   "player": "Peyton Lewis",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB Peyton Lewis (Virginia) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Virginia",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5122553",
+    "name": "Peyton Lewis",
+    "team": "Virginia Cavaliers",
+    "team_short": "Virginia",
+    "abbr": "UVA",
+    "color": "#232d4b",
+    "alt": "#f84c1e",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+    "pos": "RB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5122553.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5122553/peyton-lewis"
+   }
+  },
+  {
+   "key": "31bdc05391786069",
+   "type": "entered",
+   "player": "Marquise Henderson",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Marquise Henderson (Samford) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Samford",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5441436",
+    "name": "Marquise Henderson",
+    "team": "Samford Bulldogs",
+    "team_short": "Samford",
+    "abbr": "SAM",
+    "color": "#005485",
+    "alt": "#bc0023",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+    "pos": "WR",
+    "jersey": "3",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5441436.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5441436/marquise-henderson"
+   }
+  },
+  {
+   "key": "b1504250e9a121b8",
+   "type": "entered",
+   "player": "Jaydon Smith",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Jaydon Smith (UT Rio Grande Valley) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "UT Rio Grande Valley",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141955",
+    "name": "Jaydon Smith",
+    "team": null,
+    "team_short": null,
+    "abbr": null,
+    "color": null,
+    "alt": null,
+    "logo": null,
+    "pos": "WR",
+    "jersey": "8",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141955.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141955/jaydon-smith"
+   }
+  },
+  {
+   "key": "1b1c08235f267795",
+   "type": "entered",
+   "player": "Jordyn Woods",
+   "position": "CB",
+   "osu": true,
+   "confidence": "confirmed",
+   "title": "CB Jordyn Woods (Ohio State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Ohio State",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5214523",
+    "name": "Jordyn Woods",
+    "team": "Ohio State Buckeyes",
+    "team_short": "Ohio State",
+    "abbr": "OSU",
+    "color": "#ba0c2f",
+    "alt": "#a8adb4",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "pos": "CB",
+    "jersey": "19",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214523.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5214523/jordyn-woods"
+   }
+  },
+  {
+   "key": "5ce39f9e59e1e97a",
+   "type": "entered",
+   "player": "Keyshawn Robinson",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Keyshawn Robinson (West Virginia) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "West Virginia",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5142260",
+    "name": "Keyshawn Robinson",
+    "team": "West Virginia Mountaineers",
+    "team_short": "West Virginia",
+    "abbr": "WVU",
+    "color": "#eaaa00",
+    "alt": "#002855",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "pos": "CB",
+    "jersey": "20",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5142260.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5142260/keyshawn-robinson"
+   }
+  },
+  {
+   "key": "446cfa7f6c52d0f9",
+   "type": "entered",
+   "player": "Rickey Gibson III",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Rickey Gibson III (Texas A&M) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Texas A&M",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4921509",
+    "name": "Rickey Gibson III",
+    "team": "Texas A&M Aggies",
+    "team_short": "Texas A&M",
+    "abbr": "TA&M",
+    "color": "#500000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+    "pos": "CB",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4921509.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4921509/rickey-gibson-iii"
+   }
+  },
+  {
+   "key": "9e786a4d5e34cf99",
+   "type": "entered",
+   "player": "Da'Mun Allen",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Da'Mun Allen (West Virginia) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "West Virginia",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5384816",
+    "name": "Da'Mun Allen",
+    "team": "West Virginia Mountaineers",
+    "team_short": "West Virginia",
+    "abbr": "WVU",
+    "color": "#eaaa00",
+    "alt": "#002855",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "pos": "CB",
+    "jersey": "4",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5384816.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5384816/damun-allen"
+   }
+  },
+  {
+   "key": "6c7e6bcc114da1a1",
+   "type": "entered",
+   "player": "Daylon Singleton",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Daylon Singleton (SMU) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "SMU",
+   "to": null,
+   "published_at": "2026-11-30T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T00:08:56.845Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141653",
+    "name": "Daylon Singleton",
+    "team": "SMU Mustangs",
+    "team_short": "SMU",
+    "abbr": "SMU",
+    "color": "#a80000",
+    "alt": "#0033a1",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+    "pos": "WR",
+    "jersey": "13",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141653.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141653/daylon-singleton"
+   }
+  },
+  {
    "key": "bd40609614ce93ec",
    "type": "entered",
    "player": null,
@@ -18210,325 +18543,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5220316.png",
     "url": "https://www.espn.com/college-football/player/_/id/5220316/marlin-odom"
    }
-  },
-  {
-   "key": "c31532afe99aeea5",
-   "type": "entered",
-   "player": "Matt Mayfield",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Matt Mayfield (Mississippi State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Mississippi State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5372128",
-    "name": "Matt Mayfield",
-    "team": "Mississippi State Bulldogs",
-    "team_short": "Mississippi St",
-    "abbr": "MSST",
-    "color": "#5d1725",
-    "alt": "#c1c6c8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-    "pos": "WR",
-    "jersey": "12",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5372128.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5372128/matt-mayfield"
-   }
-  },
-  {
-   "key": "4da8bba1c3bb6366",
-   "type": "entered",
-   "player": "Solomon Baggett",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Solomon Baggett (Arkansas State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arkansas State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5327235",
-    "name": "Solomon Baggett",
-    "team": "Arkansas State Red Wolves",
-    "team_short": "Arkansas St",
-    "abbr": "ARST",
-    "color": "#cc092f",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
-    "pos": "RB",
-    "jersey": "23",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5327235.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5327235/solomon-baggett"
-   }
-  },
-  {
-   "key": "c5a129c2a079724b",
-   "type": "entered",
-   "player": "Ameir Glenn",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Ameir Glenn (Ball State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Ball State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141979",
-    "name": "Ameir Glenn",
-    "team": "Ball State Cardinals",
-    "team_short": "Ball State",
-    "abbr": "BALL",
-    "color": "#ba0c2f",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png",
-    "pos": "DT",
-    "jersey": "56",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141979.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141979/ameir-glenn"
-   }
-  },
-  {
-   "key": "14cd0f8b025aaa36",
-   "type": "entered",
-   "player": "Dru DeShields",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Dru DeShields (Kent State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Kent State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5119841",
-    "name": "Dru DeShields",
-    "team": "Kent State Golden Flashes",
-    "team_short": "Kent State",
-    "abbr": "KENT",
-    "color": "#002664",
-    "alt": "#eaab00",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png",
-    "pos": "QB",
-    "jersey": "12",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5119841.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5119841/dru-deshields"
-   }
-  },
-  {
-   "key": "933bfa1f57d9b95b",
-   "type": "entered",
-   "player": "Lee Fuimaono",
-   "position": "LB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "LB Lee Fuimaono (Arizona State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arizona State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5296142",
-    "name": "Lee Fuimaono",
-    "team": "Arizona State Sun Devils",
-    "team_short": "Arizona St",
-    "abbr": "ASU",
-    "color": "#ffc627",
-    "alt": "#8c1d40",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "pos": "LB",
-    "jersey": "48",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5296142.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5296142/lee-fuimaono"
-   }
-  },
-  {
-   "key": "d08faa575bc25b90",
-   "type": "entered",
-   "player": "Logan Cahill",
-   "position": "OL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "IOL Logan Cahill (Sam Houston) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Sam Houston",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5205093",
-    "name": "Logan Cahill",
-    "team": "Sam Houston Bearkats",
-    "team_short": "Sam Houston",
-    "abbr": "SHSU",
-    "color": "#f56423",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-    "pos": "OL",
-    "jersey": "68",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5205093.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5205093/logan-cahill"
-   }
-  },
-  {
-   "key": "0a19a35c23ac863d",
-   "type": "entered",
-   "player": "Brady Kluse",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Brady Kluse (Memphis) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Memphis",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5148995",
-    "name": "Brady Kluse",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "WR",
-    "jersey": "12",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5148995.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5148995/brady-kluse"
-   }
-  },
-  {
-   "key": "955f038874b3a922",
-   "type": "entered",
-   "player": "Brandon Tullis",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Brandon Tullis (Michigan State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Michigan State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5150125",
-    "name": "Brandon Tullis",
-    "team": "Michigan State Spartans",
-    "team_short": "Michigan St",
-    "abbr": "MSU",
-    "color": "#173f35",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-    "pos": "RB",
-    "jersey": "7",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5150125.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5150125/brandon-tullis"
-   }
-  },
-  {
-   "key": "1645281276606d69",
-   "type": "entered",
-   "player": "Bryton Niu",
-   "position": "TE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "TE Bryton Niu (Utah Tech) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Utah Tech",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
   }
  ]
 }
