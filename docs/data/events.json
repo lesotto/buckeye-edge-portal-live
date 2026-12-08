@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "c485684e3e3f1977",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Finebaum questions if DeBoer's commitment to Alabama is 'credible'",
+   "url": "https://www.espn.com/video/clip/_/id/50717916/finebaum-questions-deboer-commitment-alabama-credible",
+   "outlet": "ESPN",
+   "source": "ESPN News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:59:39.000Z",
+   "first_seen_at": "2026-12-08T01:08:56.617Z",
+   "sources": [
+    {
+     "outlet": "ESPN",
+     "url": "https://www.espn.com/video/clip/_/id/50717916/finebaum-questions-deboer-commitment-alabama-credible",
+     "source": "ESPN News"
+    }
+   ]
+  },
+  {
+   "key": "4f1b02af385194a0",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Miami Defender, Ex-Louisville Commit Enters Transfer Portal",
+   "url": "https://heavy.com/sports/college-football/miami-hurricanes/miami-defender-ex-louisville-commit-enters-transfer-portal/",
+   "outlet": "heavy.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T01:08:56.617Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/miami-hurricanes/miami-defender-ex-louisville-commit-enters-transfer-portal/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "c5caa2636db67856",
    "type": "entered",
    "player": "Zafir Stewart",
@@ -1011,6 +1057,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/kansas-state/article/kansas-state-football-transfer-portal-2026-2027-rj-collins-294075436/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1NxcDlVaEUwcTVsbnBwZlBxai1ZUkJab3k4UzItOU43UVZ4Rk9xSjZqcVVoOGNaRzBQOFhid01HamZWQVFsdUgyTDVuSk9LbDljdHpoVGlyOWJLdXExbjRtOGc0UThKcmM5OHh4S2pLM0lRV3pmb0J6eTZkdHRmOUsxdXFZejNJVWlvUmI4cnpHd0VDYmlBUDUwSWY2alBYZHJjWGVGdzFfaHdyUlF2SHBuUDMyN045eUhfWg?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18477,80 +18528,6 @@
     "jersey": "20",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5157851.png",
     "url": "https://www.espn.com/college-football/player/_/id/5157851/dravon-wilson"
-   }
-  },
-  {
-   "key": "52583d8561574359",
-   "type": "entered",
-   "player": "Freddie Wilson",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Freddie Wilson (Georgia State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Georgia State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5245139",
-    "name": "Freddie Wilson",
-    "team": "Georgia State Panthers",
-    "team_short": "Georgia St",
-    "abbr": "GAST",
-    "color": "#0039a6",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
-    "pos": "DE",
-    "jersey": "44",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5245139.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5245139/freddie-wilson"
-   }
-  },
-  {
-   "key": "8cb26d33d15d51d5",
-   "type": "entered",
-   "player": "Gavin Garretson",
-   "position": "TE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "TE Gavin Garretson (Arkansas) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arkansas",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5236182",
-    "name": "Gavin Garretson",
-    "team": "Arkansas Razorbacks",
-    "team_short": "Arkansas",
-    "abbr": "ARK",
-    "color": "#a32136",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
-    "pos": "TE",
-    "jersey": "89",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5236182.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5236182/gavin-garretson"
    }
   }
  ]
