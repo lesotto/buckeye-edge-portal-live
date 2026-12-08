@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "2d20b380f4426261",
+   "type": "entered",
+   "player": "Catcher Carlie Muhlbach",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Nebraska Catcher Carlie Muhlbach Enters Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUjJpRVh0MTJFU0tMckh2eC1vRXAzMlFuUFpGOE1nOWVNcTB4N29XdGV6b001WW40U05vUzdtOGh6NkpYeFNjczRGcVlsOHZtUjF3bHBUMnBkcVMtX183TWZhY3ZpTEFwWXNMODhwSTVQQWdJMDFJaTRIampIeUU2NFlXQndEYTlzbzUw?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T16:55:00.000Z",
+   "first_seen_at": "2026-12-08T18:49:48.250Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUjJpRVh0MTJFU0tMckh2eC1vRXAzMlFuUFpGOE1nOWVNcTB4N29XdGV6b001WW40U05vUzdtOGh6NkpYeFNjczRGcVlsOHZtUjF3bHBUMnBkcVMtX183TWZhY3ZpTEFwWXNMODhwSTVQQWdJMDFJaTRIampIeUU2NFlXQndEYTlzbzUw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "42c96a625d2523a1",
    "type": "news",
    "player": "Freshman All-American",
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State Losing Former Freshman All-American to Transfer Portal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHdYZm1SRnNLd3d2ZUlfNnFNZWJxSUFMaEpHNmdDQjl3RW5KUVZaRmhtN2FwOS1YTDNOcWRlOUlPcXByX29CMzlHRDJla09seDJWVDlSeG5BXzl1RmNlbS11bHJJcGp2Zlp1c2E4ZXNYckNoeDlUWmtYNGJvRFpMMm9PS3l2WkVtTEoyakVsLTNCcXNFc3h3NXMzTDZPWno1SnJrNDhROTN4TkZBOEs4Vw?oc=5",
    "outlet": "Heavy.com",
@@ -20,6 +43,11 @@
      "outlet": "Heavy.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHdYZm1SRnNLd3d2ZUlfNnFNZWJxSUFMaEpHNmdDQjl3RW5KUVZaRmhtN2FwOS1YTDNOcWRlOUlPcXByX29CMzlHRDJla09seDJWVDlSeG5BXzl1RmNlbS11bHJJcGp2Zlp1c2E4ZXNYckNoeDlUWmtYNGJvRFpMMm9PS3l2WkVtTEoyakVsLTNCcXNFc3h3NXMzTDZPWno1SnJrNDhROTN4TkZBOEs4Vw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "heavy.com",
+     "url": "https://heavy.com/sports/college-football/ohio-state-buckeyes/ohio-state-john-walker-transfer-portal-departure/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -29,7 +57,7 @@
    "player": "John Walker",
    "position": "DL",
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Transfer Portal Tracker: Starting DT John Walker Is the Latest Buckeye to Head for the Portal",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjVwLWI5eDRrT19CcC0wS1pYMC1teGxUa0RrZmItUUc1YzNtMklaaG52cERyUHhCOXhxR3JxekZjdC1NaVNpSkY2TFI2TUtCTnM2dG92N05DdVRRbVJiTm1RSWtuYXg1Sktxa19ZNGkzNGRWM3RTcll6V01VQ21XZlk4Mm53OFpaNEp6M2dvZ24tMThNd1ItTnRMZWhqLW1aWGc?oc=5",
    "outlet": "Eleven Warriors",
@@ -43,6 +71,11 @@
      "outlet": "Eleven Warriors",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbjVwLWI5eDRrT19CcC0wS1pYMC1teGxUa0RrZmItUUc1YzNtMklaaG52cERyUHhCOXhxR3JxekZjdC1NaVNpSkY2TFI2TUtCTnM2dG92N05DdVRRbVJiTm1RSWtuYXg1Sktxa19ZNGkzNGRWM3RTcll6V01VQ21XZlk4Mm53OFpaNEp6M2dvZ24tMThNd1ItTnRMZWhqLW1aWGc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "scarletandgame.com",
+     "url": "https://scarletandgame.com/ohio-state-loses-defensive-lineman-john-walker-after-just-one-year",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -390,6 +423,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-dt-john-walker-173616070.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2RMamZyVWVJVHk1Nzh0T2FOSDNob3NUWUo2U2dNalNFbV85bzZRa3FYYUpKeTZvZzlMUzZLMEF3RUNEQ0RYazlpb0F3Q1FLYXJKZ3daczRsREJMZDhUUmdaTEdOX2J2dW40UTVwakVNdHE2b1o2VUM5NVNSeGhhMWR0ajFCRzZ4UDBCTjZPRlBSYjFhaEE?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18685,29 +18723,6 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/boston-college/Article/four-star-edge-rusher-leslie-woodson-flips-from-iowa-state-to-boston-college-293759959/",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "a57ba000c95a88a0",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Hawaii football turns attention to upcoming transfer portal after early signing period",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDB1bURRTmI4NTVXRXB5VzhGM0Z2dWNYVmh5SWJMc3BPZWJiR3F6djhRb2dsb1I1bEl4UU9aY19MbzZyaHZzQjQ0Ql9fN1pfMVVoajhTM3ZBVnFYZm40cHFMTnptcll2WFVEb0dSaFVVXzVWRFNvSlA4ekU2cGdZZGZYVlNXc3RuMHBSYm1xQVZSU3M?oc=5",
-   "outlet": "Yahoo",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T04:49:00.000Z",
-   "first_seen_at": "2026-12-05T17:56:32.114Z",
-   "sources": [
-    {
-     "outlet": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDB1bURRTmI4NTVXRXB5VzhGM0Z2dWNYVmh5SWJMc3BPZWJiR3F6djhRb2dsb1I1bEl4UU9aY19MbzZyaHZzQjQ0Ql9fN1pfMVVoajhTM3ZBVnFYZm40cHFMTnptcll2WFVEb0dSaFVVXzVWRFNvSlA4ekU2cGdZZGZYVlNXc3RuMHBSYm1xQVZSU3M?oc=5",
-     "source": "Google News"
     }
    ]
   }
