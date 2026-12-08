@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "f082064d820e4107",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal 2027: The Big Names Leaving and What Every Team Needs",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEdrb3h0ZTRFNnJ4Yno0eHdCa2MzdFVzNFRxUzdJLU1lSTFtSVBBZmQ0Yi1iZ1dHLW9aaHo0dUpGdjZlZkNPWEZzMExCWnZTQ3k0TUdHX1U5ZktGZVdqNU5OMjFaQ2hnTm5icEhaU19XUkZLanVwN3U5RTNhdDBOQUlSTmVjbU5GS2Nma0R6T0g1bW5GRmxsOW15UDNMajEzY3U1eUtoZDRHbG1KNFRCdl9OOWo1Vk9GcUZmakNJOXhVS0VLMHI5Z1d0ZTNNcG1LQ1NybFdsbHdCci1kY3I5aENoVGVJZw?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T10:56:22.000Z",
+   "first_seen_at": "2026-12-08T11:49:30.710Z",
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEdrb3h0ZTRFNnJ4Yno0eHdCa2MzdFVzNFRxUzdJLU1lSTFtSVBBZmQ0Yi1iZ1dHLW9aaHo0dUpGdjZlZkNPWEZzMExCWnZTQ3k0TUdHX1U5ZktGZVdqNU5OMjFaQ2hnTm5icEhaU19XUkZLanVwN3U5RTNhdDBOQUlSTmVjbU5GS2Nma0R6T0g1bW5GRmxsOW15UDNMajEzY3U1eUtoZDRHbG1KNFRCdl9OOWo1Vk9GcUZmakNJOXhVS0VLMHI5Z1d0ZTNNcG1LQ1NybFdsbHdCci1kY3I5aENoVGVJZw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "19e77aaee5c263f8",
    "type": "entered",
    "player": "CRITICAL O-Line",
@@ -18759,43 +18782,6 @@
     "jersey": "6",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870784.png",
     "url": "https://www.espn.com/college-football/player/_/id/4870784/trey-holly"
-   }
-  },
-  {
-   "key": "3fae3c642a1eef8d",
-   "type": "entered",
-   "player": "Bryson Washington",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Bryson Washington (Auburn) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Auburn",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4954455",
-    "name": "Bryson Washington",
-    "team": "Auburn Tigers",
-    "team_short": "Auburn",
-    "abbr": "AUB",
-    "color": "#002b5c",
-    "alt": "#f26522",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "pos": "RB",
-    "jersey": "30",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4954455.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4954455/bryson-washington"
    }
   }
  ]
