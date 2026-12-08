@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "9ae64bea8509ac00",
+   "type": "news",
+   "player": "Eddie George",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "BGSU Losing All-MAC Star to Transfer Portal, Bad News for Eddie George",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2ZrM0RkU0Y4Q1JXdzNTaENzN1M2RENTVldnTzRKelMyVUhnNS1mNmF5QmxTU1VmSWVkVEQzd2J5OF8xVnRSTEFEeE52M3lJNGVBdTVwb1hmM0tJOTJJYUlwek9ZUzNjZ19DNFowSEJlWTRCNllFRk5RVE5sdWpnU2cwdEhRTWhxck9scHJxbzAtTUs0U09FcERlQQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T20:51:09.000Z",
+   "first_seen_at": "2026-12-08T05:39:13.100Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2ZrM0RkU0Y4Q1JXdzNTaENzN1M2RENTVldnTzRKelMyVUhnNS1mNmF5QmxTU1VmSWVkVEQzd2J5OF8xVnRSTEFEeE52M3lJNGVBdTVwb1hmM0tJOTJJYUlwek9ZUzNjZ19DNFowSEJlWTRCNllFRk5RVE5sdWpnU2cwdEhRTWhxck9scHJxbzAtTUs0U09FcERlQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8eddafe5b0b00b89",
    "type": "rumor",
    "player": null,
@@ -18573,29 +18596,6 @@
      "outlet": "podcasts.apple.com",
      "url": "https://podcasts.apple.com/us/podcast/ryan-day-media-national-signing-day-thursday/id6826310600?i=1000805590463",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "1e2aed300aed4c85",
-   "type": "entered",
-   "player": "Naomy Govou",
-   "position": null,
-   "osu": true,
-   "confidence": "rumor",
-   "title": "Ohio State outside hitter Naomy Govou has entered the transfer portal. ",
-   "url": "https://bsky.app/profile/lincolnvb.bsky.social/post/3n3pf4zlvm22m",
-   "outlet": "@lincolnvb.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-02T18:25:54.022Z",
-   "first_seen_at": "2026-12-05T01:25:57.661Z",
-   "sources": [
-    {
-     "outlet": "@lincolnvb.bsky.social",
-     "url": "https://bsky.app/profile/lincolnvb.bsky.social/post/3n3pf4zlvm22m",
-     "source": "Bluesky"
     }
    ]
   }
