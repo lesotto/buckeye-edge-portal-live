@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "8ecdc76cb0c94f86",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "ASU Football 2027 Tracker: Who is Returning to Tempe Next Year? Who is Entering the Portal?",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUZuRHQ1OHFrenI4V01heXpTSzQ0TE1qcWVLSlU4MnN6LXZ1Um81UUVRaHlvd25vSWEyNVd0NW9LSmtVMTRUMV9RUEYxOEdJd1hQcndqZF94Q3FXU1J3UlVDeEdCbExzdUl3YU9OeVQwRW5vWUZtMWxFdTZiUDJESlBQc2Jtc2FZRDJaamlWWGpBb3BaSFpENnJiMlZ1U1NZZ2JZTGRmR3dubXhrM3ZvY3hkNWV4NXZleVdua0c0M1o0d1JGeWZMSTk0OEFIRjBUS2NWVzJWcVRhcDB2dkdzVlV5MEI?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T19:18:58.000Z",
+   "first_seen_at": "2026-12-08T10:09:12.784Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUZuRHQ1OHFrenI4V01heXpTSzQ0TE1qcWVLSlU4MnN6LXZ1Um81UUVRaHlvd25vSWEyNVd0NW9LSmtVMTRUMV9RUEYxOEdJd1hQcndqZF94Q3FXU1J3UlVDeEdCbExzdUl3YU9OeVQwRW5vWUZtMWxFdTZiUDJESlBQc2Jtc2FZRDJaamlWWGpBb3BaSFpENnJiMlZ1U1NZZ2JZTGRmR3dubXhrM3ZvY3hkNWV4NXZleVdua0c0M1o0d1JGeWZMSTk0OEFIRjBUS2NWVzJWcVRhcDB2dkdzVlV5MEI?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "ef09c3e35bf306c5",
+   "type": "entered",
+   "player": "Jevon Edwards",
+   "position": "RB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "RB Jevon Edwards (Coastal Carolina) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Coastal Carolina",
+   "to": null,
+   "published_at": "2026-12-02T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T10:09:12.784Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5265325",
+    "name": "Jevon Edwards",
+    "team": "Coastal Carolina Chanticleers",
+    "team_short": "Coastal",
+    "abbr": "CCU",
+    "color": "#006f71",
+    "alt": "#a27752",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "pos": "RB",
+    "jersey": "20",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265325.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5265325/jevon-edwards"
+   }
+  },
+  {
    "key": "8fba78ddd08ac2e9",
    "type": "news",
    "player": "Signing Day-Monday",
@@ -5163,6 +5223,11 @@
     {
      "outlet": "Sports Illustrated",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSkRNUDdjaldOOTVXWWh3QS1rVU1kTlpndUZBQ3oyOGtJTFp1cUV4RG5MZXNyck5hLUxsbW9HTHVLVl8xUlZseGgwcEtkMXpfQ01vNXFVNjA3Tm9pcFAxMXJQaXp1MUNGY080SndwTV9BV0xCelhPNnBqdWhRRktQRnRPYktqRlJxM1l6WGcxT0RFcWdGZGN0RWR5NGkyS2NHeVZ1VTZHVUlQeTdlSFVvR21sN1ptUElmSndjazZBUWpTamZ0ODlxZzl2MDdxQQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Whole Hog Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlpJTHo0WXZnMWZiQkQtLVE0MjhVOHBQN3o4eWh2ZkV5ejh2cHliN1JaZXVBUXFPS0U0dHBIb3FrZy1pZ1JFZXFXRXVOQVlrSkZCbDgwS3U0V2xyTm84OTB0aE1JRWVrUGJqN3hINDZOUXFRd012SmFnd3N2WVZ4cC16MTMyb0VLTUJrU29Wc25iU2NIWWs5Q3BDT193cFVJeUc2eg?oc=5",
      "source": "Google News"
     }
    ],
@@ -18794,80 +18859,6 @@
     "jersey": "51",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5222244.png",
     "url": "https://www.espn.com/college-football/player/_/id/5222244/kenneth-boston"
-   }
-  },
-  {
-   "key": "385337943a3b5976",
-   "type": "entered",
-   "player": "Xavier Johnson",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Xavier Johnson (North Alabama) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "North Alabama",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5207620",
-    "name": "Xavier Johnson",
-    "team": "North Alabama Lions",
-    "team_short": "North Alabama",
-    "abbr": "UNA",
-    "color": "#000000",
-    "alt": null,
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
-    "pos": "WR",
-    "jersey": "0",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5207620.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5207620/xavier-johnson"
-   }
-  },
-  {
-   "key": "d06e01dbbb2ba85b",
-   "type": "entered",
-   "player": "Camron Brown",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Camron Brown (Mississippi State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Mississippi State",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5265155",
-    "name": "Camron Brown",
-    "team": "Mississippi State Bulldogs",
-    "team_short": "Mississippi St",
-    "abbr": "MSST",
-    "color": "#5d1725",
-    "alt": "#c1c6c8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-    "pos": "CB",
-    "jersey": "30",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265155.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5265155/camron-brown"
    }
   }
  ]
