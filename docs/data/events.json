@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "dcbf1304584e425b",
+   "type": "withdrew",
+   "player": "Short-Term Rental Proposal",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "New Haven Alders Withdraw Short-Term Rental Proposal",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTIxRllVUUdJdlpOVnFtNWRYcXl2QWo2R1R6SFRRMzVUS0lwakhnVzU1MXZqWWhQT055eGxYS3R4UGMtVE8tSlVuMlFnYWtoU1ZVaDdtbTNfdUkzYktkYTBtN09BU1dkNDFqNGRnQUQ0WENvV3ByWXFkajRKNEREbzA3Q1ZBUk1uVGRpR0NvMzVsNmZpZEh1NldfT0J3c3FJWFFV?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T01:36:00.000Z",
+   "first_seen_at": "2026-12-08T01:48:56.740Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTIxRllVUUdJdlpOVnFtNWRYcXl2QWo2R1R6SFRRMzVUS0lwakhnVzU1MXZqWWhQT055eGxYS3R4UGMtVE8tSlVuMlFnYWtoU1ZVaDdtbTNfdUkzYktkYTBtN09BU1dkNDFqNGRnQUQ0WENvV3ByWXFkajRKNEREbzA3Q1ZBUk1uVGRpR0NvMzVsNmZpZEh1NldfT0J3c3FJWFFV?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "88601cae5252851a",
    "type": "news",
    "player": "Cole McConathy II",
@@ -677,6 +700,11 @@
      "outlet": "fsuwire.usatoday.com",
      "url": "https://fsuwire.usatoday.com/story/sports/college/fsu/football/2026/12/07/fsu-football-chastan-brown-enter-transfer-portal/93136394007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZHk1RDRoVlB0ZGk1VkRQMDB4QV9PUVkwU3A5NnlqZWdjWDhBQkp5dmd4N0JiTVdHTlpZRHhoUl9yWmYtM1dyUGpuRVUwdVl2Ti1LXzJFbkk5djRpOU40cTIwc1B4T2M3aEJONTk1TUV1Y1ZXYnQyeXJQYmZXVFBlSQ?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18464,43 +18492,6 @@
     "jersey": "13",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5127739.png",
     "url": "https://www.espn.com/college-football/player/_/id/5127739/zahir-rainer"
-   }
-  },
-  {
-   "key": "4d5f4145e659d09e",
-   "type": "entered",
-   "player": "Zion Fowler-El",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Zion Fowler-El (Wagner) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Wagner",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T00:05:41.045Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5154303",
-    "name": "Zion Fowler-El",
-    "team": "Wagner Seahawks",
-    "team_short": "Wagner",
-    "abbr": "WAG",
-    "color": "#00483A",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
-    "pos": "WR",
-    "jersey": "1",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154303.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5154303/zion-fowler-el"
    }
   }
  ]
