@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "2cd0bf56d4151c26",
+   "type": "entered",
+   "player": "Abu Kamara",
+   "position": "CB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Yale DB Abu Kamara enters portal as graduate transfer after years of spurning Power 4 interest",
+   "url": "https://www.ctinsider.com/sports/article/abu-kamara-yale-stats-transfer-portal-recruiting-22569861.php",
+   "outlet": "ctinsider.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T21:09:47.571Z",
+   "sources": [
+    {
+     "outlet": "ctinsider.com",
+     "url": "https://www.ctinsider.com/sports/article/abu-kamara-yale-stats-transfer-portal-recruiting-22569861.php",
+     "source": "Perplexity Search"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5155029",
+    "name": "Abu Kamara",
+    "team": "Yale Bulldogs",
+    "team_short": "Yale",
+    "abbr": "YALE",
+    "color": "#004a81",
+    "alt": "#286dc0",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
+    "pos": "DB",
+    "jersey": "4",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5155029.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5155029/abu-kamara"
+   }
+  },
+  {
    "key": "8e094c3ce4a6d1c7",
    "type": "entered",
    "player": "Every Louisville",
@@ -18644,6 +18681,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/georgia/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/georgia-state/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18666,29 +18708,6 @@
     {
      "outlet": "atozsports.com",
      "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-football-potential-five-star-playmaker-addition-for-2027/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "9eb62cd41137d4f1",
-   "type": "entered",
-   "player": "Great Person",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arizona State Losing ‘Great Person and Player’ to Transfer Portal",
-   "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
-   "outlet": "heavy.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T22:56:48.934Z",
-   "sources": [
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/arizona-state-sun-devils/arizona-state-losing-great-person-player-transfer-portal/",
      "source": "Perplexity Search"
     }
    ]
