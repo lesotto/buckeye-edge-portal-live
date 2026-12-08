@@ -1,6 +1,66 @@
 {
  "events": [
   {
+   "key": "8deb0c01fa1b3f71",
+   "type": "news",
+   "player": "Pass Catcher",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boise State Losing 6-3 Pass Catcher to Transfer Portal Before CFP",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmhCMU1CWlFuenpKQTNUemxEV0tZeTJrSl94OFA2eHJoQU5UWDdLOEo4ZW95MDRBVmFtZzdtbTVvb0hKbWk1aGpXS2tmWVRKdjVuOEFwaWpIR2J4ZTd1YmZvYUptQktDMER2T1RzZzBsVmoyM3dBOVE4eWJCa1UwcnhMdS1MMW1abURZZEJnVGFOR0M1VjJQYjNXTlZMOTZ0eHVYQktXVDU?oc=5",
+   "outlet": "heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T19:14:06.000Z",
+   "first_seen_at": "2026-12-08T19:19:47.649Z",
+   "sources": [
+    {
+     "outlet": "heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmhCMU1CWlFuenpKQTNUemxEV0tZeTJrSl94OFA2eHJoQU5UWDdLOEo4ZW95MDRBVmFtZzdtbTVvb0hKbWk1aGpXS2tmWVRKdjVuOEFwaWpIR2J4ZTd1YmZvYUptQktDMER2T1RzZzBsVmoyM3dBOVE4eWJCa1UwcnhMdS1MMW1abURZZEJnVGFOR0M1VjJQYjNXTlZMOTZ0eHVYQktXVDU?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "e1b4fa0f44f27d80",
+   "type": "entered",
+   "player": "Braylon James",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "TCU WR Braylon James plans to enter NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWlZudGJrM1hIN2Y2Tm1WLURFdzJsTVFGN290YnhnMFFnc3pXaXQ2X0ExVWRBYngtLXhlSmtRYWRCcHpORHNuUzVfY09VT3lGMDhQbDBzaktjUTgzajVreDNISjJMQWRHaUJaZW5HNGFjcVdpYU9qQTNGUkY1eDdCTzJ2MDk1TXJycWc?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T19:03:46.000Z",
+   "first_seen_at": "2026-12-08T19:19:47.649Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWlZudGJrM1hIN2Y2Tm1WLURFdzJsTVFGN290YnhnMFFnc3pXaXQ2X0ExVWRBYngtLXhlSmtRYWRCcHpORHNuUzVfY09VT3lGMDhQbDBzaktjUTgzajVreDNISjJMQWRHaUJaZW5HNGFjcVdpYU9qQTNGUkY1eDdCTzJ2MDk1TXJycWc?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5299522",
+    "name": "Braylon James",
+    "team": "Cornell Big Red",
+    "team_short": "Cornell",
+    "abbr": "COR",
+    "color": "#b31b1b",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+    "pos": "S",
+    "jersey": "13",
+    "headshot": null,
+    "url": "https://www.espn.com/college-football/player/_/id/5299522/braylon-james"
+   }
+  },
+  {
    "key": "3aaba466ec7c7c1b",
    "type": "entered",
    "player": "All-ACC Center",
@@ -18638,52 +18698,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVdpb0ZFNG5pRFNZWG4tT3NSbGVSVXZKT0Mzem5wZFoyekNfRVhPZl9RNkNLbW1BYlMxaEl6ODBueWo3U2tvOHBwLVd2OHNla1ZtVW5Vc01qWW9aT2pQc1RZU3phYm9SajRSSnhKaHhyWkFYV0YxR3lDeWlPNEgweThGOGdhdFU4NmMybzRpOWtHc1JxMDFyVDlxc1M0TlhSTHc?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "eb7e0dd43efc444d",
-   "type": "news",
-   "player": "Dashboard Reveals",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "NCAA Dashboard Reveals Transfer Portal Success and Playing Time Gaps",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yR3RsaW1NOXJuN1dRdGtzY1FFb3NXWlJGSWNnZDNORy1UR2U3bHh1S0UxZDJqeU5TeXN3Z3l6bFY1NDRTUzRBOFNNWi1qblBtRGc0V05PR1RGVldhRk52SmRmVHRGSWx0SUF2U3JjT0M?oc=5",
-   "outlet": "Limapagi",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T05:40:43.000Z",
-   "first_seen_at": "2026-12-05T19:26:48.395Z",
-   "sources": [
-    {
-     "outlet": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yR3RsaW1NOXJuN1dRdGtzY1FFb3NXWlJGSWNnZDNORy1UR2U3bHh1S0UxZDJqeU5TeXN3Z3l6bFY1NDRTUzRBOFNNWi1qblBtRGc0V05PR1RGVldhRk52SmRmVHRGSWx0SUF2U3JjT0M?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "753da39ed5241950",
-   "type": "committed",
-   "player": "FILM BREAKDOWN",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "COMMITMENT FILM BREAKDOWN: Evan Via | Buck-Eye In The Sky",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb25XNkFXeHp3X19HbUgxTm5YN2lvLVdxN1A3S2hGQndtYlZIRnpWUlg3dXVPVE9zTXBpc3ZmVHFqcFFaT0traXR2dWN0WENiajZyMFJjNE5tNG9kSm1wWDZ0VkJ6czNMcWZHaTVURjdndTg0d2J1NzljajE0MzhlY0JLbEFUdzlmRnBUSlpfYkdIbUxpNkowYS1kOGFpNEU?oc=5",
-   "outlet": "247Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T22:18:19.000Z",
-   "first_seen_at": "2026-12-05T19:26:48.395Z",
-   "sources": [
-    {
-     "outlet": "247Sports",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb25XNkFXeHp3X19HbUgxTm5YN2lvLVdxN1A3S2hGQndtYlZIRnpWUlg3dXVPVE9zTXBpc3ZmVHFqcFFaT0traXR2dWN0WENiajZyMFJjNE5tNG9kSm1wWDZ0VkJ6czNMcWZHaTVURjdndTg0d2J1NzljajE0MzhlY0JLbEFUdzlmRnBUSlpfYkdIbUxpNkowYS1kOGFpNEU?oc=5",
      "source": "Google News"
     }
    ]
