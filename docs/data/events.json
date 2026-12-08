@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "e2fb7fa2ad756da5",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "East Lansing's Jace Clarizio decides to transfer from MSU",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQekJQcTJaSnlNMjBocVhpTGRlVmxTTHl5Wm1nc3djckJIVHNheEVqampZVzBwLWUxZnA4SVlGVjRXNUFnV1hVNFZ0dlJzQlZFV2IwMkJkVGxwSnZ6WGE3Q0E4dzM0aWd5SFRsTHBGY051d0g3Zjd6WXBtWHktbEZlMkI1MEExWkt5M0lwUXRVSmJOazhoRlBJdVd1OVFQbVQyTGIzVE9CZ3V2cmZsOTI4V0ZKOFl1RTVZNnRLU0NmM1JVcy1mcmJtaUltWDQzMklTbkVEYkFKRnpZZnNQOVE2b002bmNEQzN0Q3JyYU5mU09BM2hVSGZic2Y4bnUySVdZTmQ5UV9YV3ZIb3otcDlDNA?oc=5",
+   "outlet": "The Detroit News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T17:16:00.000Z",
+   "first_seen_at": "2026-12-08T17:39:48.255Z",
+   "sources": [
+    {
+     "outlet": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQekJQcTJaSnlNMjBocVhpTGRlVmxTTHl5Wm1nc3djckJIVHNheEVqampZVzBwLWUxZnA4SVlGVjRXNUFnV1hVNFZ0dlJzQlZFV2IwMkJkVGxwSnZ6WGE3Q0E4dzM0aWd5SFRsTHBGY051d0g3Zjd6WXBtWHktbEZlMkI1MEExWkt5M0lwUXRVSmJOazhoRlBJdVd1OVFQbVQyTGIzVE9CZ3V2cmZsOTI4V0ZKOFl1RTVZNnRLU0NmM1JVcy1mcmJtaUltWDQzMklTbkVEYkFKRnpZZnNQOVE2b002bmNEQzN0Q3JyYU5mU09BM2hVSGZic2Y4bnUySVdZTmQ5UV9YV3ZIb3otcDlDNA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "0975e25a989c491b",
    "type": "news",
    "player": "Greg Wilfred Joins",
@@ -6615,7 +6638,7 @@
    "player": "Chastan Brown",
    "position": "OL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Florida State offensive tackle Chastan Brown plans to enter the NCAA Transfer Portal",
    "url": "https://247sports.com/college/florida-state/article/florida-state-offensive-tackle-chastan-brown-plans-to-enter-the-ncaa-transfer-portal-294076027/",
    "outlet": "247sports.com",
@@ -6629,6 +6652,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/florida-state/article/florida-state-offensive-tackle-chastan-brown-plans-to-enter-the-ncaa-transfer-portal-294076027/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUGdPWUQ1THpkdWp0TnM1MmFoVnRrNk1IdHEyelZ4cWpwcnlGcDJ2ek0yVUtJaEFfWTd0cmFXLVlMOHVMb2FudmRnRkd4M25kS2ZXbm5KdEoya2ZFZ05MaktpajlzRTVLNE9vdXA1MVNiRW5LNm9OMGthaG9rak5uSTdXSjdGcnhJd2RvaXVJTXZ1MDNIVmxWN3R1dVMzTEdzMzNHV015bG9rdUlrc2ZsQzJHRDljbElGRndYdzlqb2ViXzFDeXJsMXdjaFl1dURQcVFTTnB6WWsyOElzMnJfbg?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -18644,29 +18672,6 @@
      "outlet": "podcasts.apple.com",
      "url": "https://podcasts.apple.com/us/podcast/bonus-with-no-bowl-whats-next-for-ohio-state-football/id1635745525?i=1000805874168",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "baf49f7f9b3db5b7",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "https://luxxbuzz.pp.ua/p/5282cdbf-f16f-32b3-8c93-41548fb28773",
-   "url": "https://bsky.app/profile/luxxbuzz.bsky.social/post/3n3wipvxsax2b",
-   "outlet": "@luxxbuzz.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T14:18:45.872Z",
-   "first_seen_at": "2026-12-05T14:26:32.290Z",
-   "sources": [
-    {
-     "outlet": "@luxxbuzz.bsky.social",
-     "url": "https://bsky.app/profile/luxxbuzz.bsky.social/post/3n3wipvxsax2b",
-     "source": "Bluesky"
     }
    ]
   }
