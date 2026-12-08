@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "4118aa7178cd4906",
+   "type": "news",
+   "player": "Aidan Chiles",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Latest transfer portal update, report on former MSU QB Aidan Chiles",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXpYMms0dVA0bnpYek43WEU4STByNHZoUnItSld4bzFyaWc4dXJaNHcxUEFvTlg1QlQ5ZDEtcEN1QlpOXy04eGtESjFFQzNjY202ODF0QUtjZVFpcDJhNDNEdVBCTnlQV2p3aTJPSjd1Mi0zOEc1SGpOaWZReU1wWWRQN3FLOEctMmpZTjlKWUNwRzhHSHoyRHVXVm9JX0dCZ3J5RQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T01:55:00.000Z",
+   "first_seen_at": "2026-12-08T09:19:13.132Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXpYMms0dVA0bnpYek43WEU4STByNHZoUnItSld4bzFyaWc4dXJaNHcxUEFvTlg1QlQ5ZDEtcEN1QlpOXy04eGtESjFFQzNjY202ODF0QUtjZVFpcDJhNDNEdVBCTnlQV2p3aTJPSjd1Mi0zOEc1SGpOaWZReU1wWWRQN3FLOEctMmpZTjlKWUNwRzhHSHoyRHVXVm9JX0dCZ3J5RQ?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5075805",
+    "name": "Aidan Chiles",
+    "team": "Northwestern Wildcats",
+    "team_short": "Northwestern",
+    "abbr": "NU",
+    "color": "#492f92",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
+    "pos": "QB",
+    "jersey": "0",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5075805.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5075805/aidan-chiles"
+   }
+  },
+  {
    "key": "a7b7b3c3089d0b8b",
    "type": "entered",
    "player": "Jackson Kollock",
@@ -18840,43 +18877,6 @@
     "jersey": "20",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265325.png",
     "url": "https://www.espn.com/college-football/player/_/id/5265325/jevon-edwards"
-   }
-  },
-  {
-   "key": "5b330a1caa97a78f",
-   "type": "entered",
-   "player": "Dana Greenhow",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Dana Greenhow (Purdue) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Purdue",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5268016",
-    "name": "Dana Greenhow",
-    "team": "Purdue Boilermakers",
-    "team_short": "Purdue",
-    "abbr": "PUR",
-    "color": "#ceb888",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-    "pos": "DB",
-    "jersey": "28",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5268016.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5268016/dana-greenhow"
    }
   }
  ]
