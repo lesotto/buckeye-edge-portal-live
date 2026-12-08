@@ -1,12 +1,35 @@
 {
  "events": [
   {
+   "key": "693b50d5e517bbfa",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Portal priorities: MSU’s path to building a more competitive roster",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVJ2QTlfeHhZMGQtUFJycVlTMzVBRG1FaWNhSmdkVUowb1JyUERxd1hBME1fS2VmYk5VRDZxdEZBdlE5emNPTHJWTksxNW1sMlU2ODJiRDRDLTZJeHFKM1QtejVaOEdmak9FX0luQU9rajhMZDFvY1lGWWVzVmpCMHQyZ0VJX21JMFVmbVYtSlptOEY4MVBQMjJXS25GY0xWM3V6MXVnNA?oc=5",
+   "outlet": "The State News",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T18:01:54.000Z",
+   "first_seen_at": "2026-12-08T18:29:47.853Z",
+   "sources": [
+    {
+     "outlet": "The State News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVJ2QTlfeHhZMGQtUFJycVlTMzVBRG1FaWNhSmdkVUowb1JyUERxd1hBME1fS2VmYk5VRDZxdEZBdlE5emNPTHJWTksxNW1sMlU2ODJiRDRDLTZJeHFKM1QtejVaOEdmak9FX0luQU9rajhMZDFvY1lGWWVzVmpCMHQyZ0VJX21JMFVmbVYtSlptOEY4MVBQMjJXS25GY0xWM3V6MXVnNA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "cd118cce2f11fdbd",
    "type": "news",
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State football just had a 2026 starter make it clear he’s going to the transfer portal once it opens",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGg1ZFhKQW02N3duZW5NT1pwTy1qZlh5T0dhaU5tSDJPVVNNQy1MMWNVWkZsZE1XU2lHQ25wNEN0R1RFWng3SG5zeFdYSDZsal9xM0o3aF9PU0pJYi00bTF4a1lvN0ZxSEVHdnptNVk0NEpXaUxTdzZrSi1pQjV2SkNNRmMxLUJZYTQzdEVlNGRTUEZ4SUZ0cUxCcjd2eG5hUk1qd01idXBpSV9OajdSb19LTk84T1c1QkpZX0NNeUJWUGd0XzBUZVE3OVN4T1dTZ01XMzhZRTF5YlVUWVp0b3hqMFM1YXdPcFhwdU4zVTNLTHdCN2dxNkxONDJpWU0?oc=5",
    "outlet": "A to Z Sports",
@@ -20,6 +43,11 @@
      "outlet": "A to Z Sports",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGg1ZFhKQW02N3duZW5NT1pwTy1qZlh5T0dhaU5tSDJPVVNNQy1MMWNVWkZsZE1XU2lHQ25wNEN0R1RFWng3SG5zeFdYSDZsal9xM0o3aF9PU0pJYi00bTF4a1lvN0ZxSEVHdnptNVk0NEpXaUxTdzZrSi1pQjV2SkNNRmMxLUJZYTQzdEVlNGRTUEZ4SUZ0cUxCcjd2eG5hUk1qd01idXBpSV9OajdSb19LTk84T1c1QkpZX0NNeUJWUGd0XzBUZVE3OVN4T1dTZ01XMzhZRTF5YlVUWVp0b3hqMFM1YXdPcFhwdU4zVTNLTHdCN2dxNkxONDJpWU0?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "atozsports.com",
+     "url": "https://atozsports.com/college-football/ohio-state-buckeyes-news/ohio-state-football-just-had-a-2026-starter-make-it-clear-hes-going-to-the-transfer-portal-once-it-opens/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -241,6 +269,16 @@
      "outlet": "Wisevoter",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRVBKSnV1UVZ6Q0hzTnEwS01MYVRUVW1KemR3T3lPSUhfendiXzNyTzRkS0RURS16Q1oyM2FnWE5YSmFycU03TUV3NXFOUzRkaTMzZk5CTS05WmF6d0lScHl4bWY1MW0xV19OVldwVk53NzZENG9FdnUwRHlFd0N3dmVDdjBfa2Nyb1kySVFHOVRVQQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdTd6cW02TFJZSVdiSkwyVTBJd0RLODVHWEdlRC1CcHVHZV9iYkVnUkpaRWVfUHY1dDNpTnVXZ3RnZ3RTVFBReGppV1ZJWmFFQTlSNnU1dWVrZHRqTmVnMFRVWDFpeDBnNEJ6T3FmVWlKQTJRbk9rUjlub3R5Qzg1Q1pGbm03TWxHb0FwREVhTjNPZXRJdzRTcGgyQXZnLWVsbTRUYnVqZjZqLWVuODFQbWZQSi1wY0RKWlpF?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-dt-john-walker-173616070.html",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18684,29 +18722,6 @@
     {
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd3lZNmJnNVJ1ZmNaeUhBY05sbGRDS3VYdDJFVUVwbGdKN0lxclJPZzJOYnd4cS05QWN4QS1qaWl2T1ZJRkJ3eTlFMUg0N2VVcVBOSjFUYlhWZExTR29PSXN6RE9PaHVkRFJpMDNFQ0hUeXlUSlFob1hQYThsbHdLSWZ0aVJfUk04dFQ0RnFGU3I5OWJqSVRvRjlidS1fZVJpVDktWGltdVJYMDEzcGtPS2VKb18tTmdHRXQtaV9DNTZuYlQwUURnMXYwTEpDQQ?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "78523854fd265424",
-   "type": "rumor",
-   "player": "Mason Posa Stays",
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Mason Posa Stays at Wisconsin as Badgers Eye Transfer Portal Targets",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFV0k5R05kUnplRkdVZmI1cEpWRkxJYXVJTHEyTVhpamhYMENHQXo0LWYxNktQMXIycGozMlJxbGZWY1RKbjE5c0RHWi1ORmM?oc=5",
-   "outlet": "懂球帝",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T13:51:00.000Z",
-   "first_seen_at": "2026-12-05T15:46:32.299Z",
-   "sources": [
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFV0k5R05kUnplRkdVZmI1cEpWRkxJYXVJTHEyTVhpamhYMENHQXo0LWYxNktQMXIycGozMlJxbGZWY1RKbjE5c0RHWi1ORmM?oc=5",
      "source": "Google News"
     }
    ]
