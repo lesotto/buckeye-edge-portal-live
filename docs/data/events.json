@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "2d6d4523a0491758",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Three Positions K-State Should Target in the Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckhDTG85NDFxdGJIaWlHS1pTbVZZX01SQzRRcGdET2o1N1Bha3lkZExzQmQyN0ZzQ3JQanFFc1d2dEdxeU5zdWRKMjR3cUpVWkdXNUNpYVBRZWN5MXczNXF3UkQwZDFZc2FVSG90RldicVZwdlN3Ty00Y0VMRDlzbmx3eGJvclFKOGsxZmdmS2E5WXYzc1Y3Ym5WNWFLWjFkQl9xcHU2RXQyY1l3a0Z3cnUxeGVfRnVqV2xF?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T18:38:48.000Z",
+   "first_seen_at": "2026-12-08T18:59:48.046Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckhDTG85NDFxdGJIaWlHS1pTbVZZX01SQzRRcGdET2o1N1Bha3lkZExzQmQyN0ZzQ3JQanFFc1d2dEdxeU5zdWRKMjR3cUpVWkdXNUNpYVBRZWN5MXczNXF3UkQwZDFZc2FVSG90RldicVZwdlN3Ty00Y0VMRDlzbmx3eGJvclFKOGsxZmdmS2E5WXYzc1Y3Ym5WNWFLWjFkQl9xcHU2RXQyY1l3a0Z3cnUxeGVfRnVqV2xF?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "2d20b380f4426261",
    "type": "entered",
    "player": "Catcher Carlie Muhlbach",
@@ -428,6 +451,16 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2RMamZyVWVJVHk1Nzh0T2FOSDNob3NUWUo2U2dNalNFbV85bzZRa3FYYUpKeTZvZzlMUzZLMEF3RUNEQ0RYazlpb0F3Q1FLYXJKZ3daczRsREJMZDhUUmdaTEdOX2J2dW40UTVwakVNdHE2b1o2VUM5NVNSeGhhMWR0ajFCRzZ4UDBCTjZPRlBSYjFhaEE?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "elevenwarriors.com",
+     "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166169/ohio-state-dt-john-walker-entering-transfer-portal-after-one-season-in-columbus",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "scarletandgame.com",
+     "url": "https://scarletandgame.com/ohio-state-loses-defensive-lineman-john-walker-after-just-one-year",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -594,7 +627,7 @@
    "player": "Power Four",
    "position": null,
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Transfer portal call-ups? These 10 QBs are ready to make Power Four jumps",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjBTR3NLMW90eDhidV9XWWNlSDlqUkJZU0p0a1RPS3JheE9HU3dUcUw0a2dQdjRsRGp4SlpXTnRPbEVCT0VCMlRWZWd1NTBHVFgtLVVFdzFPc2lCdjVjTUxuSnNESno5cXNDVTE3SzBUdUtRZ2VURmJoakRPcDB3b1pJbmdaNkNVbG1mZEo4Sl9ZQQ?oc=5",
    "outlet": "247Sports",
@@ -608,6 +641,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjBTR3NLMW90eDhidV9XWWNlSDlqUkJZU0p0a1RPS3JheE9HU3dUcUw0a2dQdjRsRGp4SlpXTnRPbEVCT0VCMlRWZWd1NTBHVFgtLVVFdzFPc2lCdjVjTUxuSnNESno5cXNDVTE3SzBUdUtRZ2VURmJoakRPcDB3b1pJbmdaNkNVbG1mZEo4Sl9ZQQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/south-florida/longformarticle/transfer-portal-10-qbs-power-four-jumps-294066454/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18702,29 +18740,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146824.png",
     "url": "https://www.espn.com/college-football/player/_/id/5146824/tavien-st-clair"
    }
-  },
-  {
-   "key": "127813840c1f83ea",
-   "type": "news",
-   "player": "Leslie Woodson",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Four star EDGE rusher Leslie Woodson flips from Iowa State to Boston College",
-   "url": "https://247sports.com/college/boston-college/Article/four-star-edge-rusher-leslie-woodson-flips-from-iowa-state-to-boston-college-293759959/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T18:06:32.075Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/boston-college/Article/four-star-edge-rusher-leslie-woodson-flips-from-iowa-state-to-boston-college-293759959/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
