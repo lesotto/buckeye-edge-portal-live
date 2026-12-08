@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "c6b8b411002da067",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "2027 Oregon Football Transfer Portal Tracker: Latest news, rumors, commitments and departures",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcWFFZ2hjYVduaF9VTUhabk9fRDdsQWt5UlRtMHBJTW9mZlZUV05nVTBTdDQ0NzhEZlNRV0ViNlItb0ZxZmpZS19NUHRZa0FiSWplczVXV09ERkFNM1p3ZzBzOEg3R0puVjJHeXFUVGRTaUtQM1NBYUFxdTZIZmNjRXBJelhRQklBYTE3UTdkZEgzeWxLQlFlN0tTbThNdmlpNXRvcnlhdTBvbmVrcFluSXRZcHlPb2hJTnF3QVNlaDFzam5fdnFtdjBOSVdYeXRXRklqUXNLbWZUbnMwZXl2Vk9tbWhKNHlyRGc?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T23:28:12.000Z",
+   "first_seen_at": "2026-12-08T23:40:08.350Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcWFFZ2hjYVduaF9VTUhabk9fRDdsQWt5UlRtMHBJTW9mZlZUV05nVTBTdDQ0NzhEZlNRV0ViNlItb0ZxZmpZS19NUHRZa0FiSWplczVXV09ERkFNM1p3ZzBzOEg3R0puVjJHeXFUVGRTaUtQM1NBYUFxdTZIZmNjRXBJelhRQklBYTE3UTdkZEgzeWxLQlFlN0tTbThNdmlpNXRvcnlhdTBvbmVrcFluSXRZcHlPb2hJTnF3QVNlaDFzam5fdnFtdjBOSVdYeXRXRklqUXNLbWZUbnMwZXl2Vk9tbWhKNHlyRGc?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c2eb9c12d372d567",
+   "type": "news",
+   "player": "Floyd Boucard",
+   "position": "DL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC Football 2026 Transfer Portal Departure Live Tracker: DL Floyd Boucard",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ3NzNzhTeElJaGtVNXJQbUNmRXZlNVFFSDNqNW15dmI2bW4tVFVrRHhHbzJjZlFIcEZvaVhhMFdSQWJQcXVtakgtRkhOOFM0Snk0VVZubXljQnJURGZjRnpqYkpNU1hBNm05c2lmbE56V1lreHJtZmlheExnVEJKS1pyU2dxX2t6eUR5VzljbmN5blQ4MndvWDdGaGxyZWI2WFlLNkFTX3lveGxNNHl4RGI3MERUbFFLMUpwa1dwRENuNmU3cHVDQk9NUGRybTA1c1g1RnBvZV93Z1o0OFAxb1hsNk04ZWVDS2pkag?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T22:18:39.000Z",
+   "first_seen_at": "2026-12-08T23:40:08.350Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ3NzNzhTeElJaGtVNXJQbUNmRXZlNVFFSDNqNW15dmI2bW4tVFVrRHhHbzJjZlFIcEZvaVhhMFdSQWJQcXVtakgtRkhOOFM0Snk0VVZubXljQnJURGZjRnpqYkpNU1hBNm05c2lmbE56V1lreHJtZmlheExnVEJKS1pyU2dxX2t6eUR5VzljbmN5blQ4MndvWDdGaGxyZWI2WFlLNkFTX3lveGxNNHl4RGI3MERUbFFLMUpwa1dwRENuNmU3cHVDQk9NUGRybTA1c1g1RnBvZV93Z1o0OFAxb1hsNk04ZWVDS2pkag?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5203712",
+    "name": "Floyd Boucard",
+    "team": "USC Trojans",
+    "team_short": "USC",
+    "abbr": "USC",
+    "color": "#9d2235",
+    "alt": "#ffc72c",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "pos": "DT",
+    "jersey": "88",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5203712.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5203712/floyd-boucard"
+   }
+  },
+  {
+   "key": "197a5d287c7f07e9",
+   "type": "entered",
+   "player": null,
+   "position": "OL",
+   "osu": false,
+   "confidence": "reported",
+   "title": "USC defensive tackle announces intention to enter transfer portal",
+   "url": "https://247sports.com/college/usc/article/usc-defensive-tackle-floyd-boucard-announces-intention-to-enter-transfer-portal-294123117/",
+   "outlet": "247sports.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T23:40:08.350Z",
+   "sources": [
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/usc/article/usc-defensive-tackle-floyd-boucard-announces-intention-to-enter-transfer-portal-294123117/",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "632ff4af9a55c72d",
    "type": "rumor",
    "player": null,
@@ -29,7 +112,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State football transfer portal tracker: Who's coming and going for 2027",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1R2NTF3VXJtTWZGWnczZkhIb0dTV0FGQjVfcFlqMGJDOTBhMnVDVmREdVVDYTZoNkl2eXdHNnNKY1BSdm91WW1qQ25uUmxfblhMU0NwRXVSdi1OTmk5NHRXMWpwV0dqRmxZNGo0MnkzcW5ONmtiMk1PTFA1U1ZIVWdqV2hCdWRyWHBmRDkyVzVWN05mVEdVRFNhMThFOEh5bUpZTWJpZDRnaUphU3FEXzh5UVhNZXZKTkVlVlVsU1BLMTZ0dWc?oc=5",
    "outlet": "The Columbus Dispatch",
@@ -42,6 +125,11 @@
     {
      "outlet": "The Columbus Dispatch",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1R2NTF3VXJtTWZGWnczZkhIb0dTV0FGQjVfcFlqMGJDOTBhMnVDVmREdVVDYTZoNkl2eXdHNnNKY1BSdm91WW1qQ25uUmxfblhMU0NwRXVSdi1OTmk5NHRXMWpwV0dqRmxZNGo0MnkzcW5ONmtiMk1PTFA1U1ZIVWdqV2hCdWRyWHBmRDkyVzVWN05mVEdVRFNhMThFOEh5bUpZTWJpZDRnaUphU3FEXzh5UVhNZXZKTkVlVlVsU1BLMTZ0dWc?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQUVoZVF5a0VCQ3FJWjNiTlFmdmRrMnd4R01WYzFnMW5EN0lETFdRMzIxMzY2RmVBazJLRWtEUWdrUUhJV1FXUWMzMmpLUjl1Q19LQkY0amJkcDhLdTdMVHJQZUpRZTkxNW5ETXVtQlotYTJ2Rkp6NjRMREdxTXA1aUFhNTNKXzBFdnhXYVUySGhxMndYUmZOaHJScWZUVEdfMldV?oc=5",
      "source": "Google News"
     }
    ]
@@ -1209,6 +1297,11 @@
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNjlud0FYQW4xUnVPOWh2OXRtU184cTJMdWNlcHR5UWM3aWNhTWhMM3pWTjFoVWdXWHFzMmk4OFRqRFo2Y0VDNWxZUG9aaHV4bm5kdDA5ZHY1QU9LbFVkU3Z0d2NHNE1TX0RRUmZVZE11MzhoX1otamV1T2IyenB6XzR3ZVBmLTg5djBfRGNzTTQ2a0pfNmE2aHRRYw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-gets-more-transfer-194853725.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18645,95 +18738,6 @@
      "outlet": "roundtable.io",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVHdYWmRBWWh3U01DZHFKYnhYYjVncmZ3Vm1SSDc3dllHb0lESFR6WkNUa3JUNU9OSU05UmhoLVBUZTdvenpDSFBCcHlvdjlERVBXQWtCQ3VrWkEyV2ZLM0lhR3J5cVRaSjVjQ1RtQlNUbGI0NzJobUdRVU5JYXFPR211MGJJOFJHamlEODBYR0Y0S2l0SFBXYVRlenNKTi1ZOS1LazZnNmNDQjB3eVdHSG1EWmczSG1sX1BwVFRGcGJYeTAyVkdYWjFCQzRGVTFVREE?oc=5",
      "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "9975f6d144dbcd09",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Nebraska Football 2027 Transfer Portal Tracker",
-   "url": "https://www.wowt.com/2026/12/06/nebraska-football-2027-transfer-portal-tracker/",
-   "outlet": "wowt.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T00:00:00.000Z",
-   "first_seen_at": "2026-12-06T05:27:02.352Z",
-   "sources": [
-    {
-     "outlet": "wowt.com",
-     "url": "https://www.wowt.com/2026/12/06/nebraska-football-2027-transfer-portal-tracker/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "1011now.com",
-     "url": "https://www.1011now.com/2026/12/06/nebraska-football-2027-transfer-portal-tracker/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "ksnblocal4.com",
-     "url": "https://www.ksnblocal4.com/2026/12/06/nebraska-football-2027-transfer-portal-tracker/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "knopnews2.com",
-     "url": "https://www.knopnews2.com/2026/12/06/nebraska-football-2027-transfer-portal-tracker/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "WOWT",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNW5mVVI4THBxVWlVcWpNTUt3d1BJWU5adC1YRDNPcmlmNE1zMFpMMnVNV05TdlVBMTJ2ZEVLa2pOcmdUVjdHQzdNUG9NRkhVREFDbUp2V3k5TFVuUC1OZFVEMTlsd2hnOHNleVlzTEVVQ2tQRldSbXNZYUZxQlo1enFDQ3AxUdIBmgFBVV95cUxPSVNXZFRwU2VsV0dvd2xQUkJoaG9tdkJDNE1EOGEycmxiaGJtQXMwcEd1cGItUW0xTFh1VmhyeGYwTjMtN2NydGFHUjhiWE1mSmx1UTdkTUlhRTBYN2JGUU5OVFloTXpMRE5VREZlZ3RYVkNPVWxZRHU1NVFVa2Vhc0dXNDhTWGRJeWlWTUpIbGllOHpfUHY0aVBn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "418c60d078860a58",
-   "type": "visiting",
-   "player": null,
-   "position": null,
-   "osu": true,
-   "confidence": "reported",
-   "title": "Ohio State looks to build on upset win as Maryland visits",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTVPX0tPVVhLeXA4ZDAxVXJFSUpaZzZkSWVRX3RpemRHMlN1TW5HdjU5cFNPa05JQTZra0t4d0RxNDFvYS1SbmRhMjhnVGttX3hqQTRSd0M3eFRqTHpzU1NleUl4czJJcHZncnBRUDlzSHRTTFkxa0FKZ2x3RWdoUHZCQWprY2pVV0VlOVYtMlRnRGZUX1VjR2hCYWF2UFlTeDhGc183S2oxTGFN?oc=5",
-   "outlet": "CBS Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T04:50:00.000Z",
-   "first_seen_at": "2026-12-06T05:07:02.525Z",
-   "sources": [
-    {
-     "outlet": "CBS Sports",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTVPX0tPVVhLeXA4ZDAxVXJFSUpaZzZkSWVRX3RpemRHMlN1TW5HdjU5cFNPa05JQTZra0t4d0RxNDFvYS1SbmRhMjhnVGttX3hqQTRSd0M3eFRqTHpzU1NleUl4czJJcHZncnBRUDlzSHRTTFkxa0FKZ2x3RWdoUHZCQWprY2pVV0VlOVYtMlRnRGZUX1VjR2hCYWF2UFlTeDhGc183S2oxTGFN?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "897e59fbe641c1b7",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Projecting the final College Football Playoff field",
-   "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
-   "outlet": "ESPN",
-   "source": "ESPN News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-06T04:33:17.000Z",
-   "first_seen_at": "2026-12-06T04:37:02.694Z",
-   "sources": [
-    {
-     "outlet": "ESPN",
-     "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
-     "source": "ESPN News"
     }
    ]
   }
