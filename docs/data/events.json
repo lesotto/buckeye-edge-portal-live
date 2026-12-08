@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "ff493dd8b43e6604",
+   "type": "news",
+   "player": "Tech Malachi Hosley",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Georgia Tech's Malachi Hosley Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkJKM01yc1hyNDUxX3FhZkVKUzBPU09fSnJtdklSQ1haOG5uLWdWUXEyYjU2TXh6RU00M1dRNkJ1bGtkTm80cUJQQjF3bGV2VzRVOUJvSlVxVXo2N096WXpCUEZmcEw0YlIzWDgxaGRFRDZuVENNMEVNNFk4OGJLS0Z6aDlzTEM0NFNQR1ZB?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:54:00.000Z",
+   "first_seen_at": "2026-12-08T02:58:56.503Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdkJKM01yc1hyNDUxX3FhZkVKUzBPU09fSnJtdklSQ1haOG5uLWdWUXEyYjU2TXh6RU00M1dRNkJ1bGtkTm80cUJQQjF3bGV2VzRVOUJvSlVxVXo2N096WXpCUEZmcEw0YlIzWDgxaGRFRDZuVENNMEVNNFk4OGJLS0Z6aDlzTEM0NFNQR1ZB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "beefe0eff68d4503",
    "type": "news",
    "player": "Alleigh Dutton",
@@ -2617,7 +2640,7 @@
    "player": "Amid Kalen",
    "position": "QB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Alabama QB Suddenly Enters Transfer Portal Amid Kalen DeBoer Michigan Rumors",
    "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-qb-suddenly-enters-transfer-portal-amid-kalen-deboer-michigan-rumors/",
    "outlet": "heavy.com",
@@ -2630,6 +2653,11 @@
     {
      "outlet": "heavy.com",
      "url": "https://heavy.com/sports/college-football/alabama-crimson-tide/alabama-qb-suddenly-enters-transfer-portal-amid-kalen-deboer-michigan-rumors/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "yahoo.com",
+     "url": "https://www.yahoo.com/sports/college-football/articles/alabama-qb-suddenly-enters-transfer-234034946.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18454,29 +18482,6 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXE1TnEzcnpidGxjOFFNX0J5MkgwUWE1LUNoSDBzX3htS0xkVUZmOGt2TFExVkp1OURMSnFGdGhnSVJJRldURUxIdU9icVdadjNzZWJPM293VEJfM0FOaUtTXzNCcDhBeDZaUG5zYW9pWnZWNTlpa21HeUpfd09LY3c5NGV5clpxWVZRVGFmZmFwOGUtNVFvQTBqbHJiVmRWS3c?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "fdcbc222a30d95ca",
-   "type": "news",
-   "player": "Fear Aidan",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Should Northwestern Fear Aidan Chiles Transfer?",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWRmMU5QczJTLUg2UzdKSjY2c1VsQmkxdXllWjBUenpVX1hLSmNwR2stVmRsSFdzSUZ1SnJJQTZpOXpwRFNnYUtKTFhIZ2ZCbW9xOTdrTWFaZ1NOOHJZa2N0cDVwTm1Gbm9iR2hNY2Vub2VfaGZPZ3c3Ulc1dmg0aVFEQVFnejVUZm5aWl9GOHV0ZXE0MXZPTjhsUFdKZ3pxdGs3Xw?oc=5",
-   "outlet": "roundtable.io",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T21:01:37.000Z",
-   "first_seen_at": "2026-12-05T00:35:41.065Z",
-   "sources": [
-    {
-     "outlet": "roundtable.io",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWRmMU5QczJTLUg2UzdKSjY2c1VsQmkxdXllWjBUenpVX1hLSmNwR2stVmRsSFdzSUZ1SnJJQTZpOXpwRFNnYUtKTFhIZ2ZCbW9xOTdrTWFaZ1NOOHJZa2N0cDVwTm1Gbm9iR2hNY2Vub2VfaGZPZ3c3Ulc1dmg0aVFEQVFnejVUZm5aWl9GOHV0ZXE0MXZPTjhsUFdKZ3pxdGs3Xw?oc=5",
      "source": "Google News"
     }
    ]
