@@ -1,6 +1,89 @@
 {
  "events": [
   {
+   "key": "feed17a457a2e28e",
+   "type": "news",
+   "player": "Noah Tishendorf",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Freshman EDGE Noah Tishendorf to Search for New Home in Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXy1Pd2d1bnctSjVsam5yUEZoSUMtYWNWZU16WDZXV2V4TUtIWmgtRXc4X0hLYkl5NnhidnNrTXRlbTdRWWdwUU1Rd0YxUjVzOWNuNHpQdGFhZmdBUFcyZDliMWFaZHR0azEwNGNyTlVZQjhHalcxb3RXYmZGUC1YUUlRUmhUaVlHVTYzV1drYUdQd3pfMFlJOWotN0NxVTFJMkxSQjN1R3pNMjV2emZNZzh6enc4VXZTWEVYUA?oc=5",
+   "outlet": "Sports Illustrated",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T12:27:38.000Z",
+   "first_seen_at": "2026-12-08T12:29:31.014Z",
+   "sources": [
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXy1Pd2d1bnctSjVsam5yUEZoSUMtYWNWZU16WDZXV2V4TUtIWmgtRXc4X0hLYkl5NnhidnNrTXRlbTdRWWdwUU1Rd0YxUjVzOWNuNHpQdGFhZmdBUFcyZDliMWFaZHR0azEwNGNyTlVZQjhHalcxb3RXYmZGUC1YUUlRUmhUaVlHVTYzV1drYUdQd3pfMFlJOWotN0NxVTFJMkxSQjN1R3pNMjV2emZNZzh6enc4VXZTWEVYUA?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5273822",
+    "name": "Noah Tishendorf",
+    "team": "West Virginia Mountaineers",
+    "team_short": "West Virginia",
+    "abbr": "WVU",
+    "color": "#eaaa00",
+    "alt": "#002855",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "pos": "DL",
+    "jersey": "41",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5273822.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5273822/noah-tishendorf"
+   }
+  },
+  {
+   "key": "46023e4ae457eaa6",
+   "type": "committed",
+   "player": "Dabo Swinney Defends",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Dabo Swinney Defends Bowl Commitment Ahead of Pop-Tarts Bowl",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVhWcFRsNW5lM2NCYWpPaTBDdUtKWlVlYWtPWHF2eUhZX2NsRm5sRE1qSkVkVDdMQXVNbUNjNGQ0SFhMMmFpMElIa2daZ29WWTRFRVJYdDJYZzRGdXBYMUhYM3dUcmJYb3J3WjU1R2pnR1VhLTZSUWJSVFd5WERpNVN1RGU4elcxdldtTzdLZzYyQ0pRTUQzNU5seS11Y1RNWDdUeXNMczRfR3NFQkUwN0VMb1lpRVN5a2c?oc=5",
+   "outlet": "Heavy.com",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T12:14:21.000Z",
+   "first_seen_at": "2026-12-08T12:29:31.014Z",
+   "sources": [
+    {
+     "outlet": "Heavy.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYVhWcFRsNW5lM2NCYWpPaTBDdUtKWlVlYWtPWHF2eUhZX2NsRm5sRE1qSkVkVDdMQXVNbUNjNGQ0SFhMMmFpMElIa2daZ29WWTRFRVJYdDJYZzRGdXBYMUhYM3dUcmJYb3J3WjU1R2pnR1VhLTZSUWJSVFd5WERpNVN1RGU4elcxdldtTzdLZzYyQ0pRTUQzNU5seS11Y1RNWDdUeXNMczRfR3NFQkUwN0VMb1lpRVN5a2c?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "c43948b6b784916e",
+   "type": "entered",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Boston College Football: Former 4-Star QB To Enter Transfer Portal",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjk3YnNVbnMtZE9zYVlMMWNIRnFueHdrWmljbHI2SjFjNExleVU4Sms5UTZQZTBEUmxQYllaMG9oamlsN1dPa21fVDhKQXNnZUcwS0Z2MUgxeVpaSnlXOG90cHNxS2FaYUprczZRblJZRkcxTDBRenN2V0FlRHdPamZuY0JCWkNIbG1IZkY2ekgxaDE0ZXViRTc4TnQzbG1fdmdrZGI0bkZpSHI0R29UbUtrUDRCN0ZIUTkxcW1XMjd5eWJB?oc=5",
+   "outlet": "BC Interruption",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T12:00:00.000Z",
+   "first_seen_at": "2026-12-08T12:29:31.014Z",
+   "sources": [
+    {
+     "outlet": "BC Interruption",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjk3YnNVbnMtZE9zYVlMMWNIRnFueHdrWmljbHI2SjFjNExleVU4Sms5UTZQZTBEUmxQYllaMG9oamlsN1dPa21fVDhKQXNnZUcwS0Z2MUgxeVpaSnlXOG90cHNxS2FaYUprczZRblJZRkcxTDBRenN2V0FlRHdPamZuY0JCWkNIbG1IZkY2ekgxaDE0ZXViRTc4TnQzbG1fdmdrZGI0bkZpSHI0R29UbUtrUDRCN0ZIUTkxcW1XMjd5eWJB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "8b947bc76982825b",
    "type": "visiting",
    "player": "Signing Day-Monday",
@@ -18671,117 +18754,6 @@
     "jersey": "99",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265477.png",
     "url": "https://www.espn.com/college-football/player/_/id/5265477/jaylen-doss"
-   }
-  },
-  {
-   "key": "d6095eb970c3ab19",
-   "type": "entered",
-   "player": "Kadin Semonza",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Kadin Semonza (Tulane) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Tulane",
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5091890",
-    "name": "Kadin Semonza",
-    "team": "Tulane Green Wave",
-    "team_short": "Tulane",
-    "abbr": "TULN",
-    "color": "#006747",
-    "alt": "#418fde",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
-    "pos": "QB",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5091890.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5091890/kadin-semonza"
-   }
-  },
-  {
-   "key": "45c4ae4f0d59a9eb",
-   "type": "entered",
-   "player": "Kylen Evans",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Kylen Evans (Texas State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas State",
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5149265",
-    "name": "Kylen Evans",
-    "team": "Texas State Bobcats",
-    "team_short": "Texas St",
-    "abbr": "TXST",
-    "color": "#501214",
-    "alt": "#6a5638",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-    "pos": "WR",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5149265.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5149265/kylen-evans"
-   }
-  },
-  {
-   "key": "51cc262f0028dcaf",
-   "type": "entered",
-   "player": "CJ Blocker",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB CJ Blocker (Colorado State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Colorado State",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5078214",
-    "name": "CJ Blocker",
-    "team": "Colorado State Rams",
-    "team_short": "Colorado St",
-    "abbr": "CSU",
-    "color": "#004c23",
-    "alt": "#c8c372",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
-    "pos": "CB",
-    "jersey": "17",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5078214.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5078214/cj-blocker"
    }
   }
  ]
