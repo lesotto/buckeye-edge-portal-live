@@ -1,6 +1,339 @@
 {
  "events": [
   {
+   "key": "b1e13aefa758b99d",
+   "type": "entered",
+   "player": "Marcus Stokes",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Marcus Stokes (Memphis) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Memphis",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5165807",
+    "name": "Marcus Stokes",
+    "team": "Memphis Tigers",
+    "team_short": "Memphis",
+    "abbr": "MEM",
+    "color": "#004991",
+    "alt": "#8e908f",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "pos": "QB",
+    "jersey": "2",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
+   }
+  },
+  {
+   "key": "4cd6726fd68b4f77",
+   "type": "entered",
+   "player": "David McComb",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB David McComb (Miami (OH)) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Miami (OH)",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141549",
+    "name": "David McComb",
+    "team": "Miami (OH) RedHawks",
+    "team_short": "Miami OH",
+    "abbr": "M-OH",
+    "color": "#c41230",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+    "pos": "QB",
+    "jersey": "16",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141549.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141549/david-mccomb"
+   }
+  },
+  {
+   "key": "8880217630e23720",
+   "type": "entered",
+   "player": "Terrance Love",
+   "position": "S",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "S Terrance Love (Mississippi State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Mississippi State",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870902",
+    "name": "Terrance Love",
+    "team": "Mississippi State Bulldogs",
+    "team_short": "Mississippi St",
+    "abbr": "MSST",
+    "color": "#5d1725",
+    "alt": "#c1c6c8",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+    "pos": "S",
+    "jersey": "31",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870902.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870902/terrance-love"
+   }
+  },
+  {
+   "key": "8f315ff14870ddee",
+   "type": "entered",
+   "player": "JaReylan McCoy",
+   "position": "DL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "DL JaReylan McCoy (Florida) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Florida",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5159067",
+    "name": "JaReylan McCoy",
+    "team": "Florida Gators",
+    "team_short": "Florida",
+    "abbr": "FLA",
+    "color": "#0021a5",
+    "alt": "#fa4616",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "pos": "DL",
+    "jersey": "96",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5159067.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5159067/jareylan-mccoy"
+   }
+  },
+  {
+   "key": "2bd8407290ab7709",
+   "type": "entered",
+   "player": "Kenzy West",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Kenzy West (Houston) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Houston",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5248205",
+    "name": "Kenzy West",
+    "team": "Houston Cougars",
+    "team_short": "Houston",
+    "abbr": "HOU",
+    "color": "#c8102e",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "pos": "DB",
+    "jersey": "28",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5248205.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5248205/kenzy-west"
+   }
+  },
+  {
+   "key": "251ffc2b49f76a7e",
+   "type": "entered",
+   "player": "Amontrae Bradford",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "EDGE Amontrae Bradford (Georgia Tech) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Georgia Tech",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5146880",
+    "name": "Amontrae Bradford",
+    "team": "Georgia Tech Yellow Jackets",
+    "team_short": "Georgia Tech",
+    "abbr": "GT",
+    "color": "#b3a369",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "pos": "DE",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5146880.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5146880/amontrae-bradford"
+   }
+  },
+  {
+   "key": "a33fb9f5c504be26",
+   "type": "entered",
+   "player": "Darius Afalava",
+   "position": "OL",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "IOL Darius Afalava (Oklahoma) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Oklahoma",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141353",
+    "name": "Darius Afalava",
+    "team": "Oklahoma Sooners",
+    "team_short": "Oklahoma",
+    "abbr": "OU",
+    "color": "#990000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
+    "pos": "OL",
+    "jersey": "74",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141353.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141353/darius-afalava"
+   }
+  },
+  {
+   "key": "2e636bddadf1aff1",
+   "type": "entered",
+   "player": "Gracen Harris",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Gracen Harris (Mississippi State) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Mississippi State",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5141501",
+    "name": "Gracen Harris",
+    "team": "Mississippi State Bulldogs",
+    "team_short": "Mississippi St",
+    "abbr": "MSST",
+    "color": "#5d1725",
+    "alt": "#c1c6c8",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
+    "pos": "WR",
+    "jersey": "0",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141501.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5141501/gracen-harris"
+   }
+  },
+  {
+   "key": "d7d637a3a454db8a",
+   "type": "entered",
+   "player": "Isaac Wilson",
+   "position": "QB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "QB Isaac Wilson (Colorado) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Colorado",
+   "to": null,
+   "published_at": "2026-12-01T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T04:08:56.652Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5079771",
+    "name": "Isaac Wilson",
+    "team": "Colorado Buffaloes",
+    "team_short": "Colorado",
+    "abbr": "COLO",
+    "color": "#cfb87c",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/38.png",
+    "pos": "QB",
+    "jersey": "16",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079771.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5079771/isaac-wilson"
+   }
+  },
+  {
    "key": "b1f059df3fee7d8a",
    "type": "committed",
    "player": "OC Ryan Grubb",
@@ -1322,6 +1655,11 @@
     {
      "outlet": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPa2JnSmp1RFJNdjIwVXFaTWJPeUptVTNkVWY1NDROTk8zeEg0c3pLeDB3eDFaSGFaYWNfSmRVSUxuSTB6SGtHX2NBZF9LTTBRNlhXRU0zYXJpa3ItQW5leWs4WUhKLWVwaV9scmtUMm1kRmVqMExXbkJQZ2JfZDA4Rk56bUM2am4wbGlJQ05tb3UxT0ZHb2pxZ1N3VlBfU1dLQmxzNzVPX0RRdkJsX3dMQk96cnd4ZEprOVlMeG1Ic0czZ3h6SG9QZnRZbzZBeHUyOHZacWY3LUtLSlQtSDk1NlBXNDhucDhCUXd4R01FRW9Qb0hMQVpDQWVuNA?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yardbarker",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPX0ZCczFFUmRZM0xNTlJxZ2hWM3doNmUwdUlEU0pOQXhJS0NBNjlZQmM3bF9OSXRxWU5WV3M5Nk0tWTBJUFRTMzZDbVc4d3lOSHFIeFgzQmhoOXBkTWYyd2lUMzhSMXR0Qklsd1g5UHNyVm51cE5hR0FJZExqRW5HZUp6c1JQSzBuanVZUnI1OTQwUjctcEF0X29fMTlwS2N6M0p5N0dsNkMtR3lLMkVfYnN4Ql85a25EdFFGTTJrekZteFNXNGxxXzFmbW4tYmdPTjQ4SDc1clM4N1Rtb1lnZW9fWGdTYzAyZGw5OXpYOXBkZFFzeTlCSzg2anF6Zw?oc=5",
      "source": "Google News"
     }
    ]
@@ -3205,6 +3543,11 @@
     {
      "outlet": "si.com",
      "url": "https://www.si.com/college/wisconsin/football/former-wisconsin-wr-commit-enters-transfer-portal-could-the-badgers-be-interested",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/former-wisconsin-wr-commit-enters-210003191.html?fr=sycsrp_catchall",
      "source": "Perplexity Search"
     }
    ]
@@ -18138,325 +18481,6 @@
     "jersey": "14",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5147374.png",
     "url": "https://www.espn.com/college-football/player/_/id/5147374/andrew-brinson-iv"
-   }
-  },
-  {
-   "key": "ac65f51628f0d4f4",
-   "type": "entered",
-   "player": "TJ Peyton",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB TJ Peyton (East Tennessee State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "East Tennessee State",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5216698",
-    "name": "TJ Peyton",
-    "team": "East Tennessee State Buccaneers",
-    "team_short": "ETSU",
-    "abbr": "ETSU",
-    "color": "#002d61",
-    "alt": "#ffc423",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
-    "pos": "RB",
-    "jersey": "5",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5216698.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5216698/tj-peyton"
-   }
-  },
-  {
-   "key": "ecdc94d2ee9e7636",
-   "type": "entered",
-   "player": "Gensley Auguste",
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "DL Gensley Auguste (Delaware State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Delaware State",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4923034",
-    "name": "Gensley Auguste",
-    "team": "Delaware State Hornets",
-    "team_short": "Delaware St",
-    "abbr": "DSU",
-    "color": "#009cdb",
-    "alt": "#d51c28",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2169.png",
-    "pos": "DL",
-    "jersey": "94",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4923034.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4923034/gensley-auguste"
-   }
-  },
-  {
-   "key": "cfd0a7a214cfd7f3",
-   "type": "entered",
-   "player": "Davian Groce",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Davian Groce (Florida) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Florida",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5182334",
-    "name": "Davian Groce",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "WR",
-    "jersey": "18",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5182334.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5182334/davian-groce"
-   }
-  },
-  {
-   "key": "442ef4fd1ddd0ccd",
-   "type": "entered",
-   "player": "Tae Harris",
-   "position": "S",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "S Tae Harris (Georgia Tech) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Georgia Tech",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ]
-  },
-  {
-   "key": "aba355854203bffd",
-   "type": "entered",
-   "player": "Cameron Dyer",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Cameron Dyer (Arizona State) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Arizona State",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5215045",
-    "name": "Cameron Dyer",
-    "team": "Arizona State Sun Devils",
-    "team_short": "Arizona St",
-    "abbr": "ASU",
-    "color": "#ffc627",
-    "alt": "#8c1d40",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "pos": "QB",
-    "jersey": "13",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215045.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5215045/cameron-dyer"
-   }
-  },
-  {
-   "key": "7beed9e56f62c870",
-   "type": "entered",
-   "player": "Dijon Johnson",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Dijon Johnson (Florida) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Florida",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4899671",
-    "name": "Dijon Johnson",
-    "team": "Florida Gators",
-    "team_short": "Florida",
-    "abbr": "FLA",
-    "color": "#0021a5",
-    "alt": "#fa4616",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "pos": "CB",
-    "jersey": "27",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4899671.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4899671/dijon-johnson"
-   }
-  },
-  {
-   "key": "d0783f7627c7314e",
-   "type": "entered",
-   "player": "Hayward Howard Jr.",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Hayward Howard Jr. (Texas) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5274303",
-    "name": "Hayward Howard Jr.",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "DB",
-    "jersey": "21",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5274303.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5274303/hayward-howard-jr"
-   }
-  },
-  {
-   "key": "5145a55cf2418047",
-   "type": "entered",
-   "player": "Wardell Mack",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Wardell Mack (Texas) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Texas",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5079567",
-    "name": "Wardell Mack",
-    "team": "Texas Longhorns",
-    "team_short": "Texas",
-    "abbr": "TEX",
-    "color": "#af5c37",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "pos": "DB",
-    "jersey": "27",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079567.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5079567/wardell-mack"
-   }
-  },
-  {
-   "key": "0c60779710105b00",
-   "type": "entered",
-   "player": "Bryson Rodgers",
-   "position": "WR",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "WR Bryson Rodgers (South Florida) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "South Florida",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4870927",
-    "name": "Bryson Rodgers",
-    "team": "South Florida Bulls",
-    "team_short": "South Florida",
-    "abbr": "USF",
-    "color": "#006747",
-    "alt": "#cfc493",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
-    "pos": "WR",
-    "jersey": "1",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870927.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4870927/bryson-rodgers"
    }
   }
  ]
