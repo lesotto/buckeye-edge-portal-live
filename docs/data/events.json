@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "4306f52ea0590d4e",
+   "type": "entered",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "rumor",
+   "title": "Ohio State eyes 2027 success by prioritizing roster stability now",
+   "url": "https://www.cleveland.com/buckeye-talk-podcast/2026/12/ohio-state-eyes-2027-success-by-prioritizing-roster-stability-now.html",
+   "outlet": "cleveland.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T07:29:12.830Z",
+   "sources": [
+    {
+     "outlet": "cleveland.com",
+     "url": "https://www.cleveland.com/buckeye-talk-podcast/2026/12/ohio-state-eyes-2027-success-by-prioritizing-roster-stability-now.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "826aab9d0f0580ce",
    "type": "news",
    "player": null,
@@ -4448,6 +4471,11 @@
      "outlet": "hawkcentral.com",
      "url": "https://www.hawkcentral.com/story/sports/college/crimson-tide/football/2026/12/07/transfer-portal-alabama-football-austin-mack-enters/93134047007/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "tennessean.com",
+     "url": "https://www.tennessean.com/story/sports/college/crimson-tide/football/2026/12/07/transfer-portal-alabama-football-austin-mack-enters/93134047007/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -4672,6 +4700,11 @@
     {
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/virginia-commonwealth/LongFormArticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/virginia-tech/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
     }
    ]
@@ -18620,29 +18653,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5214831.png",
     "url": "https://www.espn.com/college-football/player/_/id/5214831/michael-clayton"
    }
-  },
-  {
-   "key": "b272c90bcda91793",
-   "type": "entered",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "reported",
-   "title": "Arkansas defensive lineman to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2l1MXlZZHdUTjdBU282RER2Y3NRQTFwME5jQzZmRFdsVzdhdi1Pb0JPWEdGUXc3YVc3ZXNYemJlMk9TSjh3NGF0TlJ0TmVXVVVPai1XU1hNYXlwWHVHc0h4MUYyOEpwWTVVSkMtdTM0WEx1VzJYOE1jRFdGQjR2R1RzVEtGanVOUmFieTkwRXBBZXJMZ2s2OA?oc=5",
-   "outlet": "On3",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T22:44:34.000Z",
-   "first_seen_at": "2026-12-05T01:35:57.467Z",
-   "sources": [
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2l1MXlZZHdUTjdBU282RER2Y3NRQTFwME5jQzZmRFdsVzdhdi1Pb0JPWEdGUXc3YVc3ZXNYemJlMk9TSjh3NGF0TlJ0TmVXVVVPai1XU1hNYXlwWHVHc0h4MUYyOEpwWTVVSkMtdTM0WEx1VzJYOE1jRFdGQjR2R1RzVEtGanVOUmFieTkwRXBBZXJMZ2s2OA?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
