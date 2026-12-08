@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "632ff4af9a55c72d",
+   "type": "rumor",
+   "player": null,
+   "position": "QB",
+   "osu": false,
+   "confidence": "rumor",
+   "title": "Where the top transfer portal quarterbacks could be heading this offseason",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSS04SjRTWThBRnh6R0syNmRlNk1oWFpzOURZLXRZM1JIV3Rjbjk5dDFuTkdyR1R6M0FpQXdNZmMza0lBaWliN0JtTmxxV3ZBaGpiTGJjM1AwdnpuSkFkb1JwbDZ0Qkx6TVdTYUxSY0g0RmhpWHV4UVdiWkZEcXFrUkRKZUpVUHdPWGU5d1IzQVpqYnViV3NUMTYyRTl4d1hXVG1DR0pVVHpRSko2WmZMVWlB?oc=5",
+   "outlet": "FanSided",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T21:10:04.000Z",
+   "first_seen_at": "2026-12-08T23:30:08.385Z",
+   "sources": [
+    {
+     "outlet": "FanSided",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSS04SjRTWThBRnh6R0syNmRlNk1oWFpzOURZLXRZM1JIV3Rjbjk5dDFuTkdyR1R6M0FpQXdNZmMza0lBaWliN0JtTmxxV3ZBaGpiTGJjM1AwdnpuSkFkb1JwbDZ0Qkx6TVdTYUxSY0g0RmhpWHV4UVdiWkZEcXFrUkRKZUpVUHdPWGU5d1IzQVpqYnViV3NUMTYyRTl4d1hXVG1DR0pVVHpRSko2WmZMVWlB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "22743c5cc2c7545d",
    "type": "news",
    "player": null,
@@ -11046,7 +11069,7 @@
    "player": "Kevin Hartsfield",
    "position": "RB",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Elite 2028 RB Kevin Hartsfield set to announce commitment on CBS Sports College Football YouTube channel",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSDBFeGtScnI5RmVQY1RMeWQtaUYwZHhJUmc2MmsxNzhyVllYdDBhNU90bnd4UHM1ZWRiTWZlRGo2M2x1R1RJdjdBdkl3MnQwLTkwenFkMFJYWmRsMTExX0pVRDJxN0RzcGppNWJEb3JJcXVqQ0ltR3VTcFVwOFFxUGVrbjJfc0FEN2l6dW90RjFldjdWVGl2a2FWc083dENNckR6WllvNEdSaDBnRVlBV1ZB?oc=5",
    "outlet": "247Sports",
@@ -11064,6 +11087,11 @@
     {
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzlUZlQ0ejRtXzlmZFV0U2taT2ZPQmtlRUlfdHh6ZVkxSTBUUGVldlo0ZUd3YUVxdHN0YkdHVHBWRGg4eHZMQmVYeG10d0dYNTVuc1V4UjFFMFo2UEM3NFBoWEhUNXpwWm9OSEtLY1FnYklxLVVodW54V2x6MklwLV81OXY3bFpXVkNVeUFFSEZOVWNJTVp1WUx2b2xQXzFyeG5ScDBpSFE4bG5ZZWl4Z3JxdDBDWnpLMnRtLXlGUUVpOFZa?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNejhXbWtsak1FSFNkcFpFTnFtR3RVWmRaMlhYM1RoZ29fd05PRmc5ZkRPemZnbXpkdXlHNURkSE5IbVE3eGRXRzJSVDhHazhRUDVaTTdNWnVXbVB2YXBBaTBCbnpsN0ppQVdoSVNNWnJRcnpWcEZEUnQweG5TR2NyMEE5SEtZa2dnM3BSR3lfVmlMa3B5c05CeVQxU3pUWC1WUHRBcVg3X0MwTTdfeHZnVXRTNk5GYktxc2NPQTU0MHd0dw?oc=5",
      "source": "Google News"
     }
    ]
@@ -18706,29 +18734,6 @@
      "outlet": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
      "source": "ESPN News"
-    }
-   ]
-  },
-  {
-   "key": "0c88b0859a14a14d",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "4-star defender suddenly flips commitment to Georgia football in big move",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGRKdmNReTVtTXBJU1lVQjk4VU50bW4zTHVMUXhEQ0lROEdITVBocy04aFhXM00zNW5NOTN1UHhOVThDUGhkVUtGVHVZS3NjYnFHdEhWa25IWWJ4TmVmZ1VEOEFkQVlNdjlLM1Q4TmNNWkk2cHozZGdIaWl6WU5CYkJZaWprWkVTY2I2ZlBRYTU0SVd5cllUS25CMFRjX2xXUVNucHdOQ3k?oc=5",
-   "outlet": "ClutchPoints",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T21:42:10.000Z",
-   "first_seen_at": "2026-12-06T04:27:02.945Z",
-   "sources": [
-    {
-     "outlet": "ClutchPoints",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaGRKdmNReTVtTXBJU1lVQjk4VU50bW4zTHVMUXhEQ0lROEdITVBocy04aFhXM00zNW5NOTN1UHhOVThDUGhkVUtGVHVZS3NjYnFHdEhWa25IWWJ4TmVmZ1VEOEFkQVlNdjlLM1Q4TmNNWkk2cHozZGdIaWl6WU5CYkJZaWprWkVTY2I2ZlBRYTU0SVd5cllUS25CMFRjX2xXUVNucHdOQ3k?oc=5",
-     "source": "Google News"
     }
    ]
   }
