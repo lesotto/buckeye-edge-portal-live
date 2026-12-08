@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "4617e20328062fcb",
+   "type": "news",
+   "player": "Make Unexpected",
+   "position": "QB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Florida Gators Make Unexpected QB Decision as Transfer Portal Plans Shift",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMG4wMG9LSkFnMVM1eV9SWGpLX3VBem9CQmljTEFHVll1SkZWTTNYQlYtTkt1TXBQN2FVYk1DcGtYQTFha1RrZjBvTzZacWhPTlYtN1Q0Z3BNREkydFBkbUEyQTJPaXhrdHo2ZS12aTluTmhTVGl4VU9EU2tLbWlSZmVMWEdiRUowejJ0OFlyMXNpTjIxTi1pVFZ5eFMwQXZkWVlfeUdB?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T07:00:00.000Z",
+   "first_seen_at": "2026-12-08T22:09:47.988Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMG4wMG9LSkFnMVM1eV9SWGpLX3VBem9CQmljTEFHVll1SkZWTTNYQlYtTkt1TXBQN2FVYk1DcGtYQTFha1RrZjBvTzZacWhPTlYtN1Q0Z3BNREkydFBkbUEyQTJPaXhrdHo2ZS12aTluTmhTVGl4VU9EU2tLbWlSZmVMWEdiRUowejJ0OFlyMXNpTjIxTi1pVFZ5eFMwQXZkWVlfeUdB?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "c77b4b95d83df685",
    "type": "entered",
    "player": "Keegan Cook",
@@ -234,6 +257,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa3U5WDEyV2kyUlRYQ0VSWWVETjZKQkdORjh0SlVIZWM3VzBxNmRzOHUxcFhEQnFHRGEydjJqN2FzWDdlandfQU85TnhudWtGc0FHWm5fcmNFNE13b1YxVkY5NnB6YW00Y0RGd2h1a20ybFhjQWdZc2tXMEtxenNhWGduR01UT1NZZHlnVXBpRWZuRDY0VWNFUmd2YlA3eWdSSTYwd3M5VVJFSjZhVjA0dVpYMU00VzNDZUFETG9GWVpab3dyTlN5ZzRVekgyd0pmT0Z5NUdNUFRJbUxZc0pXcnRpcWxfZ3JPWmc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/georgia/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -2421,7 +2449,7 @@
    "player": "Jericho Johnson",
    "position": "DL",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Former Oregon, Cal DT Jericho Johnson intends to enter transfer portal",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUTFaVzdzNnZtTnM5OG9ON1pWOE1aeUFPaDVjZkg1LVdhWHRXUDhYS2RocUlobktCcUwyY0pvTS1USzBYRlIxQWx4bzB4M1c5QzJLbDgxbThuMGV1ejdkOS1xUDRfZUpxcGY1SGJLckl0bUswWEo0YkxEM0w0TUtOVnAwREotVmE4eXVtRzRsUXVoSXlMdmlzQWFzOEU3X0xqSFdzUTJEMXpKNWJiclFnb2VZSlNnaWtPRlZ6aEhFQ1BoOUh1Z2l5MTM0VHNuRE9tcUxMVEU0enBQRUZHVHNtNDVjNVduZw?oc=5",
    "outlet": "Ducks Wire",
@@ -2435,6 +2463,11 @@
      "outlet": "Ducks Wire",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUTFaVzdzNnZtTnM5OG9ON1pWOE1aeUFPaDVjZkg1LVdhWHRXUDhYS2RocUlobktCcUwyY0pvTS1USzBYRlIxQWx4bzB4M1c5QzJLbDgxbThuMGV1ejdkOS1xUDRfZUpxcGY1SGJLckl0bUswWEo0YkxEM0w0TUtOVnAwREotVmE4eXVtRzRsUXVoSXlMdmlzQWFzOEU3X0xqSFdzUTJEMXpKNWJiclFnb2VZSlNnaWtPRlZ6aEhFQ1BoOUh1Z2l5MTM0VHNuRE9tcUxMVEU0enBQRUZHVHNtNDVjNVduZw?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "duckswire.usatoday.com",
+     "url": "https://duckswire.usatoday.com/story/sports/college/ducks/football/2026/12/08/oregon-football-cal-jericho-johnson-entering-transfer-portal/93137645007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -18654,78 +18687,6 @@
      "source": "Perplexity Search"
     }
    ]
-  },
-  {
-   "key": "703bf5104aab790f",
-   "type": "entered",
-   "player": "Antione Jackson",
-   "position": "CB",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "#UCF cornerback Antione Jackson becomes the first Knight to enter the transfer portal per several online reports. ",
-   "url": "https://bsky.app/profile/mmurschel.bsky.social/post/3n3xhwqtsv22w",
-   "outlet": "@mmurschel.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T23:37:22.651Z",
-   "first_seen_at": "2026-12-05T23:46:48.985Z",
-   "sources": [
-    {
-     "outlet": "@mmurschel.bsky.social",
-     "url": "https://bsky.app/profile/mmurschel.bsky.social/post/3n3xhwqtsv22w",
-     "source": "Bluesky"
-    },
-    {
-     "outlet": "On3",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLS1kS2NUU1RIQzhxUjFhUm1fNDFNbG5uTGVzSndaYm40QzN3Wi1PRm14UFFJS1VOX0J2VzhuMmh2NFFRVWxjTWxuMzBndTk4alhmQmZ4OXRsUGY0cWszcUJLYkFzdm5lWTBLenNqQmlJTWRmajhBZEZvODN1TTIycG9vV2tGT1pJTGU4eV9BTnJnMk1QTWVMRTV1Z0ZHbEtPZ1puVlJR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "懂球帝",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsMXRVMENmTXQtYXhEaGItRVZaellxcm04SERlMUJRSkFvWWdJdm9BVkgtdXN5Y3o3UXB3UE1jcG9lSEJhaWhId2IzZER3d2c?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQekV1T2pJN0NGZzZEb3hqY2NLM3VzVUkzMEo1ODNhUU53cnExTDVydXFRRC1oVjZla3U3QWJJMnBBbVNPRWJiaEp0ZUFfd090X2k1ZEwyV09oNXF2Ym14c0pRUWVnbFE4Z2MzQUFIWGh4b1NQTnEwTDdJV0hXRTI5TkIxQ1JDRllwN25NZFdFYVhkM2J5T2RTT3NR?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "roundtable.io",
-     "url": "https://roundtable.io/sports/ncaa/ucf/football/ucf-db-antione-jackson-plans-to-enter-transfer-portal",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRk5wRjI2RHRITlRNeTN2blE0aUJ4VjBGclVyZkxaYmF6UzJuOVRtRVVVMUhTOUFHLS10aDNROHl3YkRGSWZTYUk1TGsyMEU0UnA3VHZQU3F0MG1MVkNtOUw0MXNOS0V1bzVCNmwzZzFldTB4Q3lKYV9Uc0hEYU5ONGdOTGgtd3BWWUI3bm8tRGkxc1RlYWhpNW11NA?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT01KamVnbjBSSThVM05YZjBDYkV5b216SVNwVnFoVHBSNFYwTTNidko3LS1JcjlKb1EyT0RseDZjQ2FSamJNMTgwTkJ6bWFNbU9TdVNWNnQ2Szd0Z3N0ZVJqMXoyTnJkRXBvc3BxdnpQZ2tsaUs4ZVk0WHV4RmZsa3pyLWNudW4wby1qZGtqb2E?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/ucf-db-antione-jackson-plans-163004470.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5160072",
-    "name": "Antione Jackson",
-    "team": "UCF Knights",
-    "team_short": "UCF",
-    "abbr": "UCF",
-    "color": "#000000",
-    "alt": "#b4a169",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-    "pos": "DB",
-    "jersey": "7",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5160072.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5160072/antione-jackson"
-   }
   }
  ]
 }
