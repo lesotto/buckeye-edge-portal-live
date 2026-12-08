@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "8fba78ddd08ac2e9",
+   "type": "news",
+   "player": "Signing Day-Monday",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ryan Day Media National Signing Day-Monday | OSU Insider",
+   "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000806313377",
+   "outlet": "podcasts.apple.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T09:49:12.761Z",
+   "sources": [
+    {
+     "outlet": "podcasts.apple.com",
+     "url": "https://podcasts.apple.com/podcast/id6826310600?i=1000806313377",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "4118aa7178cd4906",
    "type": "news",
    "player": "Aidan Chiles",
@@ -18840,43 +18863,6 @@
     "jersey": "30",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265155.png",
     "url": "https://www.espn.com/college-football/player/_/id/5265155/camron-brown"
-   }
-  },
-  {
-   "key": "ef09c3e35bf306c5",
-   "type": "entered",
-   "player": "Jevon Edwards",
-   "position": "RB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "RB Jevon Edwards (Coastal Carolina) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Coastal Carolina",
-   "to": null,
-   "published_at": "2026-12-02T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5265325",
-    "name": "Jevon Edwards",
-    "team": "Coastal Carolina Chanticleers",
-    "team_short": "Coastal",
-    "abbr": "CCU",
-    "color": "#006f71",
-    "alt": "#a27752",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
-    "pos": "RB",
-    "jersey": "20",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5265325.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5265325/jevon-edwards"
    }
   }
  ]
