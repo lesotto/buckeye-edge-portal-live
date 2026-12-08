@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "d00e6ba64952aeca",
+   "type": "committed",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Commit Tracker: Full season stats for every Ohio State commit, signee on offense",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdmVwVmoxdFhGZ19oZXhZNFN4dFRHR3JwdjhiSWRvemxBV1JPNFZmdGtmVnAyQ2dRR0hjeXc4ZmQ0VWVQYzNjVThiazZRc0tLSVQydVA0NG51c3ltQUt3YWlHc2xrcmNQMDRRaFVtYjB5WW5Sa0pVRHBfUlJKN0dyNEZIdDdFMjJlME02THYzQmEzV0ZkSG5CUTlsZVphbWFkeXRSbEFHZkcyS3VtN21IeW05VnNncEZnejFvam8zZ2YwSEJGa3F4WEVxeGVnYU5PdW1aXzA3LU1XQWZ3aHRmczlXS1JSSlZoczkwZWxGNkgzWlBlaG5wTnlES2M1QQ?oc=5",
+   "outlet": "On3",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T18:01:47.000Z",
+   "first_seen_at": "2026-12-08T18:09:48.175Z",
+   "sources": [
+    {
+     "outlet": "On3",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdmVwVmoxdFhGZ19oZXhZNFN4dFRHR3JwdjhiSWRvemxBV1JPNFZmdGtmVnAyQ2dRR0hjeXc4ZmQ0VWVQYzNjVThiazZRc0tLSVQydVA0NG51c3ltQUt3YWlHc2xrcmNQMDRRaFVtYjB5WW5Sa0pVRHBfUlJKN0dyNEZIdDdFMjJlME02THYzQmEzV0ZkSG5CUTlsZVphbWFkeXRSbEFHZkcyS3VtN21IeW05VnNncEZnejFvam8zZ2YwSEJGa3F4WEVxeGVnYU5PdW1aXzA3LU1XQWZ3aHRmczlXS1JSSlZoczkwZWxGNkgzWlBlaG5wTnlES2M1QQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "4d017a211040cefe",
+   "type": "entered",
+   "player": null,
+   "position": "DL",
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State is losing a veteran defensive lineman to the transfer portal after one season",
+   "url": "https://www.cleveland.com/osu/2026/12/ohio-state-is-losing-a-veteran-defensive-lineman-to-the-transfer-portal-after-one-season.html",
+   "outlet": "cleveland.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T18:09:48.175Z",
+   "sources": [
+    {
+     "outlet": "cleveland.com",
+     "url": "https://www.cleveland.com/osu/2026/12/ohio-state-is-losing-a-veteran-defensive-lineman-to-the-transfer-portal-after-one-season.html",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "19821fd3557d8dc6",
    "type": "news",
    "player": null,
@@ -113,6 +159,26 @@
     {
      "outlet": "@elevenwarriors.com",
      "url": "https://bsky.app/profile/elevenwarriors.com/post/3n46fyowz2e2x",
+     "source": "Bluesky"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGptakVicEFhajhEX1RrNHRKWDJKdGNCVDJUWlB6OGpqSVNta2VrcGhkbzlqRGVtN19fUzR2Q0Ywd0pnVm0xYS1Mc0piNkw5ZHB3ajRXVnVYY3JTVUl6VEo2TnFYTjQzQVpCYklKb2xEaXhiT2J3Wkp6ZV9DSFN0S196S1hJeHVyM0IxY1dYaEhsTk4wTEE?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Eleven Warriors",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRGV0R2xXRnV2T3FoVTM2RjB5SjFGQU5UYm9sbS1PUnNMR1c0a016cmN2SFBlVVVZZDg0RVlYbWVMelNzWWdscnRtT0dBY0VJZE9jMEZOaHdBa2Y2S1RVTENmX1JSSXU5cDVIZndtUDBXdURPc3haV0N6bk9JSDFlMHg1bUpvaXNEX3hBcGlVOVdkOWRNOURWeDdZNXN3WVp0N0FMUXlvb0Ztd2lJT0JobXd4SzBGZElLcFpOTjVFTDNqZ1BVWUtzeWhpZEZiaVNUWlZGb0h1LW9ZR3V0U1E?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "on3.com",
+     "url": "https://www.on3.com/teams/ohio-state-buckeyes/news/ohio-state-defensive-lineman-john-walker-will-enter-transfer-portal/",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "@elevenwarriors.com",
+     "url": "https://bsky.app/profile/elevenwarriors.com/post/3n46gkud6uv2e",
      "source": "Bluesky"
     }
    ],
@@ -8492,6 +8558,11 @@
      "outlet": "Sportsnaut",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jTWpaX21nSWpVbGUxam1INzl0RGlieVpwci14bGtqWDNUOTdGU0h3SHRyRmpJSFp3YUNNOUJIcXhQN3lnQ2VaYUZhb3EtWUxlWTBMTQ?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "rmb.reuters.com",
+     "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAL93098089007?channel=gfa437",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -17354,6 +17425,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/maryland/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/georgia/longformarticle/boston-college-football-transfer-portal-tracker-updates-departures-offers-and-more-293830676/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18643,52 +18719,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5218933.png",
     "url": "https://www.espn.com/college-football/player/_/id/5218933/tripp-woody"
    }
-  },
-  {
-   "key": "bf56bcd70292299e",
-   "type": "committed",
-   "player": "Jason Eck",
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "TCU, Jason Eck win huge recruiting battle over Baylor as Kobe Haynes signs with the Frogs",
-   "url": "https://247sports.com/college/tcu/article/tcu-horned-frogs-kobe-haynes-baylor-bears-signs-293866955/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T15:26:31.934Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/tcu/article/tcu-horned-frogs-kobe-haynes-baylor-bears-signs-293866955/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "d1932dfd6e9b7f16",
-   "type": "committed",
-   "player": "Acely Brown",
-   "position": "RB",
-   "osu": false,
-   "confidence": "reported",
-   "title": "2028 Top247 RB Acely Brown accepts 2027 adidas Polynesian Bowl invitation, feels strongly about five schools",
-   "url": "https://247sports.com/college/transfer-portal/article/rb-acely-brown-2027-adidas-polynesian-bowl-293875694/",
-   "outlet": "247sports.com",
-   "source": "Perplexity Search",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T15:16:31.778Z",
-   "sources": [
-    {
-     "outlet": "247sports.com",
-     "url": "https://247sports.com/college/transfer-portal/article/rb-acely-brown-2027-adidas-polynesian-bowl-293875694/",
-     "source": "Perplexity Search"
-    }
-   ]
   }
  ]
 }
