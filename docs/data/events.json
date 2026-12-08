@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "d9096bd978439b3b",
+   "type": "news",
+   "player": "Several ODU",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Several ODU football players heading to portal",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNV9tZ1B4OTVyOHlRR21NLUItc0wwQklTUE5QLWJicmlybzNEdUpmQk81MGhJREx2anNMdWRCanhLNFRkY3QtaEVQTVVIWDF1ZWlVbkZ4Y191ZF9rVmZVcHo0VnFheE9MMXRCZ3VadW00RHNsN2ZDQmtUSTM1REFuZjBIUDhMTlV3WHFManVUSQ?oc=5",
+   "outlet": "The Virginian-Pilot",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T03:22:17.000Z",
+   "first_seen_at": "2026-12-08T03:28:56.933Z",
+   "sources": [
+    {
+     "outlet": "The Virginian-Pilot",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNV9tZ1B4OTVyOHlRR21NLUItc0wwQklTUE5QLWJicmlybzNEdUpmQk81MGhJREx2anNMdWRCanhLNFRkY3QtaEVQTVVIWDF1ZWlVbkZ4Y191ZF9rVmZVcHo0VnFheE9MMXRCZ3VadW00RHNsN2ZDQmtUSTM1REFuZjBIUDhMTlV3WHFManVUSQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "19147069727c05d8",
    "type": "rumor",
    "player": "Five Wolverines",
@@ -18433,43 +18456,6 @@
     "jersey": "16",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5079771.png",
     "url": "https://www.espn.com/college-football/player/_/id/5079771/isaac-wilson"
-   }
-  },
-  {
-   "key": "b1e13aefa758b99d",
-   "type": "entered",
-   "player": "Marcus Stokes",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Marcus Stokes (Memphis) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Memphis",
-   "to": null,
-   "published_at": "2026-12-01T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T01:05:57.602Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5165807",
-    "name": "Marcus Stokes",
-    "team": "Memphis Tigers",
-    "team_short": "Memphis",
-    "abbr": "MEM",
-    "color": "#004991",
-    "alt": "#8e908f",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "pos": "QB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5165807.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5165807/marcus-stokes"
    }
   }
  ]
