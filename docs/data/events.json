@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "7d2880824bbd785f",
+   "type": "withdrew",
+   "player": "Alibhai-Brown Withdraws Support",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alibhai-Brown Withdraws Support for EU Reentry Referendum",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xMEtxYmFTWG5ldy0xUXR6NG1hNnRudldmUWtMRzROdERNTkNLblFmbHM4NUluYjBpbHU1RE9xdkhpaFhLMDVjZDdDQWEyamxxdWF1NERwNUVuR0xBRVJ2YUQ4SjByQQ?oc=5",
+   "outlet": "cwibc.co.id",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T07:37:05.000Z",
+   "first_seen_at": "2026-12-08T07:59:13.319Z",
+   "sources": [
+    {
+     "outlet": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xMEtxYmFTWG5ldy0xUXR6NG1hNnRudldmUWtMRzROdERNTkNLblFmbHM4NUluYjBpbHU1RE9xdkhpaFhLMDVjZDdDQWEyamxxdWF1NERwNUVuR0xBRVJ2YUQ4SjByQQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "997b7a88dbeac0fb",
    "type": "news",
    "player": "Freshman DB",
@@ -4734,6 +4757,11 @@
      "outlet": "247sports.com",
      "url": "https://247sports.com/college/virginia-tech/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci00QVJMSHFUVlo5c2dqYzJYXzVFRTU2NHNqVTJMNEc2a1BJLU5oQ20yTGJDNDJTUG82Mzdqb2RHWW1mZHRUOFRMRXRjUTFud1VMZzZfY2d2aU52SXB4bkFGV1djV0MxZlRGa1A2dUJ2T2REZ0dVRnF2OUViRzZOVy1leGFXeV9IbVE5d0Q4Nm9lMXFobnd4cmJzcW84ZkxmWkpOU0lEaU5KTTMyQS11ZA?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -18624,29 +18652,6 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/articles/ohio-state-football-reportedly-returning-013330117.html",
      "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "093ea6207825b18f",
-   "type": "rumor",
-   "player": null,
-   "position": "K/P",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Syracuse football expected to lose starting kicker in transfer portal (report)",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmJCQkV0TzZlS2FIRVFZZTVDSHJTeXB3TUdTa3J2R21xNDRDMV9yQnJYNEIybC01S3pxU2VkOVdkVGljSlVGd3BXSVZZX0tYUkc1Z1VpWlFWWmtuSl9RQXk5MzZLNWdWRUczVTRGVUswdkhPSzBHTXY1bEh3ZE9ybFlJVHdCcFo2ZWo5YXNuNnlqNHhaN2ZkX0xRY3o3TnNkREVlR2tNRC1MamF2Q0FEU1pyV0VnOXNUR3JleFpmbzVOQ19YejRpQQ?oc=5",
-   "outlet": "Syracuse.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T00:57:00.000Z",
-   "first_seen_at": "2026-12-05T01:35:57.467Z",
-   "sources": [
-    {
-     "outlet": "Syracuse.com",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMmJCQkV0TzZlS2FIRVFZZTVDSHJTeXB3TUdTa3J2R21xNDRDMV9yQnJYNEIybC01S3pxU2VkOVdkVGljSlVGd3BXSVZZX0tYUkc1Z1VpWlFWWmtuSl9RQXk5MzZLNWdWRUczVTRGVUswdkhPSzBHTXY1bEh3ZE9ybFlJVHdCcFo2ZWo5YXNuNnlqNHhaN2ZkX0xRY3o3TnNkREVlR2tNRC1MamF2Q0FEU1pyV0VnOXNUR3JleFpmbzVOQ19YejRpQQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
