@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "cd118cce2f11fdbd",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "Ohio State football just had a 2026 starter make it clear he’s going to the transfer portal once it opens",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGg1ZFhKQW02N3duZW5NT1pwTy1qZlh5T0dhaU5tSDJPVVNNQy1MMWNVWkZsZE1XU2lHQ25wNEN0R1RFWng3SG5zeFdYSDZsal9xM0o3aF9PU0pJYi00bTF4a1lvN0ZxSEVHdnptNVk0NEpXaUxTdzZrSi1pQjV2SkNNRmMxLUJZYTQzdEVlNGRTUEZ4SUZ0cUxCcjd2eG5hUk1qd01idXBpSV9OajdSb19LTk84T1c1QkpZX0NNeUJWUGd0XzBUZVE3OVN4T1dTZ01XMzhZRTF5YlVUWVp0b3hqMFM1YXdPcFhwdU4zVTNLTHdCN2dxNkxONDJpWU0?oc=5",
+   "outlet": "A to Z Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T18:13:08.000Z",
+   "first_seen_at": "2026-12-08T18:19:47.384Z",
+   "sources": [
+    {
+     "outlet": "A to Z Sports",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGg1ZFhKQW02N3duZW5NT1pwTy1qZlh5T0dhaU5tSDJPVVNNQy1MMWNVWkZsZE1XU2lHQ25wNEN0R1RFWng3SG5zeFdYSDZsal9xM0o3aF9PU0pJYi00bTF4a1lvN0ZxSEVHdnptNVk0NEpXaUxTdzZrSi1pQjV2SkNNRmMxLUJZYTQzdEVlNGRTUEZ4SUZ0cUxCcjd2eG5hUk1qd01idXBpSV9OajdSb19LTk84T1c1QkpZX0NNeUJWUGd0XzBUZVE3OVN4T1dTZ01XMzhZRTF5YlVUWVp0b3hqMFM1YXdPcFhwdU4zVTNLTHdCN2dxNkxONDJpWU0?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "5eb8a3ea43469749",
+   "type": "entered",
+   "player": null,
+   "position": "RB",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Michigan State football running back enters NCAA transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5OUJiYTQ2akxQUlIxajFKZjRER2tfS1B4U2tNbXdtU1FyVklLRXVOX04xWG94STdTdkMyOTlvUUFIbzlGaWNMQU9oUzBoTGo3NU1tR3o0SVhnb1otMkF6aFM5Yw?oc=5",
+   "outlet": "Lexington Herald Leader",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T17:28:00.000Z",
+   "first_seen_at": "2026-12-08T18:19:47.384Z",
+   "sources": [
+    {
+     "outlet": "Lexington Herald Leader",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5OUJiYTQ2akxQUlIxajFKZjRER2tfS1B4U2tNbXdtU1FyVklLRXVOX04xWG94STdTdkMyOTlvUUFIbzlGaWNMQU9oUzBoTGo3NU1tR3o0SVhnb1otMkF6aFM5Yw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d00e6ba64952aeca",
    "type": "committed",
    "player": null,
@@ -180,6 +226,21 @@
      "outlet": "@elevenwarriors.com",
      "url": "https://bsky.app/profile/elevenwarriors.com/post/3n46gkud6uv2e",
      "source": "Bluesky"
+    },
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1B6LUd6T3NxOHpRTTUxc3lNZnhqM1V1RkpEOW4yYTFiaXdMRkV6bDFGZkxzd0xjWmFndzhEZG9SR3QyUWlqOG1XX2hXQi03anJoa3Bta3FEQzFFbENBOWw1Ulh5WkRrWnk4S2tEVENDcU1IVkFvTDVpY1BSckdkQmkwZ0phVEZHb24yUnpmZkd1dzBNa1JKUHEwWmsxY2NUUnVwRVU5WUUzeXFXdndYX1VZYWxxYVE3QXFPcW03c29tdENBX3FROHdwSQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Buckeye Sports Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHcyR09iUlBpNTVXRm14aDlNRjhzOXVvcVV2WU5WdHJqaURHODVzYnd3WW9XZ2VHbkhSV0RQbThaN1NBQTZsMHkyTVhWWTc2dlpJN0tQbEpjZG1vZkxtZTFDZ0t4WXRvbHlzZU9YcENPLUk1MnQ3bWlBd0RfZU14Z1lLRDlVN2VaX242Qmx4TDZJY01XTWpmRERaUVEzSmcyQnk1TG1rNk5rdG0wZ09iWEc5THdKX0QxU2NF?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRVBKSnV1UVZ6Q0hzTnEwS01MYVRUVW1KemR3T3lPSUhfendiXzNyTzRkS0RURS16Q1oyM2FnWE5YSmFycU03TUV3NXFOUzRkaTMzZk5CTS05WmF6d0lScHl4bWY1MW0xV19OVldwVk53NzZENG9FdnUwRHlFd0N3dmVDdjBfa2Nyb1kySVFHOVRVQQ?oc=5",
+     "source": "Google News"
     }
    ],
    "pinfo": {
@@ -226,7 +287,7 @@
    "player": "Greg Wilfred Joins",
    "position": "WR",
    "osu": false,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "West Virginia WR Greg Wilfred Joins Growing List of Portal Departures",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVVfV0NlRDV4VmhaNFYxV1dQdmVsaVdhOFByZmVZRnZsUjFkZnI0YUZmRVJzQUhPeHNkSmxPRzBlNVBSeUdmcThJd2NZWGV2aGdmTFo1M1dzdXg3eFN2LXl2bE43M0ZsbUxtZ2tNMWVXeHFNcU9JMmJGdUEwc2FwczNxc0xzQUhETndyUHlBSmdhUEZIWlBSN3RKbw?oc=5",
    "outlet": "Yahoo Sports",
@@ -239,6 +300,11 @@
     {
      "outlet": "Yahoo Sports",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVVfV0NlRDV4VmhaNFYxV1dQdmVsaVdhOFByZmVZRnZsUjFkZnI0YUZmRVJzQUhPeHNkSmxPRzBlNVBSeUdmcThJd2NZWGV2aGdmTFo1M1dzdXg3eFN2LXl2bE43M0ZsbUxtZ2tNMWVXeHFNcU9JMmJGdUEwc2FwczNxc0xzQUhETndyUHlBSmdhUEZIWlBSN3RKbw?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Sports Illustrated",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRDhUZmRoUVpURUdsSWxvNXFNbV9kNkhoZktEM3FLTDRncXZUdTNFdGhHZnhvTXduWnZ5aGhhblUyZTJ3SnNEUXRWR01OYUN3Q09pbjU4SFBBcWc2Y2c1cDZfRFVSZG80VlBwdUVtOFdUVkJaSnZLMXpjY1Y1TS14QmlhaF9ieHpzeFoyWV9rU0lmajk1VjJDcW54NWhxZnQwSWFiVXZzNjR1d2pxbFRabW5fRmcxZlN4TGc?oc=5",
      "source": "Google News"
     }
    ]
@@ -8562,6 +8628,16 @@
     {
      "outlet": "rmb.reuters.com",
      "url": "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETAL93098089007?channel=gfa437",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Sun Herald",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lZHU1QXhRX1QxZGxqb0UtS0lTRy1qMXpvSmRFdjJ5NFlyTTVhQXJSVkZNXzRFU3hyeWhpMmpJVWRXR0daU1ZCZ1QydnVDT0xhaVdPOUU5dVlRTUs1Q3FZdmszeWQ?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "monroenews.com",
+     "url": "https://www.monroenews.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
      "source": "Perplexity Search"
     }
    ],
@@ -18634,91 +18710,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "3fc77215cc6cfc91",
-   "type": "committed",
-   "player": null,
-   "position": "DL",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Former FSU DL commit to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYXBMSVpuZV9jVG9reDlPdVZkZlZVV1B6YUZPTHNsdEplX19Ba3V1M0QxT0RNUFJ3emhMcWoyYnNvOWctZktZZ2g4OUlGNm01VVV0U25nWUNhME51YXlDZEFsMGd0eXdjc2dNdlZfeDFiem93RXNLSktkbmZVNEdHMHN2RElQTlR2ajlGb0d4NkotSlBfdnJHS09TbDk2aEMybkJvMWRRc0N4YzBLcWZCT0l4VDRkYUNCSDN1MDBLM1p0b1UwVW9sSmR0VmJrSERRampQYmRzRQ?oc=5",
-   "outlet": "FSU Wire",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T15:23:00.000Z",
-   "first_seen_at": "2026-12-05T15:36:31.722Z",
-   "sources": [
-    {
-     "outlet": "FSU Wire",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYXBMSVpuZV9jVG9reDlPdVZkZlZVV1B6YUZPTHNsdEplX19Ba3V1M0QxT0RNUFJ3emhMcWoyYnNvOWctZktZZ2g4OUlGNm01VVV0U25nWUNhME51YXlDZEFsMGd0eXdjc2dNdlZfeDFiem93RXNLSktkbmZVNEdHMHN2RElQTlR2ajlGb0d4NkotSlBfdnJHS09TbDk2aEMybkJvMWRRc0N4YzBLcWZCT0l4VDRkYUNCSDN1MDBLM1p0b1UwVW9sSmR0VmJrSERRampQYmRzRQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/former-fsu-dl-commit-enter-152311299.html",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTVacjhzT3A2X2pyYllXY0lIa2J0RFkzTk1uRlo2THBfLU1wckFpN2RIVTh3TW9lYTg4RmtXend2Tk9TNEcwT2V4VWJUNzJrWnFZVGYtV3VrTjFVLVdUbWZLUFk5bFRCMlVxRlFZRzdwaC1YdEJOOFFjeTBOUDFEM1dIUHJrU3J6ZTlUS3BOa2N6VVA4UzhB?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "fsuwire.usatoday.com",
-     "url": "https://fsuwire.usatoday.com/story/sports/college/fsu/football/2026/12/05/fsu-football-transfer-portal-tico-crittendon-jr-enter/93101693007/",
-     "source": "Perplexity Search"
-    }
-   ]
-  },
-  {
-   "key": "30b0d8eaa0b2586b",
-   "type": "entered",
-   "player": "Tripp Woody",
-   "position": "K/P",
-   "osu": false,
-   "confidence": "rumor",
-   "title": "Syracuse kicker Tripp Woody reportedly to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXh0NDJqYVZtT2Y1QkNRY0FrVjhmT1BSMUVLdWNhdE1MNzRDY0ZnSVNzUnlTb0pQTnFlRXoyXy1LcEZMNjIwOWpfa2FSVFJXUVZWeFpuUU4yYUg0WjFjU0Y4dDRpM0dsVVB3ZVVuZ0c2VWczOXZfdmFXZ01fNFMxejdxTFFiSkxRZUo1NQ?oc=5",
-   "outlet": "The Daily Orange",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T14:53:34.000Z",
-   "first_seen_at": "2026-12-05T15:36:31.722Z",
-   "sources": [
-    {
-     "outlet": "The Daily Orange",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXh0NDJqYVZtT2Y1QkNRY0FrVjhmT1BSMUVLdWNhdE1MNzRDY0ZnSVNzUnlTb0pQTnFlRXoyXy1LcEZMNjIwOWpfa2FSVFJXUVZWeFpuUU4yYUg0WjFjU0Y4dDRpM0dsVVB3ZVVuZ0c2VWczOXZfdmFXZ01fNFMxejdxTFFiSkxRZUo1NQ?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "heavy.com",
-     "url": "https://heavy.com/sports/college-football/syracuse-tripp-woody-makes-transfer-decision/",
-     "source": "Perplexity Search"
-    },
-    {
-     "outlet": "sports.yahoo.com",
-     "url": "https://sports.yahoo.com/college-football/articles/syracuse-tripp-woody-makes-transfer-172238657.html",
-     "source": "Perplexity Search"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5218933",
-    "name": "Tripp Woody",
-    "team": "Syracuse Orange",
-    "team_short": "Syracuse",
-    "abbr": "SYR",
-    "color": "#000e54",
-    "alt": "#ff431b",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-    "pos": "PK",
-    "jersey": "47",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5218933.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5218933/tripp-woody"
-   }
   }
  ]
 }
