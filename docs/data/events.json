@@ -1,6 +1,29 @@
 {
  "events": [
   {
+   "key": "96bee994098f81d7",
+   "type": "committed",
+   "player": "Off In Recruiting",
+   "position": null,
+   "osu": true,
+   "confidence": "reported",
+   "title": "BONUS: Did Ohio State's Investment Along The Lines Pay Off In Recruiting? | Buckeyes TomOrrow Morning",
+   "url": "https://www.spreaker.com/episode/bonus-did-ohio-state-s-investment-along-the-lines-pay-off-in-recruiting--76902887",
+   "outlet": "spreaker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T10:59:30.875Z",
+   "sources": [
+    {
+     "outlet": "spreaker.com",
+     "url": "https://www.spreaker.com/episode/bonus-did-ohio-state-s-investment-along-the-lines-pay-off-in-recruiting--76902887",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
    "key": "23ca7055d67b6d81",
    "type": "committed",
    "player": null,
@@ -25,6 +48,11 @@
      "outlet": "Land-Grant Holy Land",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdF9ucmREaXdaZnNob2dZdUM1RUVTbk90RmtTQ1lVUUNQTlBuSk1DcFppeHdnUWRwR2liRHR0UnZrbmJfc2F1NFVhVmw2SUtGbFFYdG1tWjU1Ym8xc2hKcDZiTTBlZmwyeHlaZWRuSWVjRWFsWUdmS3hlYmIzaW9OMk1UZlVXeGpGTmJvZEFBNFBIY2lqemlEVVM5cGEzQTlvVTRPZUJvSnVzcTl3QVhjQ0Y5cFdENHBWLTJRNlVCdHNuRXQzTW5rbWJQQW9LZUphNmNLallmV1pwS1plbmc?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-2028-5-star-100100261.html",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -3315,6 +3343,11 @@
     {
      "outlet": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOejBEYlk4ODNKRk1LOU5wUHRZamxKUnFUTjhyc2h6RXZ6cjlORVlxUGdOR0J2ZGp5TkFwTUE4YmJDeGU2T3llQU9Hc1JZUkVMcWhxeE1KMFJRTzVNMVFKQ3lVajhlRG1wNF9nUzV4QVhWMWQwRTZObG9Vblp1TVNZQmhTQ3c?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm5oWUNmN1QyUHdNLWdIWmZMRnJ2SGcwaVdzUENfTWYxYUgxUXFJdjY2RTBkYU9Yakp6ZlF4a0YwOVV1TUwyc3RIbWk3OHdrSmxsS0Y4a0tkV1NZX0prRXJoWlFBMU5CaTNnS3AzSTIwYmQ2OVRZdE1YUHZISzhvT3diVUtER2lxTFdFd05VRE95TWhOTDRPN005aXo?oc=5",
      "source": "Google News"
     }
    ]
@@ -7619,6 +7652,11 @@
     {
      "outlet": "newsbreak.com",
      "url": "https://www.newsbreak.com/a-to-z-sports-1666355/5053842530307-former-ohio-state-football-commit-has-made-it-known-he-s-going-to-be-entering-the-transfer-portal-following-his-freshman-season",
+     "source": "Perplexity Search"
+    },
+    {
+     "outlet": "sports.yahoo.com",
+     "url": "https://sports.yahoo.com/college-football/articles/former-ohio-state-football-commit-180329596.html",
      "source": "Perplexity Search"
     }
    ]
@@ -18804,43 +18842,6 @@
     "jersey": "54",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5156856.png",
     "url": "https://www.espn.com/college-football/player/_/id/5156856/desean-bryant-jr"
-   }
-  },
-  {
-   "key": "a9b8bbd32c9e1411",
-   "type": "entered",
-   "player": "Devin Farrell",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Devin Farrell (Rhode Island) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Rhode Island",
-   "to": null,
-   "published_at": "2026-12-03T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4715345",
-    "name": "Devin Farrell",
-    "team": "Rhode Island Rams",
-    "team_short": "Rhode Island",
-    "abbr": "URI",
-    "color": "#091f3f",
-    "alt": "#5ab3e8",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
-    "pos": "QB",
-    "jersey": "7",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4715345.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4715345/devin-farrell"
    }
   }
  ]
