@@ -1,6 +1,75 @@
 {
  "events": [
   {
+   "key": "0975e25a989c491b",
+   "type": "news",
+   "player": "Greg Wilfred Joins",
+   "position": "WR",
+   "osu": false,
+   "confidence": "reported",
+   "title": "West Virginia WR Greg Wilfred Joins Growing List of Portal Departures",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVVfV0NlRDV4VmhaNFYxV1dQdmVsaVdhOFByZmVZRnZsUjFkZnI0YUZmRVJzQUhPeHNkSmxPRzBlNVBSeUdmcThJd2NZWGV2aGdmTFo1M1dzdXg3eFN2LXl2bE43M0ZsbUxtZ2tNMWVXeHFNcU9JMmJGdUEwc2FwczNxc0xzQUhETndyUHlBSmdhUEZIWlBSN3RKbw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T13:01:02.000Z",
+   "first_seen_at": "2026-12-08T17:29:47.603Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVVfV0NlRDV4VmhaNFYxV1dQdmVsaVdhOFByZmVZRnZsUjFkZnI0YUZmRVJzQUhPeHNkSmxPRzBlNVBSeUdmcThJd2NZWGV2aGdmTFo1M1dzdXg3eFN2LXl2bE43M0ZsbUxtZ2tNMWVXeHFNcU9JMmJGdUEwc2FwczNxc0xzQUhETndyUHlBSmdhUEZIWlBSN3RKbw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "73e8281bd1b51252",
+   "type": "visiting",
+   "player": "White House",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Knicks Owner James Dolan Visits White House to Gift President Trump Championship Ring",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pdGpuN1B2Mlo2M0EzQmwwS21yalpIbXo3ODZRWGt2Z2dpNk5mT2hZVkxHUnhuZzZrYVZCU3FjV195VG5CRUszcHY0emRDQ0tSX2JheA?oc=5",
+   "outlet": "Sportsnaut",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T02:40:16.000Z",
+   "first_seen_at": "2026-12-08T17:29:47.603Z",
+   "sources": [
+    {
+     "outlet": "Sportsnaut",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pdGpuN1B2Mlo2M0EzQmwwS21yalpIbXo3ODZRWGt2Z2dpNk5mT2hZVkxHUnhuZzZrYVZCU3FjV195VG5CRUszcHY0emRDQ0tSX2JheA?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "759e31f4320a4b29",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Alabama Hit With Concerning Transfer Portal News on Monday",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTi1kRVNYMFRYMHo4ZzBsNGw2V1ZRQ2VuYkRNX2RPTW9XYW9Ca2QzcEVuVWEtMUNKQm5FbV85UElvQ3FydE5saUxJTFZXVHBtbnFoTG8wa0daeXYwLU9qWUZueXBBd09JWVF3ZUhUVXk1RVUyYTRBU0MtZFR5WmdWX0dVa2czMkowelhaQkhQbjNTWVlzcDhpNU0yOFJFSDVyRjhvTEdpYw?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T20:55:48.000Z",
+   "first_seen_at": "2026-12-08T17:29:47.603Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTi1kRVNYMFRYMHo4ZzBsNGw2V1ZRQ2VuYkRNX2RPTW9XYW9Ca2QzcEVuVWEtMUNKQm5FbV85UElvQ3FydE5saUxJTFZXVHBtbnFoTG8wa0daeXYwLU9qWUZueXBBd09JWVF3ZUhUVXk1RVUyYTRBU0MtZFR5WmdWX0dVa2czMkowelhaQkhQbjNTWVlzcDhpNU0yOFJFSDVyRjhvTEdpYw?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "d5523582c8476700",
    "type": "entered",
    "player": null,
@@ -18598,75 +18667,6 @@
      "outlet": "@luxxbuzz.bsky.social",
      "url": "https://bsky.app/profile/luxxbuzz.bsky.social/post/3n3wipvxsax2b",
      "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "6c3615c93408f3dd",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "rumor",
-   "title": "https://forte-mag.blogspot.com/2026/12/former-georgia-football-commitment.html",
-   "url": "https://bsky.app/profile/memo-forte.bsky.social/post/3n3wioibfry2z",
-   "outlet": "@memo-forte.bsky.social",
-   "source": "Bluesky",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-05T14:17:58.185Z",
-   "first_seen_at": "2026-12-05T14:26:32.290Z",
-   "sources": [
-    {
-     "outlet": "@memo-forte.bsky.social",
-     "url": "https://bsky.app/profile/memo-forte.bsky.social/post/3n3wioibfry2z",
-     "source": "Bluesky"
-    }
-   ]
-  },
-  {
-   "key": "4c82e6e032530876",
-   "type": "committed",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Gardner-Webb Football Recruiting: Commits, Signing Day & Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iaDVUV3BKVUJLNC1NUTE2LWVsdHJ1VElDUW5iZW5QdkNEYjhVOTMzRTZpZzZEeGt1RHJNLXlSVk5LemM0c3lhVS1jT3dhbE45ZTBwYV9FQ1R6M3VzZjAxN3B3TzBydHo0MU5KTA?oc=5",
-   "outlet": "NC Football News",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T08:00:00.000Z",
-   "first_seen_at": "2026-12-05T14:06:31.425Z",
-   "sources": [
-    {
-     "outlet": "NC Football News",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iaDVUV3BKVUJLNC1NUTE2LWVsdHJ1VElDUW5iZW5QdkNEYjhVOTMzRTZpZzZEeGt1RHJNLXlSVk5LemM0c3lhVS1jT3dhbE45ZTBwYV9FQ1R6M3VzZjAxN3B3TzBydHo0MU5KTA?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "08ae7a90deb7f30a",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Oklahoma State's Big 12 Honorees Reflect Offseason Focus on Transfer Portal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXhQaVNseEduNHJmX0M0ZTMxeVgwQ1hHQXp6bmxRTG1TUHhrT0wwWTIxQVo2X2JNeFhLM1RINkFvam5LQVlERERVbk1Ed2FlX0p3ZkY5QnRJOWR2NHN0RnV4MW9xaG4ydHNvdGE4czJ3RU5DNHhuTnJYeW5hVHN0R0YzN2tqTzkwQTVEb0Y1WXNIdE9UbmlNS05SelpSUQ?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T01:09:00.000Z",
-   "first_seen_at": "2026-12-05T14:06:31.425Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXhQaVNseEduNHJmX0M0ZTMxeVgwQ1hHQXp6bmxRTG1TUHhrT0wwWTIxQVo2X2JNeFhLM1RINkFvam5LQVlERERVbk1Ed2FlX0p3ZkY5QnRJOWR2NHN0RnV4MW9xaG4ydHNvdGE4czJ3RU5DNHhuTnJYeW5hVHN0R0YzN2tqTzkwQTVEb0Y1WXNIdE9UbmlNS05SelpSUQ?oc=5",
-     "source": "Google News"
     }
    ]
   }
