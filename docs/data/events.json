@@ -1,6 +1,43 @@
 {
  "events": [
   {
+   "key": "ab54842249ac50ae",
+   "type": "entered",
+   "player": "Kamore Harris",
+   "position": "EDGE",
+   "osu": false,
+   "confidence": "reported",
+   "title": "Productive FCS EDGE Kamore Harris plans to enter transfer portal",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWlSQ2JMNWJMb3Y5c2Y4UTA2YVFMTkRPenhfWjJDMENDZWU3SjQ2dVkwakdUWkFlUUxKSW5BZ1FwLXlKWEY5RV9NZFhQZkJnbS1JYnBJR2xVQkxFYkhZTFA3bnpvMW5zWkRMUXhiMU5FUExSUmZLVEV0WFZkREpCd3lqZ3Q2bGMxenJUb1RBNjV3cHRZT3pfdVRSeWxYa1Ew?oc=5",
+   "outlet": "247Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T21:57:36.000Z",
+   "first_seen_at": "2026-12-08T23:10:08.809Z",
+   "sources": [
+    {
+     "outlet": "247Sports",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWlSQ2JMNWJMb3Y5c2Y4UTA2YVFMTkRPenhfWjJDMENDZWU3SjQ2dVkwakdUWkFlUUxKSW5BZ1FwLXlKWEY5RV9NZFhQZkJnbS1JYnBJR2xVQkxFYkhZTFA3bnpvMW5zWkRMUXhiMU5FUExSUmZLVEV0WFZkREpCd3lqZ3Q2bGMxenJUb1RBNjV3cHRZT3pfdVRSeWxYa1Ew?oc=5",
+     "source": "Google News"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5154456",
+    "name": "Kamore Harris",
+    "team": "North Alabama Lions",
+    "team_short": "North Alabama",
+    "abbr": "UNA",
+    "color": "#000000",
+    "alt": null,
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+    "pos": "DL",
+    "jersey": "7",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154456.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5154456/kamore-harris"
+   }
+  },
+  {
    "key": "103f73a52b115855",
    "type": "entered",
    "player": null,
@@ -1056,7 +1093,7 @@
    "player": null,
    "position": null,
    "osu": true,
-   "confidence": "reported",
+   "confidence": "confirmed",
    "title": "Ohio State Gets More Transfer Portal News After Missing College Football Playoff",
    "url": "https://trending.thespun.com/college-football/ohio-state-gets-more-transfer-portal-news-after-missing-college-football-playoff",
    "outlet": "trending.thespun.com",
@@ -1070,6 +1107,11 @@
      "outlet": "trending.thespun.com",
      "url": "https://trending.thespun.com/college-football/ohio-state-gets-more-transfer-portal-news-after-missing-college-football-playoff",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNjlud0FYQW4xUnVPOWh2OXRtU184cTJMdWNlcHR5UWM3aWNhTWhMM3pWTjFoVWdXWHFzMmk4OFRqRFo2Y0VDNWxZUG9aaHV4bm5kdDA5ZHY1QU9LbFVkU3Z0d2NHNE1TX0RRUmZVZE11MzhoX1otamV1T2IyenB6XzR3ZVBmLTg5djBfRGNzTTQ2a0pfNmE2aHRRYw?oc=5",
+     "source": "Google News"
     }
    ]
   },
@@ -1502,6 +1544,11 @@
     {
      "outlet": "Frogs O' War",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGg0eHM0N1ZUTE4weGQzVVNWNVQzR25WY1gxTFU3LWZiS0FLaXc2VDFDUHBRa1FwekNwVk9fdFBaM0hXUTI1YXhHdmVEbjVVelJzWWh0c1RzTVdYblFTUXY3WENxcG1UdUlfRnh2UXF6c0JnVnlydy1vaVFwVHpYSEZGdno2VVFTLWxJQ09JV3BTbkJUdlhEeG5FY0hKZHRz?oc=5",
+     "source": "Google News"
+    },
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFYxS0VhOGJVR01OSWhoVFF2V3l0bzBwdXY2aXJTVW5BYzQxVkVuMmV2WjhZTk1FSnhYbmUwNkFuS3dvb1hkU3JjUG5Oc1dpX2dwc2VGS1FIR29YWkVROUFsb0hoaTJTX2J2alhSNTNlbUpLbmdSNEwzMzVZLXYwRXFkTlpTMGxWNU9aQlozeHBjUDFiZ0EtZ2RDaw?oc=5",
      "source": "Google News"
     }
    ],
@@ -18683,29 +18730,6 @@
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141635.png",
     "url": "https://www.espn.com/college-football/player/_/id/5141635/devin-sanchez"
    }
-  },
-  {
-   "key": "8af7b5b7d15795f5",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Mike Elko's Defensive Rebuild Continues With Another Portal Departure",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWpWUGRJUlNWWjRmdlN1ZFZYQXR2STg2aFdhbm5CNU9WTXVnS3kydFdTZlpOSHNKLVBfNzVzdFNnaklWNHlFb0prY1IyMGhkVmtvZ1VUaG5MMDNjNVRremxQS0JOYXhoZXUyQnp1UzFrMV9ITW5TYzVTOGlncFktekJNWHJ4MFVKTkQyQnFDX1B0MGJGb0JvU0s0M2g0WThDcER4a0tvcw?oc=5",
-   "outlet": "Yahoo Sports",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T23:00:42.000Z",
-   "first_seen_at": "2026-12-06T02:27:03.076Z",
-   "sources": [
-    {
-     "outlet": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWpWUGRJUlNWWjRmdlN1ZFZYQXR2STg2aFdhbm5CNU9WTXVnS3kydFdTZlpOSHNKLVBfNzVzdFNnaklWNHlFb0prY1IyMGhkVmtvZ1VUaG5MMDNjNVRremxQS0JOYXhoZXUyQnp1UzFrMV9ITW5TYzVTOGlncFktekJNWHJ4MFVKTkQyQnFDX1B0MGJGb0JvU0s0M2g0WThDcER4a0tvcw?oc=5",
-     "source": "Google News"
-    }
-   ]
   }
  ]
 }
