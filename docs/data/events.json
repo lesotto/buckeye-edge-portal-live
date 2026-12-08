@@ -1,6 +1,52 @@
 {
  "events": [
   {
+   "key": "beefe0eff68d4503",
+   "type": "news",
+   "player": "Alleigh Dutton",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Volleyball Loses Aspen Maxwell, Alleigh Dutton & Ema Grubanov to the Transfer Portal in One Day",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODdYSXdMc3FPOFFndWNJTHFnYzdRamgwWUdBNDYtMnNuSkwyR3RxRU14M0JNdlpONmVVdHAxVWVhczRJRThGN05CUXhEQUlBUHN0UHIxSklQeDA1Y1JxWXc4REJjdGlrMWtRWWRXczNFNmdvT29YYTRDcnNiMHFXOEhTWmdEQnhrdFhaaWw2Q0d4NzdJckd0VW1nejVOYUlrcXdTaQ?oc=5",
+   "outlet": "Yahoo Sports",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T02:17:00.000Z",
+   "first_seen_at": "2026-12-08T02:28:56.823Z",
+   "sources": [
+    {
+     "outlet": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQODdYSXdMc3FPOFFndWNJTHFnYzdRamgwWUdBNDYtMnNuSkwyR3RxRU14M0JNdlpONmVVdHAxVWVhczRJRThGN05CUXhEQUlBUHN0UHIxSklQeDA1Y1JxWXc4REJjdGlrMWtRWWRXczNFNmdvT29YYTRDcnNiMHFXOEhTWmdEQnhrdFhaaWw2Q0d4NzdJckd0VW1nejVOYUlrcXdTaQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "52367ecd49b88725",
+   "type": "news",
+   "player": "Yale Abu Kamara",
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Yale's Abu Kamara Plans Transfer Portal Entry",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQREdZMURhNXhja1BiNmpfUm5CNmdkLUZxcDNIVklzOXFTZ1gzMG5WQlhBY2gtWmVuVmhRbDhIbmhidnpzNHVIOHBCRDZOVHNYX25PdVVVNlNpSFNkVEJlbGZMS2daTWlOMTVTMGJYRG9aX04tRWR5NkkwZDMyMUhmNy1GOFEyVUtIMm10TjU3RQ?oc=5",
+   "outlet": "Wisevoter",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-07T17:17:00.000Z",
+   "first_seen_at": "2026-12-08T02:28:56.823Z",
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQREdZMURhNXhja1BiNmpfUm5CNmdkLUZxcDNIVklzOXFTZ1gzMG5WQlhBY2gtWmVuVmhRbDhIbmhidnpzNHVIOHBCRDZOVHNYX25PdVVVNlNpSFNkVEJlbGZMS2daTWlOMTVTMGJYRG9aX04tRWR5NkkwZDMyMUhmNy1GOFEyVUtIMm10TjU3RQ?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
    "key": "755c6cfc5247913d",
    "type": "news",
    "player": "Michael Clayton II",
@@ -3272,6 +3318,11 @@
      "outlet": "sports.yahoo.com",
      "url": "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-alabama-qb-austin-mack-enters-portal-amid-crimson-tide-turmoil-211947270.html",
      "source": "Perplexity Search"
+    },
+    {
+     "outlet": "courierpress.com",
+     "url": "https://www.courierpress.com/story/sports/college/football/2026/12/07/austin-mack-transfer-portal-alabama-football/93098089007/",
+     "source": "Perplexity Search"
     }
    ],
    "pinfo": {
@@ -3319,6 +3370,11 @@
      "outlet": "247Sports",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRW44VE9xUlFXM0RONzdNMXliTDEwMndSTDJBRExpUGowYlR1cEFsWkxEOGN2WmFhNjRoMzZIOFowaWxGYk5NOGk5TjFiSjlELUItWDBCbG1LbGhTWloyVHViYVFRY2VHRU03d3A5REZ3azhhZnJDT3E0WmZCZnNfblFYbDd2N2hBcW5pOFBwbVQ1RWNmNzZnX3FpeWZsMTVQekEyX0FjNG5xUU1zSTVmUjJLT1BBaExSTmN3SDZ6OEhqeWxBQ2Jj?oc=5",
      "source": "Google News"
+    },
+    {
+     "outlet": "247sports.com",
+     "url": "https://247sports.com/college/football/recruiting/longformarticle/college-football-transfer-portal-2027-top-10-available-players-293686661/",
+     "source": "Perplexity Search"
     }
    ]
   },
@@ -18414,81 +18470,6 @@
      "source": "Google News"
     }
    ]
-  },
-  {
-   "key": "d05bccc660462d03",
-   "type": "news",
-   "player": null,
-   "position": null,
-   "osu": false,
-   "confidence": "reported",
-   "title": "Rutgers football sees 1st transfer portal departure of offseason",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
-   "outlet": "NJ.com",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T23:47:00.000Z",
-   "first_seen_at": "2026-12-05T00:25:41.341Z",
-   "sources": [
-    {
-     "outlet": "NJ.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2c0T0lrWUIzRGFUUExYQXQ4ZkdHVk5tR1EyblBzWTdYUk1Pa0lJV09UeUVDMFRfa2dDQ1B1dzJVSGQ2akQ2bEU5UTlfS2lmVVZSSThMQ2tzZXNnMGJObFVHZ3lLRVctcTdDWi1JY1ppNG90Q0lTNktUU0t4OThBd29PRGhidW5sMnB6c2UtRGx0RVdSRmhxZUpKS3hiQkl4aU5lRUgtVFZ2VE9VMjMyNWRn?oc=5",
-     "source": "Google News"
-    }
-   ]
-  },
-  {
-   "key": "5e5b6b9d46c7fbea",
-   "type": "entered",
-   "player": "Joshua Wood",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "Idaho quarterback Joshua Wood to enter transfer portal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
-   "outlet": "The Spokesman-Review",
-   "source": "Google News",
-   "from": null,
-   "to": null,
-   "published_at": "2026-12-04T23:04:00.000Z",
-   "first_seen_at": "2026-12-05T00:25:41.341Z",
-   "sources": [
-    {
-     "outlet": "The Spokesman-Review",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaUIxdDZLVDg3QUZrdlgzQ1BVZVIyWTMxYjYyUTNCUDBUVUdDcUQ2Q2ZsYUh4WG9SanZVM0lXMkhMN0pJMEZTel93a1YxdHFNNW5BaGgzNk81VG5hVm95NjFqVjI1SWpGbzU3SzBBR1UyV0VxY3dXN0p5aUJqYTU1OVp4aVdqOUgtQTdGaG5DclZlTXVkd1MwdWtQbWVLZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "The Lewiston Tribune",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEtRVXlYeW1iaUxwQ3psNnlNYmFKMjdFTjc0dElDZV9xaUNpZVJFSGdFS3JsNldDczhZNzFDOC1zeWlhYTVaUV9tZ1RiYkMzRjVUUHJtb2dKTDdNOEJ1UGExVlFlYnpHTFhaOXBJR2RIalNWeUhGbDNZdXU2cFpuQ19MY3pUMWh1ejY3SXJ0Z0YzRVZGclFNamRHUUc?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Moscow-Pullman Daily News",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUm1TSGJoamx6QV9oTXRueUU2elg1SUtNMVI2TV9tY1BCYkpfRlVDU3pWSzN6aVBhQXNEa1JtNEJDRTBFdUhtVmt6S1VFbmotNUlLRkRCWExhX2RsMVctRjZna0FWOVZ2NG1vcm5wR2xUdktQTnRGa0hhQWQ0dDVNVkRjWFVIREJiYVBGRUNodUdqanZaMi1nZw?oc=5",
-     "source": "Google News"
-    },
-    {
-     "outlet": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGRuMVo3anZZZjRKbDFhOXlhMjJtRWMwMW5BYUFXVFB2ZWZTWGUtMzZ2SG1PMmlHQXViZklveUgyR25neHdpNnhLbm5weFdQVEMwTmdCUjB4ZVk5WUZZeGE4UHpFR0RQWFprRVFsVjdZVXRMMWIzd2pMS2lWRGpPSUEtaHd5anBfczNPTm9aNC04UQ?oc=5",
-     "source": "Google News"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4832830",
-    "name": "Joshua Wood",
-    "team": "Idaho Vandals",
-    "team_short": "Idaho",
-    "abbr": "IDHO",
-    "color": "#000000",
-    "alt": "#8c6e4a",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "pos": "QB",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4832830.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4832830/joshua-wood"
-   }
   }
  ]
 }
