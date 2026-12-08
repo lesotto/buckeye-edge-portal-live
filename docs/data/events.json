@@ -1,6 +1,126 @@
 {
  "events": [
   {
+   "key": "ad699699e6d68aa3",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "Illinois Volleyball up to nine transfer portal losses",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWVFCdVBRb1loQVpWekVqSGY1U0NlbU1OS0U2dVR1VGlkSVo2SUtKRkduU2pFTG02Nk90TjBqVjBSVW4xSU1vNkpYZXIya1EwemltQk1UMURETHJ5RFpWOWk2ODNZa285YkY0enY1N0FZSE9oSFEyQjQ0WG5JSVZqUzVpQjJpU2xyRjl5TTdoMy1pZXlEQ1FBdlNiUHpieXZkN3FfVndEY05oTC13Wm0zaExUTm05aUh1d1kza05xVmN4NTRKdS1Md1FoellPZlV2cHBaV1ZuVXM2T2FBVXM5RlFZN1EyMm1hS05TTW1lMlNZM1hsVVE?oc=5",
+   "outlet": "The Champaign Room",
+   "source": "Google News",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T13:53:26.000Z",
+   "first_seen_at": "2026-12-08T14:09:30.685Z",
+   "sources": [
+    {
+     "outlet": "The Champaign Room",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWVFCdVBRb1loQVpWekVqSGY1U0NlbU1OS0U2dVR1VGlkSVo2SUtKRkduU2pFTG02Nk90TjBqVjBSVW4xSU1vNkpYZXIya1EwemltQk1UMURETHJ5RFpWOWk2ODNZa285YkY0enY1N0FZSE9oSFEyQjQ0WG5JSVZqUzVpQjJpU2xyRjl5TTdoMy1pZXlEQ1FBdlNiUHpieXZkN3FfVndEY05oTC13Wm0zaExUTm05aUh1d1kza05xVmN4NTRKdS1Md1FoellPZlV2cHBaV1ZuVXM2T2FBVXM5RlFZN1EyMm1hS05TTW1lMlNZM1hsVVE?oc=5",
+     "source": "Google News"
+    }
+   ]
+  },
+  {
+   "key": "f108c1baab65cb0e",
+   "type": "news",
+   "player": null,
+   "position": null,
+   "osu": false,
+   "confidence": "reported",
+   "title": "College Football Transfer Portal 2027: The Big Names Leaving and What Every Team Needs | Yardbarker",
+   "url": "https://www.yardbarker.com/college_football/articles/college_football_transfer_portal_2027_the_big_names_leaving_and_what_every_team_needs/s1_17668_44681353",
+   "outlet": "yardbarker.com",
+   "source": "Perplexity Search",
+   "from": null,
+   "to": null,
+   "published_at": "2026-12-08T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T14:09:30.685Z",
+   "sources": [
+    {
+     "outlet": "yardbarker.com",
+     "url": "https://www.yardbarker.com/college_football/articles/college_football_transfer_portal_2027_the_big_names_leaving_and_what_every_team_needs/s1_17668_44681353",
+     "source": "Perplexity Search"
+    }
+   ]
+  },
+  {
+   "key": "d0793ac3d42e001d",
+   "type": "entered",
+   "player": "Jace Arnold",
+   "position": "CB",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "CB Jace Arnold (Sam Houston) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Sam Houston",
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T14:09:30.685Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "4870605",
+    "name": "Jace Arnold",
+    "team": "Sam Houston Bearkats",
+    "team_short": "Sam Houston",
+    "abbr": "SHSU",
+    "color": "#f56423",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+    "pos": "S",
+    "jersey": "9",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4870605.png",
+    "url": "https://www.espn.com/college-football/player/_/id/4870605/jace-arnold"
+   }
+  },
+  {
+   "key": "d2c700a1b9443a2f",
+   "type": "entered",
+   "player": "Keelan Smith",
+   "position": "WR",
+   "osu": false,
+   "confidence": "confirmed",
+   "title": "WR Keelan Smith (Nebraska) entered the transfer portal",
+   "url": "https://collegefootballdata.com/transfer-portal",
+   "outlet": "CollegeFootballData (official list)",
+   "source": "CFBD",
+   "from": "Nebraska",
+   "to": null,
+   "published_at": "2026-12-04T00:00:00.000Z",
+   "first_seen_at": "2026-12-08T14:09:30.685Z",
+   "sources": [
+    {
+     "outlet": "CollegeFootballData (official list)",
+     "url": "https://collegefootballdata.com/transfer-portal",
+     "source": "CFBD"
+    }
+   ],
+   "pinfo": {
+    "espn_id": "5144160",
+    "name": "Keelan Smith",
+    "team": "Nebraska Cornhuskers",
+    "team_short": "Nebraska",
+    "abbr": "NEB",
+    "color": "#e31937",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "pos": "WR",
+    "jersey": "15",
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5144160.png",
+    "url": "https://www.espn.com/college-football/player/_/id/5144160/keelan-smith"
+   }
+  },
+  {
    "key": "ab9c7407f5937b9d",
    "type": "news",
    "player": "Kyla Dawn",
@@ -18581,154 +18701,6 @@
     "jersey": "81",
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5215236.png",
     "url": "https://www.espn.com/college-football/player/_/id/5215236/jamar-browder"
-   }
-  },
-  {
-   "key": "46b9fa3fc3c2415b",
-   "type": "entered",
-   "player": "Joshua Wood",
-   "position": "QB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "QB Joshua Wood (Idaho) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Idaho",
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "4832830",
-    "name": "Joshua Wood",
-    "team": "Idaho Vandals",
-    "team_short": "Idaho",
-    "abbr": "IDHO",
-    "color": "#000000",
-    "alt": "#8c6e4a",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "pos": "QB",
-    "jersey": "3",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4832830.png",
-    "url": "https://www.espn.com/college-football/player/_/id/4832830/joshua-wood"
-   }
-  },
-  {
-   "key": "79a75b58ef7d3993",
-   "type": "entered",
-   "player": "Trey Smith",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "EDGE Trey Smith (Purdue) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Purdue",
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5154320",
-    "name": "Trey Smith",
-    "team": "Purdue Boilermakers",
-    "team_short": "Purdue",
-    "abbr": "PUR",
-    "color": "#ceb888",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-    "pos": "DE",
-    "jersey": "23",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5154320.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5154320/trey-smith"
-   }
-  },
-  {
-   "key": "c16d8983c2137e2a",
-   "type": "entered",
-   "player": "Zadian Gentry",
-   "position": "CB",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "CB Zadian Gentry (SMU) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "SMU",
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5141460",
-    "name": "Zadian Gentry",
-    "team": "SMU Mustangs",
-    "team_short": "SMU",
-    "abbr": "SMU",
-    "color": "#a80000",
-    "alt": "#0033a1",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
-    "pos": "CB",
-    "jersey": "2",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5141460.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5141460/zadian-gentry"
-   }
-  },
-  {
-   "key": "6d0266ce345479ee",
-   "type": "entered",
-   "player": "DJ Jones",
-   "position": "EDGE",
-   "osu": false,
-   "confidence": "confirmed",
-   "title": "EDGE DJ Jones (Florida A&M) entered the transfer portal",
-   "url": "https://collegefootballdata.com/transfer-portal",
-   "outlet": "CollegeFootballData (official list)",
-   "source": "CFBD",
-   "from": "Florida A&M",
-   "to": null,
-   "published_at": "2026-12-04T00:00:00.000Z",
-   "first_seen_at": "2026-12-05T10:06:16.250Z",
-   "sources": [
-    {
-     "outlet": "CollegeFootballData (official list)",
-     "url": "https://collegefootballdata.com/transfer-portal",
-     "source": "CFBD"
-    }
-   ],
-   "pinfo": {
-    "espn_id": "5161642",
-    "name": "DJ Jones",
-    "team": "Florida A&M Rattlers",
-    "team_short": "Florida A&M",
-    "abbr": "FAMU",
-    "color": "#F89728",
-    "alt": "#00843d",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
-    "pos": "DE",
-    "jersey": "95",
-    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5161642.png",
-    "url": "https://www.espn.com/college-football/player/_/id/5161642/dj-jones"
    }
   }
  ]
